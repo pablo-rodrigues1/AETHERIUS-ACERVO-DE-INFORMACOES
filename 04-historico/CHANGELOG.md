@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-11-24
+atualizado: 2026-11-29
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-11-29 — AetheriusUI Northstar e ajustes de profissões (servidor local de teste)
+
+Registrada a [Northstar](../02-sistemas/northstar/README.md): Norden UI, menus nativo-primeiro, TAB no Tween, mod único e mapa político. Decisões de gameplay: ponte das profissões, catálogo do Artífice, Atadura de Linho do Alfaiate, carvão pelo Minerador, picareta nórdica no Ferreiro Mestre, 107 plantas no Herbalista e 64 receitas de cozinha sem estação indisponíveis. Corrigida a ferramenta do Fazendeiro (forcado) em `coleta.md` e `catalogo-e-progressao.md`. Nada no servidor oficial ainda. [ADR-0038](../03-decisoes/ADR-0038-aetheriusui-northstar-norden-e-nativo-primeiro.md) a [ADR-0042](../03-decisoes/ADR-0042-dados-locais-por-personagem-no-pc.md).
 
 ## 2026-11-26
 - UI Core: interfaces no CEF do Skyrim Platform; Meridian UI e Prisma UI removidos (ADR-0037). Servidor local de teste montado.

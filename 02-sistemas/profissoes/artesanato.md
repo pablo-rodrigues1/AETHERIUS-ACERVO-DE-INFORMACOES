@@ -6,9 +6,9 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: [README.md, catalogo-e-progressao.md]
-atualizado: 2026-11-18
-tags: [profissoes, artesanato, crafting, ferreiro, curtidor, cozinheiro, artifice, alfaiate]
-relacionados: [README.md, catalogo-e-progressao.md, refino-e-encantamento.md, housecarl-e-persistencia.md, ../../07-guia-da-staff/itens/manutencao-de-equipamentos.md]
+atualizado: 2026-11-29
+tags: [profissoes, artesanato, crafting, ferreiro, curtidor, cozinheiro, artifice, alfaiate, northstar]
+relacionados: [README.md, catalogo-e-progressao.md, refino-e-encantamento.md, housecarl-e-persistencia.md, ../../07-guia-da-staff/itens/manutencao-de-equipamentos.md, ../../03-decisoes/ADR-0029-estacoes-por-profissao-e-bancadas-compartilhadas.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md, ../northstar/decisoes-de-gameplay.md]
 ---
 
 # Sistema de Artesanato (`crafting-system`)
@@ -34,6 +34,11 @@ Especificação do artesanato server-authoritative (`crafting-system`): autoriza
 | Alfaiate | Bancada própria a definir no catálogo | Não presumir bancada vanilla incorreta |
 | Alquimista / Encantador | Roteados a módulos externos | Não usam o `CraftingSystem` genérico |
 
+> [!NOTE]
+> **Estado no servidor:** desde a v0.47.0 o Alfaiate usa o Curtume compartilhado ([ADR-0029](../../03-decisoes/ADR-0029-estacoes-por-profissao-e-bancadas-compartilhadas.md)).
+>
+> **Ponte das profissões (Northstar, servidor local de teste, 28/11/2026):** a lista de receitas passa a ser o menu de criação **nativo**, filtrado pela bridge para mostrar só a profissão e o grau do jogador; escolher uma receita cancela a criação vanilla e abre a oficina CEF daquela receita ([ADR-0039](../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md)). O isolamento continua garantido pelo servidor, que revalida profissão, grau, estação e materiais no início da oficina; o menu nativo nunca entrega item.
+
 ## 2. Workflows dos Artesãos
 
 ### 2.1. Ferreiro
@@ -54,6 +59,18 @@ Fluxo: `SELECT_PROJECT → Aquecer Forja → Derreter Metal → Moldar Metal →
 - **Cozinheiro:** reúne culinária e todo o antigo escopo de Cervejeiro na mesma carreira. **Exceção econômica:** `Skooma` ilegal de Mestre não recebe preservação de ingrediente nem duplicação de output.
 - **Artífice:** itens utilitários/acessórios e soul gems preenchidas; transversais a múltiplas bancadas.
 - **Alfaiate:** roupas, capas, capuzes e vestimentas; categorias descobertas dinamicamente por release (sem hardcode de mod index).
+
+#### Preparo das oficinas e exceção (28/11/2026)
+
+| Profissão | Preparo conferido no início | Fonte do preparo |
+|---|---|---|
+| Alfaiate | 2 Ataduras de Linho (`RuinsLinenPile01`) | Receita do Alfaiate Novato: 1 couro → 2 ataduras |
+| Artífice | 1 Carvão (`Charcoal`) | Bônus do Minerador Novato |
+| Curtidor | 2 tiras de couro | Curtidor |
+
+- O preparo é conferido no início, não consumido; falhas de molde podem cobrar custos.
+- **Exceção:** quando a saída da receita é o próprio item de preparo, a posse inicial é dispensada. Custo e minijogos continuam obrigatórios. Sem isso o Alfaiate não conseguiria fazer a primeira atadura ([ADR-0040](../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md)).
+- Ferramentas desenhadas nas oficinas (agulha, tesoura, alicate, lupa) são só ilustração; o servidor não as exige no inventário.
 
 Todos os bônus de preservação de material (`10%` Aprendiz Ferreiro/Curtidor; `20%` Especialista Cozinheiro; `20%` Mestre Artífice/Alfaiate) e duplicação (`20%` Mestre Cozinheiro) são rolados server-side e gravados no ledger para impedir reroll por retry.
 

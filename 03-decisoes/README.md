@@ -47,3 +47,8 @@ Registros imutáveis de decisões. Para alterar uma decisão, crie um novo ADR q
 - [ADR-0029](ADR-0029-estacoes-por-profissao-e-bancadas-compartilhadas.md) — Estações por profissão e bancadas compartilhadas (24/11/2026).
 - [ADR-0030](ADR-0030-fundicao-do-minerador-fora-do-governador.md) — Fundição do Minerador como serviço próprio (24/11/2026).
 - [ADR-0031](ADR-0031-pools-do-fazendeiro-por-posse.md) — Pools do Fazendeiro por posse, editáveis sem recompilar (24/11/2026).
+- [ADR-0038](ADR-0038-aetheriusui-northstar-norden-e-nativo-primeiro.md) — AetheriusUI Northstar: Norden UI, nativo-primeiro e mod único (proposto, 29/11/2026).
+- [ADR-0039](ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md) — Ponte das profissões: menu nativo e oficina CEF de receita única (29/11/2026).
+- [ADR-0040](ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md) — Catálogo do Artífice, Atadura de Linho, carvão e picareta nórdica (29/11/2026).
+- [ADR-0041](ADR-0041-herbalista-governa-as-plantas-botanicas.md) — Herbalista governa as plantas botânicas (29/11/2026).
+- [ADR-0042](ADR-0042-dados-locais-por-personagem-no-pc.md) — Dados de interface salvos por personagem no PC (29/11/2026).

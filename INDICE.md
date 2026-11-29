@@ -29,6 +29,9 @@
 - `02-sistemas/ui-core/migracao-cef-skyrim-platform.md` — UI no CEF do Skyrim Platform (iframes + IPC), arquivos alterados e servidor local.
 - `02-sistemas/ui-core/investigacao-inventario-skyui.md` — Inventário/feitiços do SkyUI com autoridade do servidor (viabilidade e plano).
 - `03-decisoes/ADR-0037-ui-no-cef-do-skyrim-platform-sem-meridian-e-prisma.md` — Remoção do Meridian UI e Prisma UI.
+- `02-sistemas/northstar/README.md` — AetheriusUI Northstar: Norden UI, menus nativos vs CEF, mod único, TAB no Tween, mapa político; só no ambiente local de teste.
+- `02-sistemas/northstar/decisoes-de-gameplay.md` — Decisões do dev de 27 a 29/11: ponte das profissões, Artífice, ataduras, carvão, picareta nórdica, Cozinheiro, Herbalista, Fazendeiro, mapa, Grupo e inventário.
+- `02-sistemas/northstar/diario.md` — Diário da Northstar.
 - `02-sistemas/sobrenatural/README.md` — Sobrenatural: maldições (vampiro, lobisomem, bruxa), setagem pelo painel, keyword no servidor, 6 estágios até 2M XP, UI.
 - `02-sistemas/sobrenatural/funcionamento.md` — Como o sistema funciona (técnico e conceitual), base e funcionalidades validadas em jogo.
 - `02-sistemas/sobrenatural/entrega-21-11-integracao-oficial.md` — Guia de integração da entrega definitiva de 21/11.
@@ -122,6 +125,11 @@
 - `03-decisoes/ADR-0032-sede-alquimica-em-ghostshelf.md` — Sede dos Alquimistas no mapa privado, controle do Mestre, baús físicos e ponte replicada.
 - `03-decisoes/ADR-0033-livros-comuns-e-catalogo-dos-bibliotecarios.md` — Livros comuns para todos os membros na bancada; tomos/classes só para bibliotecários.
 - `03-decisoes/ADR-0034-fontes-de-scripts-bsa-e-inicializacao-segura.md` — Fontes BSA com pasta scripts e teste de inicialização/reconexão protegido.
+- `03-decisoes/ADR-0038-aetheriusui-northstar-norden-e-nativo-primeiro.md` — Northstar: Norden UI, nativo-primeiro, TAB no Tween e mod único (proposto).
+- `03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md` — Lista de receitas no menu nativo e oficina CEF de receita única; 64 receitas de cozinha sem estação indisponíveis.
+- `03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md` — Picaretas em Ferreiro e Artífice, forcados, bolsa, tochas, atadura do Alfaiate com exceção de preparo, carvão pelo Minerador e picareta nórdica no Ferreiro Mestre.
+- `03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md` — 107 plantas botânicas no ciclo do Herbalista; trigo, produtos animais e maços pendurados ficam vanilla.
+- `03-decisoes/ADR-0042-dados-locais-por-personagem-no-pc.md` — Roda do Wheeler e locais do mapa salvos por personagem no PC do jogador.
 
 ## 04 — Histórico
 - `04-historico/CHANGELOG.md` — Mudanças consolidadas por versão.
@@ -149,6 +157,7 @@
 - `07-guia-da-staff/dungeons/inimigos-e-masmorras.md` — Respawn no mundo aberto e gerações/reset das masmorras.
 - `07-guia-da-staff/itens/manutencao-de-equipamentos.md` — Kits de manutenção, cargas, penalidade e /manutencao.
 - `07-guia-da-staff/perguntas-frequentes/olhar-dos-jogadores.md` — Para onde os jogadores olham (em teste): a cabeça vira para quem o jogador mira.
+- `07-guia-da-staff/perguntas-frequentes/interface-northstar.md` — A interface nova (Northstar) em linguagem simples: telas do Skyrim, TAB, mapa político e bancadas.
 - `07-guia-da-staff/perguntas-frequentes/tecla-ponto-e-virgula-constelacao.md` — A tecla ; abre a constelação: causa e o que fazer se continuar.
 - `07-guia-da-staff/sobrenatural/lobisomem.md` — Como funciona o lobisomem (em teste): transformação, tamanho, prata.
 - `07-guia-da-staff/classes/ficha-conjuradores.md` — Skills e perks por marco, com feitiços por tier da planilha, das 6 classes conjuradoras (do código).

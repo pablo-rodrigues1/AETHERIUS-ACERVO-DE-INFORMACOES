@@ -3,15 +3,21 @@ titulo: Diário do Aetherius UI Core
 tipo: historico
 status: ativo
 responsaveis: [mercurius17]
-atualizado: 2026-11-20
+atualizado: 2026-11-29
 tags: [diario, interface]
-relacionados: [README.md]
+relacionados: [README.md, ../northstar/diario.md]
 ---
 
 # Diário do Aetherius UI Core
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-11-29, impacto da Northstar (pablo-rodrigues1 / Claude Opus 5.5)
+- **Feito:** registrada a [AetheriusUI Northstar](../northstar/README.md), que adapta o UI Core num overlay local: Meridian, Prisma e Untarnished removidos; visual Norden nos módulos CEF; TAB no Tween (radial CEF sai); inventário, feitiços, favoritos e mapa nativos; bridge com ponte das profissões, ficha do personagem e mapa político.
+- **Impacto:** nenhuma mudança no repositório do UI Core. Na integração, o escopo deste sistema muda (ver [ADR-0038](../../03-decisoes/ADR-0038-aetheriusui-northstar-norden-e-nativo-primeiro.md)).
+- **Próximo:** decidir com o mercurius17 como as mudanças voltam ao UI Core.
+- **Bloqueios:** nenhum
 
 ## 2026-11-20, performance dos menus (Meridian / Aetherius UI) (mercurius17 / Claude Opus 5.5)
 - **Feito:** investigação de performance com três modelos em paralelo (Sol High, Gemini 4 Argon High, Opus 5.5 Medium), revisão de código e segurança, benchmark cruzado num harness único e versão final integrada. Entregue em `ENTREGA_PERFORMANCE_UI_2026-11-20/` (patch de 13 arquivos, guia de integração, relatório PDF, testes e benchmarks), **não aplicado** no repositório.

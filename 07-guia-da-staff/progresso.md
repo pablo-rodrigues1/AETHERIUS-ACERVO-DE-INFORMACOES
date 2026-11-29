@@ -3,7 +3,7 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-11-25
+atualizado: 2026-11-29
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
@@ -17,7 +17,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 4 · 🟢 4 · 🟡 16 · 📝 4 · ⚪ 1 · ⛔ 0
+**Visão geral:** ✅ 4 · 🟢 4 · 🟡 17 · 📝 4 · ⚪ 1 · ⛔ 0
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
@@ -38,7 +38,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 |---|---|---|---|---|
 | 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir a base do F7 e homologar o registro de compras | 14/11/2026 |
 | 2 | Classes, Leveling, Inimigos e Dungeons | 🟡 | Alinhar feitiços, XP por abate e conjuração; testar no oficial | 14/11/2026 |
-| 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | 9 profissões e 180 receitas no código; documentação do Core publicada; aguarda nova interface | 18/11/2026 |
+| 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Interface nova no servidor de teste: bancadas com o menu do Skyrim, Artífice com ferramentas, ataduras do Alfaiate e 107 plantas no Herbalista. Ferreiro e Minerador testados em jogo; falta testar o resto | 29/11/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |
 | 5 | Durabilidade de equipamentos | 🟡 | Funciona via `/manutencao`; falta aba na interface e teste em jogo | 14/11/2026 |
 | 6 | Trade | 📝 | Estacionado: só o convite existe; falta a troca de itens/ouro | 14/11/2026 |
@@ -60,6 +60,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | [Sons nas telas](../02-sistemas/sons-das-telas/README.md) | 🟡 | Todas as nossas telas fazem barulho, só com sons do próprio Skyrim: clique, fechar, abas, moedas na compra, folhear páginas, pegar e soltar itens no baú e no refino, barras e atalhos de teclado. A criação de personagem precisa da DLL nova; falta ouvir em jogo | 20/11/2026 |
 | [Túnica do Herói](../02-sistemas/tunica-do-heroi/README.md) | 🟡 | Roupas para o alfaiate, gorro mostrando o cabelo; falta testar e colar as receitas | 14/11/2026 |
 | [Física de cabelos e capas](../02-sistemas/fisica-de-cabelos-e-capas/README.md) | 🟡 | Cabelo comprido com mechas e capas balançando; 910 cabelos prontos. Atualizado em 25/11: cabelo não gruda mais no pescoço e a franja é firme (pacote refeito). Estúdio de Cabelos v2.4: programa para criar cabelos exclusivos do servidor (corta, faz camadas, põe coroas, mostra as mechas balançando e gera o mod); agora dá para escolher quais partes balançam (por exemplo, franja parada e rabo balançando), lê os mods do Aetherius para editar cabelos que a gente já fez, e o mascote Mudzin faz o cabelo sozinho (e dá para pular as falas dele). Estúdio v2.5 (27/11): corrigido o que a YuYu achou — camadas de cabelos antigos que não se juntavam (e o aviso errado de "cabelo curto"), o olhinho estranho do Mudzin e a tesoura que ignorava cliques com o boneco andando. Estúdio v2.6 (28/11): dá para mudar a cor dos acessórios (coroa dourada, tiara prateada, vermelha...); exportar com nome repetido agora pergunta se substitui ou cria outro (era por isso que alguns cabelos sumiam); os cabelos agora servem para humanos, elfos e orcs (antes só humanos), com opção para Khajiit e Argoniano; o Mudzin respeita melhor o que você pede (cacheado, longo, acessório). Falta ver em jogo | 28/11/2026 |
+| [Interface nova (Northstar)](perguntas-frequentes/interface-northstar.md) | 🟡 | No servidor de teste: inventário e magia abrem na hora, mapa com Domínio/Guerra/Corrupção, ficha com a classe. Falta testar as bancadas das outras profissões e levar ao servidor oficial | 29/11/2026 |
 | NPCs travando (IA quebrada) | 🟡 | Investigando: falta reproduzir com o kit de teste que registra a causa | 14/11/2026 |
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 | Revisar e testar em jogo os poderes e sons da forma de Lorde Vampiro | 20/11/2026 |
@@ -73,6 +74,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, cavalos, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **29/11/2026:** Interface nova (Northstar) registrada. No servidor de teste: Artífice faz picaretas, forcados, bolsa de alquimista e tochas; Alfaiate faz ataduras (1 couro vira 2); a Picareta Nórdica é só do Ferreiro Mestre e serve para minerar; o Herbalista agora cuida de 107 plantas (60 s agachado, volta em 72 h). O Fazendeiro usa forcado, não enxada.
 - **28/11/2026:** Guildas: os painéis passam para o kdu; Melekyy segue com Casas, Reis e Lords. Novidades combinadas: Guilda dos Ladrões com cofre e contrabandista, Vigilantes de Stendarr, Dawnguard e sanções semanais pagas pelas capitais, levadas numa carroça escoltada que os Ladrões podem assaltar. Nada disso está pronto ainda.
 - **28/11/2026:** Casas e Reis (Melekyy): Casa passa a 20 membros (guarda segue 60), IPTU a cada 15 dias, "Registrar cidadão" (compra de construção após 7 dias) e painel do Lorde sem guarda, com baú público e do Lorde.
 - **25/11/2026:** Correções do bug search de 24/11 revisadas: a correção do "traço de nórdico" tiraria habilidades da própria raça de vampiros e lobisomens. Corrigido antes de ir ao ar. Magias contínuas, bordas pretas e visão duplicada do vampiro também reforçadas. Falta testar em jogo.
@@ -85,5 +87,4 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **15/11/2026:** Guildas: troca privada de liderança para professor da escola atual verificada, sem acúmulo de funções, sem reinício e com inventário/insígnia preservados. Nenhuma nova regra; oficial segue pendente.
 - **15/11/2026:** Guildas R25 aplicada sem reinício: dez quartos com móveis existentes, escola removida só pelo Arquimago e cronograma visível aos membros. Controle geral de portas só do Arquimago; professores operam portas por proximidade. 134 testes e ensaio nativo aprovados, cliente confirmou vinte nomes. Aceite humano e oficial pendentes.
 - **15/11/2026:** Conjuração separada dos arquivos e pacote atual de Guildas, com arquivos antigos preservados e hashes conferidos. Controlador privado segue no SkySync, sem reinício; candidato passou em 13 testes no novo projeto. Documentação publicada; validação global falha em 17 documentos de Sobrenatural. Oficial pendente.
-- **15/11/2026:** Guildas R23 instalada sem reinício: professor/bibliotecário sem cargos extras ou liderança, mantendo escola. Três cargos extras de teste retirados com registro; 117 testes e teste nativo isolado aprovados. Cliente confirmou R23; oficial pendente. Documentação publicada; validação global falha em 17 documentos de Sobrenatural.
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*

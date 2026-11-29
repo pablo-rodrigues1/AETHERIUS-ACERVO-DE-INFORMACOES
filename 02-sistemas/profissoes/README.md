@@ -6,9 +6,9 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: [../gameplay-core/README.md, ../ui-core/README.md]
-atualizado: 2026-11-24
+atualizado: 2026-11-29
 tags: [profissoes, coleta, artesanato, refino, encantamento, economia, housecarl]
-relacionados: [diario.md, ../../03-decisoes/ADR-0029-estacoes-por-profissao-e-bancadas-compartilhadas.md, ../../03-decisoes/ADR-0030-fundicao-do-minerador-fora-do-governador.md, ../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md, catalogo-e-progressao.md, coleta.md, artesanato.md, refino-e-encantamento.md, housecarl-e-persistencia.md, ../gameplay-core/README.md, ../ui-core/README.md, ../expansao-dos-paineis/comercio-empresas-e-profissoes.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../03-decisoes/ADR-0003-codigo-prevalece-sobre-planilhas-de-design.md, ../../03-decisoes/ADR-0005-comercio-empresas-e-profissoes.md, ../../07-guia-da-staff/profissoes/README.md, ../../07-guia-da-staff/itens/manutencao-de-equipamentos.md]
+relacionados: [diario.md, ../../03-decisoes/ADR-0029-estacoes-por-profissao-e-bancadas-compartilhadas.md, ../../03-decisoes/ADR-0030-fundicao-do-minerador-fora-do-governador.md, ../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md, catalogo-e-progressao.md, coleta.md, artesanato.md, refino-e-encantamento.md, housecarl-e-persistencia.md, ../gameplay-core/README.md, ../ui-core/README.md, ../expansao-dos-paineis/comercio-empresas-e-profissoes.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../03-decisoes/ADR-0003-codigo-prevalece-sobre-planilhas-de-design.md, ../../03-decisoes/ADR-0005-comercio-empresas-e-profissoes.md, ../../07-guia-da-staff/profissoes/README.md, ../../07-guia-da-staff/itens/manutencao-de-equipamentos.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md, ../../03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md, ../northstar/README.md, ../northstar/decisoes-de-gameplay.md]
 ---
 
 # Profissões (Coleta, Artesanato, Refino e Encantamento)
@@ -29,6 +29,15 @@ O executor roda no `aetherius-server` (`server/gamemode/professions`, `server/ga
 - **Fazendeiro:** forcado como ferramenta, 13 fazendas e pools por posse ([ADR-0031](../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md)).
 - **Carreira:** troca pelo jogador permitida (zera XP e grau); Encantador atribuível só pela staff.
 - Variáveis necessárias: `ENABLE_GAMEPLAY_CORE`, `AETHERIUS_PROFESSIONS_UI`, `AETHERIUS_PROFESSIONS_WORLD`, `AETHERIUS_PROFESSIONS_MODE=active`, `ENABLE_REFINEMENT`.
+
+## Ajustes da Northstar (servidor local de teste, 27 a 29/11/2026)
+
+Decididos pelo dev durante a [AetheriusUI Northstar](../northstar/README.md); ainda não estão no servidor oficial. Lista completa em [Decisões de gameplay](../northstar/decisoes-de-gameplay.md).
+
+- **Ponte das profissões:** lista no menu de criação nativo e oficina CEF de receita única ([ADR-0039](../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md)). As 64 receitas de Cozinheiro sem estação continuam indisponíveis.
+- **Artífice:** picaretas (também no Ferreiro), forcados, bolsa `ARMOAlchSatchelLight` e tochas; carvão vem do bônus do Minerador. **Alfaiate:** Atadura de Linho, 1 couro → 2, com exceção de preparo. **Ferreiro Mestre:** picareta nórdica com +3 lingotes de ébano, válida na mineração ([ADR-0040](../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md)).
+- **Herbalista:** 107 plantas botânicas governadas; trigo, produtos animais e maços pendurados seguem vanilla ([ADR-0041](../../03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md)).
+- **Validado em jogo:** só o Ferreiro (catálogo nativo e abertura da oficina) e o Minerador. O resto aguarda reteste do dev.
 
 ## Documentos deste sistema
 

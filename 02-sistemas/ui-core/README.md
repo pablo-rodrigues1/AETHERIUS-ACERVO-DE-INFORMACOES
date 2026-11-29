@@ -6,9 +6,9 @@ fase: em-desenvolvimento
 responsaveis: [mercurius17, pablo-rodrigues1]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusUI_Core
 depende_de: [../gameplay-core/README.md]
-atualizado: 2026-11-26
+atualizado: 2026-11-29
 tags: [interface, skyrim-platform, cef, skse, chargen, inventario]
-relacionados: [diario.md, ../gameplay-core/README.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../05-processos/sincronizacao-dos-cores.md]
+relacionados: [diario.md, ../gameplay-core/README.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../05-processos/sincronizacao-dos-cores.md, ../northstar/README.md, ../../03-decisoes/ADR-0038-aetheriusui-northstar-norden-e-nativo-primeiro.md]
 ---
 
 # Aetherius UI Core
@@ -65,3 +65,4 @@ Ver [`diario.md`](diario.md).
 ## Pendências conhecidas
 - `tests/native-localized-presentation.test.cpp` e a DLL da bridge não foram compilados na sincronização de 14/11 (faltava nlohmann_json/MSVC na máquina).
 - Partes do README do repositório ainda descrevem o criador como "somente consulta" (estado de 04/10).
+- **Northstar** ([sistema](../northstar/README.md), [ADR-0038](../../03-decisoes/ADR-0038-aetheriusui-northstar-norden-e-nativo-primeiro.md), em teste local): troca o radial TAB pelo Tween Menu e devolve inventário, feitiços, favoritos e mapa aos menus nativos do SkyUI/Norden. Quando for integrada, este documento precisa ser revisto (escopo, módulos `inventory`/`spells`/`map` e radial).

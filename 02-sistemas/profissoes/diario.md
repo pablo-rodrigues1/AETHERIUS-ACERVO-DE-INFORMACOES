@@ -3,9 +3,9 @@ titulo: Diário de Profissões
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-11-24
+atualizado: 2026-11-29
 tags: [diario, profissoes, coleta, artesanato, refino]
-relacionados: [README.md, ../gameplay-core/diario.md]
+relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ---
 
 # Diário de Profissões
@@ -13,6 +13,17 @@ relacionados: [README.md, ../gameplay-core/diario.md]
 ## Resumo
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
+
+## 2026-11-29 — Ajustes de profissões na Northstar, servidor local de teste (pablo-rodrigues1 / Claude Opus 5.5)
+
+- **Feito:** registradas no Acervo as decisões do dev tomadas durante a [Northstar](../northstar/decisoes-de-gameplay.md):
+  - ponte das profissões nas 5 profissões artesãs, com lista nativa e oficina CEF de receita única; 64 receitas de Cozinheiro sem estação indisponíveis — [ADR-0039](../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md);
+  - catálogo do Artífice (picaretas compartilhadas, forcados, bolsa, tochas), Atadura de Linho do Alfaiate com exceção de preparo, carvão pelo Minerador e picareta nórdica só no Ferreiro Mestre — [ADR-0040](../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md);
+  - Herbalista com 107 plantas botânicas — [ADR-0041](../../03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md).
+  - Corrigido o conflito de documentação: `coleta.md` e `catalogo-e-progressao.md` diziam enxada; a ferramenta do Fazendeiro é o forcado desde a v0.47.0.
+- **Verificação:** no servidor local, suíte unitária de profissões 66/66 e teste PostgreSQL do Herbalista 2/2. Em jogo: Ferreiro (catálogo e oficina) e Minerador validados pelo dev; o resto não.
+- **Próximo:** reteste do dev nas oficinas e na coleta de ervas; levar ao servidor oficial com a Northstar.
+- **Bloqueios:** nenhum.
 
 ## 2026-11-24 — Correções da staff no servidor oficial, release v0.47.0 (pablo-rodrigues1 / Claude Opus 5.5)
 

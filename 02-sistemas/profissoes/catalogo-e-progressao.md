@@ -6,9 +6,9 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: [README.md]
-atualizado: 2026-11-18
+atualizado: 2026-11-29
 tags: [profissoes, progressao, vigor, xp, catalogo]
-relacionados: [README.md, coleta.md, artesanato.md, refino-e-encantamento.md, housecarl-e-persistencia.md]
+relacionados: [README.md, coleta.md, artesanato.md, refino-e-encantamento.md, housecarl-e-persistencia.md, ../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md, ../northstar/decisoes-de-gameplay.md]
 ---
 
 # Catálogo e Progressão das Profissões (`profession-system`)
@@ -67,7 +67,7 @@ Um personagem pode atingir o XP de Mestre sem ser promovido se o tier estiver bl
 
 | Profissão | Ferramenta | Novato | Aprendiz | Adepto | Especialista | Mestre |
 |---|---|---|---|---|---|---|
-| **Fazendeiro** | Enxada (`Hoe`) | 1 item aleatório | 2 itens aleatórios | 3 itens aleatórios | 3 rolls (10% duplicar cada) | 3 rolls (20% duplicar cada) |
+| **Fazendeiro** | Forcado (`Pitchfork001/002`) | 1 item aleatório | 2 itens aleatórios | 3 itens aleatórios | 3 rolls (10% duplicar cada) | 3 rolls (20% duplicar cada) |
 | **Minerador** | Picareta | Ferro (`1 Iron Ore + 1 Coal`) | +1% gema comum | Libera Corundum e Silver; 2% gema comum | Libera Gold; 3% gema comum | Orichalcum, Quicksilver, Dwemer controlado; 20% duplicar; 1% gema perfeita (gate bloqueável) |
 | **Caçador** | Nenhuma adicional | 1 carne da espécie | +1 pele/hide | +1 ingrediente alquímico | 2 unidades de cada categoria liberada | Mantém Especialista + 20% duplicar |
 | **Herbalista** | Bolsa (`Satchel`) | 1 recurso-base | 2 recurso-base | +10% ingrediente alquímico aleatório (pool total autorizada) | +20% ingrediente aleatório | Mantém + 20% duplicar resultado |
@@ -77,12 +77,15 @@ Um personagem pode atingir o XP de Mestre sem ser promovido se o tier estiver bl
 | Profissão | Novato | Aprendiz | Adepto | Especialista | Mestre |
 |---|---|---|---|---|---|
 | **Cozinheiro** *(inclui ex-Cervejeiro)* | Refeições simples / carnes grelhadas; fermentados simples | Ensopados de vegetais; vinhos e hidroméis elaborados | Ensopados de carne; destilados e bebidas especiais | Demais receitas; bebidas premium/envelhecidas; 20% preservar ingrediente comum | Receitas raras e **Skooma ilegal** *(sem bônus de preservação/duplicação)*; 20% duplicar output |
-| **Artífice** | Enxadas, Lanternas, Tochas, Bandanas/Máscaras, Bolsas/Satchels | Mochilas, Anéis, Utensílios, Soul Gems preenchidas Petty/Lesser | Colares, Amuletos, Brasões/Insígnias, Soul Gems Common/Greater | Tiaras, Soul Gems Grand | 20% preservar um ingrediente |
-| **Ferreiro** | Armas/equip./flechas de Ferro, Picaretas, Kit de Ferro | Heavy Armor de guildas *(membership)*; 10% preservar material | Armas/equip./flechas de Aço + Kit de Aço | Armas/equip. Steel Plate + Kit Steel Plate *(teto regular)* | Culturais Nordic, Dwemer, Orcish + kits *(gate bloqueável)* |
+| **Artífice** | Forcados, Picaretas *(também no Ferreiro)*, Lanternas, Tochas, Bandanas/Máscaras, Bolsas/Satchels | Mochilas, Anéis, Utensílios, Soul Gems preenchidas Petty/Lesser | Colares, Amuletos, Brasões/Insígnias, Soul Gems Common/Greater | Tiaras, Soul Gems Grand | 20% preservar um ingrediente |
+| **Ferreiro** | Armas/equip./flechas de Ferro, Picaretas *(também no Artífice)*, Kit de Ferro | Heavy Armor de guildas *(membership)*; 10% preservar material | Armas/equip./flechas de Aço + Kit de Aço | Armas/equip. Steel Plate + Kit Steel Plate *(teto regular)* | Culturais Nordic, Dwemer, Orcish + kits; Picareta Nórdica *(+3 lingotes de ébano; vale na mineração)* *(gate bloqueável)* |
 | **Curtidor** | Equip. Pele de Animal + Kit correspondente | Light Armor de guildas *(membership)*; 10% preservar material | Equip. de Couro + Kit de Couro | Equip./flechas Élficas + Kit Élfico | Culturais Nordic, Dwemer, Orcish conforme mapping |
-| **Alfaiate** | Roupas simples vanilla | Capas, acessórios de pele, capuzes, roupas de guilda *(membership)* | Roupas elaboradas / nobres aplicáveis | Roupas nobres avançadas | 20% preservar um material |
+| **Alfaiate** | Roupas simples vanilla; Atadura de Linho *(1 couro → 2)* | Capas, acessórios de pele, capuzes, roupas de guilda *(membership)* | Roupas elaboradas / nobres aplicáveis | Roupas nobres avançadas | 20% preservar um material |
 | **Encantador** *(fora da Alpha)* | Armas/equip. Ferro e Pele; Anéis | Aço e Couro; Colares e Amuletos | Élficos e Steel Plate; Tiaras | Dwemer, Nordic, Orcish | Ébano e Stalhrim *(se existir fonte autorizada)*; Grand White → Black Soul Gem *(ilegal)* |
 | **Alquimista** | *Pendente* | *Pendente* | *Pendente* | *Pendente* | *Pendente (aguarda definição do sistema externo)* |
+
+> [!NOTE]
+> **Ajustes de 28 e 29/11/2026 (servidor local de teste, oficial pendente):** o Fazendeiro usa forcado e não enxada ([ADR-0031](../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md)); picaretas são exceção e saem em Ferreiro e Artífice; a Picareta Nórdica é só do Ferreiro Mestre; a Atadura de Linho é receita do Alfaiate Novato com exceção de preparo ([ADR-0040](../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md)). As 64 receitas de Cozinheiro sem estação seguem indisponíveis ([ADR-0039](../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md)).
 
 > [!NOTE]
 > **Serviços:** `Guarda` e `Mensageiro` têm a categoria `service` reservada no governador, mas estão fora do escopo desta rodada documental.

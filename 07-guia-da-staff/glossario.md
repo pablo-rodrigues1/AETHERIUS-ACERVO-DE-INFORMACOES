@@ -3,7 +3,7 @@ titulo: Glossário da Staff
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-11-18
+atualizado: 2026-11-29
 tags: [glossario, staff]
 relacionados: [../00-guia/glossario.md]
 ---
@@ -32,6 +32,7 @@ Palavras do jogo explicadas de forma simples. Ordem alfabética.
 | Kit de manutenção | Item que dá 50 cargas de manutenção de um material. |
 | Maldição | Vampirismo, licantropia ou bruxaria: condição recebida por RP, com estágios próprios. Planejada. |
 | Marco | Nível de classe que dá recompensa: 1, 5, 10, 15, 20, 25, 30, 35 e 40. |
+| Northstar | Interface nova do Aetherius (em teste): telas do próprio Skyrim com visual único e em português. |
 | Nível de combate | Força de um inimigo, de 1 a 100. Quanto maior, mais XP. |
 | Pedra guardiã | Pedra escolhida pelo jogador que dá um bônus permanente (ex.: Pedra do Guerreiro, +50 de vida). |
 | Perk | Talento do Skyrim que melhora o personagem (ex.: mais dano com espada). |

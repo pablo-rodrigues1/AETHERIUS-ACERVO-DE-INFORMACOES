@@ -6,9 +6,9 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: [README.md, catalogo-e-progressao.md]
-atualizado: 2026-11-18
+atualizado: 2026-11-29
 tags: [profissoes, coleta, minerador, herbalista, cacador, fazendeiro]
-relacionados: [README.md, catalogo-e-progressao.md, housecarl-e-persistencia.md]
+relacionados: [README.md, catalogo-e-progressao.md, housecarl-e-persistencia.md, ../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md, ../../03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md, ../northstar/decisoes-de-gameplay.md]
 ---
 
 # Sistema de Coleta (`gathering-system`)
@@ -25,9 +25,12 @@ Especificação do domínio executor das 4 profissões de coleta (**Minerador, H
 
 | Coleta | Ferramenta (validada server-side) | Timer de ciclo | Cooldown após esgotar (default) |
 |---|---|---|---|
-| Minerador | Picareta | `60 s` contínuo | `72 h` (`259.200 s`) |
-| Herbalista | Bolsa / `Satchel` | `60 s` | `72 h` (capacidade por catálogo, não herda `500`) |
-| Fazendeiro | Enxada / `Hoe` | `60 s` | Configurável por fazenda/ciclo |
+| Minerador | Picareta (inclui a picareta nórdica do Ferreiro Mestre) | `60 s` contínuo | `72 h` (`259.200 s`) |
+| Herbalista | Bolsa `ARMOAlchSatchelLight` (fabricada pelo Artífice) | `60 s` | `72 h` (capacidade por catálogo, não herda `500`) |
+| Fazendeiro | Forcado `Pitchfork001/002` (fabricado pelo Artífice) | `60 s` | Configurável por fazenda/ciclo |
+
+> [!NOTE]
+> **Correção de 29/11/2026:** a especificação original pedia Enxada (`Hoe`) para o Fazendeiro. Desde o servidor oficial v0.47.0 a ferramenta é o **forcado vanilla** ([ADR-0031](../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md)); a enxada não é usada. As ferramentas de coleta e quem as fabrica estão no [ADR-0040](../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md).
 | Caçador | Nenhuma adicional | Sem timer obrigatório de 60 s | Sem cooldown de site |
 
 ## 2. Mecânicas por Coletor
@@ -37,6 +40,8 @@ Especificação do domínio executor das 4 profissões de coleta (**Minerador, H
 - **Mina lógica (`MineSiteDefinition`):** agrupa múltiplas veins/referências (`MineEntryDefinition`) em um `mineSiteId`.
 - **Defaults configuráveis:** estoque global de **500 unidades**, cooldown de **72 horas**, máximo de **2 trabalhadores simultâneos** por mina e ciclo de **60 segundos**.
 - **Consumo de estoque:** cada ciclo consome **1 unidade** do estoque principal. Carvão do Novato, gemas e duplicações de Mestre são bônus profissionais e não consomem estoque adicional.
+- **Carvão (`Charcoal`, `Skyrim.esm|033760`):** o bônus do Novato (um por ciclo de ferro) é a fonte governada do carvão que o Artífice usa como preparo ([ADR-0040](../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md)).
+- **Ferramentas aceitas:** picareta comum, picareta Rocksplinter e as duas picaretas nórdicas do Dragonborn (`Dragonborn.esm|0398E6` e `0206F2`), que só o Ferreiro Mestre fabrica.
 - **Gemas e Dwemer:** um único roll verifica se saiu gema (`1% / 2% / 3%` comum; `1%` perfeita no Mestre) e um segundo roll escolhe a gema da pool. **Metal Dwemer** vem apenas de depósitos controlados (proibido usar clutter Dwemer vanilla).
 - **Minas mistas:** compartilham estoque global de 500, mas cada node tem tipo de minério e rank gate próprios.
 - **Smelting (`3 minérios → 1 lingote`):** é transformação de material; executada em domínio de processamento/crafting externo consultando o rank do Minerador.
@@ -46,6 +51,8 @@ Especificação do domínio executor das 4 profissões de coleta (**Minerador, H
 - Intercepta/substitui o harvest vanilla para impedir duplicação gratuita de ingredientes.
 - Cada referência mapeia `herbalEntryId`, `herbalSiteId`, `basePlantForm`, `baseIngredient` e perfil de recurso.
 - Usa a mesma infraestrutura de leases e cooldown base de 72 h, mas a capacidade de cada site vem do catálogo (nunca assume `500`).
+- **Escopo (decisão de 28/11/2026, no servidor local de teste; oficial pendente; [ADR-0041](../../03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md)):** o Herbalista governa **107 plantas botânicas** (42 ingredientes). Cada planta colocada é um site com estoque 1, ciclo de 60 s agachado, distância até 300, recarga de 72 h e bolsa obrigatória. A colheita vanilla dessas plantas é bloqueada.
+- **Continuam vanilla:** trigo (Fazendeiro), produtos animais (ninhos e ovos, ovas, ovos de chaurus, pele de skeever no espeto, pérolas, cracas, caranguejo jovem) e tranças e maços pendurados nas casas.
 - **Pool adicional consolidada (Adepto/Especialista):** decisão posterior superou a restrição apenas botânica; o bônus aleatório (`10%` / `20%`) pode sortear **qualquer ingrediente alquímico autorizado** no catálogo da release (incluindo itens de criaturas como *Vampire Dust* e *Sabre Cat Eye*).
 
 ### 2.3. Caçador

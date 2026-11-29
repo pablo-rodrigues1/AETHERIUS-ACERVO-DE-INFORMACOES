@@ -1,0 +1,32 @@
+---
+titulo: Diário da AetheriusUI Northstar
+tipo: historico
+status: ativo
+responsaveis: [pablo-rodrigues1]
+atualizado: 2026-11-29
+tags: [diario, northstar, interface]
+relacionados: [README.md, decisoes-de-gameplay.md]
+---
+
+# Diário da AetheriusUI Northstar
+
+## Resumo
+Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-11-29 (pablo-rodrigues1 / Claude Opus 5.5)
+- **Feito:** registro da Northstar no Acervo e das decisões de gameplay de 27 a 29/11 ([lista](decisoes-de-gameplay.md)). Picareta nórdica passa a ser só do Ferreiro Mestre, custa 3 lingotes de ébano a mais e vale como ferramenta de mineração. Herbalista governa 107 plantas botânicas.
+- **Próximo:** reteste do dev nas oficinas, na coleta de ervas e no losango do STB; implementar os locais do mapa por personagem; publicar o repositório público.
+- **Bloqueios:** SWFs de Classe e Sobrenatural sem fonte.
+- **Decisões:** [ADR-0040](../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md), [ADR-0041](../../03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md), [ADR-0042](../../03-decisoes/ADR-0042-dados-locais-por-personagem-no-pc.md).
+
+## 2026-11-28 (pablo-rodrigues1 / Claude Opus 5.5 e Codex)
+- **Feito:** perfil de teste "AETHERIUS - NORTHSTAR TESTE" no MO2 com o mod único, a DLL e o cliente; servidor local v0.51.0. Validados em jogo pelo dev: inventário e magia instantâneos, mapa político e seletor, HUD de sobrevivência, painel F7, catálogo nativo da forja com abertura da oficina e nível da Classe no Character Menu. Ponte estendida às 5 profissões; catálogo do Artífice e receita de atadura instalados; exceção de preparo; Wheeler no mod único com a roda salva por personagem.
+- **Próximo:** reteste das oficinas e da guarda da forja.
+- **Bloqueios:** nenhum além dos SWFs sem fonte.
+- **Decisões:** [ADR-0039](../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md).
+
+## 2026-11-27 (pablo-rodrigues1 / Claude Opus 5.5)
+- **Feito:** início do projeto. Remoção do Meridian, do Prisma e do Untarnished no overlay; mod único com 12 mods; visual Norden no CEF; TAB no Tween; guardas de inventário; levantamento da ponte das profissões.
+- **Próximo:** montar o ambiente de teste local.
+- **Bloqueios:** nenhum.
+- **Decisões:** [ADR-0038](../../03-decisoes/ADR-0038-aetheriusui-northstar-norden-e-nativo-primeiro.md).

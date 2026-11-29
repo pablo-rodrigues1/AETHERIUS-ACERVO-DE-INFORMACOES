@@ -3,7 +3,7 @@ titulo: Coletores (Fazendeiro, Minerador, Caçador e Herbalista)
 tipo: guia-staff
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-11-18
+atualizado: 2026-11-29
 tags: [staff, profissoes, coleta, minerador, herbalista, cacador, fazendeiro]
 fonte_tecnica: [../../02-sistemas/profissoes/coleta.md, ../../02-sistemas/profissoes/catalogo-e-progressao.md]
 relacionados: [README.md, como-funcionam-as-profissoes.md, artesaos-e-refino.md]
@@ -30,10 +30,10 @@ Os quatro **Coletores** extraem matérias-primas do mundo (minérios, plantas, r
 
 | Profissão | Ferramenta | Novato | Aprendiz | Adepto | Especialista | Mestre |
 |---|---|---|---|---|---|---|
-| **Minerador** | Picareta | Ferro (`1 Iron Ore + 1 Coal`) | +1% gema comum | Libera Corundum e Silver; 2% gema | Libera Gold; 3% gema | Orichalcum, Quicksilver, Dwemer controlado; 20% dobrar; 1% gema perfeita |
-| **Herbalista** | Bolsa (`Satchel`) | 1 planta-base | 2 plantas-base | +10% ingrediente extra aleatório (qualquer um autorizado) | +20% ingrediente extra | Mantém + 20% chance de dobrar o resultado |
+| **Minerador** | Picareta (a nórdica do Ferreiro Mestre também serve) | Ferro (`1 Iron Ore + 1 Coal`) | +1% gema comum | Libera Corundum e Silver; 2% gema | Libera Gold; 3% gema | Orichalcum, Quicksilver, Dwemer controlado; 20% dobrar; 1% gema perfeita |
+| **Herbalista** | Bolsa de alquimista (feita pelo Artífice) | 1 planta-base | 2 plantas-base | +10% ingrediente extra aleatório (qualquer um autorizado) | +20% ingrediente extra | Mantém + 20% chance de dobrar o resultado |
 | **Caçador** | Nenhuma extra | 1 carne da espécie | +1 pele (`hide`) | +1 ingrediente alquímico da espécie | 2 unidades de cada item liberado | Mantém + 20% chance de dobrar |
-| **Fazendeiro** | Enxada (`Hoe`) | 1 item aleatório da fazenda | 2 itens aleatórios | 3 itens aleatórios | 3 sorteios (10% dobrar cada) | 3 sorteios (20% dobrar cada) |
+| **Fazendeiro** | Forcado (feito pelo Artífice) | 1 item aleatório da fazenda | 2 itens aleatórios | 3 itens aleatórios | 3 sorteios (10% dobrar cada) | 3 sorteios (20% dobrar cada) |
 
 *Obs.: Os números de estoque (500), tempo (60 s), cooldown (72 h) e trabalhadores (2) são padrões configuráveis pelos devs.*
 
@@ -41,6 +41,8 @@ Os quatro **Coletores** extraem matérias-primas do mundo (minérios, plantas, r
 - **Por que minerar não me deu barra (lingote) pronta?** A mineração entrega minério bruto. Transformar minério em lingote (taxa padrão `3 minérios → 1 lingote`) é uma etapa separada de fundição.
 - **Um Herbalista pode achar ingrediente de monstro (como Poeira de Vampiro) colhendo plantas?** Sim, a partir de Adepto o bônus aleatório sorteia qualquer ingrediente alquímico autorizado no servidor, justamente para colocar ingredientes raros na economia sem mexer no loot normal de monstros.
 - **Herbalista ou Fazendeiro plantam ervas de alquimia na fazenda?** Não. Ervas de alquimia ficam com o Herbalista; fazendas produzem grãos, vegetais, leite, ovos, queijos, farinha, sal e afins.
+- **Colher qualquer planta é instantâneo?** Não, no servidor de teste. As 107 plantas de alquimia exigem a bolsa, levam 60 segundos agachado e, depois de colhidas, só voltam em 72 horas. Trigo, ninhos, ovos, pérolas e os maços pendurados nas casas continuam como no Skyrim normal.
+- **Onde arranjo a ferramenta?** O Artífice faz picareta, forcado e bolsa. O Ferreiro também faz picareta.
 - **Posso desmontar sucata Dwemer de ruínas para pegar metal?** Não. Metal Dwemer vem só de depósitos controlados (e só para Minerador Mestre quando desbloqueado).
 
 ## O que a Staff pode e não pode fazer
