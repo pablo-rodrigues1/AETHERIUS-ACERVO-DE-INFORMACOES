@@ -102,5 +102,5 @@ Ver [`diario.md`](diario.md).
 - Integração ao servidor e cliente oficiais: o overlay foi feito sobre um snapshot com a migração para o CEF do Skyrim Platform que ainda não está no GitHub.
 - Telas SWF de Classe e Sobrenatural: bloqueadas sem os fontes SWF.
 - Reteste do dev: guarda da forja, oficinas de Artífice, Curtidor, Alfaiate e Cozinheiro, coleta de ervas, losango do STB, guardas de inventário e fluxos Staff/Rei do mapa político.
-- Locais do mapa salvos por personagem: decisão tomada, implementação em andamento.
+- Locais descobertos do mapa: já salvos por personagem no servidor (já no oficial v0.51.0: `mapMarkerService.ts` → `map-markers-service.js` → tabela `gameplay_map_markers`, devolvidos no login por `aetheriusMapMarkers`); nada a implementar.
 - Publicação do repositório público e distribuição do mod único: dependem do dev.

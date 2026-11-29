@@ -15,7 +15,7 @@ Registro cronológico do desenvolvimento, do mais recente para o mais antigo. En
 
 ## 2026-11-29 (pablo-rodrigues1 / Claude Opus 5.5)
 - **Feito:** registro da Northstar no Acervo e das decisões de gameplay de 27 a 29/11 ([lista](decisoes-de-gameplay.md)). Picareta nórdica passa a ser só do Ferreiro Mestre, custa 3 lingotes de ébano a mais e vale como ferramenta de mineração. Herbalista governa 107 plantas botânicas.
-- **Próximo:** reteste do dev nas oficinas, na coleta de ervas e no losango do STB; implementar os locais do mapa por personagem; publicar o repositório público.
+- **Próximo:** reteste do dev nas oficinas, na coleta de ervas e no losango do STB; retestar no servidor oficial os locais do mapa salvos por personagem (já existentes); publicar o repositório público.
 - **Bloqueios:** SWFs de Classe e Sobrenatural sem fonte.
 - **Decisões:** [ADR-0040](../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md), [ADR-0041](../../03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md), [ADR-0042](../../03-decisoes/ADR-0042-dados-locais-por-personagem-no-pc.md).
 

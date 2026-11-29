@@ -129,7 +129,7 @@
 - `03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md` — Lista de receitas no menu nativo e oficina CEF de receita única; 64 receitas de cozinha sem estação indisponíveis.
 - `03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md` — Picaretas em Ferreiro e Artífice, forcados, bolsa, tochas, atadura do Alfaiate com exceção de preparo, carvão pelo Minerador e picareta nórdica no Ferreiro Mestre.
 - `03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md` — 107 plantas botânicas no ciclo do Herbalista; trigo, produtos animais e maços pendurados ficam vanilla.
-- `03-decisoes/ADR-0042-dados-locais-por-personagem-no-pc.md` — Roda do Wheeler e locais do mapa salvos por personagem no PC do jogador.
+- `03-decisoes/ADR-0042-dados-locais-por-personagem-no-pc.md` — Roda do Wheeler salva por personagem no PC do jogador (o mapa fica no servidor).
 
 ## 04 — Histórico
 - `04-historico/CHANGELOG.md` — Mudanças consolidadas por versão.

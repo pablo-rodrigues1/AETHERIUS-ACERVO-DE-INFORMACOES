@@ -60,7 +60,7 @@ Lista consolidada das regras de jogo que o dev decidiu entre 27 e 29/11/2026 enq
   - **Guerra:** o Rei declara guerra no painel dos reis. A Zona Vermelha cobre agressor, alvo e as holds entre eles. Só a Staff encerra guerra. Todos os jogadores online recebem o anúncio na HUD.
   - **Corrupção:** rastro de alimentação, transformação e ritual confirmados pelo servidor, por tipo (vampiro, licantropo, bruxa).
 - **Seletor** Skyrim/Solstheim no Map Menu Extension.
-- **Locais do mapa salvos por personagem no PC:** ver [ADR-0042](../../03-decisoes/ADR-0042-dados-locais-por-personagem-no-pc.md). Implementação em andamento.
+- **Locais descobertos do mapa:** já salvos por personagem no servidor (já no oficial v0.51.0: `mapMarkerService.ts` → `map-markers-service.js` → tabela `gameplay_map_markers`, devolvidos no login por `aetheriusMapMarkers`). O dev confirmou manter assim; não há cópia local.
 
 ## Grupo, inventário e magia
 - **Grupo** continua sendo do **SkySocial**, em tela CEF. Nada de segunda verdade para o grupo.
@@ -78,4 +78,4 @@ Lista consolidada das regras de jogo que o dev decidiu entre 27 e 29/11/2026 enq
 | Herbalista com 107 plantas | Sim | Não |
 | Mapa político e seletor | Sim | Abre e funciona; fluxos Staff/Rei sem teste |
 | Inventário e magia instantâneos | Mod de teste | Sim |
-| Locais do mapa por personagem | Em andamento | Não |
+| Locais do mapa por personagem (servidor) | Já existente no oficial | Não |
