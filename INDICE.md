@@ -214,3 +214,5 @@
 - `02-sistemas/guildas/entrega-dev-2026-11-30/10-mapa-tecnico.md` — Mapa técnico de fontes, materiais e referências.
 - `02-sistemas/guildas/entrega-dev-2026-11-30/11-regras-de-referencia.md` — Uso correto das regras de referência H1.
 - `03-decisoes/ADR-0043-entrega-de-guildas-e-integracoes-publicas.md` — Consolidação e precedência da entrega H1.
+
+- `02-sistemas/guildas/entrega-dev-2026-11-30/entrega-e-evidencias.md` — Pacote H1, checksum, testes e limites da entrega.

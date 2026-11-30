@@ -53,3 +53,7 @@ Não copiar estado privado para criar membros no público. IDs usados em testes 
 ## Definição de entrega concluída pelo próximo dev
 
 Compilar/instalar os adaptadores da versão pública exata; migrar sem perder itens ou filiações; cumprir a matriz por cargo e as disputas concorrentes; executar reinício e recuperação; testar dois clientes humanos incluindo observador, streaming e mudança de instância; registrar o aceite no acervo. Até isso acontecer, marcar a fase como **em desenvolvimento / integração pendente**.
+
+## Resultado da entrega
+
+[Pacote, hashes, resultados e limites finais](entrega-e-evidencias.md). O ZIP é fornecido separadamente; o acervo contém a documentação.

@@ -15,6 +15,8 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 
 ## Resumo
 
+[Pacote e evidências finais](entrega-dev-2026-11-30/entrega-e-evidencias.md).
+
 **Entrega atual H1 — 30/11:** [guia consolidado para o próximo dev](entrega-dev-2026-11-30/00-leia-primeiro.md). Painéis com kdu, origem Melekyy; quatro guildas na base privada R32 e candidato H1 com Forja própria retirada, ponte para profissões e regras de referência novas. Ladrões, construção L, portais/ritual e tributos têm especificação completa e adapters públicos pendentes. Não é implantação pública homologada. Este guia prevalece sobre descrições históricas abaixo.
 
 **Melekyy** desenvolve Magos, Alquimistas e Companions. A R31 privada integra a sede alquímica em Ghostshelf e reativa livros comuns para membros dos Magos; tomos/classes mágicos são exclusivos dos bibliotecários. Quartos continuam retirados. Inicialização conjunta e reconexão foram aprovadas numa cópia isolada; **integração oficial, visual no Skyrim e dois clientes humanos continuam pendentes.**

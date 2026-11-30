@@ -12,7 +12,7 @@ relacionados: []
 
 ## 2026-11-30 — Guildas H1 para continuidade pública
 
-[Entrega em 12 capítulos](../02-sistemas/guildas/entrega-dev-2026-11-30/00-leia-primeiro.md), base privada auditada, matriz por cargo, delta da Forja para profissões, regras de referência e demandas de Irmandade/Ladrões/construção/tributos. 164 testes locais; sem instalação pública ou aceite humano. [ADR-0043](../03-decisoes/ADR-0043-entrega-de-guildas-e-integracoes-publicas.md).
+[Entrega em 12 capítulos](../02-sistemas/guildas/entrega-dev-2026-11-30/00-leia-primeiro.md), base privada auditada, matriz por cargo, delta da Forja para profissões, regras de referência e demandas de Irmandade/Ladrões/construção/tributos. 164 testes locais e 161 da distribuição; ZIP separado/121 hashes conferidos, sem instalação pública ou aceite humano. [ADR-0043](../03-decisoes/ADR-0043-entrega-de-guildas-e-integracoes-publicas.md).
 
 ## 2026-11-29 — AetheriusUI Northstar e ajustes de profissões (servidor local de teste)
 

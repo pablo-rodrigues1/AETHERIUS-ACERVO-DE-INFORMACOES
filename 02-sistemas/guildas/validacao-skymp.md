@@ -12,7 +12,7 @@ relacionados: [README.md]
 
 ## Resumo
 
-H1 tem 164 testes locais aprovados em 30/11, zero falhas/pulos; o pacote terá seu resultado próprio de distribuição. Não houve execução do Skyrim ou implantação pública. [Estado e precedência](entrega-dev-2026-11-30/01-estado-e-precedencia.md).
+H1 tem 164 testes locais aprovados em 30/11, zero falhas/pulos; o pacote teve 161 testes portáteis aprovados em 36 arquivos e 121 hashes conferidos após extração. Não houve execução do Skyrim ou implantação pública. [Estado e precedência](entrega-dev-2026-11-30/01-estado-e-precedencia.md).
 
 ## Evidência histórica e atual
 

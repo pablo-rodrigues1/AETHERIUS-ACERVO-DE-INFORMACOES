@@ -14,6 +14,12 @@ relacionados: [README.md]
 
 Registro do desenvolvimento de Guildas por Melekyy, do mais recente para o mais antigo.
 
+## 2026-11-30, entrega H1 encerrada
+
+- ZIP separado com 122 arquivos, guia HTML/Markdown e fontes; 164 testes locais e 161 portáteis aprovados. Extração conferida por 121 hashes; guia com 12 capítulos revisado em desktop/mobile. [Nome, checksum e evidências](entrega-dev-2026-11-30/entrega-e-evidencias.md).
+- Acervo atualizado em Markdown; fonte/ZIP não publicados neste repositório. CI global da consolidação falhou em documentos antigos de Sobrenatural; os de Guildas passaram na verificação local.
+- Servidor privado não alterado; nenhuma implantação pública/aceite humano. Adapters e novos recursos têm trabalho explícito para kdu, sem representar funções puras como sistemas de jogo prontos.
+
 ## 2026-11-30, decisões e especificação para continuidade preparadas
 
 - Consolidado o guia H1 em 12 capítulos, com matriz por cargo, referências físicas, materiais reais, precedence de pedidos e instalação/rollback/testes. Forja própria retirada do candidato, ponte síncrona para Ferreiro/Companions preparada; privado permanece 1.3.0, sem instalação/início.
