@@ -14,6 +14,12 @@ relacionados: [README.md]
 
 Registro do desenvolvimento de Guildas por Melekyy, do mais recente para o mais antigo.
 
+## 2026-11-30, decisões e especificação para continuidade preparadas
+
+- Consolidado o guia H1 em 12 capítulos, com matriz por cargo, referências físicas, materiais reais, precedence de pedidos e instalação/rollback/testes. Forja própria retirada do candidato, ponte síncrona para Ferreiro/Companions preparada; privado permanece 1.3.0, sem instalação/início.
+- 164 testes locais aprovados sem falhas/pulos. Materiais consultados no addon real; farinha de ossos é proposta explícita, não osso humano de inventário confirmado. Regras puras para tributo/claim/raio/lavagem/construção não registram eventos de jogo.
+- [ADR-0043](../../03-decisoes/ADR-0043-entrega-de-guildas-e-integracoes-publicas.md), [guia](entrega-dev-2026-11-30/00-leia-primeiro.md). Adapters públicos, build de livro, UI L, pontos/VFX e dois clientes humanos continuam pendentes. Próximo: validar pasta distribuída, ZIP, links e envio final.
+
 ## 2026-11-30, consolidação da entrega para continuidade pública iniciada
 
 - Pedido expresso do dev: juntar código e evidências privados, escopo e decisões do acervo em demanda técnica detalhada, publicar a documentação e entregar ZIP ao próximo desenvolvedor. Painéis estão com kdu; Melekyy é a origem desta entrega.

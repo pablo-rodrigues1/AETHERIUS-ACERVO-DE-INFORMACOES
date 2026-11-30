@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [Melekyy, kdu]
 repositorio: null
 depende_de: [../gameplay-core/README.md]
-atualizado: 2026-11-28
+atualizado: 2026-11-30
 tags: [guildas, skyguilds, magos, alquimistas, companions]
 relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ../ui-core/README.md, ../painel-adm/README.md, ../../03-decisoes/ADR-0021-bau-coletivo-do-colegio.md, ../../03-decisoes/ADR-0022-preparacao-skymp-das-guildas.md, ../../07-guia-da-staff/regras-de-roleplay/guildas.md]
 ---
@@ -14,6 +14,8 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 # Guildas (SkyGuilds)
 
 ## Resumo
+
+**Entrega atual H1 — 30/11:** [guia consolidado para o próximo dev](entrega-dev-2026-11-30/00-leia-primeiro.md). Painéis com kdu, origem Melekyy; quatro guildas na base privada R32 e candidato H1 com Forja própria retirada, ponte para profissões e regras de referência novas. Ladrões, construção L, portais/ritual e tributos têm especificação completa e adapters públicos pendentes. Não é implantação pública homologada. Este guia prevalece sobre descrições históricas abaixo.
 
 **Melekyy** desenvolve Magos, Alquimistas e Companions. A R31 privada integra a sede alquímica em Ghostshelf e reativa livros comuns para membros dos Magos; tomos/classes mágicos são exclusivos dos bibliotecários. Quartos continuam retirados. Inicialização conjunta e reconexão foram aprovadas numa cópia isolada; **integração oficial, visual no Skyrim e dois clientes humanos continuam pendentes.**
 
@@ -27,11 +29,11 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 
 Na call de 27/11, Melekyy passou os **painéis de guilda** para o **kdu** e ficou com Casas/Reis/Lords. Entram no escopo: Guilda dos Ladrões (cofre, Contrabandista, marca de roubado), Vigilantes de Stendarr, Dawnguard, "Definir sanções" nas três guildas oficiais e a carroça escoltada das sanções. Detalhes e perguntas em aberto no [diário](diario.md).
 
-## R32 em desenvolvimento — 24/11/2026
+## Histórico R32 — 24/11/2026
 
-[Companions/Jorrvaskr](companions-jorrvaskr.md), [Irmandade nas duas sedes](irmandade-sombria.md), [200 falas da Mãe Noite](mae-noite-frases.md). Ensaios nativos aprovados; instalação/carga conjunta em preparação. A nomenclatura é apenas apresentação, com cargos personalizados preservados.
+[Companions/Jorrvaskr](companions-jorrvaskr.md), [Irmandade nas duas sedes](irmandade-sombria.md), [200 falas da Mãe Noite](mae-noite-frases.md). Ensaios nativos e carga conjunta em cópia aprovados em 24/11; registro consolidado na entrega H1. A nomenclatura é apenas apresentação, com cargos personalizados preservados.
 
-Melekyy continua responsável. Escopo autorizado: Companions apenas em Jorrvaskr/Whiterun, portas, baús e fabricação especial da Skyforge para membros; novo painel da Irmandade Sombria em Falkreath/Dawnstar, portas por filiação, baús e Mãe Noite exclusiva do Ouvinte com 200 falas originais. Sem livros nessas duas guildas. Registros, permissões e sincronização serão ensaiados antes da entrega privada.
+Na etapa de 24/11, Melekyy era o responsável; os painéis passaram ao kdu na call posterior. Escopo daquela etapa: Companions apenas em Jorrvaskr/Whiterun, portas, baús e fabricação especial da Skyforge para membros; novo painel da Irmandade Sombria em Falkreath/Dawnstar, portas por filiação, baús e Mãe Noite exclusiva do Ouvinte com 200 falas originais. Sem livros nessas duas guildas. Registros, permissões e sincronização serão ensaiados antes da entrega privada.
 
 ## Revisão R31 — 24/11/2026
 

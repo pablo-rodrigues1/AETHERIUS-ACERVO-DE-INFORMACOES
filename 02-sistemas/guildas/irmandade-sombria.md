@@ -3,12 +3,16 @@ titulo: Irmandade Sombria e seus santuários
 tipo: referencia
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-11-24
+atualizado: 2026-11-30
 tags: [guildas, irmandade-sombria, mae-noite]
 relacionados: [README.md, mae-noite-frases.md, validacao-skymp.md, ../../03-decisoes/ADR-0036-irmandade-sedes-e-mae-noite.md]
 ---
 
 # Irmandade Sombria e seus santuários
+
+## Resumo
+
+Base de duas sedes preservada. [Portais e Sacramento Negro](entrega-dev-2026-11-30/03-irmandade-portais-e-ritual.md) são demandas novas com adapters pendentes, não recursos já liberados. Mãe Noite continua com 200 frases e acesso exclusivo do Ouvinte.
 
 Painel em vermelho escuro, pela tecla Y para membros atuais. **Ouvinte** é a liderança; **Orador** nomeia a função de formação já existente; o membro comum aparece como **Assassino da Irmandade**. A troca de nomes não acrescenta poderes aos oradores nem altera cargos personalizados. Não há fabricação de livros.
 

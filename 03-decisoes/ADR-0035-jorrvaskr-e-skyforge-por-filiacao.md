@@ -1,7 +1,7 @@
 ---
 titulo: Jorrvaskr e Skyforge por filiação
 tipo: decisao
-status: ativo
+status: substituido
 decisao: aceito
 substitui: null
 responsaveis: [Melekyy]

@@ -3,7 +3,7 @@ titulo: Guildas de Magos Alquimistas e Companions
 tipo: guia-staff
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-11-24
+atualizado: 2026-11-30
 tags: [staff, guildas]
 fonte_tecnica: [../../02-sistemas/guildas/README.md]
 relacionados: [../progresso.md]
@@ -12,6 +12,8 @@ relacionados: [../progresso.md]
 # Guildas de Magos, Alquimistas e Companions
 
 ## Resumo
+
+**Entrega atual 30/11:** painéis com kdu, origem Melekyy. [Guia completo](../../02-sistemas/guildas/entrega-dev-2026-11-30/00-leia-primeiro.md). Pedidos novos ainda não liberados ao público: a Staff não deve prometer portais, ritual, lavagem ou tributos funcionando antes do aceite. As notas históricas abaixo não substituem o guia vigente.
 
 Melekyy desenvolve os três grupos. A R31 privada acrescenta a sede dos Alquimistas e os livros comuns dos Magos; tomos/classes ficam só com bibliotecários. Quartos continuam retirados. A inicialização e a conexão foram aprovadas nos testes em uma cópia isolada; testes no Skyrim ficam com o dev e a liberação oficial continua pendente.
 
@@ -96,3 +98,13 @@ No painel dos Companions, o Arauto cuida das portas de Jorrvaskr e dos cargos. Q
 Na Irmandade, o Ouvinte controla Falkreath e Dawnstar. Membros recebem a resposta certa quando interagem perto da Porta Negra, mas a passagem precisa estar destrancada. Cada sede tem um coletivo e um baú exclusivo do Ouvinte. Somente ele ouve a Mãe Noite; são 200 textos ambientais, sem contratos/recompensas nesta fase.
 
 A revisão de nomes usa Arquimago, Mestre Alquimista, Arauto e Ouvinte, além dos nomes próprios das funções. Cargos criados continuam exatamente com seus nomes; nomes novos não dão permissões novas. Instalação/carga completa em preparação; os testes no Skyrim ficam com o dev.
+
+## Regras atuais para atendimento
+
+- Líderes: Arquimago, Mestre Alquimista, Arauto, Ouvinte; Ladrões terá Mestre da Guilda e vários Contrabandistas. Nomear pelo ID do jogador; não pedir profile. Só líder gerencia cargos e remove membros.
+- Magos: qualquer membro fabrica livro comum na bancada; só bibliotecário vê/fabrica magia e faz cópias. Bibliotecário não pode ser professor/líder; professores também não acumulam outros cargos, além da escola. Só Arquimago retira escola e controla todas as portas. Quartos não voltam.
+- Companions: não tem aba Forja; itens especiais são da profissão Ferreiro e exigem filiação atual. Ser Companion ou Mestre Ferreiro por título não concede profissão.
+- Planejado para Irmandade: portais às nove capitais e Sacramento que chama um único assassino; quem está a 5 m vê tela escura por 10 s e “Você não se sente muito bem”. Mãe Noite continua só para Ouvinte.
+- Planejado para Ladrões: membro joga roubados no cofre pela porta fechada; só líder/Contrabandista abre e retira sem marca. Gazua custa 5 minérios de ferro. Não há recompensa monetária de depósito ativada.
+- Planejado para Magos/Companions/Alquimistas: guarda paga tributo exato na entrada, por reino, a cada sete dias com atraso acumulado; só líder movimenta tesouro. Pagamento não dá entrada na sede nem saque ao guarda. Carroça/greve continuam decisões separadas.
+- Nova construção no L servirá ao ritual e acampamentos; acampamento continua exigindo grupo. Não cobrar materiais em prévia cancelada.

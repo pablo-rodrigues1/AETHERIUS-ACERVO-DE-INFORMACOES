@@ -199,3 +199,18 @@
 - `02-sistemas/guildas/mae-noite-frases.md` — Biblioteca de 200 falas originais da Mãe Noite.
 - `03-decisoes/ADR-0035-jorrvaskr-e-skyforge-por-filiacao.md` — Acesso dos membros aos 12 COBJ especiais da Skyforge.
 - `03-decisoes/ADR-0036-irmandade-sedes-e-mae-noite.md` — Santuários, respostas por filiação e conversa privada do Ouvinte.
+
+## Entrega de Guildas — 30/11/2026
+- `02-sistemas/guildas/entrega-dev-2026-11-30/00-leia-primeiro.md` — SkyGuilds — entrega para continuidade no Aetherius público.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/01-estado-e-precedencia.md` — Estado auditado e decisões que prevalecem.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/02-guildas-e-permissoes.md` — Regras das guildas e permissões existentes.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/03-irmandade-portais-e-ritual.md` — Irmandade: rede de portais e Sacramento Negro.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/04-construcao-e-acampamentos.md` — Modo de criação no L e migração dos acampamentos.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/05-ladroes.md` — Guilda dos Ladrões: entrada, cofre, Contrabandistas e gazuas.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/06-tesouro-e-tributos.md` — Cofre monetário e tributos semanais acumulativos.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/07-integracao-publica.md` — Integração no SkyMP público: instalação, contratos e recuperação.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/08-testes-e-aceite.md` — Matriz de testes para liberação.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/09-plano-do-dev.md` — Plano de continuidade e critérios de conclusão.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/10-mapa-tecnico.md` — Mapa técnico de fontes, materiais e referências.
+- `02-sistemas/guildas/entrega-dev-2026-11-30/11-regras-de-referencia.md` — Uso correto das regras de referência H1.
+- `03-decisoes/ADR-0043-entrega-de-guildas-e-integracoes-publicas.md` — Consolidação e precedência da entrega H1.

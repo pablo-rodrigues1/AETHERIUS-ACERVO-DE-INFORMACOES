@@ -52,3 +52,5 @@ Registros imutáveis de decisões. Para alterar uma decisão, crie um novo ADR q
 - [ADR-0040](ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md) — Catálogo do Artífice, Atadura de Linho, carvão e picareta nórdica (29/11/2026).
 - [ADR-0041](ADR-0041-herbalista-governa-as-plantas-botanicas.md) — Herbalista governa as plantas botânicas (29/11/2026).
 - [ADR-0042](ADR-0042-dados-locais-por-personagem-no-pc.md) — Dados de interface (roda do Wheeler) salvos por personagem no PC (29/11/2026).
+
+- [ADR-0043](ADR-0043-entrega-de-guildas-e-integracoes-publicas.md) — Entrega H1, Forja por profissão/filiação e integrações novas de Guildas, 30/11/2026.
