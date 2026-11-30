@@ -14,6 +14,14 @@ relacionados: [README.md]
 
 Registro do desenvolvimento de Guildas por Melekyy, do mais recente para o mais antigo.
 
+## 2026-11-30, modo construção (L) e Sacramento Negro (kdu / Claude)
+
+- **Início:** kdu recebeu o H1 e o pedido do Melekyy: menu de criação no L, no estilo do vídeo de referência (eles fizeram um modo de criação para o acampamento), ligado ao chamado da Irmandade.
+- **Feito:** módulo `src/build/` sobre o H1, versão 1.5.0. Menu L com receitas calculadas no servidor, prévia "Modo construção", cobrança única por requestId no journal, desmontar/mover/desfazer/refazer, referências estacionadas e reaproveitadas (sem delete), recuperação no boot. Sacramento Negro: qualquer um monta, só membros atuais da Irmandade recebem o chamado de 5 min, aceite exclusivo, tela preta de 10 s em 5 m, chegada no centro. Detalhes em [12-modo-construcao-l.md](entrega-dev-2026-11-30/12-modo-construcao-l.md).
+- **Verificado:** 179 testes aprovados (161 do H1 + 18 novos). Telas renderizadas no Edge. **Não testado em jogo.**
+- **Decisões:** Q/E para girar no lugar da roda do mouse; Mover/Desmontar pela lista do menu no lugar de mirar e apertar R/Delete; aceite do chamado na tecla K (configurável). Defaults do ritual mantidos como no capítulo 03.
+- **Bloqueios:** bases visuais do ritual, barraca e fogueira não levantadas (receitas desligadas); adaptadores das Tendas (grupo, terreno, ocupação) estão no privado do Melekyy; esfera de evocação sem FormKey; teste com duas pessoas pendente. Portais da Irmandade não entram nesta revisão.
+
 ## 2026-11-30, conferência final do candidato H1
 
 - Exemplo público dos dois baús de Ghostshelf corrigido e coberto por teste de referência/flags; novas execuções mantêm 164 locais e 161 portáteis aprovados. ZIP reextraído com 121 hashes conferidos e guia revisado. Checksum final atualizado na evidência de entrega. Instalação privada permanece intocada.

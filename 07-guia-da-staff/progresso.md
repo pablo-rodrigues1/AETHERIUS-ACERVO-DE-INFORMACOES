@@ -13,6 +13,8 @@ relacionados: [../02-sistemas/README.md]
 ## Resumo
 
 **30/11 — Guildas:** [entrega detalhada para o dev](../02-sistemas/guildas/entrega-dev-2026-11-30/00-leia-primeiro.md). Portais/ritual, construção L, Ladrões e tributos ainda dependem de integração e testes públicos; não anunciar como liberados.
+
+**30/11 — Modo construção (kdu):** apertar **L** abre um menu de criação parecido com o inventário. Você escolhe o que montar, posiciona a peça na frente do personagem e clica para colocar. Primeiro uso: o **Sacramento Negro**, um ritual que qualquer pessoa monta com crânio, farinha de ossos, carne, coração e beladona (a adaga não é gasta). Ele chama um assassino da Irmandade Sombria: quem estiver perto vê a tela escurecer com "Você não se sente muito bem" e, 10 segundos depois, o assassino aparece no meio do ritual. O código está pronto e testado fora do jogo, mas **ainda não está no servidor**: faltam os modelos visuais e o teste em jogo.
 Onde está cada sistema do Aetherius. Atualizado pelas IAs dos devs a cada envio (REGRAS 11.4).
 Última revisão: **14/11/2026**, feita a partir do código do servidor (`aetherius-server`). Ela mostra o que existe no código. Se cada sistema está ligado no servidor oficial não foi verificado.
 Conjuração revisada em **15/11/2026** no privado; a integração oficial permanece pendente.
@@ -69,7 +71,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | [Governos e castelos](../02-sistemas/governos/README.md) | 🟡 | Validar as portas dos nove castelos | 14/11/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 📝 | Detalhar os contratos dos projetos, incluindo COMÉRCIO | 15/11/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
-| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | Guia/ZIP H1 e baús do exemplo conferidos; 161 testes portáteis, sem liberação pública | 30/11/2026 |
+| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | H1 + modo construção L e Sacramento Negro (1.5.0, kdu); 179 testes, sem teste em jogo nem liberação | 30/11/2026 |
 | [Conjuração — Melekyy](classes/conjuracao.md) | 🟡 | Obter a base completa e testar a integração com dois jogadores no oficial | 15/11/2026 |
 
 ## Outros sistemas encontrados no código
