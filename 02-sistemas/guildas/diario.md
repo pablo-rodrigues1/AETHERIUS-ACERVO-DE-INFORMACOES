@@ -3,7 +3,7 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-11-28
+atualizado: 2026-11-30
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
@@ -13,6 +13,14 @@ relacionados: [README.md]
 ## Resumo
 
 Registro do desenvolvimento de Guildas por Melekyy, do mais recente para o mais antigo.
+
+## 2026-11-30, consolidação da entrega para continuidade pública iniciada
+
+- Pedido expresso do dev: juntar código e evidências privados, escopo e decisões do acervo em demanda técnica detalhada, publicar a documentação e entregar ZIP ao próximo desenvolvedor. Painéis estão com kdu; Melekyy é a origem desta entrega.
+- Novos requisitos: portais das duas sedes da Irmandade para nove capitais; Sacramento Negro com aceite exclusivo e efeito em raio de 5 m por 10 s; construção no L compartilhada com acampamentos, preservando exigência de grupo; Ladrões com cofre, Contrabandistas, lavagem e gazuas; tesouro e tributos exatos semanais acumulativos para Magos, Alquimistas e Companions.
+- Diretriz anterior preservada: retirar a aba/fabricação própria da Forja; itens especiais pertencem à profissão Ferreiro e exigem filiação atual aos Companions. Conjuração permanece separada. Quartos de alunos não retornam.
+- Conciliação necessária: a call de 27/11 previa carroça, greve e recompensa pelo depósito roubado. O novo pedido define pagamento na porta e não repete recompensa. A demanda vai explicitar a precedência e manter itens adicionais como backlog, sem criar duas cobranças ou dinheiro gratuito.
+- Trabalho em andamento: auditar fontes e instalação sem iniciar Skyrim/servidor principal; preparar contratos, testes, pacote sem dados privados e roteiro de integração Northstar/SkyMP. Não representa publicação de código, implantação pública ou aceite em jogo.
 
 ## 2026-11-28, painéis de guilda passam para o kdu; novas regras faladas (kdu / Claude)
 
