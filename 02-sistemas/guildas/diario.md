@@ -14,6 +14,11 @@ relacionados: [README.md]
 
 Registro do desenvolvimento de Guildas por Melekyy, do mais recente para o mais antigo.
 
+## 2026-11-30, controles do vídeo e conferência com a call (kdu / Claude)
+
+- **Feito (1.5.2):** roda do mouse e Ctrl+roda para girar, R e Delete mirando na peça, Ctrl+Z/Ctrl+Y, fantasma com GhostFXShader (vermelho em zona proibida) e menu da peça montada com E (como o da fogueira do vídeo). 184 testes aprovados. Não visto em jogo.
+- **Conferência call 27/11 x acervo/H1:** prontos no código do H1, sem teste humano: painel dos Magos, Alquimistas (ponte, portões, baús), Companions, Irmandade (portas, Porta Negra, Mãe Noite, baús). Só especificados, com funções de referência e sem adaptadores: portais da Irmandade, Ladrões (cofre, lavagem, contrabandista, marca de roubado, gazuas), tributos pagos na porta. O H1 mudou o que foi dito na call: a sanção é paga ao guarda na porta, e a recompensa 10/5/2 por item roubado, a carroça escoltada, a greve e os salários viraram backlog. Sem nada feito: Stendarr, Dawnguard, roubo por mãos erguidas e o sistema próprio da Irmandade além do ritual. A tela de atributos e constelações do vídeo de referência não faz parte de Guildas.
+
 ## 2026-11-30, efígie do Sacramento Negro (kdu / Claude)
 
 - **Feito:** efígie definida a partir do Sacramento original da casa de Aventus Aretino, lido do Skyrim.esm: 10 ossos, 11 velas acesas, luz e fumaça (23 peças estáticas). Itens soltos da cena original ficaram de fora para não virarem ingrediente grátis. Catálogo aceita ângulo X/Y/Z e escala por peça. Receita do Sacramento ligada; versão 1.5.1.

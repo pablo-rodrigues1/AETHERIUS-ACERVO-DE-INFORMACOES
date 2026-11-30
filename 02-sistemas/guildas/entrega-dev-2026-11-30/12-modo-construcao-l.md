@@ -1,5 +1,5 @@
 ---
-titulo: Modo construção (L) e Sacramento Negro, implementação 1.5.1
+titulo: Modo construção (L) e Sacramento Negro, implementação 1.5.2
 tipo: sistema
 status: ativo
 responsaveis: [kdu]
@@ -8,7 +8,7 @@ tags: [guildas, construcao, irmandade, ritual, skymp]
 relacionados: [04-construcao-e-acampamentos.md, 03-irmandade-portais-e-ritual.md, 00-leia-primeiro.md]
 ---
 
-# Modo construção (L) e Sacramento Negro: implementação 1.5.1
+# Modo construção (L) e Sacramento Negro: implementação 1.5.2
 
 Revisão 1.5.0, 30/11/2026, kdu. Implementa os capítulos [04](04-construcao-e-acampamentos.md) e a parte de ritual do [03](03-irmandade-portais-e-ritual.md), a partir do pedido do Melekyy de 30/11 ("faça um menu de criação pra gente e conecta no sistema de conjuração da Irmandade"), com o vídeo de referência `Spoiler_Atributos.mp4` como guia de aparência. Os portais da Irmandade **não** fazem parte desta revisão.
 
@@ -30,7 +30,13 @@ Revisão 1.5.0, 30/11/2026, kdu. Implementa os capítulos [04](04-construcao-e-a
 3. Confirmar envia receita, posição, rotação, token da sessão e `requestId`. O servidor revalida tudo e cobra **uma vez** pelo journal. Clique duplo e reenvio usam o mesmo `requestId` e não cobram de novo.
 4. No menu, **Minhas construções** oferece Mover e Desmontar para o que está perto. **Desfazer** devolve exatamente o que foi cobrado, dentro de 30 s, uma única vez. **Refazer** reabre a prévia no mesmo lugar e cobra de novo.
 
-O vídeo usa a roda do mouse para girar. O SkyrimPlatform não garante leitura da roda; por isso Q/E (o default do capítulo 04). Delete e R mirando na peça (vídeo) foram trocados pelos botões da lista, porque a conversão da referência mirada no cliente para o ID do servidor não foi confirmada.
+Na 1.5.2 entraram os controles do vídeo:
+
+- **Roda do mouse** gira 15° por clique, **Ctrl + roda** gira 3°. Depende do SkyrimPlatform entregar o evento `buttonEvent`; Q/E continuam valendo se a roda não chegar.
+- **R (Pegar)** e **Delete (Desmontar)** mirando na peça. O cliente manda a linha de visão (olho do personagem e direção) e o servidor escolhe a peça mais alinhada entre as que o jogador pode mexer, até o alcance máximo. Não depende de converter o ID da referência do cliente.
+- **Ctrl+Z / Ctrl+Y** desfazem e refazem, no posicionamento e no menu.
+- **Fantasma translúcido**: a prévia toca o efeito `GhostFXShader` (3b6cb) do Skyrim.esm e troca para `GhostRedFXShader` (fe68c) dentro de zona proibida conhecida. O verde exato do vídeo pode ser testado trocando `ghost.valid` por `EnchGreenFXShader` (5d606).
+- **Menu da peça montada** (como o da fogueira no vídeo): apertar **E** mirando numa construção sua, sem nada ativável na mira, abre título, situação e opções numeradas (1 Mover, 2 Desmontar / Desmontar acampamento / Desfazer o ritual), Esc fecha. No Sacramento mostra "Chamado aberto · N min", "Um assassino está a caminho" (sem opções) ou o fim do chamado. Cozinhar e Pôr lenha da fogueira dependem das Tendas.
 
 ## Regras do servidor
 
@@ -70,14 +76,14 @@ Ficaram de fora a carne, o coração, a beladona, a adaga e o livro que existem 
 1. **Bases visuais** da barraca e da fogueira: `UNRESOLVED` (vêm do catálogo das Tendas). A efígie do Sacramento está pronta e ligada (`enabled: true`). Conferir em jogo: os ossos foram feitos para um piso de madeira plano; em terreno inclinado podem flutuar ou afundar um pouco, e o giro do conjunto aplica a rotação em Z por cima dos ângulos X/Y de cada osso (confirmar que o esqueleto continua montado ao girar).
 2. **Adaptadores das Tendas** (SkyTents, no privado do Melekyy): `group`, `validateLocation` (terreno/colisão/navmesh) e `isOccupied` (cama/tenda ocupada). Importar o catálogo atual de acampamento sem apagar acampamentos existentes.
 3. **Esfera de evocação**: `ritual.summonSphere` vazio. Sem ele, a chegada acontece sem efeito visual.
-4. **Fantasma translúcido**: no cliente a prévia é a peça real, local, sem colisão e sem ativação. O tom verde do vídeo exige um EffectShader levantado no load order.
+4. **Fantasma**: efeito configurado (GhostFXShader); confirmar em jogo a aparência e se o verde do vídeo fica melhor com EnchGreenFXShader.
 5. **Teste em jogo com duas pessoas**: tecla L, foco do CEF, Esc, Mouse 1 (o código de mouse 256/257 do `Input.isKeyPressed` precisa ser confirmado), prévia andando, blackout, chegada no centro, reconexão.
 6. Vários processos de servidor: o aceite exclusivo usa a revisão no mesmo passo síncrono do Node. Com banco compartilhado, trocar por CAS no banco (capítulo 11).
 
 ## Testes
 
-`tests/build.test.js`: 19 casos (catálogo: barraca/fogueira UNRESOLVED e efígie pronta só com peças estáticas; efígie com 23 peças, inclinação, escala e giro; estados do menu e receita secreta; débito único por requestId; camp sem grupo e grupo desfeito na prévia; distância/NaN/zona/terreno/altura; sem adaptador das Tendas; desmontar devolve uma vez e reaproveita referência; líder do grupo; mover; desfazer/refazer/janela; limite e inventário alterado; Sacramento visível só a membros e adaga preservada; dois aceites no mesmo tick, raio 349,9/350,1, outra área, chegada após 10 s; expulso não chega, expiração em 5 min, recolhimento; próprio chamado e cancelamento; reinício sem recriar nem recobrar; cliente compila e bloqueia L; clique de abertura não coloca e reenvio mantém requestId). Suíte completa: **180 aprovados**, 0 falhas.
+`tests/build.test.js`: 23 casos (mirar com R/Delete; menu da peça no ritual e na barraca; roda, Ctrl+roda, efeito do fantasma e atalhos no cliente; (catálogo: barraca/fogueira UNRESOLVED e efígie pronta só com peças estáticas; efígie com 23 peças, inclinação, escala e giro; estados do menu e receita secreta; débito único por requestId; camp sem grupo e grupo desfeito na prévia; distância/NaN/zona/terreno/altura; sem adaptador das Tendas; desmontar devolve uma vez e reaproveita referência; líder do grupo; mover; desfazer/refazer/janela; limite e inventário alterado; Sacramento visível só a membros e adaga preservada; dois aceites no mesmo tick, raio 349,9/350,1, outra área, chegada após 10 s; expulso não chega, expiração em 5 min, recolhimento; próprio chamado e cancelamento; reinício sem recriar nem recobrar; cliente compila e bloqueia L; clique de abertura não coloca e reenvio mantém requestId). Suíte completa: **184 aprovados**, 0 falhas.
 
 ## Pacote
 
-ZIP separado `SkyGuilds-Aetherius-2026.11.30-1.5.1-modo-construcao.zip` (144 arquivos, SHA-256 `9960584b25a6ef0e0575316e5aedd5324f33a5a51b57297aecb666fbecfa3d43`), entregue fora do acervo, que só aceita Markdown. É o H1 do Melekyy com o módulo `src/build/` acrescentado; o original fica preservado. `SHA256.json` e `VALIDATION.json` do H1 não foram regenerados e não valem para os arquivos alterados.
+ZIP separado `SkyGuilds-Aetherius-2026.11.30-1.5.2-modo-construcao.zip` (144 arquivos, SHA-256 `6824b17a7fa7df00b5306531e1c782343295ef8c5104bc7f6d35ac14770971d2`), entregue fora do acervo, que só aceita Markdown. É o H1 do Melekyy com o módulo `src/build/` acrescentado; o original fica preservado. `SHA256.json` e `VALIDATION.json` do H1 não foram regenerados e não valem para os arquivos alterados.
