@@ -30,7 +30,8 @@ Revisão **H1 / 1.4.0**, 30/11/2026. Origem: Melekyy. Continuidade dos painéis:
 9. [Plano de trabalho e questões ainda não decididas](09-plano-do-dev.md).
 10. [Inventário técnico dos locais e materiais](10-mapa-tecnico.md).
 11. [Uso das implementações de referência](11-regras-de-referencia.md).
-12. [Modo construção (L) e Sacramento Negro, implementação 1.5.0 do kdu](12-modo-construcao-l.md).
+12. [Modo construção (L) e Sacramento Negro, kdu](12-modo-construcao-l.md).
+13. [Vigilantes de Stendarr, Dawnguard, portais da Irmandade e marca de roubado, kdu (1.6.0)](13-stendarr-dawnguard-portais-marca.md).
 
 ## O que a entrega significa
 

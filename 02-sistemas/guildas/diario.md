@@ -14,6 +14,13 @@ relacionados: [README.md]
 
 Registro do desenvolvimento de Guildas por Melekyy, do mais recente para o mais antigo.
 
+## 2026-11-30, Stendarr, Dawnguard, portais e marca de roubado (kdu / Claude)
+
+- **Feito (1.6.0):** Vigilantes de Stendarr e Dawnguard como guildas novas (membros, cargos, portas e baús), com as sedes lidas do Skyrim.esm e do Dawnguard.esm. Portais da Irmandade: um em cada santuário, nove capitais, retorno ao santuário de origem; pontos tirados dos destinos gravados nas portas do jogo. Marca de roubado no servidor: o roubo com mãos erguidas marca o que o ladrão recebe, a marca acompanha troca, baú e saque, e a lavagem fica pronta para o cofre dos Ladrões. Detalhes em [13-stendarr-dawnguard-portais-marca.md](entrega-dev-2026-11-30/13-stendarr-dawnguard-portais-marca.md).
+- **Verificado:** 195 testes, incluindo o SkyRobbery real do servidor local marcando o item roubado. Telas do portal renderizadas. Nada visto em jogo.
+- **Decisões:** marca guardada no servidor porque o SkyMP não guarda dono por item; a mão no menu nativo depende do time da interface (Norden/Northstar), que recebe os dados em `skyStolenMarks`. Guildas novas acrescentadas no fim do cadastro para não renumerar as palavras-chave do SkyGuilds.esp.
+- **Pendente:** gerar o SkyGuilds.esp de novo; conferir em jogo os portões de Windhelm e Riften; esfera de evocação; animação de mãos erguidas aguarda o relato do Melekyy. Ladrões (cofre, contrabandista, gazuas) e tributos continuam sem a parte que liga no servidor.
+
 ## 2026-11-30, controles do vídeo e conferência com a call (kdu / Claude)
 
 - **Feito (1.5.2):** roda do mouse e Ctrl+roda para girar, R e Delete mirando na peça, Ctrl+Z/Ctrl+Y, fantasma com GhostFXShader (vermelho em zona proibida) e menu da peça montada com E (como o da fogueira do vídeo). 184 testes aprovados. Não visto em jogo.
