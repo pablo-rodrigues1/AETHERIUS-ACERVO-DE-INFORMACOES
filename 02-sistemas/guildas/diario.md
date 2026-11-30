@@ -14,6 +14,12 @@ relacionados: [README.md]
 
 Registro do desenvolvimento de Guildas por Melekyy, do mais recente para o mais antigo.
 
+## 2026-11-30, efígie do Sacramento Negro (kdu / Claude)
+
+- **Feito:** efígie definida a partir do Sacramento original da casa de Aventus Aretino, lido do Skyrim.esm: 10 ossos, 11 velas acesas, luz e fumaça (23 peças estáticas). Itens soltos da cena original ficaram de fora para não virarem ingrediente grátis. Catálogo aceita ângulo X/Y/Z e escala por peça. Receita do Sacramento ligada; versão 1.5.1.
+- **Verificado:** 180 testes aprovados. Não visto em jogo.
+- **Pendente:** conferir em jogo o assentamento dos ossos em terreno inclinado e o giro do conjunto.
+
 ## 2026-11-30, modo construção (L) e Sacramento Negro (kdu / Claude)
 
 - **Início:** kdu recebeu o H1 e o pedido do Melekyy: menu de criação no L, no estilo do vídeo de referência (eles fizeram um modo de criação para o acampamento), ligado ao chamado da Irmandade.
