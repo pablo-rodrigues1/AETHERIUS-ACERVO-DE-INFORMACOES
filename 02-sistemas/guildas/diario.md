@@ -14,6 +14,10 @@ relacionados: [README.md]
 
 Registro do desenvolvimento de Guildas por Melekyy, do mais recente para o mais antigo.
 
+## 2026-11-30, conferência final do candidato H1
+
+- Exemplo público dos dois baús de Ghostshelf corrigido e coberto por teste de referência/flags; novas execuções mantêm 164 locais e 161 portáteis aprovados. ZIP reextraído com 121 hashes conferidos e guia revisado. Checksum final atualizado na evidência de entrega. Instalação privada permanece intocada.
+
 ## 2026-11-30, entrega H1 encerrada
 
 - ZIP separado com 122 arquivos, guia HTML/Markdown e fontes; 164 testes locais e 161 portáteis aprovados. Extração conferida por 121 hashes; guia com 12 capítulos revisado em desktop/mobile. [Nome, checksum e evidências](entrega-dev-2026-11-30/entrega-e-evidencias.md).

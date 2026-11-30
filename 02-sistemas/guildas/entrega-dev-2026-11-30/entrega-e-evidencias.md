@@ -18,8 +18,8 @@ Demanda consolidada publicada no acervo; ZIP separado preparado para entrega ao 
 
 - Nome: SkyGuilds-Aetherius-2026.11.30-H1.zip.
 - Versão candidata: 1.4.0; instalado privado consultado: 1.3.0/R32.
-- Tamanho: 462604 bytes. Arquivos: 122, incluindo SHA256.json.
-- SHA-256 do ZIP: `30e74a5c6c8c3ade7519b6500f1be49e1940db8579ef316c8b24fc7ce985d19c`.
+- Tamanho: 462858 bytes. Arquivos: 122, incluindo SHA256.json.
+- SHA-256 do ZIP: `bcffd5895276b0eb52a11e332fed798682af77131745feca1f4d0b60eb4a4cb6`.
 - O ZIP é fornecido separadamente por Melekyy ao dev; não foi publicado no acervo, que aceita somente Markdown. O projeto de código ainda não possui URL remota configurada.
 - Não contém mundo/estado/contas/inventários, credenciais, IPs, node_modules ou mods/addons/binários. Inclui fonte C++ do editor com licença nlohmann e explicação da dependência de toolchain.
 
@@ -31,6 +31,8 @@ Demanda consolidada publicada no acervo; ZIP separado preparado para entrega ao 
 - Documentação de Guildas alterada: 27 Markdown e 226 links locais conferidos antes desta entrada; sem dados privados.
 - Consulta de materiais no addon real, processo isolado e sem mundo dos jogadores. Não testa a obtenção/economia de cada ingrediente.
 - R32 nativa/carga de 24/11 é evidência histórica com bots; não é repetida nem ampliada para H1/cliente público.
+
+A conferência final também corrigiu o exemplo completo dos Alquimistas: seus dois compartimentos físicos agora estão explicitamente ligados à lista de autorização, como na instalação privada. O teste verifica referência e flags do coletivo e do líder; a suíte local e a distribuição foram repetidas e passaram. Isso corrige o candidato, sem instalar no privado.
 
 ## Pendências explícitas
 
