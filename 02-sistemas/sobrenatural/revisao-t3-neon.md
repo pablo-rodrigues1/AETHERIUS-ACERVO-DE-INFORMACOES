@@ -1,3 +1,14 @@
+---
+titulo: "REVISÃO INDEPENDENTE — Correção T3 (`632869b` e `e71771d`)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # REVISÃO INDEPENDENTE — Correção T3 (`632869b` e `e71771d`)
 
 - **Revisor:** Gemini 4 Neon (revisão cruzada independente, somente leitura no código)

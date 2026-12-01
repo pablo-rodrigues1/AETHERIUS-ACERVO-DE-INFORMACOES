@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 1.3 — Ícones estilizados e fonte Sovngarde"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 1.3 — Ícones estilizados e fonte Sovngarde
 
 **Data:** 15/11/2026. **Autor:** Sol High, worker Codex. **Escopo:** apresentação do módulo Sobrenatural e prévias locais. **Estado:** implementação e verificação visual entregues; revisão cruzada e homologação no cliente real pendentes com o orquestrador.

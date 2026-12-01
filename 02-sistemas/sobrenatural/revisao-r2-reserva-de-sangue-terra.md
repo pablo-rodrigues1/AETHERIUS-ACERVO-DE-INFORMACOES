@@ -1,3 +1,14 @@
+---
+titulo: "Revisão R2 — Reserva de Sangue — Terra High"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-17
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão R2 — Reserva de Sangue — Terra High
 
 Data: 17/11/2026. Revisora independente: Codex, papel Terra High; autor do lote: Sol High. Base inspecionada: `C:\Code\Aetherius - Servidor Local` HEAD `d0a1258` (solar `4c631e1`, HUD `1f84be4`, efeitos `6fb08d1`, relógio `f5a4593`, alimentação `e4133ac`/`3246967`); `C:\Code\Aetherius - Servidor Local\client-source` HEAD `f57ec7d`. Fontes: `C:\Code\Aetherius - New Systems\AGENTS.md`, `Sobrenatural\RETOMADA.md`, `Sobrenatural\docs\ETAPA-3_vampirismo-mecanicas.md`, `Sobrenatural\docs\DECISOES.md` e `C:\Code\Aetherius - New Systems\referencia\Reserva_de_Sangue_Aetherius.md`. Este relatório é somente revisão estática e testes automatizados locais; não prova execução no jogo, rede, PostgreSQL ou modpack.

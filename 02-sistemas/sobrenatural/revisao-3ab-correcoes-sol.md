@@ -1,3 +1,14 @@
+---
+titulo: "Revisão 3 — segunda correção: autoria e intenções canceladas"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-16
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão 3 — segunda correção: autoria e intenções canceladas
 
 Data: 16/11/2026. Autor: Sol High; revisão: Terra High; arbitragem: Opus 5.5. Base do laboratório `C:\Code\Aetherius - Servidor Local`: código `9b4230a0b9e22d7631aae312da9977c53a062f83`, documentação `b6a3cf1`, cliente `79303d57cc0a75246f45ca2ff2c83ba95dceb824`. A confirmação Terra aceitou as correções iniciais conforme decisões do dev, mas abriu as pendências A/B, ambas aceitas pelo coordenador. Este candidato separado trata essas duas pendências; **nova confirmação independente pendente**, sem teste em jogo.

@@ -1,3 +1,14 @@
+---
+titulo: "Investigação — F8 do painel de teste do Sobrenatural"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação — F8 do painel de teste do Sobrenatural
 
 Data: 15/11/2026. Autor: Sol High, despachado por Opus 5.5.

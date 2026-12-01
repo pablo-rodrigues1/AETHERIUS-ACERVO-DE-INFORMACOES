@@ -1,3 +1,14 @@
+---
+titulo: "Dados houseCARL — Ritual / runa / áudio (19/11/2026)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Dados houseCARL — Ritual / runa / áudio (19/11/2026)
 
 ## Escopo e origem dos dados

@@ -1,3 +1,14 @@
+---
+titulo: "PENDÊNCIAS — Sistema Sobrenatural (estado em 16/11/2026, fim da sessão)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-18
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # PENDÊNCIAS — Sistema Sobrenatural (estado em 16/11/2026, fim da sessão)
 
 Documento consolidado pelo Opus 5.5 para a retomada. Todos os agentes estão **parados**; nenhum worker ativo.

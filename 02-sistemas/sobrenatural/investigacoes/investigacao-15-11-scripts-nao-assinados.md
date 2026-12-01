@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 15/11 — Poderes (Forma da Besta, Lorde Vampiro) e F8 sem efeito no servidor local"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 15/11 — Poderes (Forma da Besta, Lorde Vampiro) e F8 sem efeito no servidor local
 
 Autor: Opus 5.5 (orquestrador), a pedido do dev, sem modelos Codex. Ambiente: `C:\Code\Aetherius - Servidor Local` (commit `68a6e2b`), perfil MO2 `AETHERIUS - LOCAL`.

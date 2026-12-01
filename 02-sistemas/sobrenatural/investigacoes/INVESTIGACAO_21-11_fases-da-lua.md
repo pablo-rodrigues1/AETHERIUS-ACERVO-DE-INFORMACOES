@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 21/11 — Fases da lua e transformação forçada na lua cheia"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 21/11 — Fases da lua e transformação forçada na lua cheia
 
 Status: **análise concluída; implementação não iniciada** (aguarda decisões do dev e ADR). Autor: Opus 5.5 (orquestrador). Revisão cruzada: pendente.

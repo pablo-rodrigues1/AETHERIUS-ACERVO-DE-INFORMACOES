@@ -1,3 +1,14 @@
+---
+titulo: "DECISÕES — Funcionamento das mecânicas e sistemas do Sobrenatural"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-20
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # DECISÕES — Funcionamento das mecânicas e sistemas do Sobrenatural
 
 Registro consolidado (Opus 5.5, 16/11/2026) de **tudo o que foi decidido** sobre como o Sobrenatural funciona. Ordem de prevalência: decisão do dev nesta pasta > planilha (`ESPECIFICACAO.md`) > `referencia/Aetherius_Sistema_Vampirismo_Mecanicas.md`. Itens marcados **(provisório)** são valores de teste aprovados pelo dev, não balanceamento final. Itens **(orquestrador)** foram decididos tecnicamente pelo Opus e aguardam confirmação do dev.

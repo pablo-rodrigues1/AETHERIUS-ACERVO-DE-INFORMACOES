@@ -1,3 +1,14 @@
+---
+titulo: "Revisão Independente — Poderes Vampíricos, P10 e Forma de Lorde Vampiro"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-20
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão Independente — Poderes Vampíricos, P10 e Forma de Lorde Vampiro
 
 - **Revisor:** Gemini 4 Neon (revisão cruzada honesta, somente leitura no código — regra de `AGENTS.md`, 18/11/2026)

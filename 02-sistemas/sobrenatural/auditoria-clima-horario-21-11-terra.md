@@ -1,3 +1,14 @@
+---
+titulo: "Auditoria de regressão — clima, horário e painel (21/11/2026)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Auditoria de regressão — clima, horário e painel (21/11/2026)
 
 **Revisor:** Terra High (GPT-6.1 Terra). **Veredito:** não encontrei regressão comprovada de clima, horário ou ações ambientais do painel causada pelo céu sincronizado. A comparação de código e os testes de autoridade em memória apoiam esse resultado; **não provam funcionamento de ponta a ponta no F7, rede, DLL ou Skyrim**, ainda pendente de ensaio. Nenhum achado bloqueante foi constatado. A sincronização visual é eventual: os clientes só refletem uma mudança após entrega e aplicação do snapshot; latência/perda impede prometer ausência absoluta de dessincronização.

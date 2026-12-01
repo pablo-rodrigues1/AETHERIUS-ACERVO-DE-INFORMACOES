@@ -1,3 +1,14 @@
+---
+titulo: "Perguntas frequentes"
+tipo: "guia"
+status: "ativo"
+responsaveis: []
+atualizado: 2026-11-29
+tags: ["staff","indice"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Perguntas frequentes
 
 Dúvidas comuns de jogadores e as respostas oficiais.

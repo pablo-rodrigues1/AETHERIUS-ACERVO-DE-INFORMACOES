@@ -1,3 +1,14 @@
+---
+titulo: "Revisão independente: Etapa 4, Bruxaria (Vínculo do Véu + Sobrecarga)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-18
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão independente: Etapa 4, Bruxaria (Vínculo do Véu + Sobrecarga)
 
 **Revisor:** Opus 5.5, worker de revisão (`task_9384337d717c`). Os autores revisados foram Sol High e Terra High (GPT/Codex). · **Data:** 18/11/2026 · **Modo:** somente leitura. Não foram executados servidor nem jogo, e nada foi instalado.

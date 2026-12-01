@@ -1,3 +1,14 @@
+---
+titulo: "REVISÃO INDEPENDENTE — Correção L1/V6 (`7435282`, `77ea350` e `850211c`)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # REVISÃO INDEPENDENTE — Correção L1/V6 (`7435282`, `77ea350` e `850211c`)
 
 - **Revisor:** Gemini 4 Neon (revisão independente, somente leitura no código)

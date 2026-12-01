@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-01 — Cabeçalhos do Acervo regularizados
+
+Corrigidos 91 documentos do Sobrenatural sem frontmatter, 15 índices README sem metadados e três títulos YAML inválidos de Guildas. Datas de conteúdo e textos técnicos preservados; nenhuma mudança de gameplay ou workflow. [Auditoria](../05-processos/correcao-cabecalhos-2026-12-01.md).
+
 ## 2026-12-01 — IPTU privado R24 com PostgreSQL
 
 Casas conectada ao módulo original de Residências e PostgreSQL. 196 testes de Casas, 31 SQL e 13 cenários nativos aprovados; pagamento e porta confirmaram 500 ao Moeda fictício no servidor principal, sem duplicação. Compras/cliente humano/público pendentes, histórico antigo preservado. [Detalhes](../02-sistemas/governos/iptu-privado-r24.md), [ADR-0048](../03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md).

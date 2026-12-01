@@ -1,3 +1,14 @@
+---
+titulo: "Revisão Independente — T9 (Runa de Conjuração no Ritual do Véu)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão Independente — T9 (Runa de Conjuração no Ritual do Véu)
 
 - **Revisor:** Gemini 4 Neon (revisão independente, somente leitura no código)

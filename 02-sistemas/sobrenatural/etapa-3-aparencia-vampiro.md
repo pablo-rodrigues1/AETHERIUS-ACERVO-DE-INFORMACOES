@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 3 — Aparência vampírica por Reserva de Sangue"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 3 — Aparência vampírica por Reserva de Sangue
 
 Entrega de 21/11/2026, Sol High. Gemini 4 Neon aprovou sem achados em `C:\Code\Aetherius - New Systems\Sobrenatural\docs\REVISAO-APARENCIA-VAMPIRO_neon.md`. A instalação autorizada foi verificada nos perfis LOCAL e GRÁFICO – QUALIDADE. O ensaio em Skyrim segue pendente. [Investigação](investigacoes/INVESTIGACAO_21-11_aparencia-vampiro.md), [instalação](#instalação-2111).

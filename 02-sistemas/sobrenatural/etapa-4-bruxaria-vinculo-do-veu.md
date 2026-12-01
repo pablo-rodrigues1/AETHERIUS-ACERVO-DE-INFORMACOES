@@ -1,3 +1,14 @@
+---
+titulo: "ETAPA 4 — Bruxaria: Vínculo do Véu e Sobrecarga"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # ETAPA 4 — Bruxaria: Vínculo do Véu e Sobrecarga
 
 **Data:** 18/11/2026 · **Autor da especificação:** Opus 5.5 (orquestrador) · **Status:** candidato local de código entregue por Sol High e Terra High. Compilação do addon nativo, revisão cruzada e teste no jogo pendentes.

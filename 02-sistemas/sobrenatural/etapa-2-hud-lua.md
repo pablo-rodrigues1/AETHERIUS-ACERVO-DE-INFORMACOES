@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 2 — HUD da Lua de Masser (21/11/2026)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 2 — HUD da Lua de Masser (21/11/2026)
 
 **Estado:** HUD da Lua e Cálice da Noite instalados no perfil LOCAL em 21/11. A validação no CEF do jogo está pendente. A entrega inicial de Terra High foi `7e175bb45c0d57a7441420fb89f077805bf6dba1` sobre `ae7c1720bcb45912bd31b1885785e246cb25aebe` no repositório `C:\Code\Aetherius - Servidor Local\client-source`. O patch `C:\Code\Aetherius - Servidor Local\overlays\cliente-local\039-hud-lua-masser.patch` passou no reverse-check sobre essa entrega. [Instalação e evidências](#instalação-2111)

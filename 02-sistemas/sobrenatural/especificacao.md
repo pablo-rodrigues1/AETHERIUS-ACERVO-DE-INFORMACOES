@@ -1,3 +1,14 @@
+---
+titulo: "Especificação — Sistema Sobrenatural (Maldições e Pragas)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Especificação — Sistema Sobrenatural (Maldições e Pragas)
 
 Fonte: planilha [AETHERIUS - Classes, efeitos, encantamentos](https://docs.google.com/spreadsheets/d/1O69M5KsGNmpX_s7zzav_5iMxZyacYLFRs9a4SuSVgxg/edit?gid=1790029713), abas **Maldições - Informações** e **Maldições - Progressão**, lidas em 2026-11-15. Pelo ADR-0003 do acervo, o código prevalece sobre a planilha; divergências viram pergunta/ADR.

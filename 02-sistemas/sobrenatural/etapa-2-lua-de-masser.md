@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 2 — Lua de Masser no servidor"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 2 — Lua de Masser no servidor
 
 Entrega de 21/11/2026 por Sol High. Candidato para teste local, com revisão cruzada pelo Gemini 4 Neon e validação em jogo pendentes. As decisões de fase, três noites e Glow estão na [investigação de Masser](investigacoes/INVESTIGACAO_21-11_fases-da-lua.md). O coordenador confirmou em 21/11 a preservação do contador pelo botão e da aparência original para Argonianas. A regra do botão também consta em [DECISOES](DECISOES.md#forma-da-besta-no-tab-decisão-do-dev-1911).

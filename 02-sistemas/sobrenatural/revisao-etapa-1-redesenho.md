@@ -1,3 +1,14 @@
+---
+titulo: "Revisão cruzada técnica — Etapa 1.4"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão cruzada técnica — Etapa 1.4
 
 **Data:** 15/11/2026. **Autoria da entrega:** Sol High. **Revisor:** Terra High / Codex, tarefa Orca `task_07317246464b`, dispatch `ctx_67e6288f4f5e`. Estética aprovada pelo dev fora do escopo. Nenhum arquivo da implementação foi alterado por esta revisão.

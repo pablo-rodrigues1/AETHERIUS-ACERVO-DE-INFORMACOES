@@ -1,3 +1,14 @@
+---
+titulo: "Progressao"
+tipo: "guia"
+status: "ativo"
+responsaveis: []
+atualizado: 2026-11-14
+tags: ["staff","indice"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Progressao
 
 Níveis, estágios de progressão e como o jogador avança.

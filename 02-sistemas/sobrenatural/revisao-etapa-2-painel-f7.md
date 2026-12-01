@@ -1,3 +1,14 @@
+---
+titulo: "Revisão cruzada — Painel Sobrenatural F7"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão cruzada — Painel Sobrenatural F7
 
 Data: 15/11/2026. Revisora: Terra High; autor: Sol High. Escopo: leitura estática e testes locais; não houve edição dos arquivos do autor nem teste em jogo. Raiz do servidor: `C:\Code\Aetherius - Servidor Local`, HEAD `2b77737b405564503573d8e0ea630270b83ba571`; `source` HEAD `310cb598fd382cf4d6598cb34eada5db1a3fa9f8` e cliente HEAD `a03d9b0440a1fb64dabe2f814f535286b188e37f` com alterações locais. Documentos base: `C:\Code\Aetherius - New Systems\Sobrenatural\docs\ETAPA-2_painel-f7.md` e `docs\investigacoes\INVESTIGACAO_15-11_f8-painel-teste.md`.

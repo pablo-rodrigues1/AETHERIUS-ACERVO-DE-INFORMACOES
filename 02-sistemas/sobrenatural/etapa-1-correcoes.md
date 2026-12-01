@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 1.2b — Correções após revisão cruzada"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 1.2b — Correções após revisão cruzada
 
 Data: 2026-11-15. Autor: Terra High / Codex. Base: `C:\Code\Aetherius - New Systems\Sobrenatural\docs\REVISAO-1.2_sol.md`, incluindo arbitragem final de Opus 5.5, e `C:\Code\Aetherius - New Systems\Sobrenatural\docs\ETAPA-1.3_icones-fonte.md`. Cliente consultado na etapa anterior: `C:\Code\Aetherius - OFICIAL\aetherius-client-main\client\ui-core\`; cópia sem commit Git verificável. Este relatório não substitui revisão de confirmação por outro modelo.

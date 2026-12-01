@@ -1,3 +1,14 @@
+---
+titulo: "Revisão independente: Correções A1, B2, B3 e C1 (Etapa 4 — Vínculo do Véu)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-18
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão independente: Correções A1, B2, B3 e C1 (Etapa 4 — Vínculo do Véu)
 
 **Revisor:** Gemini 4 Neon (High), revisão cruzada independente (`task_3cef31d69491`). **Autor revisado:** Opus 5.5 Low (`task_0890c3c11f2b`). · **Data:** 18/11/2026 · **Modo:** somente leitura (nenhum código, servidor, MO2 ou jogo alterado/executado).

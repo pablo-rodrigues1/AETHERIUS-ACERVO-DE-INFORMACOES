@@ -1,3 +1,14 @@
+---
+titulo: "Revisão cruzada 3 — origem, Bruxa e transformação forçada"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-16
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão cruzada 3 — origem, Bruxa e transformação forçada
 
 Data: 16/11/2026. Revisora: Terra High; autor: Sol High; catálogo Bruxa: Gemini 4 Argon. Alvo: `C:\Code\Aetherius - Servidor Local`, raiz `856232aa0cc7474a50017e3382a86fe2d5c7f6aa`, incluindo `79098ad` e `4fc0034`; source `310cb598fd382cf4d6598cb34eada5db1a3fa9f8`, client-source `057f8553aa4c0ec6bc06dd37596aacb70e0d3163`. Revisão estática e testes em mocks; servidor não reiniciado, código e modpack não editados. Outro worker modifica Reserva de Sangue em paralelo: este parecer não é revisão de sua entrega posterior.

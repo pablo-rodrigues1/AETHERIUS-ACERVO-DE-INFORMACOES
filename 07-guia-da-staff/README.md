@@ -1,3 +1,14 @@
+---
+titulo: "Guia da Staff"
+tipo: "guia"
+status: "ativo"
+responsaveis: []
+atualizado: 2026-11-14
+tags: ["staff","indice"]
+relacionados: ["../INDICE.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Guia da Staff
 
 Explicações **simples e didáticas** de como o Aetherius funciona, para toda a Staff (moderação, suporte, eventos, lore), não só para devs.

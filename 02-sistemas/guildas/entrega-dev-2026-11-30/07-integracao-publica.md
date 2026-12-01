@@ -1,5 +1,5 @@
 ---
-titulo: Integração no SkyMP público: instalação, contratos e recuperação
+titulo: "Integração no SkyMP público: instalação, contratos e recuperação"
 tipo: guia
 status: ativo
 responsaveis: [Melekyy, kdu]

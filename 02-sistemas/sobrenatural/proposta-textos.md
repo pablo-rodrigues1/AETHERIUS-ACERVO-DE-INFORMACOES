@@ -1,3 +1,14 @@
+---
+titulo: "Proposta de textos — Lobisomem, Bruxa e tela sem maldição"
+tipo: "referencia"
+status: "rascunho"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Proposta de textos — Lobisomem, Bruxa e tela sem maldição
 
 Status: **PROPOSTA revisada, aguardando aprovação final do dev** (autor: Opus 5.5, 2026-11-15). Sobretítulos definidos pelo dev: **Corrupção do Sangue / Corrupção da Lua / Corrupção do Véu**. Nomes de feitiços, perks e poderes sempre **traduzidos para português**.

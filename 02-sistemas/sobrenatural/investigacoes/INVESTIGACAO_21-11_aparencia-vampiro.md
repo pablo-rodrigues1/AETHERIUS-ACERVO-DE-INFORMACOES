@@ -1,3 +1,14 @@
+---
+titulo: "Investigação de 21/11/2026 — Aparência vampírica por Reserva de Sangue"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação de 21/11/2026 — Aparência vampírica por Reserva de Sangue
 
 **Autor:** Sol High. **Entrega:** Fase 1, análise estática. A decisão do dev para a implementação de Fase 2 consta ao fim. Revisão independente pelo Gemini 4 Neon e validação em jogo pendentes.

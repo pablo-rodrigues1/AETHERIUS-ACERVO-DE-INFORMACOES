@@ -1,3 +1,14 @@
+---
+titulo: "INVESTIGAÇÃO 18/11 — L1 (Beast Form) e V6 (Lorde Vampiro) não transformam"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # INVESTIGAÇÃO 18/11 — L1 (Beast Form) e V6 (Lorde Vampiro) não transformam
 
 - **Investigador:** Opus 5.5 Low (pedido explícito do dev), tarefa `task_882110c7683b`.

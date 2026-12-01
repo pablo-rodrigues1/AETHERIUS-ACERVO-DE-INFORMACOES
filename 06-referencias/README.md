@@ -1,3 +1,14 @@
+---
+titulo: "Referências"
+tipo: "referencia"
+status: "ativo"
+responsaveis: []
+atualizado: 2026-11-14
+tags: ["documentacao","indice"]
+relacionados: ["../INDICE.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Referências
 
 Resumos em Markdown de material externo (documentação do SkyMP, Papyrus, artigos, PDFs de terceiros). **Nunca suba o arquivo original** — resuma aqui e linke a fonte. Use `_modelos/REFERENCIA.md`.

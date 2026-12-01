@@ -85,6 +85,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **01/12/2026:** Documentação: corrigidos 91 cabeçalhos ausentes, 15 índices README e três títulos YAML. Textos técnicos e fases dos sistemas preservados; [registro da manutenção](../05-processos/correcao-cabecalhos-2026-12-01.md).
 - **01/12/2026:** IPTU R24: PostgreSQL conectado a Casas/Residências original no privado, pagamento e porta testados com 500 ao Moeda fictício; fontes e autoridades preservadas. Cliente humano e público pendentes.
 - **01/12/2026:** Cavalos: agora dá para montar, quem monta controla o cavalo e os outros veem a pessoa na sela (servidor de teste, falta teste em jogo). Corrigido também o olhar dos jogadores, que podia congelar o boneco de quem olhava para algo. Os mods de cavalo pedidos pelo Mercurius vêm depois.
 - **01/12/2026:** Casas R23: banco permanente por agência e baú por mandato; 20 membros, cidadania e lealdade, dívida/tributos. 462 testes aprovados e cinco pulos; cliente Skyrim e público ainda sem aceite.
@@ -94,5 +95,4 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **25/11/2026:** Correções do bug search de 24/11 revisadas: a correção do "traço de nórdico" tiraria habilidades da própria raça de vampiros e lobisomens. Corrigido antes de ir ao ar. Magias contínuas, bordas pretas e visão duplicada do vampiro também reforçadas. Falta testar em jogo.
 - **18/11/2026:** Profissões: documentação técnica completa do `AetheriusGameplayCore` (governador, coleta, artesanato, refino, encantamento fora da Alpha, balanceamento e migrations `0013`/`0014`) e guias simples da Staff publicados no Acervo.
 - **15/11/2026:** Cabelos e capas com física: 910 cabelos com mechas (franja, laterais, costas) e capas balançando, sem atravessar o corpo. Pergaminho que não ia para a mão corrigido. Ataque travando depois de trocar a aparência ainda em investigação.
-- **15/11/2026:** Baú dos aposentos do Arquimago exclusivo do cargo e nomeado Baú do Arquimago. Depósito, fechar/reabrir e retirada pelo cliente real conferidos, com o septim de teste devolvido. 136 testes completos e rechecagens aprovados; demais compartimentos reais e oficial seguem para homologação.
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*

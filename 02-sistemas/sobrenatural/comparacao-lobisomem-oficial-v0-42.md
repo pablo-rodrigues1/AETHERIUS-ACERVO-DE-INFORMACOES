@@ -1,3 +1,14 @@
+---
+titulo: "Comparação — Lobisomem oficial v0.42.0, base kdu e Sobrenatural local"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-18
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Comparação — Lobisomem oficial v0.42.0, base kdu e Sobrenatural local
 
 > **Decisão posterior do dev, 17/11/2026:** não adotar o oficial como base; incrementar somente nossa solução com correções oficiais confirmadas. Essa decisão substitui a recomendação histórica de híbrido abaixo. Porte local implementado e testado, ainda sem revisão independente ou instalação: ver §12.

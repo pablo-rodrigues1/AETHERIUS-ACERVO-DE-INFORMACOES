@@ -1,3 +1,14 @@
+---
+titulo: "RETOMADA — Sistema Sobrenatural"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-20
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # RETOMADA — Sistema Sobrenatural
 
 > ## ▶ PRÓXIMA SESSÃO — COMECE AQUI (20/11/2026, Opus)

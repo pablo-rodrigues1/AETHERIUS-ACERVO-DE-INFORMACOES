@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 2 — Sobrenatural no painel administrativo F7"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 2 — Sobrenatural no painel administrativo F7
 
 Data: 15/11/2026. Implementação: Sol High, a pedido do dev via Opus 5.5. Revisão cruzada inicial: Terra High, não aprovada; quatro achados aceitos por Opus e corrigidos nesta versão. **Confirmação final:** Terra High confirmou as quatro correções para teste local, com ressalvas; o dev confirmou que a interface F7 funcionou em jogo na instalação final. Opus autorizou o encerramento desta entrega.

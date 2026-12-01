@@ -1,3 +1,14 @@
+---
+titulo: "Classes"
+tipo: "guia"
+status: "ativo"
+responsaveis: []
+atualizado: 2026-11-15
+tags: ["staff","indice"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Classes
 
 Classes disponíveis, o que cada uma faz e como evoluir nelas.

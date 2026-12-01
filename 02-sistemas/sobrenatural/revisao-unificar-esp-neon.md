@@ -1,3 +1,14 @@
+---
+titulo: "Revisão Cruzada — Unificação do ESP e Pasta do Sobrenatural"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão Cruzada — Unificação do ESP e Pasta do Sobrenatural
 
 - **Documento revisado:** `Sobrenatural/docs/investigacoes/INVESTIGACAO_21-11_unificar-esp.md` (Sol High, 21/11/2026)

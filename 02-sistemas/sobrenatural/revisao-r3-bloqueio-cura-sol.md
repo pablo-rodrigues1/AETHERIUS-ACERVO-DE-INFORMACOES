@@ -1,3 +1,14 @@
+---
+titulo: "R3 — revisão do bloqueio de cura do vampiro"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-17
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # R3 — revisão do bloqueio de cura do vampiro
 
 Data: 17/11/2026. Revisor: Codex, no papel Sol High (R3), independente do autor Terra High. **Veredito: REPROVADO**, por R3-1 e R3-2. Nenhuma correção aplicada nesta revisão.

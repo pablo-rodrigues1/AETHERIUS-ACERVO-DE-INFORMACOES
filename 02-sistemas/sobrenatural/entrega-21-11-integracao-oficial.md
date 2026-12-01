@@ -1,3 +1,14 @@
+---
+titulo: "Entrega — Sistema Sobrenatural (Maldições) — 21/11/2026 · versão definitiva"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Entrega — Sistema Sobrenatural (Maldições) — 21/11/2026 · versão definitiva
 
 Pacote para integrar o **Sistema Sobrenatural** (Vampirismo, Licantropia, Bruxaria) no **servidor e no cliente oficiais** do Aetherius. Substitui a `Entrega_Sobrenatural_20_11` e **contém tudo o que ela trazia**, mais as entregas de 21/11.

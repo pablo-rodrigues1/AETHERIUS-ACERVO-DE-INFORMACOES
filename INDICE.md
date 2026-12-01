@@ -235,3 +235,94 @@
 
 - `02-sistemas/governos/iptu-privado-r24.md` — Ponte privada de IPTU, PostgreSQL, inventário do Moeda, testes reais e limites.
 - `03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md` — Integração de Casas sem editar Residências, entrega transacional e piloto privado.
+
+## Manutenção dos cabeçalhos — 01/12/2026
+
+- `05-processos/correcao-cabecalhos-2026-12-01.md` — Diagnóstico, 109 correções documentais e preservação do histórico.
+
+Documentos regularizados que ainda não tinham entrada no índice:
+
+- `02-sistemas/sobrenatural/auditoria-clima-horario-21-11-terra.md` — Auditoria de regressão — clima, horário e painel (21/11/2026).
+- `02-sistemas/sobrenatural/comparacao-lobisomem-oficial-v0-42.md` — Comparação — Lobisomem oficial v0.42.0, base kdu e Sobrenatural local.
+- `02-sistemas/sobrenatural/entrega-19-11-integracao-oficial.md` — Entrega — Sistema Sobrenatural (Maldições) — 19/11/2026.
+- `02-sistemas/sobrenatural/entrega-19-11-painel-adm.md` — Painel Administrativo — parte do Sistema Sobrenatural.
+- `02-sistemas/sobrenatural/entrega-19-11-rebase-oficial.md` — Rebase do pacote para o oficial de 19/11/2026 (Opus 5.5).
+- `02-sistemas/sobrenatural/entrega-integracao-oficial.md` — Entrega — Sistema Sobrenatural (Maldições) — 20/11/2026.
+- `02-sistemas/sobrenatural/entrega-painel-adm.md` — Painel Administrativo — parte do Sistema Sobrenatural.
+- `02-sistemas/sobrenatural/etapa-1-correcoes.md` — Etapa 1.2b — Correções após revisão cruzada.
+- `02-sistemas/sobrenatural/etapa-1-icones-fonte.md` — Etapa 1.3 — Ícones estilizados e fonte Sovngarde.
+- `02-sistemas/sobrenatural/etapa-1-redesenho.md` — Etapa 1.4 — Redesenho do lobo, eclipse e apresentação.
+- `02-sistemas/sobrenatural/etapa-2-ceu-sincronizado.md` — Etapa 2 — Céu sincronizado pelo relógio visual.
+- `02-sistemas/sobrenatural/etapa-2-formas-e-poderes.md` — Etapa 2 — origem dos grants, Bruxaria e poderes vampíricos.
+- `02-sistemas/sobrenatural/etapa-2-hud-lua.md` — Etapa 2 — HUD da Lua de Masser (21/11/2026).
+- `02-sistemas/sobrenatural/etapa-2-lobisomem.md` — Etapa 2 (parcial) — Lobisomem funcionando no servidor local.
+- `02-sistemas/sobrenatural/etapa-2-lua-de-masser.md` — Etapa 2 — Lua de Masser no servidor.
+- `02-sistemas/sobrenatural/etapa-2-painel-f7.md` — Etapa 2 — Sobrenatural no painel administrativo F7.
+- `02-sistemas/sobrenatural/etapa-2-plugin-e-animacao.md` — Etapa 2 — Plugin AETHERIUS - SOBRENATURAL e animação do lobisomem (Pandora).
+- `02-sistemas/sobrenatural/etapa-2-vampirismo.md` — Etapa 2 (parcial) — Vampirismo e Lorde Vampiro no servidor local.
+- `02-sistemas/sobrenatural/etapa-3-aparencia-vampiro.md` — Etapa 3 — Aparência vampírica por Reserva de Sangue.
+- `02-sistemas/sobrenatural/etapa-3-vampirismo-mecanicas.md` — Etapa 3 — investigação inicial das mecânicas de vampirismo.
+- `02-sistemas/sobrenatural/etapa-4-bruxaria-vinculo-do-veu.md` — ETAPA 4 — Bruxaria: Vínculo do Véu e Sobrecarga.
+- `02-sistemas/sobrenatural/etapa-4-unificacao-esp.md` — Etapa 4 — Unificação do ESP e da pasta do Sobrenatural.
+- `02-sistemas/sobrenatural/instalacao-olhos-miggyluv.md` — Instalação — Miggyluv's Eyes.
+- `02-sistemas/sobrenatural/investigacoes/DADOS-HOUSECARL_19-11_ritual.md` — Dados houseCARL — Ritual / runa / áudio (19/11/2026).
+- `02-sistemas/sobrenatural/investigacoes/INVESTIGACAO_18-11_enxame-readback.md` — Investigação 18/11 — Cura do Enxame com leitura de HP ausente.
+- `02-sistemas/sobrenatural/investigacoes/INVESTIGACAO_18-11_excecoes-hud-ritual-pisos.md` — Investigação 18/11/2026 — Exceções, HUD, Ritual e habilidades.
+- `02-sistemas/sobrenatural/investigacoes/INVESTIGACAO_18-11_ritual-poderes-integracao.md` — Investigação 18/11 — Ritual e poderes vampíricos: fronteiras de integração.
+- `02-sistemas/sobrenatural/investigacoes/INVESTIGACAO_18-11_transformacoes.md` — INVESTIGAÇÃO 18/11 — L1 (Beast Form) e V6 (Lorde Vampiro) não transformam.
+- `02-sistemas/sobrenatural/investigacoes/INVESTIGACAO_19-11_morcego-validacao-movimento.md` — Investigação 19/11 — Morcego, limite de posição e relay.
+- `02-sistemas/sobrenatural/investigacoes/INVESTIGACAO_21-11_aparencia-vampiro.md` — Investigação de 21/11/2026 — Aparência vampírica por Reserva de Sangue.
+- `02-sistemas/sobrenatural/investigacoes/INVESTIGACAO_21-11_ceu-sincronizado.md` — Investigação 21/11 — Céu sincronizado pelo GameDaysPassed.
+- `02-sistemas/sobrenatural/investigacoes/INVESTIGACAO_21-11_fases-da-lua.md` — Investigação 21/11 — Fases da lua e transformação forçada na lua cheia.
+- `02-sistemas/sobrenatural/investigacoes/dados-housecarl-19-11-colored-magic-auras.md` — Dados houseCARL — Colored Magic Auras.
+- `02-sistemas/sobrenatural/investigacoes/dados-housecarl-19-11-velocidade-fera.md` — Dados houseCARL — velocidade da fera (19/11/2026).
+- `02-sistemas/sobrenatural/investigacoes/dados-housecarl-20-11-lorde.md` — Dados houseCARL — Lorde Vampiro (20/11/2026).
+- `02-sistemas/sobrenatural/investigacoes/investigacao-15-11-bruxaria-concorrencia-grants.md` — INVESTIGAÇÃO — 15-11 — Bruxaria: concorrência de grants e upgrades.
+- `02-sistemas/sobrenatural/investigacoes/investigacao-15-11-f8-painel-teste.md` — Investigação — F8 do painel de teste do Sobrenatural.
+- `02-sistemas/sobrenatural/investigacoes/investigacao-15-11-scripts-nao-assinados.md` — Investigação 15/11 — Poderes (Forma da Besta, Lorde Vampiro) e F8 sem efeito no servidor local.
+- `02-sistemas/sobrenatural/investigacoes/investigacao-19-11-auras-feral-sobrecarga.md` — Investigação de 19/11 — auras Feral e Sobrecarga.
+- `02-sistemas/sobrenatural/investigacoes/investigacao-19-11-compulsao-storage.md` — Investigação T3 — efeitos legados da transformação forçada (19/11/2026).
+- `02-sistemas/sobrenatural/investigacoes/investigacao-19-11-maos-uivo-fera.md` — Investigação 19/11 — Velocidade, mãos e uivo na forma de fera (T4–T6).
+- `02-sistemas/sobrenatural/investigacoes/investigacao-19-11-morcego-validacao-movimento.md` — Investigação 19/11 — Morcego, limite de posição e relay.
+- `02-sistemas/sobrenatural/investigacoes/investigacao-19-11-runa-ritual.md` — Investigação T9 — Runa de Conjuração no Ritual do Véu.
+- `02-sistemas/sobrenatural/investigacoes/investigacao-19-11-voz-z-e-dash.md` — Investigação 19/11/2026 — Z da Fera, Lorde e avanço do Morcego (T1/T2/T10).
+- `02-sistemas/sobrenatural/proposta-hud-sangue-20-11.md` — Propostas — HUD da Reserva de Sangue · 20/11/2026.
+- `02-sistemas/sobrenatural/revisao-3-correcoes-sol.md` — Revisão 3 — correções de origem, custo e transformação.
+- `02-sistemas/sobrenatural/revisao-3-origem-bruxa-forcada-terra.md` — Revisão cruzada 3 — origem, Bruxa e transformação forçada.
+- `02-sistemas/sobrenatural/revisao-3ab-confirmacao-terra.md` — Revisão R1 — confirmação independente das pendências 3A/3B.
+- `02-sistemas/sobrenatural/revisao-3ab-correcoes-sol.md` — Revisão 3 — segunda correção: autoria e intenções canceladas.
+- `02-sistemas/sobrenatural/revisao-ambiente-servidor-local.md` — Revisão cruzada — ambiente de servidor local.
+- `02-sistemas/sobrenatural/revisao-aparencia-vampiro-neon.md` — Revisão Cruzada — Aparência Vampírica por Estágio (DVA Visuals).
+- `02-sistemas/sobrenatural/revisao-botao-fera-neon.md` — Revisão Independente — Botão "Forma da Besta" (TAB Sobrenatural / Lobisomem).
+- `02-sistemas/sobrenatural/revisao-bruxa-hud-ritual-neon.md` — Revisão Independente — Lote Sol High #1 (Bruxa / HUD / Ritual / Spawn).
+- `02-sistemas/sobrenatural/revisao-ceu-sincronizado-neon.md` — Revisão Cruzada — Opção A (Céu sincronizado sem tocar GameDaysPassed).
+- `02-sistemas/sobrenatural/revisao-entrega-21-11-neon.md` — Revisão Cruzada — Pacote Definitivo Entrega_Sobrenatural_21_11.
+- `02-sistemas/sobrenatural/revisao-etapa-1-redesenho.md` — Revisão cruzada técnica — Etapa 1.4.
+- `02-sistemas/sobrenatural/revisao-etapa-2-painel-f7.md` — Revisão cruzada — Painel Sobrenatural F7.
+- `02-sistemas/sobrenatural/revisao-etapa-4-correcoes-neon.md` — Revisão independente: Correções A1, B2, B3 e C1 (Etapa 4 — Vínculo do Véu).
+- `02-sistemas/sobrenatural/revisao-etapa-4-opus.md` — Revisão independente: Etapa 4, Bruxaria (Vínculo do Véu + Sobrecarga).
+- `02-sistemas/sobrenatural/revisao-hud-calice-neon.md` — Revisão Independente — HUD da Reserva de Sangue "Cálice da Noite".
+- `02-sistemas/sobrenatural/revisao-l1-v6-neon.md` — REVISÃO INDEPENDENTE — Correção L1/V6 (7435282, 77ea350 e 850211c).
+- `02-sistemas/sobrenatural/revisao-l1-v6-opus-medium.md` — REVISÃO L1/V6 — segundo revisor (Opus 5.5 Medium).
+- `02-sistemas/sobrenatural/revisao-lorde-20-11-neon.md` — Revisão Independente — Poderes Vampíricos, P10 e Forma de Lorde Vampiro.
+- `02-sistemas/sobrenatural/revisao-lorde-complemento-neon.md` — Revisão Independente — Complemento do Lorde Vampiro (Garra, Ala de Sangue, Asas e Sons da Transformação).
+- `02-sistemas/sobrenatural/revisao-lua-masser-neon.md` — Revisão Cruzada — Lua de Masser (Servidor) e HUD da Lua (Cliente).
+- `02-sistemas/sobrenatural/revisao-poderes-vampiro-neon.md` — REVISÃO INDEPENDENTE — Poderes do Vampiro (415acde, 827afe4, d8e5c94, 90ec13e).
+- `02-sistemas/sobrenatural/revisao-r2-reserva-de-sangue-terra.md` — Revisão R2 — Reserva de Sangue — Terra High.
+- `02-sistemas/sobrenatural/revisao-r3-bloqueio-cura-sol.md` — R3 — revisão do bloqueio de cura do vampiro.
+- `02-sistemas/sobrenatural/revisao-t1t2t10-neon.md` — Revisão Cruzada — T1/T2/T10 (Instrumentação Diagnóstica de Voz Z e Dash do Morcego).
+- `02-sistemas/sobrenatural/revisao-t3-neon.md` — REVISÃO INDEPENDENTE — Correção T3 (632869b e e71771d).
+- `02-sistemas/sobrenatural/revisao-t4t6-neon.md` — Revisão Independente — T4 / T5 / T6 (Velocidade, Mãos e Uivo da Fera).
+- `02-sistemas/sobrenatural/revisao-t7t8-neon.md` — Revisão Independente — T7/T8 (Auras de Vampiro Feral e Sobrecarga da Bruxa).
+- `02-sistemas/sobrenatural/revisao-t9-neon.md` — Revisão Independente — T9 (Runa de Conjuração no Ritual do Véu).
+- `02-sistemas/sobrenatural/revisao-unificar-esp-neon.md` — Revisão Cruzada — Unificação do ESP e Pasta do Sobrenatural.
+- `02-sistemas/sobrenatural/teste-jogo-18-11.md` — Teste em jogo — 18/11/2026 (dev, perfil AETHERIUS - LOCAL, conta 1).
+- `02-sistemas/sobrenatural/teste-jogo-19-11.md` — Teste em jogo — 19/11/2026 (dev, solo, perfil AETHERIUS - LOCAL, conta 1) — PENDÊNCIAS PARA A PRÓXIMA SESSÃO.
+- `07-guia-da-staff/classes/README.md` — Classes.
+- `07-guia-da-staff/dungeons/README.md` — Dungeons.
+- `07-guia-da-staff/economia/README.md` — Economia.
+- `07-guia-da-staff/itens/README.md` — Itens.
+- `07-guia-da-staff/perguntas-frequentes/README.md` — Perguntas frequentes.
+- `07-guia-da-staff/progressao/README.md` — Progressao.
+- `07-guia-da-staff/regras-de-roleplay/README.md` — Regras de roleplay.
+- `07-guia-da-staff/sobrenatural/README.md` — Sobrenatural.

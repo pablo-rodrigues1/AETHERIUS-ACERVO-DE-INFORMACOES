@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 21/11 — Céu sincronizado pelo GameDaysPassed"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 21/11 — Céu sincronizado pelo GameDaysPassed
 
 **Envio permanente ao global bloqueado.** Enviar a contagem por esse caminho trocaria a base de tempo de prazos já gravados no save. Há consumidores que alteram estágio de quest, progressão vampírica e reversão da forma ao cruzar o prazo. Em 21/11/2026, o dev autorizou o estudo da opção A, um relógio visual separado para Masser e Secunda. Levantamento e protótipo em memória de Sol High, com revisão independente e validação em jogo pendentes.

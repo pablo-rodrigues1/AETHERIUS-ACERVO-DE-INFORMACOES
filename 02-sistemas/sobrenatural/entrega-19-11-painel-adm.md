@@ -1,3 +1,14 @@
+---
+titulo: "Painel Administrativo — parte do Sistema Sobrenatural"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Painel Administrativo — parte do Sistema Sobrenatural
 
 A maldição **só** é concedida e removida pelo Painel Administrativo (F7 no jogo). Esta pasta reúne tudo do painel que diz respeito ao Sobrenatural. Os arquivos do servidor também estão no patch cumulativo (`01-servidor`); o patch do frontend F7 está **só aqui**, porque esse arquivo é distribuído pelo mod Meridian e não pelo bundle do cliente.

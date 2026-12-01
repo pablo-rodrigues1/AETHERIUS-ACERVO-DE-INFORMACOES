@@ -1,3 +1,14 @@
+---
+titulo: "Teste em jogo — 19/11/2026 (dev, solo, perfil AETHERIUS - LOCAL, conta 1) — PENDÊNCIAS PARA A PRÓXIMA SESSÃO"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Teste em jogo — 19/11/2026 (dev, solo, perfil AETHERIUS - LOCAL, conta 1) — PENDÊNCIAS PARA A PRÓXIMA SESSÃO
 
 > **Status: apenas registrado. Nada foi despachado.** O dev pediu para corrigir em outra sessão (contexto novo). Comece por aqui + `RETOMADA.md`.

@@ -3,12 +3,16 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-11-30
+atualizado: 2026-12-01
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-01 — Regularização editorial dos cabeçalhos
+
+Três títulos com dois-pontos passaram a usar aspas no YAML, preservando título, datas e conteúdo dos guias da entrega H1. A manutenção global também acrescentou cabeçalhos a 15 índices README. Os textos técnicos foram preservados; não houve alteração de código ou aceite de gameplay. [Auditoria](../../05-processos/correcao-cabecalhos-2026-12-01.md).
 
 ## Resumo
 

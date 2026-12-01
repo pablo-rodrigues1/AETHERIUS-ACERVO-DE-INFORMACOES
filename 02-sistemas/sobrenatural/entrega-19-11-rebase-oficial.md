@@ -1,3 +1,14 @@
+---
+titulo: "Rebase do pacote para o oficial de 19/11/2026 (Opus 5.5)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Rebase do pacote para o oficial de 19/11/2026 (Opus 5.5)
 
 O dev substituiu `C:\Code\Aetherius - OFICIAL\aetherius-server-main` e `aetherius-client-main` pela versão nova (arquivos datados de 19/11/2026 às 15:19). Os patches deste pacote foram **regerados sobre essa versão**:

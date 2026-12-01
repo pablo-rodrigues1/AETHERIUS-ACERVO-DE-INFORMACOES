@@ -1,5 +1,5 @@
 ---
-titulo: Irmandade: rede de portais e Sacramento Negro
+titulo: "Irmandade: rede de portais e Sacramento Negro"
 tipo: guia
 status: ativo
 responsaveis: [Melekyy, kdu]

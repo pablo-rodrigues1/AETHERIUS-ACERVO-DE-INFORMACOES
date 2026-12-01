@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 2 — origem dos grants, Bruxaria e poderes vampíricos"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-16
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 2 — origem dos grants, Bruxaria e poderes vampíricos
 
 Atualização: 16/11/2026, Sol High, despacho de Opus. Base: commits locais `4fc0034` (formas), `603dea7` (Argon) e `68a6e2b` (assinatura). Raiz de implementação: `C:\Code\Aetherius - Servidor Local`; servidor fonte `source` em `310cb598fd382cf4d6598cb34eada5db1a3fa9f8`, cliente fonte `client-source` em `e39163cc952169c148b2fbc00002637fe7a88fe3`. **Candidato local, revisão Terra pendente e nenhum teste em jogo neste lote. O dev decidiu não testar em jogo hoje.**

@@ -1,3 +1,14 @@
+---
+titulo: "Sistema Sobrenatural — como funciona"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Sistema Sobrenatural — como funciona
 
 Documento técnico e conceitual da **Entrega_Sobrenatural_21_11**. Descreve a base do sistema e as funcionalidades **validadas em jogo** (teste de 19/11/2026). As demais funcionalidades presentes no código ainda não foram validadas e estão documentadas fora desta entrega, no laboratório e no Acervo.

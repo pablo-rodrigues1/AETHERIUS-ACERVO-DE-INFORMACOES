@@ -1,3 +1,14 @@
+---
+titulo: "Investigação de 19/11 — auras Feral e Sobrecarga"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação de 19/11 — auras Feral e Sobrecarga
 
 **Estado.** Candidato `89d4b201f851aaeb1fc681b22316a238202d6d4f` no laboratório. Revisão independente por Gemini 4 Neon e reteste em jogo pendentes.

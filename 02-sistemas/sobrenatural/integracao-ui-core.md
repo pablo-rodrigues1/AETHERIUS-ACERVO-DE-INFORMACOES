@@ -1,3 +1,14 @@
+---
+titulo: "Integração proposta — Sobrenatural no UI Core"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Integração proposta — Sobrenatural no UI Core
 
 A implementação está em `C:\Code\Aetherius - New Systems\Sobrenatural\ui-core-module\modules\supernatural\`. A fonte do cliente consultada é `C:\Code\Aetherius - OFICIAL\aetherius-client-main\client\ui-core\`; a cópia analisada não contém metadados Git, portanto seu commit é indisponível. Nada foi alterado no cliente oficial.

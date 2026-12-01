@@ -1,3 +1,14 @@
+---
+titulo: "Revisão Independente — Complemento do Lorde Vampiro (Garra, Ala de Sangue, Asas e Sons da Transformação)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-20
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão Independente — Complemento do Lorde Vampiro (Garra, Ala de Sangue, Asas e Sons da Transformação)
 
 - **Revisor:** Gemini 4 Neon (revisão cruzada honesta, somente leitura no código — regra de `AGENTS.md`, 18/11/2026)

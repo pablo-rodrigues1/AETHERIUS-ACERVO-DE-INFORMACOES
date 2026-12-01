@@ -1,3 +1,14 @@
+---
+titulo: "Teste em jogo — 18/11/2026 (dev, perfil AETHERIUS - LOCAL, conta 1)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Teste em jogo — 18/11/2026 (dev, perfil AETHERIUS - LOCAL, conta 1)
 
 Ambiente: servidor local PID 14496 (log `C:\Code\Aetherius - Servidor Local\logs\server-20261118-222056.stdout.log` / `.stderr.log`), cliente `skymp5-client.js` SHA-256 5eec8f8c… (client-source 7fb11d8 + perfil 6e011b3), UI Core (LOCAL) sincronizada do client-source. Screenshots do dev em `C:\Users\pablo\AppData\Local\Temp\claude\C--Code-Aetherius---New-Systems\25a0029f-cff2-4576-bc6c-975bce6a82ef\images\5.png` a `8.png`. Jogo e MO2 fechados ao fim.

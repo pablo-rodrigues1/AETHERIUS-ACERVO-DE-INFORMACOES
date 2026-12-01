@@ -1,5 +1,5 @@
 ---
-titulo: Guilda dos Ladrões: entrada, cofre, Contrabandistas e gazuas
+titulo: "Guilda dos Ladrões: entrada, cofre, Contrabandistas e gazuas"
 tipo: guia
 status: ativo
 responsaveis: [Melekyy, kdu]

@@ -1,3 +1,14 @@
+---
+titulo: "Revisão cruzada — Etapa 1.2 / Sobrenatural UI Core"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão cruzada — Etapa 1.2 / Sobrenatural UI Core
 
 Data: 2026-11-15. Autor da implementação: **Terra High**. Revisor: **Sol High / Codex**, em tarefa Orca `task_c7f8b1e9c0ea`, dispatch `ctx_c41064c89380`. Nenhum arquivo do autor, cliente oficial, servidor oficial, painel ou modpack foi alterado. Este parecer é a única entrega gravada por esta revisão.

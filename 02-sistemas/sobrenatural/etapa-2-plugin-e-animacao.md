@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 2 — Plugin AETHERIUS - SOBRENATURAL e animação do lobisomem (Pandora)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 2 — Plugin AETHERIUS - SOBRENATURAL e animação do lobisomem (Pandora)
 
 Data: 2026-11-15. Autor: Opus 5.5, com autorização explícita do dev para escrever no modpack. **Sem revisão cruzada e sem teste em jogo.**

@@ -1,3 +1,14 @@
+---
+titulo: "Revisão cruzada — ambiente de servidor local"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão cruzada — ambiente de servidor local
 
 **Data:** 15/11/2026. **Revisor:** Terra High; autor da entrega: Sol High. **Escopo:** `C:\Code\Aetherius - Servidor Local`, em especial scripts, configuração, overlays e README. Revisão do checkout raiz `256e423` e baseline do repositório `source` `310cb598fd382cf4d6598cb34eada5db1a3fa9f8`, com `source/server/ts/settings.ts` modificado pelo overlay local. Fontes oficiais e MO2 não foram modificados nesta revisão. O aceite de homologação parcial e os bloqueios conhecidos de Alma/market_stalls, capacidades UNSUPPORTED e procedência do addon permanecem fora desta revisão.

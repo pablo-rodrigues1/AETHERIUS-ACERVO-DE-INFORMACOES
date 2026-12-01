@@ -1,3 +1,14 @@
+---
+titulo: "Revisão R1 — confirmação independente das pendências 3A/3B"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-17
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão R1 — confirmação independente das pendências 3A/3B
 
 Data: 17/11/2026. Revisora: Codex, despachada como Terra High; autor do candidato: Sol High. Laboratório: `C:\Code\Aetherius - Servidor Local`, commit raiz `88cbbd0a24f59a22cb5c80cf7167b4d6ee678a00`; `client-source` em `757c57114a0ebe8578eac4801a5f274357b9aa2a`. Parecer estático e testes automatizados; não executei servidor nem jogo. Esta revisão não altera o parecer anterior nem revisa toda a Reserva de Sangue.

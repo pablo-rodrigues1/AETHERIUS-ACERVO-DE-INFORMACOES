@@ -1,4 +1,19 @@
+---
+titulo: "Diário — Sistema Sobrenatural"
+tipo: "historico"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-12-01
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Diário — Sistema Sobrenatural
+
+## 2026-12-01 — Regularização editorial dos cabeçalhos
+
+Confirmados e corrigidos os 91 documentos do sistema sem frontmatter. Responsáveis continuam pablo-rodrigues1 e kdu; fase em teste preservada. A manutenção global também acrescentou cabeçalhos a 15 índices README. Os textos técnicos foram preservados; não houve alteração de código ou aceite de gameplay. [Auditoria](../../05-processos/correcao-cabecalhos-2026-12-01.md).
 
 ## 2026-11-15 — Opus 5.5 (orquestrador)
 - Início do sistema. Lidas as abas "Maldições - Informações" e "Maldições - Progressão" da planilha; transcrição em `ESPECIFICACAO.md`.

@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 1.2 — Telas do módulo Sobrenatural"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 1.2 — Telas do módulo Sobrenatural
 
 Data: 2026-11-15. Implementação: Terra High (worker Codex). Fontes: `C:\Code\Aetherius - New Systems\Sobrenatural\docs\ESPECIFICACAO.md`, `DIRECAO-DE-ARTE.md`, `PROPOSTA-TEXTOS.md`, `coleta\COLETA-1A_ui-core-contrato.md`, `coleta\COLETA-1B_class-system-estilo.md` e as cinco imagens de `C:\Code\Aetherius - New Systems\referencia\`. Cliente de referência: `C:\Code\Aetherius - OFICIAL\aetherius-client-main\client\ui-core\modules\class\`; cópia sem `.git`, commit indisponível.

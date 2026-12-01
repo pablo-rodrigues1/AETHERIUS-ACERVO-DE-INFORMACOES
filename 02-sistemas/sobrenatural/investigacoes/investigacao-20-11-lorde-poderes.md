@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 20/11/2026 — Poderes vampíricos e Forma de Lorde"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-20
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 20/11/2026 — Poderes vampíricos e Forma de Lorde
 
 Laboratório `C:\Code\Aetherius - Servidor Local`, base `147e84f` e source `310cb59` com overlays. Primeiro candidato de servidor `58c9db0`, UI Core `307d39c`. Consultas houseCARL no perfil LOCAL, epoch `e2-abcf5a7fc38d70f4`. Acervo lido em `6d6136767585b21db2092097e9923f37a160d181`. Revisão cruzada pelo coordenador após o despacho.

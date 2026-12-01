@@ -1,3 +1,14 @@
+---
+titulo: "REVISÃO L1/V6 — segundo revisor (Opus 5.5 Medium)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # REVISÃO L1/V6 — segundo revisor (Opus 5.5 Medium)
 
 - **Revisor:** Opus 5.5 Medium (independente; o primeiro revisor é o Gemini 4 Neon, `REVISAO-L1-V6_neon.md`, não consultado).

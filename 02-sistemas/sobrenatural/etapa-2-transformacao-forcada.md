@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 2 — transformação forçada do lobisomem"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 > **Atualização posterior à revisão Terra 3 (16/11):** o stamp dinâmico não é prova de durabilidade. O candidato agora usa `aetherius-werewolf.json.transforms.json`, com intenção antes da raça e confirmação após readback; o contador consulta esse diário. Crash ambíguo entre intenção e confirmação recebe um reset conservador uma vez, mesmo se a raça não tiver chegado ao cliente. Reached vanilla é aceito apenas na sessão autorizada com UUID/seq e janela temporal. Detalhes, testes e limites em `C:\Code\Aetherius - New Systems\Sobrenatural\docs\REVISAO-3_CORRECOES_sol.md`. **Confirmação independente Terra e jogo pendentes.**
 
 # Etapa 2 — transformação forçada do lobisomem

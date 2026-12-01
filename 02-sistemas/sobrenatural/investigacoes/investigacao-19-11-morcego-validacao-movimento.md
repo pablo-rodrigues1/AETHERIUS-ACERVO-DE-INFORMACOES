@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 19/11 — Morcego, limite de posição e relay"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 19/11 — Morcego, limite de posição e relay
 
 Autor Sol High. Revisão Gemini 4 Neon em `C:/Code/Aetherius - New Systems/Sobrenatural/docs/REVISAO-PODERES-VAMPIRO_neon.md`. Base bloqueada `827afe4`, correção `09c7767` e `01056e2` em `C:/Code/Aetherius - Servidor Local`.

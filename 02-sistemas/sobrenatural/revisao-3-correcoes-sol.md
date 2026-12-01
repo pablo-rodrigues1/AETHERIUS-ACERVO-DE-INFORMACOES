@@ -1,3 +1,14 @@
+---
+titulo: "Revisão 3 — correções de origem, custo e transformação"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-16
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão 3 — correções de origem, custo e transformação
 
 Data: 16/11/2026. Autor: Sol High, sob despacho do Opus 5.5. Parecer original: `C:\Code\Aetherius - New Systems\Sobrenatural\docs\REVISAO-3_origem-bruxa-forcada_terra.md`, por Terra High, sobre os commits raiz `79098ad`, `856232a` e `4fc0034` de `C:\Code\Aetherius - Servidor Local`. Os cinco achados foram aceitos pelo coordenador. Este relatório registra o tratamento do autor; **confirmação independente de Terra e testes em jogo ainda pendentes**. A Reserva de Sangue foi interrompida antes de qualquer alteração de seu núcleo para priorizar estas correções.

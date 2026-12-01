@@ -1,3 +1,14 @@
+---
+titulo: "Revisão Cruzada — T1/T2/T10 (Instrumentação Diagnóstica de Voz Z e Dash do Morcego)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão Cruzada — T1/T2/T10 (Instrumentação Diagnóstica de Voz Z e Dash do Morcego)
 
 - **Revisor:** Gemini 4 Neon (High)

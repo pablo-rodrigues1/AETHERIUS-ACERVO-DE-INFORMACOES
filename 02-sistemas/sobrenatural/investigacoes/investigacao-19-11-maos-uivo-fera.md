@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 19/11 — Velocidade, mãos e uivo na forma de fera (T4–T6)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 19/11 — Velocidade, mãos e uivo na forma de fera (T4–T6)
 
 Autor: worker Codex, despacho `task_d2e235f9be35`. Estado: T4 e limpeza de mãos em T5/T6 implementados no laboratório. Uivo no Z pendente de integração com T1/T2. Revisão cruzada por Gemini 4 Neon pendente.

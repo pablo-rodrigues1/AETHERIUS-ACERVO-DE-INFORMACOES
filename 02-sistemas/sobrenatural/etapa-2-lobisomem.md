@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 2 (parcial) — Lobisomem funcionando no servidor local"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 2 (parcial) — Lobisomem funcionando no servidor local
 
 Data: 2026-11-15. Autor: Opus 5.5 (orquestrador), a pedido do dev ("faça você"). Codex fora por limite. **Ainda sem revisão cruzada.**

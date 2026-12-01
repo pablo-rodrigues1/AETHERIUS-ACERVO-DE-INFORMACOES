@@ -1,3 +1,14 @@
+---
+titulo: "Propostas — HUD da Reserva de Sangue · 20/11/2026"
+tipo: "referencia"
+status: "rascunho"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-20
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Propostas — HUD da Reserva de Sangue · 20/11/2026
 
 **Status (20/11):** dev aprovou a Proposta A, Cálice da Noite, com brilho carmesim crescente conforme a reserva se esvazia e sem rachaduras no Feral. Integração candidata preparada no módulo nativo; revisão cruzada e teste em jogo pendentes. Arquivo autocontido: `C:\Code\Aetherius - New Systems\Sobrenatural\preview\hud-sangue-propostas.html`. A cena, o valor numérico, o slider e os botões são exclusivos da prévia. O desenho da HUD não tem número nem tooltip.

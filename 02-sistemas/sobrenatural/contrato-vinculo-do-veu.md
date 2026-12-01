@@ -1,3 +1,14 @@
+---
+titulo: "Contrato cliente ↔ servidor — Vínculo do Véu v2"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-18
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Contrato cliente ↔ servidor — Vínculo do Véu v2
 
 Autor: Sol High. Base local `f0bd86e` em `C:\Code\Aetherius - Servidor Local`. Regras de `ETAPA-4_bruxaria-vinculo-do-veu.md`, incluindo as decisões da §8.5. O contrato usa o envelope autenticado do UI Core e a propriedade SkyMP de apresentação ao dono. A keyword, a identidade de persistência e as operações de inventário ficam no servidor.

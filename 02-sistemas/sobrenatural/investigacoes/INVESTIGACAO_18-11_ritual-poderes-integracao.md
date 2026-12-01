@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 18/11 — Ritual e poderes vampíricos: fronteiras de integração"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 18/11 — Ritual e poderes vampíricos: fronteiras de integração
 
 Autor: Terra High. Base observada em `C:\Code\Aetherius - Servidor Local`: repositório laboratório `764c46af5bb5660265c530811195dd6f2d6ce9e6`, client-source `6e011b35ebbbb1ee8d7d2944f5cb1eeaf60f0900`. Teste do dev: `C:\Code\Aetherius - New Systems\Sobrenatural\docs\TESTE-JOGO_18-11.md`. Sem iniciar jogo ou servidor; sem edição de cliente, servidor ou modpack.

@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 18/11/2026 — Exceções, HUD, Ritual e habilidades"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 18/11/2026 — Exceções, HUD, Ritual e habilidades
 
 **Autor:** Sol High. **Evidência original:** `C:\Code\Aetherius - New Systems\Sobrenatural\docs\TESTE-JOGO_18-11.md`, servidor local `764c46a` e cliente `6e011b3`. **Entrega:** laboratório `42315d16f657d67dab4e198e3de2435fbc5b42d1`, cliente `61d754731b9421fd152a390573b41c6c8460ed42`, patch `C:\Code\Aetherius - Servidor Local\overlays\cliente-local\030-hud-ritual-spawn.patch`.

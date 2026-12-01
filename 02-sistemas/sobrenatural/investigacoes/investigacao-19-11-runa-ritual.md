@@ -1,3 +1,14 @@
+---
+titulo: "Investigação T9 — Runa de Conjuração no Ritual do Véu"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação T9 — Runa de Conjuração no Ritual do Véu
 
 **Data** 19/11/2026. **Autor** Codex. **Candidato** `47835dc0a8aa395eb21f4d08906b4f5de9ccb03b` no laboratório `C:\Code\Aetherius - Servidor Local`. A base do teste solo foi `5effbd8`, com `client-source` em `295f02eed3addda81900ba3589784b11f2bf6fc7`.

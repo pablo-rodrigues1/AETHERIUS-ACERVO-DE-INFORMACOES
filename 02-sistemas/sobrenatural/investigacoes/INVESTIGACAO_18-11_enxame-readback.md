@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 18/11 — Cura do Enxame com leitura de HP ausente"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 18/11 — Cura do Enxame com leitura de HP ausente
 
 Autor Sol High. Caso V4 em `C:/Code/Aetherius - New Systems/Sobrenatural/docs/TESTE-JOGO_18-11.md`. Base `77ea350` e candidato `415acde` em `C:/Code/Aetherius - Servidor Local`. Nenhum servidor ou jogo iniciado.

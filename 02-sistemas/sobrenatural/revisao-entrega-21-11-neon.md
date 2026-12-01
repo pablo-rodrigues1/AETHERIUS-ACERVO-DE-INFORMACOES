@@ -1,3 +1,14 @@
+---
+titulo: "Revisão Cruzada — Pacote Definitivo `Entrega_Sobrenatural_21_11`"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão Cruzada — Pacote Definitivo `Entrega_Sobrenatural_21_11`
 
 - **Pacote revisado:** `C:\Code\Aetherius - New Systems\Entrega_Sobrenatural_21_11` (montado por Opus 5.5, 21/11/2026)

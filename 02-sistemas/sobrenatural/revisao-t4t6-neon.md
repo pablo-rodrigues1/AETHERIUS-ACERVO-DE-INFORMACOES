@@ -1,3 +1,14 @@
+---
+titulo: "Revisão Independente — T4 / T5 / T6 (Velocidade, Mãos e Uivo da Fera)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão Independente — T4 / T5 / T6 (Velocidade, Mãos e Uivo da Fera)
 
 - **Revisor:** Gemini 4 Neon (revisão cruzada honesta, somente leitura no código)

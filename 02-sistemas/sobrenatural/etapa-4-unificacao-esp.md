@@ -1,3 +1,14 @@
+---
+titulo: "Etapa 4 — Unificação do ESP e da pasta do Sobrenatural"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Etapa 4 — Unificação do ESP e da pasta do Sobrenatural
 
 **21/11/2026 · Sol High · candidato construído fora do MO2 · revisão Neon e autorização para instalação pendentes.**

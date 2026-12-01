@@ -1,3 +1,14 @@
+---
+titulo: "Revisão Independente — Lote Sol High #1 (Bruxa / HUD / Ritual / Spawn)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão Independente — Lote Sol High #1 (Bruxa / HUD / Ritual / Spawn)
 
 - **Revisor:** Gemini 4 Neon (revisão independente, somente leitura)

@@ -1,3 +1,14 @@
+---
+titulo: "INVESTIGAÇÃO — 15-11 — Bruxaria: concorrência de grants e upgrades"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-15
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # INVESTIGAÇÃO — 15-11 — Bruxaria: concorrência de grants e upgrades
 
 ## Escopo e base

@@ -1,3 +1,14 @@
+---
+titulo: "Revisão Cruzada — Opção A (Céu sincronizado sem tocar `GameDaysPassed`)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-21
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Revisão Cruzada — Opção A (Céu sincronizado sem tocar `GameDaysPassed`)
 
 - **Data:** 21/11/2026

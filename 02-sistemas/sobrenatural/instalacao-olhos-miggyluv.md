@@ -1,3 +1,14 @@
+---
+titulo: "Instalação — Miggyluv's Eyes"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-18
+tags: ["sobrenatural","documentacao"]
+relacionados: ["README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Instalação — Miggyluv's Eyes
 
 **Data:** 18/11/2026  

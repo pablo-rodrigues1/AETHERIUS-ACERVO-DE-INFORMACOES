@@ -1,3 +1,14 @@
+---
+titulo: "Investigação 19/11/2026 — Z da Fera, Lorde e avanço do Morcego (T1/T2/T10)"
+tipo: "referencia"
+status: "ativo"
+responsaveis: ["pablo-rodrigues1","kdu"]
+atualizado: 2026-11-19
+tags: ["sobrenatural","documentacao","investigacao"]
+relacionados: ["../README.md"]
+metadados_atualizados: 2026-12-01
+---
+
 # Investigação 19/11/2026 — Z da Fera, Lorde e avanço do Morcego (T1/T2/T10)
 
 **Estado:** falha de entrada delimitada pelo log do teste solo. Diagnóstico ampliado em `bcb0c02f03e5438139b38246e1d6f5828af603db`. Revisão independente por Gemini 4 Neon e reteste em jogo pendentes.
