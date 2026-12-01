@@ -13,6 +13,27 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-01, tarde (kdu / Claude Opus 5.5)
+- **Mods baixados pelo kdu e avaliados** (leitura dos .esp):
+  - Witcher Horse Expansion: `Witcher Horses 2.0.esp` (ESL) com 62 cavalos novos na raça vanilla, 54 atores e 97 objetos no mundo (santuários), magias "Conjure".
+  - HorsePower: DLL SKSE, comportamento do cavalo, patches para o Pandora, 2 .esp ESL, SPID por `ActorTypeHorse`.
+  - IED CBPC Horse Gear: precisa do CBPC.
+  - Simplest Horses: só o patch de CTD.
+- **Feito:**
+  - catálogo de 30 cavalos (`montaria/catalogo.js`);
+  - `/cavalo lista`, `/cavalo comprar <nome>` (ouro pelo `transaction-service`, estorno se falhar, limite 3) e `/cavalo criar <nome>`.
+- **Ambiente de teste:**
+  - mods `CAVALOS - ...` no MO2, ligados só no perfil TESTE SERVIDOR LOCAL;
+  - os 3 .esp no fim do `aetherius-loadorder.json` do servidor local;
+  - backups em `C:\aeth\backup\*.pre-cavalos`.
+- **Testes:**
+  - JS 16/16;
+  - boot do servidor local: os 30 cavalos resolvem, e Pesadelo, Unicórnio Celestial e Zebra são reconhecidos como cavalo.
+- **Decisão:** a venda é pelo comando, e não pelos santuários do mod (Papyrus). Os preços são provisórios.
+- **Bloqueios:**
+  - HorsePower precisa do Pandora pelo MO2 (pessoa);
+  - os preços dependem do Mercurius.
+
 ## 2026-12-01 (kdu / Claude Opus 5.5)
 - **Pedido:** Mercurius (08:15): "arruma os cavalos primeiro". Quer os mods HorsePower, Witcher Horse Expansion, Simplest Horses (+ patch CTD) e IED CBPC Horse Gear; depois os barcos.
 - **Causa:** foram encontradas três falhas juntas:

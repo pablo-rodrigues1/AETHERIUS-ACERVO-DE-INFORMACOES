@@ -21,13 +21,23 @@ Agora (no servidor de teste, ainda sem teste em jogo):
 - um cavalo já ocupado recusa outra pessoa;
 - quando a pessoa desce, sai do jogo ou o cavalo morre, o cavalo fica livre.
 
+## Comprar um cavalo (jogadores)
+- `/cavalo lista`: mostra os cavalos à venda e o preço de cada um.
+- `/cavalo comprar <nome>`: paga em ouro e o cavalo aparece à sua frente. Só você monta nele.
+  - Exemplos: `/cavalo comprar comum`, `/cavalo comprar unicornio`, `/cavalo comprar pesadelo`.
+  - Cada personagem pode ter até 3 cavalos vivos.
+  - Se der erro na entrega, o ouro volta.
+- Tem cavalos comuns, raças diferentes (zebra, appaloosa...), especiais (unicórnio, kelpie...) e míticos (Pesadelo, Unicórnio Celestial...).
+- Os preços ainda são provisórios.
+
 ## Comando da staff
 - `/cavalo criar`: cria um cavalo seu ao lado (2 m à frente). Só você monta nele.
-- `/cavalo criar <código>`: cria um cavalo de outro tipo, pelo código do cavalo no jogo.
+- `/cavalo criar <nome>`: cria um cavalo do catálogo sem cobrar (por exemplo, `/cavalo criar celestial`).
 
 ## O que ainda não tem
-- Comprar ou vender cavalos, e chamar o próprio cavalo.
-- Os mods de cavalo pedidos: cavalos novos, ataques a cavalo, menu do cavalo.
+- Chamar o próprio cavalo e o inventário do cavalo.
+- Ataques a cavalo e pulos novos (mod HorsePower): instalado no teste, mas ainda falta um passo técnico.
+- Os cavalos novos só existem no servidor de teste por enquanto.
 - Barcos.
 
 ## Se der problema

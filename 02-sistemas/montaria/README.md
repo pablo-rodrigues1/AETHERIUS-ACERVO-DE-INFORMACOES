@@ -23,7 +23,8 @@ Faz os cavalos funcionarem no multiplayer: "E" no cavalo monta, quem monta contr
   - as propriedades `aetheriusIsHorse` e `aetheriusHoster`, em `addon/property_bindings/PropertyBindingFactory.cpp`.
 - Gamemode:
   - `montaria-service.js`, módulo `montaria` (`ENABLE_MONTARIA=true`);
-  - `montaria/client.js`, trechos enviados ao cliente.
+  - `montaria/client.js`, trechos enviados ao cliente;
+  - `montaria/catalogo.js`, os cavalos à venda (nome, plugin, preço).
 - Testes:
   - `unit/AetheriusMountTest.cpp`, tag `[AetheriusMount]`;
   - `montaria-service.test.js`.
@@ -34,12 +35,12 @@ Faz os cavalos funcionarem no multiplayer: "E" no cavalo monta, quem monta contr
   - passar o controle do cavalo (host) para quem monta;
   - mostrar o cavaleiro na sela para os outros;
   - dono do cavalo e cavalo ocupado;
-  - `/cavalo criar` para a staff.
+  - `/cavalo criar` para a staff;
+  - compra de cavalos com ouro (`/cavalo lista`, `/cavalo comprar`).
 - Não inclui (ainda):
-  - venda e compra de cavalos;
   - chamar o próprio cavalo;
   - inventário do cavalo;
-  - os mods de cavalo;
+  - os mods de cavalo no oficial (estão só no teste local);
   - barcos.
 
 ## Funcionamento
@@ -74,23 +75,30 @@ sequenceDiagram
 | Tentativas de montar o boneco (outros PCs) | 5, a cada 1,2 s | Depois disso o boneco volta ao movimento normal |
 | Cavalo padrão do `/cavalo criar` | 0x68d6e (Skyrim.esm) | Um dos cavalos do LCharHorse |
 | Dono | `aetheriusCavaloDono` = profileId | Só o dono monta |
+| Cavalos por personagem | 3 (`MONTARIA_MAX_CAVALOS`) | Só conta os vivos, para a compra |
+| Preços | comum 1000g, raça 2000-3000g, especial 8000-12000g, mítico 20000-30000g | **Provisórios**, o Mercurius define |
 
 ## Dependências
 | Depende de | Por quê |
 |---|---|
 | Hosting de NPCs do SkyMP | O cavaleiro precisa ser o hoster do cavalo |
 | Patch C++ deste pacote | Sem `aetheriusIsHorse`/`aetheriusHoster`, o serviço fica inerte |
+| `transaction-service` | Cobra e devolve o ouro da compra |
+| Witcher Horse Expansion (`Witcher Horses 2.0.esp`) | 26 dos 30 cavalos do catálogo. Sem ele, só os 4 comuns aparecem |
 
 ## Decisões relacionadas
 - Policy no gamemode (JS) e só o mínimo em C++ (reconhecer cavalo e passar host). Assim o cliente não precisa ser recompilado.
+- Catálogo por `id local:arquivo` com `mp.getIdFromDesc`: a posição do plugin no load order não importa.
+- Venda pelo comando, não pelos santuários do Witcher Horse, que dependem de Papyrus.
 
 ## Diário
 Ver [`diario.md`](diario.md).
 
 ## Pendências conhecidas
 - Teste em jogo com 2 jogadores, sobretudo o boneco remoto montando via `cavalo.activate(boneco)`.
-- Mods de cavalo:
-  - baixar e avaliar os arquivos;
-  - o inventário do Simplest Horses fica só no PC local;
-  - o `.esp` do Witcher Horse Expansion precisa ir para o servidor.
-- Venda de cavalos especiais, a partir do `/cavalo criar <baseId>` e do dono.
+- Mods de cavalo (avaliados em 01/12; instalados só no perfil de teste e no servidor local):
+  - **Witcher Horse Expansion:** pronto para teste. O .esp vai no servidor e no cliente.
+  - **HorsePower:** falta rodar o Pandora pelo MO2, com saída no mod separado `CAVALOS - Pandora Output`. Nunca gravar no `Pandora - Output` dos perfis oficiais.
+  - **IED CBPC Horse Gear:** precisa do CBPC, que não usamos. Ficou desligado.
+  - **Simplest Horses:** só veio o patch de CTD. Fica fora: o inventário do cavalo é local.
+- Preços finais do catálogo (Mercurius).
