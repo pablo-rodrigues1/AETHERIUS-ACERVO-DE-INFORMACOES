@@ -1,0 +1,26 @@
+---
+titulo: Diário da Estação de Trabalho dos Artesãos
+tipo: historico
+status: ativo
+responsaveis: [pablo-rodrigues1]
+atualizado: 2026-11-30
+tags: [diario]
+relacionados: [README.md]
+---
+
+# Diário da Estação de Trabalho dos Artesãos
+
+## Resumo
+Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-11-30 (pablo-rodrigues1 / Claude Opus 5.5 orquestrador, Gemini 4 Neon)
+- **Feito:**
+  - Início do sistema. Orquestração: Opus 5.5 Low; Gemini 4 Neon executa e revisa; Opus 5.5 Low assume entregas insuficientes; Haiku 5.5 High faz consultas houseCARL para os Gemini.
+  - Estudo dos mods Hearthbrew (`d38dd02`) e Hearthcooking (`dc106fa`) e do sistema de profissões oficial; revisão cruzada aprovou os estudos sem achados.
+  - Bancada do Artífice definida (layout, objetos, regras sem hand holding, fluxos por tipo de item, Animarium com 5 válvulas). Ver [bancada-artifice.md](bancada-artifice.md).
+  - Catálogo do Artífice v2: **Novato fechado**, **Aprendiz quase fechado**. Ver [catalogo-artifice.md](catalogo-artifice.md).
+  - Nirn Necessities - SMP Accessories (Nexus 112481, com permissão do autor) e Faster HDT-SMP entram na entrega.
+  - Mantos e golas do Armor and Weapons Pack saem do Artífice para o **Alfaiate**.
+- **Próximo:** fechar o Aprendiz (máscaras do Nirn, âmbar); catálogos Adepto, Especialista e Mestre; design detalhado e contrato cliente↔servidor.
+- **Bloqueios:** nenhum.
+- **Decisões:** [ADR-0044](../../03-decisoes/ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md), [ADR-0045](../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md).

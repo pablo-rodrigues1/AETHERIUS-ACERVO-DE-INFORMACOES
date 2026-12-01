@@ -3,7 +3,7 @@ titulo: Diário de Profissões
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-11-29
+atualizado: 2026-11-30
 tags: [diario, profissoes, coleta, artesanato, refino]
 relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ---
@@ -13,6 +13,11 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ## Resumo
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
+
+## 2026-11-30 — Impacto da Estação dos Artesãos (pablo-rodrigues1 / Claude Opus 5.5)
+
+- **Feito:** Criado o sistema [Estação de Trabalho dos Artesãos](../estacao-artesaos/README.md). Para Artífice, Cozinheiro e Alfaiate, a oficina CEF do ADR-0039 será substituída por bancada nativa SKSE ([ADR-0044](../../03-decisoes/ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md)). Catálogo do Artífice refeito ([ADR-0045](../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md)); itens 2–4 do ADR-0040 revogados; mantos/golas passam ao Alfaiate.
+- **Impacto:** `Artifice_*.json` e `Alfaiate_*.json` do servidor mudarão na entrega; servidor precisará de insumo com grupo de itens alternativos.
 
 ## 2026-11-29 — Ajustes de profissões na Northstar, servidor local de teste (pablo-rodrigues1 / Claude Opus 5.5)
 
