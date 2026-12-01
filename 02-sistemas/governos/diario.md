@@ -14,6 +14,13 @@ relacionados: []
 
 Histórico documental de Governos, Jarl e castelos, com a base de integração e o próximo passo.
 
+## 2026-12-01 — Início da homologação de IPTU no privado
+
+- Solicitação do dev: conferir a coleta pelo Responsável da Moeda, instalar no privado e registrar os testes. Continuação do trabalho de Melekyy em Casas; sem alterar as fontes upstream de Residências.
+- Diagnóstico inicial: o adaptador de Casas existe, mas Residências e PostgreSQL não estavam conectados no privado. Evidências anteriores eram de contrato com SQL simulado, não coleta real.
+- Objetivo: testar pagamento, coleta presencial, entrega única ao inventário, revogação de autoridade e depósito separado no tesouro; instalar uma ponte privada isolada com backup.
+- Fase continua em teste; nenhum aceite de jogo ou implantação pública é anunciado nesta entrada.
+
 ## 2026-12-01 — Casas R23, sucessão e entrega para continuidade (Melekyy / Codex)
 
 - R23 instalada no privado, SkyPaineis R12 separado para o público; [entrega e hashes](entrega-casas-r23.md). Nenhuma instalação pública nem envio de código ao repositório Jarl.

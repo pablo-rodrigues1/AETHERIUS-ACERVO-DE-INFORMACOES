@@ -35,7 +35,7 @@ Cada sistema tem sua própria pasta (`kebab-case`):
 | [Loja e apoiadores](loja/README.md) | em-desenvolvimento | A confirmar | [aetherius-loja](https://github.com/eksmurf/aetherius-loja) | 2026-11-14 |
 | [Residências e IPTU](residencias/README.md) | em-desenvolvimento | A confirmar | [aetherius-residencias](https://github.com/eksmurf/aetherius-residencias) | 2026-11-14 |
 | [Painel administrativo](painel-adm/README.md) | em-teste | A confirmar | [painel-oficial](https://github.com/eksmurf/painel-oficial) | 2026-11-14 |
-| [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-01 |
+| [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy (homologação privada de IPTU em andamento) | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-01 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | planejado | koy (planejamento); implementação a definir | Planejamento dos painéis | 2026-11-15 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
 | [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | 1.6.0 (kdu): modo construção L, Sacramento Negro, Stendarr, Dawnguard, portais da Irmandade e marca de roubado; 195 testes; Ladrões, tributos e teste em jogo pendentes | 2026-11-30 |

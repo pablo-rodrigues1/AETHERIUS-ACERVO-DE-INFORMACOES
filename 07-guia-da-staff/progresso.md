@@ -73,7 +73,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | NPCs travando (IA quebrada) | 🟡 | Investigando: falta reproduzir com o kit de teste que registra a causa | 14/11/2026 |
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 | Revisar e testar em jogo os poderes e sons da forma de Lorde Vampiro | 20/11/2026 |
-| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | R23 no privado; resolver abertura do cliente, testar em jogo e integrar no público | 01/12/2026 |
+| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | Conferir e conectar IPTU ao Responsável da Moeda no privado; público pendente | 01/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 📝 | Detalhar os contratos dos projetos, incluindo COMÉRCIO | 15/11/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
 | [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | 1.6.0 (kdu): construção L, Sacramento, Stendarr, Dawnguard, portais e marca de roubado; 195 testes, sem teste em jogo nem liberação | 30/11/2026 |
