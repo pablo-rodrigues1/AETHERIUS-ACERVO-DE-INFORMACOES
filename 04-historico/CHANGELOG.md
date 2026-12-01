@@ -18,6 +18,10 @@ Corrigidos 91 documentos do Sobrenatural sem frontmatter, 15 índices README sem
 
 Casas conectada ao módulo original de Residências e PostgreSQL. 196 testes de Casas, 31 SQL e 13 cenários nativos aprovados; pagamento e porta confirmaram 500 ao Moeda fictício no servidor principal, sem duplicação. Compras/cliente humano/público pendentes, histórico antigo preservado. [Detalhes](../02-sistemas/governos/iptu-privado-r24.md), [ADR-0048](../03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md).
 
+## 2026-12-01 — Alforje do cavalo e chamar o cavalo
+
+Alforje salvo no servidor (tecla Y, pela tela de baú da UI; C++ `SkyDeathLootable` aceita o cavalo com `aetheriusAlforje`) e chamar o cavalo (segurar Y). Tecla do Simplest Horses desligada (era H, a de saquear). Corrigido o `/cavalo criar`, que usava `worldOrCellDesc` (não existe no `mp.set`). JS 21/21. [Montaria](../02-sistemas/montaria/README.md).
+
 ## 2026-12-01 — Venda de cavalos e mods de cavalo avaliados
 
 `/cavalo lista` e `/cavalo comprar` (ouro pelo `transaction-service`, estorno, limite 3 por personagem), catálogo de 30 cavalos com preços provisórios. Witcher Horse Expansion e HorsePower avaliados e instalados só no teste local; HorsePower depende do Pandora; IED CBPC Horse Gear (precisa de CBPC) e Simplest Horses (só o patch de CTD) ficaram fora. JS 16/16. [Montaria](../02-sistemas/montaria/README.md).

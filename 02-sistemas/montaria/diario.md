@@ -13,6 +13,20 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-01, noite (kdu / Claude Opus 5.5)
+- **Pedido do kdu:** resolver o inventário do cavalo e deixar tudo pronto para o Mercurius.
+- **Feito:**
+  - **alforje pelo servidor:** em `MpObjectReference.cpp`, a `SkyDeathLootable` também abre o cavalo quando `aetheriusAlforje` = id de quem ativa. O gamemode pede a ativação nativa (`Activate` com defaultProcessingOnly), e a tela de baú da UI faz o resto;
+  - **tecla Y:** toque abre o alforje, segurar chama o cavalo. Também `/cavalo alforje` e `/cavalo chamar`;
+  - a tecla do Simplest Horses foi desligada (era H, a mesma de saquear).
+- **Bug corrigido:** `mp.set(…, 'worldOrCellDesc')` não existe no servidor; agora é `locationalData`. Quebrava o `/cavalo criar` e a compra.
+- **Testes:**
+  - JS 21/21;
+  - addon recompilado;
+  - sonda no servidor local: o alforje só abre para o autorizado;
+  - o patch aplica limpo na v0.38 pura e na base 13/11.
+- **Bloqueios:** a conta do GitHub neste PC não vê o repositório do servidor oficial (só o acervo e os repos de sistemas).
+
 ## 2026-12-01, fim da tarde (kdu / Claude Opus 5.5)
 - **Mods baixados pelo kdu:** Simplest Horses (54225) e CBPC (21224).
 - **Feito:**

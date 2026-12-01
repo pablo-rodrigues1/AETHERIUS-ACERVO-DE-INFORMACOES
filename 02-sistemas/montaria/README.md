@@ -36,10 +36,10 @@ Faz os cavalos funcionarem no multiplayer: "E" no cavalo monta, quem monta contr
   - mostrar o cavaleiro na sela para os outros;
   - dono do cavalo e cavalo ocupado;
   - `/cavalo criar` para a staff;
-  - compra de cavalos com ouro (`/cavalo lista`, `/cavalo comprar`).
+  - compra de cavalos com ouro (`/cavalo lista`, `/cavalo comprar`);
+  - alforje do cavalo salvo no servidor (tecla Y) e chamar o cavalo (segurar Y).
 - Não inclui (ainda):
   - chamar o próprio cavalo;
-  - inventário do cavalo;
   - os mods de cavalo no oficial (estão só no teste local);
   - barcos.
 
@@ -75,6 +75,9 @@ sequenceDiagram
 | Tentativas de montar o boneco (outros PCs) | 5, a cada 1,2 s | Depois disso o boneco volta ao movimento normal |
 | Cavalo padrão do `/cavalo criar` | 0x68d6e (Skyrim.esm) | Um dos cavalos do LCharHorse |
 | Dono | `aetheriusCavaloDono` = profileId | Só o dono monta |
+| Tecla do cavalo | Y (0x15). Toque: alforje; segurar 0,7 s: chamar | H é a de saquear (SkyDeath/SkyRobbery) |
+| Alcance do alforje | 4 m (o C++ aceita até 5,12 m) | Montado, abre sempre |
+| Chamar o cavalo | 5 m atrás, só em mundo aberto (WRLD), espera de 15 s | Se o cavalo já estiver a menos de 15 m, não teleporta |
 | Cavalos por personagem | 3 (`MONTARIA_MAX_CAVALOS`) | Só conta os vivos, para a compra |
 | Preços | comum 1000g, raça 2000-3000g, especial 8000-12000g, mítico 20000-30000g | **Provisórios**, o Mercurius define |
 
@@ -90,6 +93,7 @@ sequenceDiagram
 - Policy no gamemode (JS) e só o mínimo em C++ (reconhecer cavalo e passar host). Assim o cliente não precisa ser recompilado.
 - Catálogo por `id local:arquivo` com `mp.getIdFromDesc`: a posição do plugin no load order não importa.
 - Venda pelo comando, não pelos santuários do Witcher Horse, que dependem de Papyrus.
+- Alforje pelo caminho do baú do ferido do SkyDeath (`SkyDeathLootable` + `aetheriusAlforje`), e não pelo inventário local do Simplest Horses, cuja tecla fica desligada.
 
 ## Diário
 Ver [`diario.md`](diario.md).
@@ -100,5 +104,5 @@ Ver [`diario.md`](diario.md).
   - **Witcher Horse Expansion:** pronto para teste. O .esp vai no servidor e no cliente.
   - **HorsePower:** falta rodar o Pandora pelo MO2, com saída no mod separado `CAVALOS - Pandora Output`. Nunca gravar no `Pandora - Output` dos perfis oficiais.
   - **IED CBPC Horse Gear + CBPC:** ligados no teste. O CBPC entrou só com a DLL e as configs do sistema, sem as de corpo, para não afetar o FSMP.
-  - **Simplest Horses (+ patch CTD + patch Witcher):** ligado no teste. **O inventário do cavalo é só local:** o servidor recusa `PutItem`/`TakeItem` porque o jogador não ocupa o cavalo. Bloquear isso ou fazer alforje pelo servidor antes do oficial.
+  - **Simplest Horses (+ patch CTD + patch Witcher):** ligado no teste, com a tecla dele desligada (`iHorse_hotkey=0`). O alforje é o nosso.
 - Preços finais do catálogo (Mercurius).

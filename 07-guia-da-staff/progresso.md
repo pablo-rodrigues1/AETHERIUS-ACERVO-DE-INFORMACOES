@@ -85,6 +85,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **01/12/2026 (noite):** Cavalos: **alforje** (tecla Y, os itens ficam salvos) e **chamar o cavalo** (segurar Y). Tudo no servidor de teste, com roteiro pronto para o Mercurius testar.
 - **01/12/2026 (tarde):** Cavalos: compra com ouro (`/cavalo lista` e `/cavalo comprar`), com 30 cavalos, entre eles unicórnios, zebra e cavalos míticos do mod Witcher Horse Expansion. Tudo no servidor de teste; os preços ainda vão ser definidos.
 - **01/12/2026:** Documentação: corrigidos 91 cabeçalhos ausentes, 15 índices README e três títulos YAML. Textos técnicos e fases dos sistemas preservados; [registro da manutenção](../05-processos/correcao-cabecalhos-2026-12-01.md).
 - **01/12/2026:** IPTU R24: PostgreSQL conectado a Casas/Residências original no privado, pagamento e porta testados com 500 ao Moeda fictício; fontes e autoridades preservadas. Cliente humano e público pendentes.
