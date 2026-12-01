@@ -99,6 +99,6 @@ Ver [`diario.md`](diario.md).
 - Mods de cavalo (avaliados em 01/12; instalados só no perfil de teste e no servidor local):
   - **Witcher Horse Expansion:** pronto para teste. O .esp vai no servidor e no cliente.
   - **HorsePower:** falta rodar o Pandora pelo MO2, com saída no mod separado `CAVALOS - Pandora Output`. Nunca gravar no `Pandora - Output` dos perfis oficiais.
-  - **IED CBPC Horse Gear:** precisa do CBPC, que não usamos. Ficou desligado.
-  - **Simplest Horses:** só veio o patch de CTD. Fica fora: o inventário do cavalo é local.
+  - **IED CBPC Horse Gear + CBPC:** ligados no teste. O CBPC entrou só com a DLL e as configs do sistema, sem as de corpo, para não afetar o FSMP.
+  - **Simplest Horses (+ patch CTD + patch Witcher):** ligado no teste. **O inventário do cavalo é só local:** o servidor recusa `PutItem`/`TakeItem` porque o jogador não ocupa o cavalo. Bloquear isso ou fazer alforje pelo servidor antes do oficial.
 - Preços finais do catálogo (Mercurius).

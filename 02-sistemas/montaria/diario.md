@@ -13,6 +13,15 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-01, fim da tarde (kdu / Claude Opus 5.5)
+- **Mods baixados pelo kdu:** Simplest Horses (54225) e CBPC (21224).
+- **Feito:**
+  - os mods instalados no perfil de teste e no servidor local, com 5 .esp no load order (boot OK, 437 plugins);
+  - CBPC instalado só com a DLL 1.6.1170 e as configs de sistema, sem as de corpo;
+  - roteiro de teste para o Mercurius (`COMO-TESTAR.md`, 16 itens).
+- **Achado:** a tecla do Simplest Horses abre o inventário do cavalo (`OpenInventory`) só no cliente, e o servidor recusa pôr ou tirar item. O item some na tela e volta ao reconectar.
+- **Bloqueios:** nenhum. O teste em jogo fica com o Mercurius.
+
 ## 2026-12-01, tarde (kdu / Claude Opus 5.5)
 - **Mods baixados pelo kdu e avaliados** (leitura dos .esp):
   - Witcher Horse Expansion: `Witcher Horses 2.0.esp` (ESL) com 62 cavalos novos na raça vanilla, 54 atores e 97 objetos no mundo (santuários), magias "Conjure".
