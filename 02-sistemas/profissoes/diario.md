@@ -18,6 +18,7 @@ Registro cronológico da evolução documental, regras de balanceamento e sincro
 
 - **Decisão do dev:** a lista de guildas é fechada: Dawnguard, Vigilantes de Stendarr, Guilda dos Ladrões (Thieves Guild + Master Thief), Companheiros (Wolf Armor, incl. Companions Armor Redone), Colégio de Winterhold (robes/botas/capuz por nível), Irmandade Sombria (Shrouded) e Mão de Prata. Nightingale fica desativado temporariamente. Ver [ADR-0046](../../03-decisoes/ADR-0046-guildas-do-catalogo-de-profissoes.md).
 - **Feito:** em `server/gameplay/professions/config/catalogo-itens/` (Ferreiro, Curtidor e Alfaiate), 358 receitas foram reclassificadas e 237 mudaram de grau. Itens de guilda vão para o grau do material e ficam desativados até haver verificação de filiação. Legião, Stormcloaks, Blades e Thalmor foram liberados no grau do material. O gerador (`regras.mjs`, `equipamento.mjs`, `build-item-catalog.mjs`) foi alinhado.
+- **Requisito:** só membros da mesma guilda do item podem fabricá-lo; campo `requiredMemberships[].requirement: must-be-member` em 228 receitas.
 - **Ferreiro:** 1.174 receitas, 1.041 ativas. O Aprendiz ficou só com o Ferro Reforçado (15).
 - **Verificação:** invariantes do catálogo sem erro; `item-catalog-adapter` e `workshop-engine` passam. `validate-item-catalog.mjs` não rodou porque faltam os exports do houseCARL no checkout.
 - **Bloqueio:** o servidor envia `membership: 'unknown'` (`world.cjs:212`). Falta um contrato de filiação com [Guildas](../guildas/README.md).

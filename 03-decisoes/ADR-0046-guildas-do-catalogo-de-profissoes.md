@@ -41,6 +41,8 @@ Decisão do dev em 01/12/2026:
 | Mão de Prata | Silver Hand |
 | Nightingale | Desativado temporariamente |
 
+**Requisito obrigatório (dev, 01/12/2026):** trajes, armaduras e armas de guilda só podem ser fabricados por um personagem que **pertença à mesma guilda do item** (ex.: armadura Dawnguard → só membro da Dawnguard; robe do Colégio → só membro do Colégio de Winterhold). A filiação é verificada **no servidor, no momento da fabricação**; sem filiação ativa a receita é recusada (`MEMBERSHIP_REQUIRED`). Ter o grau da profissão não basta.
+
 - Itens de guilda ficam no **grau do material** (ou no do conjunto, se não tiverem receita) e exigem filiação.
 - Legião Imperial, Stormcloaks, Blades, Thalmor e os robes de sacerdote de outros deuses ficam **ativos no grau do material**.
 - Enquanto o servidor não verificar filiação, os itens de guilda ficam com `enabled: false` e `disabledReason: awaiting-guild-membership-verifier`.

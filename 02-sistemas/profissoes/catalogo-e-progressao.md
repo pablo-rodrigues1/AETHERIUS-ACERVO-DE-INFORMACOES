@@ -101,7 +101,7 @@ Um personagem pode atingir o XP de Mestre sem ser promovido se o tier estiver bl
 
 - **Perks vanilla:** com exceção de **Alquimista** e **Encantador** (política em aberto), **nenhuma profissão usa perks vanilla** de Smithing, Light Armor ou outras árvores para autorizar crafting, refino, workstation, yields ou progressão.
 - **Guildas:** receitas de guilda consultam o owner de membership por contrato; o `profession-system` fornece apenas o rank.
-- **Guildas do catálogo (dev, 01/12/2026, [ADR-0046](../../03-decisoes/ADR-0046-guildas-do-catalogo-de-profissoes.md)):** Dawnguard, Vigilantes de Stendarr, Guilda dos Ladrões, Companheiros, Colégio de Winterhold, Irmandade Sombria e Mão de Prata. O item de guilda fica no **grau do material** (no Colégio, o nível da robe) e exige filiação; enquanto o servidor não a verifica, fica desativado. Nightingale está desativado temporariamente. Legião, Stormcloaks, Blades e Thalmor não são guilda.
+- **Guildas do catálogo (dev, 01/12/2026, [ADR-0046](../../03-decisoes/ADR-0046-guildas-do-catalogo-de-profissoes.md)):** Dawnguard, Vigilantes de Stendarr, Guilda dos Ladrões, Companheiros, Colégio de Winterhold, Irmandade Sombria e Mão de Prata. Só pode fabricar o item quem **pertence à mesma guilda** (verificado no servidor na fabricação; sem filiação a receita é recusada). O item de guilda fica no **grau do material** (no Colégio, o nível da robe) e exige filiação; enquanto o servidor não a verifica, fica desativado. Nightingale está desativado temporariamente. Legião, Stormcloaks, Blades e Thalmor não são guilda.
 
 ## 6. Contratos públicos e Fluxo de Liquidação
 
