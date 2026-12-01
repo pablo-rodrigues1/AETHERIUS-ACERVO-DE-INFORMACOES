@@ -3,7 +3,7 @@ titulo: Diário de Residências e IPTU
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-11-15
+atualizado: 2026-12-01
 tags: [aetherius]
 relacionados: []
 ---
@@ -13,6 +13,10 @@ relacionados: []
 ## Resumo
 
 Histórico documental de Residências e IPTU, com a base de integração e o próximo passo.
+
+## 2026-12-01 — Integração privada pelo lado de Casas
+
+Melekyy conectou a ponte de Casas ao PostgreSQL real e ao módulo original de Residências, sem editar suas fontes. Coleta na porta entrega ao inventário do Responsável da Moeda; tesouro exige depósito separado. 31 testes SQL originais e 13 cenários nativos/SQL aprovados; no servidor principal, 500 recolhidos sem repetição. Piloto fictício em Breezehome, compras desativadas. Não é homologação pública de Residências. [Detalhes](../governos/iptu-privado-r24.md).
 
 ## 2026-11-15, impacto do planejamento COMÉRCIO (koy / Codex)
 

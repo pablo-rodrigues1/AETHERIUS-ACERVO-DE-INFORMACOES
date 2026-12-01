@@ -5,7 +5,7 @@ status: ativo
 responsaveis: [Melekyy]
 atualizado: 2026-12-01
 tags: [governos, casas, bancos, northstar]
-relacionados: [diario.md, validacao-paineis-2026-12-01.md, entrega-casas-r23.md, ../../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md]
+relacionados: [iptu-privado-r24.md, diario.md, validacao-paineis-2026-12-01.md, entrega-casas-r23.md, ../../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md, ../../03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md]
 fase: em-teste
 repositorio: https://github.com/eksmurf/aetherius-painel-jarl
 depende_de: [../residencias/README.md, ../northstar/README.md]
@@ -15,7 +15,7 @@ depende_de: [../residencias/README.md, ../northstar/README.md]
 
 ## Resumo
 
-Melekyy responde pelos painéis de Casas/Reis/Lords e pelo banco do reino. A candidata **Casas R23**, incluída no **SkyPaineis público R12**, está instalada no privado e passou por testes de servidor SkyMP nativo e interface em navegador. O cliente Skyrim não concluiu a inicialização na tentativa desta revisão; instalação pública e aceite em jogo permanecem pendentes.
+Melekyy responde pelos painéis de Casas/Reis/Lords e pelo banco do reino. A [R24 privada de IPTU](iptu-privado-r24.md) conecta Residências ao PostgreSQL real e passou no gancho da porta do servidor principal. A base **Casas R23**, incluída no **SkyPaineis público R12**, é a entrega anterior, validada em servidor SkyMP nativo e navegador. O cliente Skyrim não concluiu a inicialização na rodada R23; não houve aceite visual humano na R24. Instalação pública e aceite em jogo permanecem pendentes.
 
 ## Código e precedência
 
@@ -82,6 +82,10 @@ Lorde/Mão do Lorde escolhem a lealdade a uma Casa Maior reconhecida. O primeiro
 ## Castelos e outros sistemas
 
 A referência ADM1/REIS1/TABFIX1 cobre nove interiores e [28 pares de portas](levantamento-dos-castelos.md). Esta revisão de Casas não revalida essas portas nem os portões das cidades. Murais, Party, Trade, Bag e Tendas continuam módulos independentes; testes de distribuição não equivalem a aceite humano de todos eles.
+
+## Atualização privada R24 de IPTU
+
+Pagamento e coleta presencial foram aprovados no servidor principal com bonecos fictícios: 500 debitados do morador, 500 entregues ao Moeda e repetição sem duplicação. 196 testes de Casas, 31 testes PostgreSQL upstream e 13 cenários nativos/SQL. Compras seguem desativadas; não houve cliente humano. A ponte original externa foi preservada. As pendências antigas de inventário não foram recuperadas. [Instalação, piloto e limites](iptu-privado-r24.md), [ADR-0048](../../03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md).
 
 ## Validação e próximo passo
 

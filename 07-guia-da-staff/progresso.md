@@ -12,6 +12,8 @@ relacionados: [../02-sistemas/README.md]
 
 ## Resumo
 
+**01/12 — IPTU privado R24 (Melekyy):** pagamento e coleta na porta ligados ao PostgreSQL; o Moeda fictício recebeu 500 sem duplicação no servidor principal. 196 testes de Casas, 31 SQL e 13 cenários nativos aprovados. Compras, cliente humano e público ainda pendentes. [Evidências](../02-sistemas/governos/iptu-privado-r24.md).
+
 **01/12 — Casas, Reis e Lords (Melekyy):** R23 no privado e pacote R12 preparado. Banco fixo mesmo ao trocar Rei; novo Lorde move o mesmo baú uma vez. 462 testes aprovados, cinco pulados; 12 perfis e 123 vistas em navegador com servidor nativo. Cliente Skyrim não concluiu a inicialização, público/dois jogadores/Residências real ainda pendentes. [Entrega e evidências](../02-sistemas/governos/entrega-casas-r23.md).
 
 **30/11 — Guildas:** [entrega detalhada para o dev](../02-sistemas/guildas/entrega-dev-2026-11-30/00-leia-primeiro.md). Portais/ritual, construção L, Ladrões e tributos ainda dependem de integração e testes públicos; não anunciar como liberados.
@@ -73,7 +75,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | NPCs travando (IA quebrada) | 🟡 | Investigando: falta reproduzir com o kit de teste que registra a causa | 14/11/2026 |
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 | Revisar e testar em jogo os poderes e sons da forma de Lorde Vampiro | 20/11/2026 |
-| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | Conferir e conectar IPTU ao Responsável da Moeda no privado; público pendente | 01/12/2026 |
+| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | IPTU R24 testado no privado; cliente humano e integração pública pendentes | 01/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 📝 | Detalhar os contratos dos projetos, incluindo COMÉRCIO | 15/11/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
 | [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | 1.6.0 (kdu): construção L, Sacramento, Stendarr, Dawnguard, portais e marca de roubado; 195 testes, sem teste em jogo nem liberação | 30/11/2026 |
@@ -83,6 +85,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **01/12/2026:** IPTU R24: PostgreSQL conectado a Casas/Residências original no privado, pagamento e porta testados com 500 ao Moeda fictício; fontes e autoridades preservadas. Cliente humano e público pendentes.
 - **01/12/2026:** Cavalos: agora dá para montar, quem monta controla o cavalo e os outros veem a pessoa na sela (servidor de teste, falta teste em jogo). Corrigido também o olhar dos jogadores, que podia congelar o boneco de quem olhava para algo. Os mods de cavalo pedidos pelo Mercurius vêm depois.
 - **01/12/2026:** Casas R23: banco permanente por agência e baú por mandato; 20 membros, cidadania e lealdade, dívida/tributos. 462 testes aprovados e cinco pulos; cliente Skyrim e público ainda sem aceite.
 - **29/11/2026:** Interface nova (Northstar) registrada. No servidor de teste: Artífice faz picaretas, forcados, bolsa de alquimista e tochas; Alfaiate faz ataduras (1 couro vira 2); a Picareta Nórdica é só do Ferreiro Mestre e serve para minerar; o Herbalista agora cuida de 107 plantas (60 s agachado, volta em 72 h). O Fazendeiro usa forcado, não enxada.
@@ -92,6 +95,4 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **18/11/2026:** Profissões: documentação técnica completa do `AetheriusGameplayCore` (governador, coleta, artesanato, refino, encantamento fora da Alpha, balanceamento e migrations `0013`/`0014`) e guias simples da Staff publicados no Acervo.
 - **15/11/2026:** Cabelos e capas com física: 910 cabelos com mechas (franja, laterais, costas) e capas balançando, sem atravessar o corpo. Pergaminho que não ia para a mão corrigido. Ataque travando depois de trocar a aparência ainda em investigação.
 - **15/11/2026:** Baú dos aposentos do Arquimago exclusivo do cargo e nomeado Baú do Arquimago. Depósito, fechar/reabrir e retirada pelo cliente real conferidos, com o septim de teste devolvido. 136 testes completos e rechecagens aprovados; demais compartimentos reais e oficial seguem para homologação.
-- **17/11/2026:** Guildas R29: Guildas/Casas observados no Skyrim; recuperação do transporte e retirada de callbacks antigos. Permissões dos quatro perfis e dez quartos aprovados no nativo. Grupo e operação manual do quarto em reteste.
-- **17/11/2026:** Guildas: R28 preparada para integração SkyMP, escopo completo e guia publicados. Estante coletiva dos Magos e logs confirmados de depósito/retirada instalados no privado. Preflight/nativo aprovados; oficial e dois clientes reais pendentes.
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*

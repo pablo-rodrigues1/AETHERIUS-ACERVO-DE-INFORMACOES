@@ -3,7 +3,7 @@ titulo: Residências e IPTU
 tipo: sistema
 status: ativo
 responsaveis: []
-atualizado: 2026-11-14
+atualizado: 2026-12-01
 tags: [residencias]
 relacionados: []
 fase: em-desenvolvimento
@@ -42,6 +42,10 @@ A quitação gera uma pendência de arrecadação municipal. O Responsável da M
 A revenda voluntária transfere ao vendedor o preço anunciado em Septims. O comprador recebe a casa com o conteúdo armazenado. A venda instantânea prevista para casas elegíveis devolve 40% do valor base da aquisição, arredondado para baixo, descontando o IPTU vencido até zerar o ganho. Casas de origem em Diademas ou com origem incerta ficam fora dessa modalidade.
 
 A visita experimental dura 60 segundos a partir da chegada confirmada, somente em oferta sem proprietário. A ficha exibe camas, armazenamentos e atividades confirmados. Venda instantânea e visita dependem da homologação de seus adaptadores.
+
+## Integração privada de Casas — R24
+
+[Casas conectou IPTU ao PostgreSQL no privado](../governos/iptu-privado-r24.md), mantendo as fontes de Residências intactas. O adaptador privado entrega a arrecadação ao inventário do Responsável da Moeda; depósito no tesouro é separado. A referência municipal acima descreve a entrega original e não o destino usado por essa integração privada. Pagamento/porta foram testados com bonecos fictícios; compras e implantação pública continuam pendentes.
 
 ## Diário
 

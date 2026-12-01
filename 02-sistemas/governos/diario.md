@@ -14,6 +14,15 @@ relacionados: []
 
 Histórico documental de Governos, Jarl e castelos, com a base de integração e o próximo passo.
 
+## 2026-12-01 — IPTU R24 instalado e testado no privado (Melekyy / Codex)
+
+- Residências original e PostgreSQL real conectados pelo lado de Casas, sem editar o upstream. Corrigida a conciliação da grafia de plugins na ponte privada.
+- 196 testes de Casas, 31 testes PostgreSQL originais e 13 cenários nativos/SQL aprovados. No servidor principal, pagamento e gancho da porta confirmaram 500 septims ao Moeda fictício sem duplicação; cargos anteriores conferidos após o teste.
+- Backup, 943 arquivos protegidos durante instalação e 39 fontes instaladas conferidas. Worker limpa erro após recuperar uma entrega.
+- Primeiro ensaio reutilizou um slot já inválido e foi removido sem movimentar dinheiro; repetição com IDs reservados preservou os saves antigos. As 139 pendências anteriores continuam protegidas, sem restauração de inventário antigo.
+- Breezehome é fixture com proprietário fictício; compra desativada, parcela do teste já recolhida. Cliente humano, dois jogadores e público pendentes. ZIPs anteriores não foram atualizados.
+- [Validação e continuidade](iptu-privado-r24.md), [ADR-0048](../../03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md).
+
 ## 2026-12-01 — Início da homologação de IPTU no privado
 
 - Solicitação do dev: conferir a coleta pelo Responsável da Moeda, instalar no privado e registrar os testes. Continuação do trabalho de Melekyy em Casas; sem alterar as fontes upstream de Residências.

@@ -13,7 +13,7 @@ fonte_tecnica: [../../02-sistemas/governos/README.md]
 
 ## Resumo
 
-Esta é a candidata de testes de Melekyy. Os painéis e as contas passaram por testes automáticos e servidor nativo; ainda falta observar no Skyrim e homologar o servidor público. Não anunciar como liberado.
+Esta é a candidata de testes de Melekyy. A R24 ligou o IPTU ao banco de dados no privado: pagamento e porta funcionaram com personagens fictícios. Ainda falta observar com jogador humano e homologar o público. Não anunciar como liberado.
 
 ## Em uma frase
 
@@ -24,6 +24,12 @@ O Rei administra o reino, o Lorde administra seu povoado e cada agência mantém
 Casa tem 20 vagas; guarda tem 60. Cidadania é independente e permite solicitar compra de residência após sete dias completos, quando a ligação com Residências estiver homologada. Lorde/Mão do Lorde escolhem a lealdade; só podem mudar de novo após 15 dias reais.
 
 Banco fica fixo depois que o Rei confirma o local, inclusive quando muda o Rei. Baú do Lorde fica fixo durante o mandato; um novo Lorde pode mudar o mesmo baú uma vez, sem perder itens. Atualmente é um baú com atendimento público ou privado.
+
+## IPTU no privado
+
+O morador paga a parcela em Propriedades. O Responsável da Moeda nomeado vai até a entrada cadastrada e aperta E. Ele recebe no próprio inventário; para levar ao tesouro, precisa depositar depois no banco. Rei e Mão podem consultar, vincular e nomear, mas não recolhem na configuração atual. Repetir a interação não paga duas vezes. A parcela continua vencendo a cada 15 dias reais.
+
+Breezehome foi usada apenas como piloto fictício, e a parcela de teste já foi recolhida. Não está liberada para compra. [Teste e limites](../../02-sistemas/governos/iptu-privado-r24.md).
 
 ## Exemplo prático
 

@@ -230,3 +230,8 @@
 - `02-sistemas/governos/validacao-paineis-2026-12-01.md` — Testes por perfil, servidor nativo, navegador e limites de aceite no Skyrim/público.
 - `02-sistemas/governos/entrega-casas-r23.md` — Pacotes privados/públicos, hashes, instalação, preservação e reversão.
 - `03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md` — Banco permanente e baú por mandato; regras da candidata e integração pendente.
+
+## IPTU privado R24 — 01/12/2026
+
+- `02-sistemas/governos/iptu-privado-r24.md` — Ponte privada de IPTU, PostgreSQL, inventário do Moeda, testes reais e limites.
+- `03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md` — Integração de Casas sem editar Residências, entrega transacional e piloto privado.
