@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-11-30
+atualizado: 2026-12-01
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-01 — Guildas do catálogo de profissões
+
+Lista fechada de guildas (Dawnguard, Vigilantes de Stendarr, Ladrões, Companheiros, Colégio, Irmandade Sombria, Mão de Prata; Nightingale desativado). Itens de guilda no grau do material e desativados até haver verificação de filiação; Legião, Stormcloaks, Blades e Thalmor liberados. Ferreiro: 1.174 receitas, 1.041 ativas. [ADR-0046](../03-decisoes/ADR-0046-guildas-do-catalogo-de-profissoes.md).
 
 ## 2026-11-30 — Guildas H1 para continuidade pública
 

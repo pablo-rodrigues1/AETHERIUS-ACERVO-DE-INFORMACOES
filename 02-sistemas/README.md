@@ -18,7 +18,7 @@ Cada sistema tem sua própria pasta (`kebab-case`):
 | Sistema | Fase | Responsável | Repositório | Última atualização |
 |---|---|---|---|---|
 | [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | mercurius17, kdu, Melekyy (conjuração) | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) | 2026-11-18 |
-| [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); ajustes da Northstar no servidor local (ADR-0039 a ADR-0041) | 2026-11-29 |
+| [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); ajustes da Northstar no servidor local (ADR-0039 a ADR-0041) | 2026-12-01 |
 | [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | Local (sem repositório); entrega em pasta autossuficiente. Artífice: bancada definida, catálogo Novato fechado, Aprendiz em fechamento (ADR-0044, ADR-0045) | 2026-11-30 |
 | [Conjuração](gameplay-core/conjuracao.md) | em-teste | Melekyy | Documentação no acervo; código/pacote locais; oficial pendente | 2026-11-15 |
 | [UI Core](ui-core/README.md) | em-teste | mercurius17, pablo-rodrigues1 | [pablo-rodrigues1/AetheriusUI_Core](https://github.com/pablo-rodrigues1/AetheriusUI_Core) — CEF do Skyrim Platform, sem Meridian/Prisma (ADR-0037) | 2026-11-26 |

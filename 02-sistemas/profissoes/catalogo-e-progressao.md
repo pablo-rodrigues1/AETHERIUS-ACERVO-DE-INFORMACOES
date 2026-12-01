@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: [README.md]
-atualizado: 2026-11-29
+atualizado: 2026-12-01
 tags: [profissoes, progressao, vigor, xp, catalogo]
 relacionados: [README.md, coleta.md, artesanato.md, refino-e-encantamento.md, housecarl-e-persistencia.md, ../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md, ../northstar/decisoes-de-gameplay.md]
 ---
@@ -78,9 +78,9 @@ Um personagem pode atingir o XP de Mestre sem ser promovido se o tier estiver bl
 |---|---|---|---|---|---|
 | **Cozinheiro** *(inclui ex-Cervejeiro)* | Refeições simples / carnes grelhadas; fermentados simples | Ensopados de vegetais; vinhos e hidroméis elaborados | Ensopados de carne; destilados e bebidas especiais | Demais receitas; bebidas premium/envelhecidas; 20% preservar ingrediente comum | Receitas raras e **Skooma ilegal** *(sem bônus de preservação/duplicação)*; 20% duplicar output |
 | **Artífice** | Forcados, Picaretas *(também no Ferreiro)*, Lanternas, Tochas, Bandanas/Máscaras, Bolsas/Satchels | Mochilas, Anéis, Utensílios, Soul Gems preenchidas Petty/Lesser | Colares, Amuletos, Brasões/Insígnias, Soul Gems Common/Greater | Tiaras, Soul Gems Grand | 20% preservar um ingrediente |
-| **Ferreiro** | Armas/equip./flechas de Ferro, Picaretas *(também no Artífice)*, Kit de Ferro | Heavy Armor de guildas *(membership)*; 10% preservar material | Armas/equip./flechas de Aço + Kit de Aço | Armas/equip. Steel Plate + Kit Steel Plate *(teto regular)* | Culturais Nordic, Dwemer, Orcish + kits; Picareta Nórdica *(+3 lingotes de ébano; vale na mineração)* *(gate bloqueável)* |
-| **Curtidor** | Equip. Pele de Animal + Kit correspondente | Light Armor de guildas *(membership)*; 10% preservar material | Equip. de Couro + Kit de Couro | Equip./flechas Élficas + Kit Élfico | Culturais Nordic, Dwemer, Orcish conforme mapping |
-| **Alfaiate** | Roupas simples vanilla; Atadura de Linho *(1 couro → 2)* | Capas, acessórios de pele, capuzes, roupas de guilda *(membership)* | Roupas elaboradas / nobres aplicáveis | Roupas nobres avançadas | 20% preservar um material |
+| **Ferreiro** | Armas/equip./flechas de Ferro, Picaretas *(também no Artífice)*, Kit de Ferro | Ferro Reforçado; 10% preservar material | Armas/equip./flechas de Aço + Kit de Aço | Armas/equip. Steel Plate + Kit Steel Plate *(teto regular)* | Culturais Nordic, Dwemer, Orcish + kits; Picareta Nórdica *(+3 lingotes de ébano; vale na mineração)* *(gate bloqueável)* |
+| **Curtidor** | Equip. Pele de Animal + Kit correspondente | 10% preservar material | Equip. de Couro + Kit de Couro | Equip./flechas Élficas + Kit Élfico | Culturais Nordic, Dwemer, Orcish conforme mapping |
+| **Alfaiate** | Roupas simples vanilla; Atadura de Linho *(1 couro → 2)* | Capas, acessórios de pele, capuzes | Roupas elaboradas / nobres aplicáveis | Roupas nobres avançadas | 20% preservar um material |
 | **Encantador** *(fora da Alpha)* | Armas/equip. Ferro e Pele; Anéis | Aço e Couro; Colares e Amuletos | Élficos e Steel Plate; Tiaras | Dwemer, Nordic, Orcish | Ébano e Stalhrim *(se existir fonte autorizada)*; Grand White → Black Soul Gem *(ilegal)* |
 | **Alquimista** | *Pendente* | *Pendente* | *Pendente* | *Pendente* | *Pendente (aguarda definição do sistema externo)* |
 
@@ -101,6 +101,7 @@ Um personagem pode atingir o XP de Mestre sem ser promovido se o tier estiver bl
 
 - **Perks vanilla:** com exceção de **Alquimista** e **Encantador** (política em aberto), **nenhuma profissão usa perks vanilla** de Smithing, Light Armor ou outras árvores para autorizar crafting, refino, workstation, yields ou progressão.
 - **Guildas:** receitas de guilda consultam o owner de membership por contrato; o `profession-system` fornece apenas o rank.
+- **Guildas do catálogo (dev, 01/12/2026, [ADR-0046](../../03-decisoes/ADR-0046-guildas-do-catalogo-de-profissoes.md)):** Dawnguard, Vigilantes de Stendarr, Guilda dos Ladrões, Companheiros, Colégio de Winterhold, Irmandade Sombria e Mão de Prata. O item de guilda fica no **grau do material** (no Colégio, o nível da robe) e exige filiação; enquanto o servidor não a verifica, fica desativado. Nightingale está desativado temporariamente. Legião, Stormcloaks, Blades e Thalmor não são guilda.
 
 ## 6. Contratos públicos e Fluxo de Liquidação
 

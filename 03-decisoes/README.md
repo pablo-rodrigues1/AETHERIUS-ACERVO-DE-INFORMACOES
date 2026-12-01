@@ -56,3 +56,4 @@ Registros imutáveis de decisões. Para alterar uma decisão, crie um novo ADR q
 - [ADR-0043](ADR-0043-entrega-de-guildas-e-integracoes-publicas.md) — Entrega H1, Forja por profissão/filiação e integrações novas de Guildas, 30/11/2026.
 - [ADR-0044](ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md) — Estações de trabalho nativas (SKSE) para Artífice, Cozinheiro e Alfaiate, 30/11/2026.
 - [ADR-0045](ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md) — Catálogo do Artífice v2: Novato e Aprendiz (revoga itens 2–4 do ADR-0040), 30/11/2026.
+- [ADR-0046](ADR-0046-guildas-do-catalogo-de-profissoes.md) — Guildas do catálogo de profissões (lista fechada, grau pelo material, filiação pendente), 01/12/2026.
