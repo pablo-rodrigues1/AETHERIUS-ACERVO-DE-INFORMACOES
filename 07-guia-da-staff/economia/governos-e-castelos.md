@@ -1,44 +1,62 @@
 ---
-titulo: Governos e castelos
+titulo: Casas, reinos e bancos
 tipo: guia-staff
 status: ativo
-responsaveis: []
-atualizado: 2026-11-14
-tags: [staff, economia]
-relacionados: []
+responsaveis: [Melekyy]
+atualizado: 2026-12-01
+tags: [staff, economia, governos]
+relacionados: [../../02-sistemas/governos/README.md]
 fonte_tecnica: [../../02-sistemas/governos/README.md]
 ---
 
-# Governos e castelos
+# Casas, reinos e bancos
+
+## Resumo
+
+Esta é a candidata de testes de Melekyy. Os painéis e as contas passaram por testes automáticos e servidor nativo; ainda falta observar no Skyrim e homologar o servidor público. Não anunciar como liberado.
 
 ## Em uma frase
 
-O Rei nomeado pode controlar as portas do castelo no painel de Casas.
+O Rei administra o reino, o Lorde administra seu povoado e cada agência mantém contas separadas e um tesouro do reino.
 
 ## Como funciona
 
-O ADM nomeia o Rei. No pacote REIS1, o Rei acessa TAB → Casas → Castelo e escolhe uma passagem ou todas. A equipe precisa validar as portas no jogo antes de confirmar disponibilidade.
+Casa tem 20 vagas; guarda tem 60. Cidadania é independente e permite solicitar compra de residência após sete dias completos, quando a ligação com Residências estiver homologada. Lorde/Mão do Lorde escolhem a lealdade; só podem mudar de novo após 15 dias reais.
+
+Banco fica fixo depois que o Rei confirma o local, inclusive quando muda o Rei. Baú do Lorde fica fixo durante o mandato; um novo Lorde pode mudar o mesmo baú uma vez, sem perder itens. Atualmente é um baú com atendimento público ou privado.
 
 ## Exemplo prático
 
-Se o ADM substitui um Rei, a equipe confere se o novo Rei controla o castelo e se o anterior perdeu essa permissão.
+Se o tesouro deve 100 septims e recebe um depósito de 40, passa a dever 60. Se um guarda tem salário de 25, recebe exatamente 25 por período de 30 minutos reais, debitados do tesouro. Sem fundos ou desconectado, o pagamento fica pendente; não há criação de dinheiro para cobrir a folha.
 
 ## Tabela rápida
 
-| Situação | Regra no pacote |
+| Ação | Quem pode |
 |---|---|
-| Nomeação | ADM |
-| Portas do castelo | Rei nomeado |
-| Recolhimento de IPTU | Responsável da Moeda |
+| Nomear Mão do Rei | Rei |
+| Alterar taxa local | Rei, Mão do Rei ou Responsável da Moeda |
+| Gerir guarda e seus cargos | Rei, Mão ou Juramentado |
+| Recolher IPTU na ponte atual | Responsável da Moeda |
+| Depositar no tesouro | Rei, Mão ou Responsável da Moeda |
+| Sacar tesouro | Rei/Mão; Moeda só com autorização vigente |
+| Registrar cidadão | Rei |
+| Ver registros completos | Líder e Mão da respectiva Casa |
+| Contratar tributo | Rei, no banco do reino |
 
 ## Perguntas comuns de jogadores
 
-**Já posso fechar os portões principais da cidade?** Esse recurso está no planejamento de expansão. A entrega REIS1 cobre as passagens do castelo.
+**Posso usar o saldo de outro banco?** Não. Cada agência guarda a conta pessoal separadamente.
+
+**O tesouro pode ficar negativo?** Sim. A taxa de Cyrodiil continua vencendo a cada 24 horas reais e o tributo é debitado no vencimento; novos depósitos e taxas amortizam a dívida.
+
+**Como são os tributos?** 15.000 com 30% em 14 dias (total 19.500); 30.000 com 40% em 21 dias (42.000); 60.000 com 50% em 30 dias (90.000). São juros fixos; um contrato aberto por reino. A política de autorização ADM do projeto planejado precisa ser conciliada antes do público.
+
+**Posso sair da função?** Membros, guardas e auxiliares podem sair no painel. O líder precisa transferir a liderança primeiro. A autoridade termina ao sair.
 
 ## O que a Staff pode e não pode fazer
 
-A staff pode conferir nomeações e orientar o uso do painel. Empréstimos e rituais ainda dependem de implementação.
+A Staff reconhece Casas/titulares pela ponte administrativa oficial e confere o histórico. A taxa de Cyrodiil de cada hold requer uma permissão própria no sistema staff a conectar. Ser Rei não concede essa edição. Não mover banco já confirmado nem editar inventários/diários para simular pagamentos.
 
 ## Quer o detalhe técnico?
 
-[Consultar a documentação do sistema](../../02-sistemas/governos/README.md).
+[Regras](../../02-sistemas/governos/README.md), [testes e pendências](../../02-sistemas/governos/validacao-paineis-2026-12-01.md), [entrega](../../02-sistemas/governos/entrega-casas-r23.md). Castelos/portas continuam com [levantamento próprio](../../02-sistemas/governos/levantamento-dos-castelos.md), sem nova homologação nesta revisão.

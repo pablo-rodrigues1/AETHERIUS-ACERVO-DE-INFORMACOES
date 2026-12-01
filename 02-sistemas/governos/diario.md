@@ -2,8 +2,8 @@
 titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
-responsaveis: []
-atualizado: 2026-11-28
+responsaveis: [Melekyy]
+atualizado: 2026-12-01
 tags: [aetherius]
 relacionados: []
 ---
@@ -13,6 +13,16 @@ relacionados: []
 ## Resumo
 
 Histórico documental de Governos, Jarl e castelos, com a base de integração e o próximo passo.
+
+## 2026-12-01 — Casas R23, sucessão e entrega para continuidade (Melekyy / Codex)
+
+- R23 instalada no privado, SkyPaineis R12 separado para o público; [entrega e hashes](entrega-casas-r23.md). Nenhuma instalação pública nem envio de código ao repositório Jarl.
+- Regra do dev: banco fixo após primeira confirmação inclusive após troca de Rei; troca de Lorde libera uma realocação do mesmo baú, sem perda de itens. Renomear não libera; uma reserva com atendimento público/privado, não dois inventários.
+- Consolidados: Casa 20, guarda 60; cidadania independente/sete dias; lealdade com 15 dias; taxa local Rei/Mão/Moeda; salários 30 minutos; Cyrodiil 24 horas e tesouro negativo amortizado por receitas; três tributos fixos. [Regras vigentes da candidata](README.md).
+- 196 testes de Casas, 462 aprovações na distribuição e cinco pulos opcionais. Servidor nativo isolado e UI de produção: 12 perfis, 123 vistas, nomeações/revogações/saídas e sucessões. [Validação](validacao-paineis-2026-12-01.md).
+- SDK Northstar aprovado; contrato Residências 0.5.3 aprovado com SQL simulado, store não modificado. Não há compra residencial externa real.
+- O servidor privado iniciou os módulos, mas mantém erros anteriores de ator ausente. A tentativa do cliente Skyrim não concluiu a inicialização; configuração temporária removida, sem aceite visual ou dois humanos.
+- Próximo: resolver cliente, testar em jogo e alinhar integrações públicas, incluindo gate ADM de crédito previsto no planejamento separado. [ADR-0047](../../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md).
 
 ## 2026-11-28, Melekyy assume Casas/Reis/Lords; regras novas faladas (kdu / Claude)
 

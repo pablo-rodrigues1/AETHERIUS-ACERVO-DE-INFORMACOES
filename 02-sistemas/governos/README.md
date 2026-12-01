@@ -1,42 +1,90 @@
 ---
-titulo: Governos, Jarl e castelos
+titulo: Governos, Reis, Lords e castelos
 tipo: sistema
 status: ativo
-responsaveis: []
-atualizado: 2026-11-14
-tags: [governos]
-relacionados: []
-fase: em-desenvolvimento
+responsaveis: [Melekyy]
+atualizado: 2026-12-01
+tags: [governos, casas, bancos, northstar]
+relacionados: [diario.md, validacao-paineis-2026-12-01.md, entrega-casas-r23.md, ../../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md]
+fase: em-teste
 repositorio: https://github.com/eksmurf/aetherius-painel-jarl
-depende_de: [../residencias/README.md]
+depende_de: [../residencias/README.md, ../northstar/README.md]
 ---
 
-# Governos, Jarl e castelos
+# Governos, Reis, Lords e castelos
 
 ## Resumo
 
-Governos municipais, nomeação de Reis, portas dos castelos e tesouro.
+Melekyy responde pelos painéis de Casas/Reis/Lords e pelo banco do reino. A candidata **Casas R23**, incluída no **SkyPaineis público R12**, está instalada no privado e passou por testes de servidor SkyMP nativo e interface em navegador. O cliente Skyrim não concluiu a inicialização na tentativa desta revisão; instalação pública e aceite em jogo permanecem pendentes.
 
-## Onde está o código
+## Código e precedência
 
-A fonte de desenvolvimento é o repositório [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl). A revisão documentada é **ADM1 / REIS1 / TABFIX1**. A instalação no servidor oficial depende da integração e homologação pela equipe responsável.
+O repositório [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) continua sendo a referência oficial documentada **ADM1 / REIS1 / TABFIX1**. A candidata SkyHouses R23 é entregue em ZIP separado: este registro não significa que seu código entrou nesse repositório ou no servidor público. [Entrega e instalação](entrega-casas-r23.md).
 
-## Governos e acesso
+As regras da candidata seguem o PDF de painéis de 25/11 e os esclarecimentos posteriores do dev, consolidados no [ADR-0047](../../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md). O [planejamento da expansão bancária](../expansao-dos-paineis/bancos-e-adm.md) pertence a outro fluxo: a autorização administrativa adicional para empréstimos ali prevista não existe na candidata R23. Conciliar esse contrato antes de integrá-la ao público; não tratar a candidata como substituição automática do projeto planejado.
 
-ADM1 é a base municipal. REIS1 permite ao ADM nomear, substituir e destituir Reis. O Rei nomeado usa TAB → Casas → Castelo para trancar ou destrancar uma passagem ou o conjunto. A troca de titular precisa retirar a autoridade anterior. TABFIX1 trata a abertura de Casas na primeira instalação.
+## Casas e funções
 
-O [levantamento de 11/11](levantamento-dos-castelos.md) identificou nove interiores e 28 pares de portas. Whiterun, Windhelm e Markarth têm cinco pares cada. Falkreath e Riften têm três cada. Solitude e Winterhold têm dois cada. Dawnstar e Morthal têm um cada. Os portões principais das cidades exigem levantamento próprio.
+| Perfil | Acesso da candidata |
+|---|---|
+| Rei | Gestão da Casa Maior, Mão, guarda, Responsável da Moeda, cidadãos, território, banco e registros |
+| Mão do Rei | Gestão da Casa/guarda/Moeda, território, banco e registros; não nomeia, revoga ou remove o próprio cargo de Mão |
+| Juramentado | Membros/território e gestão da guarda, cargos, salários e anúncios oficiais; sem impostos ou banco |
+| Responsável da Moeda | Membros/território e banco; altera taxa local, recolhe IPTU por ponte e deposita; saque só com autorização vigente da gestão |
+| Membro ou cargo criado | Membros, território e saída voluntária; cargo criado não concede autoridade especial |
+| Guarda comum | Apenas guarda e saída voluntária; não altera cargos ou salários |
+| Lorde | Membros, cargos, Mão do Lorde, povoado, lealdade, baú e registros |
+| Mão do Lorde | Membros, cargos, povoado, lealdade e registros; não nomeia o próprio cargo nem aloca o baú |
+| Membro do Lorde | Membros, povoado e saída voluntária |
+| Cidadão sem função | Cidadania não concede painel ou cargo |
 
-## Tesouro, banco e guarda
+Cada Casa tem **20 membros**, incluindo líder e auxiliares. A guarda tem **60 vagas**. Membro e guarda são exclusivos, exceto o Juramentado, que ocupa uma vaga em cada lista. Mão, Juramentado e Responsável da Moeda são únicos e incompatíveis entre si. O título especial aparece na lista de membros e bloqueia atribuição de cargo comum enquanto vigente.
 
-Somente o Responsável da Moeda nomeado recolhe o IPTU presencialmente. O coletor deposita no tesouro. Saque e alteração da taxa bancária exigem delegações específicas. Transferências do tesouro ocorrem no banco do reino. Rei e Mão administram a guarda e o tesouro. A nomeação do Mão cabe ao Rei.
+Mão, Juramentado e Responsável da Moeda podem sair por conta própria; a saída remove imediatamente a autoridade. O líder transfere a liderança antes de sair. Registros indicam autor, ação, data e hora; na Casa Maior só Rei/Mão os consultam, na Menor só Lorde/Mão do Lorde.
 
-A referência r11 prevê salários da guarda a cada 30 minutos reais e ciclos de 24 horas para as taxas pessoais e a taxa de Cyrodiil. A cobrança atual é limitada ao saldo disponível. Os empréstimos com juros e eventual saldo institucional negativo estão [em planejamento](../expansao-dos-paineis/bancos-e-adm.md).
+## Banco, tesouro e tempo real
 
-## Outros módulos do pacote
+As nove agências são públicas, mas contas são individuais e separadas por agência. Saldo de Whiterun não aparece em Solitude. O tesouro pertence ao reino; transferências ocorrem presencialmente no banco, com quantidade própria separada da conta pessoal. O painel de Casas apresenta informações e ajuste de taxa.
 
-Os murais, grupos, trocas e acampamentos têm documentação própria no pacote SkyPaineis. A revisão de integração desses módulos precisa ser conferida em separado. [Referência dos módulos](../../06-referencias/modulos-sociais.md)
+| Item | Regra implementada |
+|---|---|
+| Taxa do reino | Valor inteiro em septims, 0 a 1.000.000; Rei, Mão e Responsável da Moeda alteram |
+| Taxa pessoal | Cada 24 horas reais completas por conta; limitada ao saldo pessoal positivo, creditada no tesouro local |
+| Cyrodiil | Taxa da hold definida somente por integração staff autorizada; debita o tesouro a cada 24 horas reais, inclusive abaixo de zero |
+| Saldo devedor | Representação contábil negativa do tesouro; depósitos e taxas recebidas amortizam automaticamente |
+| Salário | Valor exato definido por guarda a cada 30 minutos reais; descontado do tesouro e entregue ao inventário |
+| Falta de saldo ou guarda offline | Pagamento pendente; não cria dinheiro nem duplica ao recuperar |
+| Empréstimos | Somente Rei, presencialmente na agência do reino; um contrato aberto, tesouro não negativo |
 
-## Diário
+Alterar taxa não reinicia nem adianta a contagem. Zero também consome o período. Dívida contábil não cria pilha negativa de Septims. Saques e salários exigem saldo disponível. Cyrodiil informativo na UI não concede edição à realeza; o painel staff externo ainda precisa ligar a autorização oficial.
 
-[Histórico da entrega e pendências](diario.md)
+| Principal | Juros fixos | Juros em septims | Total | Prazo real |
+|---:|---:|---:|---:|---:|
+| 15.000 | 30% | 4.500 | 19.500 | 14 dias |
+| 30.000 | 40% | 12.000 | 42.000 | 21 dias |
+| 60.000 | 50% | 30.000 | 90.000 | 30 dias |
+
+O empréstimo entra no tesouro. Há quitação integral antecipada; no vencimento, o total é debitado inclusive com negativação. Não há juros compostos, parcelas ou multa adicional nessa candidata.
+
+## Cidadania, povoado e lealdade
+
+Somente o Rei registra ou remove cidadãos por Profile_ID. Cidadania é ilimitada e independente de Casa, guarda ou função. A compra de residência exige sete dias reais completos na hold, conferidos novamente no fechamento da compra. A [ponte de Residências](../residencias/README.md) foi testada contra o armazenamento upstream não modificado com transporte SQL simulado; não houve compra real no servidor externo.
+
+Lorde/Mão do Lorde escolhem a lealdade a uma Casa Maior reconhecida. O primeiro juramento é imediato; mudanças seguintes exigem **15 dias reais completos**, persistidos por Casa. Trocar Lorde, reconectar ou repetir o mesmo juramento não elimina a carência. Território do Rei mostra os povoados leais, sem mudar a hold geográfica ou transferir automaticamente negócios, membros ou guarda.
+
+## Alocação de banco e baú
+
+- **Banco:** Rei confirma a primeira localização; fica fixa por agência, inclusive após sucessão. Painel não oferece remover ou realocar. Localizações privadas existentes continuam válidas.
+- **Baú:** Lorde confirma uma alocação por mandato. Na troca real de Lorde, o sucessor recebe uma realocação do mesmo armazenamento, preservando itens e variantes. Renomear a Casa não libera movimentação. Um novo mandato de antigo titular recebe a mesma regra.
+- A implementação atual tem **uma reserva por Casa Menor**, alternável entre atendimento público e privado. Dois baús separados, citados no planejamento de 28/11, não estão implementados nesta entrega.
+- A ponte administrativa deve registrar a sucessão autenticada; editar o titular manualmente no arquivo não é um contrato de integração.
+
+## Castelos e outros sistemas
+
+A referência ADM1/REIS1/TABFIX1 cobre nove interiores e [28 pares de portas](levantamento-dos-castelos.md). Esta revisão de Casas não revalida essas portas nem os portões das cidades. Murais, Party, Trade, Bag e Tendas continuam módulos independentes; testes de distribuição não equivalem a aceite humano de todos eles.
+
+## Validação e próximo passo
+
+[Matriz e evidências](validacao-paineis-2026-12-01.md): 196 testes de Casas, 462 aprovações na distribuição, 12 perfis e 123 combinações de aba/resolução no servidor nativo isolado. Próximo: resolver a inicialização do cliente privado, observar os painéis no Skyrim, homologar dois jogadores e conectar os adaptadores oficiais de Residências/staff antes da implantação pública.
+
+[Diário](diario.md).

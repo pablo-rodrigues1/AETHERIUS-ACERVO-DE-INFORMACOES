@@ -221,3 +221,9 @@
 - `03-decisoes/ADR-0046-guildas-do-catalogo-de-profissoes.md` — Lista fechada de guildas do catálogo (Ferreiro/Curtidor/Alfaiate), grau pelo material, itens de guilda desativados até haver verificação de filiação.
 
 - `02-sistemas/guildas/entrega-dev-2026-11-30/entrega-e-evidencias.md` — Pacote H1, checksum, testes e limites da entrega.
+
+## Casas R23 — 01/12/2026
+
+- `02-sistemas/governos/validacao-paineis-2026-12-01.md` — Testes por perfil, servidor nativo, navegador e limites de aceite no Skyrim/público.
+- `02-sistemas/governos/entrega-casas-r23.md` — Pacotes privados/públicos, hashes, instalação, preservação e reversão.
+- `03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md` — Banco permanente e baú por mandato; regras da candidata e integração pendente.
