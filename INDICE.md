@@ -54,6 +54,8 @@
 - `02-sistemas/lobisomem/diario.md` — Diário do Lobisomem sincronizado.
 - `02-sistemas/olhar-sincronizado/README.md` — Olhar sincronizado: o boneco de cada jogador olha para quem ele mira (head tracking no multiplayer).
 - `02-sistemas/olhar-sincronizado/diario.md` — Diário do Olhar sincronizado.
+- `02-sistemas/montaria/README.md` — Montaria sincronizada: cavalos montáveis no multiplayer (host do cavalo para quem monta).
+- `02-sistemas/montaria/diario.md` — Diário da Montaria sincronizada.
 - `02-sistemas/ocarina/README.md` — Ocarina só com música: notas, músicas, modo automático, sem poderes.
 - `02-sistemas/ocarina/diario.md` — Diário da Ocarina.
 - `02-sistemas/sons-das-telas/README.md` — Sons do Skyrim nos cliques das telas (UI Meridian, criação de personagem e navegador do SkyMP; cliques, teclas, arrastar e barras).
@@ -161,6 +163,7 @@
 - `07-guia-da-staff/dungeons/inimigos-e-masmorras.md` — Respawn no mundo aberto e gerações/reset das masmorras.
 - `07-guia-da-staff/itens/manutencao-de-equipamentos.md` — Kits de manutenção, cargas, penalidade e /manutencao.
 - `07-guia-da-staff/perguntas-frequentes/olhar-dos-jogadores.md` — Para onde os jogadores olham (em teste): a cabeça vira para quem o jogador mira.
+- `07-guia-da-staff/perguntas-frequentes/cavalos.md` — Cavalos no servidor (em teste): montar, dono do cavalo e `/cavalo criar`.
 - `07-guia-da-staff/perguntas-frequentes/interface-northstar.md` — A interface nova (Northstar) em linguagem simples: telas do Skyrim, TAB, mapa político e bancadas.
 - `07-guia-da-staff/perguntas-frequentes/tecla-ponto-e-virgula-constelacao.md` — A tecla ; abre a constelação: causa e o que fazer se continuar.
 - `07-guia-da-staff/sobrenatural/lobisomem.md` — Como funciona o lobisomem (em teste): transformação, tamanho, prata.

@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-01 — Montaria sincronizada (cavalos) e correção do olhar
+
+Cavalos montáveis no multiplayer: o servidor reconhece o cavalo pela raça e passa o controle (host) para quem monta; os outros PCs põem o boneco do cavaleiro na sela. Dono e cavalo ocupado respeitados; `/cavalo criar` para a staff. Testes C++ 3/3, JS 11/11, boot local; sem teste em jogo. Olhar sincronizado: o z ia em `Variable10` e congelava o boneco remoto abaixo de -999; agora em `Variable05` (DLL e JS juntos). [Montaria](../02-sistemas/montaria/README.md).
+
 ## 2026-12-01 — Casas R23 e continuidade pública R12
 
 R23 instalada no privado: 20 membros, guarda 60, cidadania, lealdade de 15 dias, taxa Rei/Mão/Moeda, tesouro negativo e tributos. Banco fixo inclusive após sucessão; novo Lorde pode realocar o mesmo baú uma vez. 196 testes de Casas, 462 aprovações na distribuição e cinco pulos; 12 perfis/123 vistas com autoridade nativa. Cliente Skyrim não concluiu a inicialização; público, dois humanos e integrações reais pendentes. Apenas documentação publicada. [Entrega](../02-sistemas/governos/entrega-casas-r23.md), [ADR-0047](../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md).

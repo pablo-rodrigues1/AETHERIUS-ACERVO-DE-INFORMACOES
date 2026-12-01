@@ -25,7 +25,8 @@ Cada sistema tem sua própria pasta (`kebab-case`):
 | [AetheriusUI Northstar](northstar/README.md) | em-teste | pablo-rodrigues1 | [pablo-rodrigues1/AetheriusUI_Northstar](https://github.com/pablo-rodrigues1/AetheriusUI_Northstar) (ainda não publicado) — Norden UI, nativo-primeiro, mod único; só no ambiente local de teste | 2026-11-29 |
 | [Sobrenatural (Maldições)](sobrenatural/README.md) | em-teste | pablo-rodrigues1, kdu | Entrega_Sobrenatural_21_11 definitiva, aprovada pelo Neon; repositório atualizado. Correções do bug search de 24/11 revisadas em 25/11 (revisão 2: M4 corrigido para vampiros/feras). Pendentes: integração pelo dev oficial e testes em jogo | 2026-11-25 |
 | [Lobisomem sincronizado](lobisomem/README.md) | em-teste | kdu | pacote separado (patches sobre aetherius-server v0.38) | 2026-11-14 |
-| [Olhar sincronizado](olhar-sincronizado/README.md) | em-teste | kdu | kit de teste local (gamemode/olhar-service.js) | 2026-11-17 |
+| [Olhar sincronizado](olhar-sincronizado/README.md) | em-teste | kdu | kit de teste local (gamemode/olhar-service.js) | 2026-12-01 |
+| [Montaria sincronizada (cavalos)](montaria/README.md) | em-desenvolvimento | kdu, mercurius17 | pacote separado (patch C++ + gamemode sobre aetherius-server v0.38) | 2026-12-01 |
 | [Ocarina (só música)](ocarina/README.md) | em-teste | kdu | pacote separado (mod + patch sobre aetherius-server v0.38) | 2026-11-14 |
 | [Sons nas telas](sons-das-telas/README.md) | em-teste | kdu | pacote separado (patch sobre aetherius-client v0.38) | 2026-11-20 |
 | [Túnica do Herói](tunica-do-heroi/README.md) | em-teste | kdu | pacote separado (mod com plugin próprio) | 2026-11-14 |

@@ -10,6 +10,12 @@ relacionados: [README.md]
 
 # Diário do Olhar sincronizado
 
+## 2026-12-01 (kdu / Claude Opus 5.5)
+- **Bug:** o olhar nativo gravava o z do ponto em `Variable10`. O SkyMP (`movementApply.ts`) não move o boneco quando `Variable10 < -999` (trava do ragdoll); em Whiterun (z ~ -3600) o boneco de quem olhava para algo congelava para os outros. Encontrado ao fazer a montaria, que usa essa mesma trava.
+- **Feito:** z agora em `Variable05` no `olhar/client.js` e na `AetheriusOlhar.dll` (recompilada). Teste novo proíbe `Variable10`; 15/15. Kit, Downloads e mod TESTE DANO atualizados (backup `*.pre-var05`).
+- **Atenção:** a DLL já está no mod oficial `AETHERIUS - UI CORE` (30/11). DLL e JS novos precisam ir juntos.
+- **Bloqueios:** nenhum
+
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
