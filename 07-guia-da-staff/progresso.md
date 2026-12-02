@@ -27,7 +27,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 4 · 🟢 4 · 🟡 17 · 📝 4 · ⚪ 1 · ⛔ 0
+**Visão geral:** ✅ 4 · 🟢 4 · 🟡 18 · 📝 4 · ⚪ 1 · ⛔ 0
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
@@ -65,6 +65,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
 | Lobisomem sincronizado | 🟢 | Visto em jogo, com grito, coração e tela vermelha; falta teste com 2 jogadores e aplicar no oficial | 14/11/2026 |
+| [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Pelagens individuais foram especificadas; falta desenvolver e testar com dois jogadores | 01/12/2026 |
 | [Olhar dos jogadores (head tracking)](perguntas-frequentes/olhar-dos-jogadores.md) | 🟡 | Feito no servidor de teste: todo mundo vê para onde cada um olha (câmera, pessoas e até o vazio), sem encarar quem chega perto. Corrigido em 17/11: o boneco girava o corpo inteiro em vez de só a cabeça. Corrigido em 01/12: quem estava olhando para algo podia ficar congelado para os outros (em Whiterun, por exemplo); a DLL e o script novos vão juntos. Falta teste com 2 jogadores | 01/12/2026 |
 | [Cavalos (montaria)](perguntas-frequentes/cavalos.md) | 🟡 | Feito no servidor de teste: "E" no cavalo monta, quem monta controla o cavalo e todos veem a pessoa na sela; cavalo com dono só aceita o dono. Agora dá para **comprar cavalos com ouro** (`/cavalo comprar`), com 30 cavalos, incluindo unicórnios e cavalos míticos (preços provisórios). Falta testar em jogo com 2 jogadores | 01/12/2026 |
 | [Ocarina (só música)](../02-sistemas/ocarina/README.md) | 🟡 | Item novo: tocar notas e músicas da Zelda, sem poderes; falta testar em jogo | 14/11/2026 |
@@ -85,6 +86,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **01/12/2026:** Pelagens dos lobisomens especificadas: escolha permanente na tela Sobrenatural; Branca da Primeira Besta e Preta de líderes Alfa só pela staff. Ainda não estão implementadas. [Demanda](../02-sistemas/sobrenatural/demanda-pelagens-lobisomem.md).
 - **01/12/2026 (noite):** Cavalos: **alforje** (tecla Y, os itens ficam salvos) e **chamar o cavalo** (segurar Y). Tudo no servidor de teste, com roteiro pronto para o Mercurius testar.
 - **01/12/2026 (tarde):** Cavalos: compra com ouro (`/cavalo lista` e `/cavalo comprar`), com 30 cavalos, entre eles unicórnios, zebra e cavalos míticos do mod Witcher Horse Expansion. Tudo no servidor de teste; os preços ainda vão ser definidos.
 - **01/12/2026:** Documentação: corrigidos 91 cabeçalhos ausentes, 15 índices README e três títulos YAML. Textos técnicos e fases dos sistemas preservados; [registro da manutenção](../05-processos/correcao-cabecalhos-2026-12-01.md).
@@ -94,7 +96,4 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **29/11/2026:** Interface nova (Northstar) registrada. No servidor de teste: Artífice faz picaretas, forcados, bolsa de alquimista e tochas; Alfaiate faz ataduras (1 couro vira 2); a Picareta Nórdica é só do Ferreiro Mestre e serve para minerar; o Herbalista agora cuida de 107 plantas (60 s agachado, volta em 72 h). O Fazendeiro usa forcado, não enxada.
 - **28/11/2026:** Guildas: os painéis passam para o kdu; Melekyy segue com Casas, Reis e Lords. Novidades combinadas: Guilda dos Ladrões com cofre e contrabandista, Vigilantes de Stendarr, Dawnguard e sanções semanais pagas pelas capitais, levadas numa carroça escoltada que os Ladrões podem assaltar. Nada disso está pronto ainda.
 - **28/11/2026:** Casas e Reis (Melekyy): Casa passa a 20 membros (guarda segue 60), IPTU a cada 15 dias, "Registrar cidadão" (compra de construção após 7 dias) e painel do Lorde sem guarda, com baú público e do Lorde.
-- **25/11/2026:** Correções do bug search de 24/11 revisadas: a correção do "traço de nórdico" tiraria habilidades da própria raça de vampiros e lobisomens. Corrigido antes de ir ao ar. Magias contínuas, bordas pretas e visão duplicada do vampiro também reforçadas. Falta testar em jogo.
-- **18/11/2026:** Profissões: documentação técnica completa do `AetheriusGameplayCore` (governador, coleta, artesanato, refino, encantamento fora da Alpha, balanceamento e migrations `0013`/`0014`) e guias simples da Staff publicados no Acervo.
-- **15/11/2026:** Cabelos e capas com física: 910 cabelos com mechas (franja, laterais, costas) e capas balançando, sem atravessar o corpo. Pergaminho que não ia para a mão corrigido. Ataque travando depois de trocar a aparência ainda em investigação.
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*

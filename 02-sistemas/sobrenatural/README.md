@@ -6,9 +6,9 @@ fase: em-teste
 responsaveis: [pablo-rodrigues1, kdu]
 repositorio: https://github.com/pablo-rodrigues1/Aetherius_Sobrenatural
 depende_de: [../ui-core/README.md, ../painel-adm/README.md, ../gameplay-core/README.md, ../lobisomem/README.md]
-atualizado: 2026-11-21
+atualizado: 2026-12-01
 tags: [sobrenatural, maldicoes, vampirismo, licantropia, bruxaria, ui-core, servidor]
-relacionados: [etapa-2-transformacao-forcada.md, ../../03-decisoes/ADR-0020-sobrenatural-transformacao-forcada.md, diario.md, especificacao.md, direcao-de-arte.md, proposta-textos.md, ../lobisomem/README.md]
+relacionados: [etapa-2-transformacao-forcada.md, ../../03-decisoes/ADR-0020-sobrenatural-transformacao-forcada.md, ../../03-decisoes/ADR-0049-pelagens-reservadas-dos-lobisomens.md, demanda-pelagens-lobisomem.md, diario.md, especificacao.md, direcao-de-arte.md, proposta-textos.md, ../lobisomem/README.md]
 ---
 
 # Sobrenatural (Maldições e Pragas)
@@ -22,6 +22,7 @@ Três maldições externas a Classe e Profissão: Vampirismo, Licantropia e Brux
 - **Como funciona:** [funcionamento.md](funcionamento.md) (base do sistema e funcionalidades validadas em jogo).
 - **Códex das Pragas** (regras e roleplay para jogadores, PDF): `docs/Codex_das_Pragas.pdf` no repositório.
 - Lobisomem: construído **a partir do pacote de kdu** ([Lobisomem sincronizado](../lobisomem/README.md)), que é dono da forma da fera.
+- **Pelagens individuais:** [demanda técnica de 01/12](demanda-pelagens-lobisomem.md), ainda sem implementação; inclui escolha única, Branca exclusiva da Primeira Besta, Meia-Noite para Alfa de RP e renomeação dos estágios.
 - UI Core: módulo `supernatural` (rota `/supernatural`, slot radial 8).
 
 ## Escopo

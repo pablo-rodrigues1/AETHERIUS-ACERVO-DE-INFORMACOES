@@ -38,6 +38,7 @@
 - `02-sistemas/northstar/diario.md` — Diário da Northstar.
 - `02-sistemas/sobrenatural/README.md` — Sobrenatural: maldições (vampiro, lobisomem, bruxa), setagem pelo painel, keyword no servidor, 6 estágios até 2M XP, UI.
 - `02-sistemas/sobrenatural/funcionamento.md` — Como o sistema funciona (técnico e conceitual), base e funcionalidades validadas em jogo.
+- `02-sistemas/sobrenatural/demanda-pelagens-lobisomem.md` — Demanda técnica de pelagens individuais, reservas Branca/Meia-Noite, autoridade do servidor e pacote de entrega.
 - `02-sistemas/sobrenatural/entrega-21-11-integracao-oficial.md` — Guia de integração da entrega definitiva de 21/11.
 - `02-sistemas/sobrenatural/especificacao.md` — Transcrição da planilha de maldições e regras do dev.
 - `02-sistemas/sobrenatural/direcao-de-arte.md` — Padrão visual e análise das referências de UI (estágios, Disciplinas).
@@ -124,6 +125,7 @@
 - `03-decisoes/ADR-0026-cenario-ghostshelf-isolado-no-privado.md` — Ghostshelf copiado para o privado com origem intacta, patch isolado e carregamento nativo conferido, sem mudar Guildas.
 - `03-decisoes/ADR-0027-ceu-sincronizado-pelo-gamedayspassed.md` — Servidor envia GameDaysPassed sempre para lua e estrelas iguais a todos e coerentes com a Lua Cheia de Masser.
 - `03-decisoes/ADR-0028-sobrenatural-esp-unificado.md` — ESPFE e pasta de jogo únicos do Sobrenatural, com ordem oficial preservada.
+- `03-decisoes/ADR-0049-pelagens-reservadas-dos-lobisomens.md` — Branca exclusiva da Primeira Besta, Meia-Noite por Alfa de RP e progressão sem cargos de matilha.
 - `03-decisoes/ADR-0029-estacoes-por-profissao-e-bancadas-compartilhadas.md` — Cada estação só para a profissão certa; Forja/Curtume compartilhados abrem a oficina da profissão do jogador.
 - `03-decisoes/ADR-0030-fundicao-do-minerador-fora-do-governador.md` — Fundição do Minerador como serviço próprio, 3 de cada minério por lingote.
 - `03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md` — Fazendas por raio, pools por posse editáveis sem recompilar e adaptador de posse dinâmica.

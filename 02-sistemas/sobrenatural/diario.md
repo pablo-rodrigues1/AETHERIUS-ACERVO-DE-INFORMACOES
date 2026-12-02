@@ -11,6 +11,14 @@ metadados_atualizados: 2026-12-01
 
 # Diário — Sistema Sobrenatural
 
+## 2026-12-01 — Demanda de pelagens individuais
+
+- **Feito:** especificada a escolha única de pelagem por personagem, Apex original até a escolha, reservas Branca/Meia-Noite via F7, autoridade do servidor, sincronização por ator, renomeação dos estágios e pacote final autossuficiente. Inspecionados código espelhado do servidor/cliente e mesh/textura vencedores do Apex pelo houseCARL, sem alteração do modpack.
+- **Decisão do dev:** Branca exclusiva da Primeira Besta; Preta (Meia-Noite) para Alfa de RP via painel; escolha comum permanente; estágio de XP sem nomes de cargos. [ADR-0049](../../03-decisoes/ADR-0049-pelagens-reservadas-dos-lobisomens.md).
+- **Próximo:** os DEVs fecharem o catálogo e a técnica de variante por ator, implementarem, revisarem por outro modelo e testarem com dois clientes. [Demanda completa](demanda-pelagens-lobisomem.md).
+- **Limite:** esta entrada documenta uma demanda; nenhuma pelagem nova ou renomeação está implementada/homologada.
+- **Revisão:** Gemini Neon indisponível por cota; Claude Opus 5.5 Low aprovou a direção e apontou três lacunas aceitas e incorporadas: lock global da Branca, checks de raça variante e armazenamento da escolha fora do objeto apagado por `remove()`. Parecer e resposta do autor constam na demanda §8.1.
+
 ## 2026-12-01 — Regularização editorial dos cabeçalhos
 
 Confirmados e corrigidos os 91 documentos do sistema sem frontmatter. Responsáveis continuam pablo-rodrigues1 e kdu; fase em teste preservada. A manutenção global também acrescentou cabeçalhos a 15 índices README. Os textos técnicos foram preservados; não houve alteração de código ou aceite de gameplay. [Auditoria](../../05-processos/correcao-cabecalhos-2026-12-01.md).

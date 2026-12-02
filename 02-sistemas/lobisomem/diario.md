@@ -3,7 +3,7 @@ titulo: Diário do Lobisomem sincronizado
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-11-14
+atualizado: 2026-12-01
 tags: [diario, lobisomem]
 relacionados: [README.md]
 ---
@@ -12,6 +12,10 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-01 — Impacto da demanda de pelagens
+
+- [Demanda do Sobrenatural](../sobrenatural/demanda-pelagens-lobisomem.md) prevê variantes visuais individuais sobre a forma atualmente controlada por `werewolf-service.js`. O código e o pacote de kdu não foram alterados nesta etapa. Os DEVs devem provar a replicação por ator sem quebrar a raça, a recuperação, a animação e o dano da fera antes da integração.
 
 ## 2026-11-15 (pablo-rodrigues1 / Claude Opus 5.5)
 - **Feito:** o sistema [Sobrenatural](../sobrenatural/README.md) passa a usar este pacote como base do lobisomem. Ele acrescenta setagem pelo painel, keyword no servidor, progressão (6 estágios), perks e UI. A forma da fera continua sendo deste sistema.
