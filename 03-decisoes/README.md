@@ -69,3 +69,5 @@ Registros imutáveis de decisões. Para alterar uma decisão, crie um novo ADR q
 - [ADR-0045](ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md) — Catálogo do Artífice v2: Novato e Aprendiz (revoga itens 2–4 do ADR-0040), 30/11/2026.
 - [ADR-0046](ADR-0046-guildas-do-catalogo-de-profissoes.md) — Guildas do catálogo de profissões (lista fechada, grau pelo material, filiação pendente), 01/12/2026.
 - [ADR-0049](ADR-0049-pelagens-reservadas-dos-lobisomens.md) — Pelagens Branca/Meia-Noite reservadas por RP e estágios sem cargos de matilha (01/12/2026).
+
+- [ADR-0051](ADR-0051-comercios-privado-derivado-de-residencias.md) — Candidato comercial privado derivado do Residências de Mirak: cinco funcionários e estoque individual, 02/12/2026.

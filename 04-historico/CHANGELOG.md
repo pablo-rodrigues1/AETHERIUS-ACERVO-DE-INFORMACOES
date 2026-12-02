@@ -124,3 +124,9 @@ Mudanças relevantes por versão, da mais recente para a mais antiga. Formato ba
 
 
 - **2026-11-20 — Sobrenatural:** resposta aos seis achados Neon e candidato local de Garra, Ala de Sangue, Asas e sons do Lorde (`7658200`, `bb2510a`). Testes automatizados concluídos, reconfirmação e jogo pendentes. [Investigação](../02-sistemas/sobrenatural/investigacoes/investigacao-20-11-lorde-poderes.md).
+
+## 2026-12-02 — Laboratório e Comércios (Melekyy)
+
+- ADR-0051 registra o candidato comercial derivado do Residências de Mirak, isolado do residencial original.
+- 1054 testes automatizados aprovados; bolsa aprovada em roteiro próprio; painéis de 12 perfis e finanças nativas aprovados em ambiente isolado. Cliente privado ainda em diagnóstico de abertura, sem aceite em jogo.
+- Novo inicializador privado preparado, preservando o servidor público.
