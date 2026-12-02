@@ -82,3 +82,10 @@ Registrada a especificação **revisão 3 de 13/11** no acervo. Cinco projetos p
 Próximo passo: Definir as políticas de crédito e aluguel e os parâmetros do ritual.
 
 [Documentação do sistema](README.md)
+
+## 2026-12-02 — Reconstrução privada e Comércios (Melekyy / Codex)
+
+- Autorizada pelo usuário a nova instalação privada após a remoção anterior. Original Steam/Aetherius preservado.
+- Comércios usará como base Residências 0.5.3 de Mirak (eksmurf), em cópia independente, com funcionários. Planejamento de koy/ADR-0005 preservado.
+- Iniciada recuperação dos módulos disponíveis. Loja e Painel ADM retornam acesso indisponível; não há comprovação de restauração integral ou de teste humano nesta etapa.
+- Regras comerciais ainda indefinidas não herdarão automaticamente o IPTU residencial.

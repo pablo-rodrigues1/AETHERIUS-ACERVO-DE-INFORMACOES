@@ -97,3 +97,7 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **29/11/2026:** Interface nova (Northstar) registrada. No servidor de teste: Artífice faz picaretas, forcados, bolsa de alquimista e tochas; Alfaiate faz ataduras (1 couro vira 2); a Picareta Nórdica é só do Ferreiro Mestre e serve para minerar; o Herbalista agora cuida de 107 plantas (60 s agachado, volta em 72 h). O Fazendeiro usa forcado, não enxada.
 - **28/11/2026:** Guildas: os painéis passam para o kdu; Melekyy segue com Casas, Reis e Lords. Novidades combinadas: Guilda dos Ladrões com cofre e contrabandista, Vigilantes de Stendarr, Dawnguard e sanções semanais pagas pelas capitais, levadas numa carroça escoltada que os Ladrões podem assaltar. Nada disso está pronto ainda.
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
+
+## 02/12 — Reconstrução privada em andamento
+
+O ambiente anterior foi removido. A pedido do usuário, um novo laboratório está sendo montado com os módulos disponíveis; isso não altera o servidor público. Comércios partirá do Residências de Mirak e usará funcionários, preservando o residencial original. A implantação e os testes ainda não foram concluídos.

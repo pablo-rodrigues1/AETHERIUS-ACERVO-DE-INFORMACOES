@@ -85,3 +85,5 @@ flowchart LR
 ```
 
 <!-- Sobrenatural 15/11: continuação por origem, integração Bruxaria e poderes JS em desenvolvimento local; revisão Terra e teste humano pendentes. -->
+
+**02/12 — Reconstrução em andamento:** novo laboratório privado autorizado; Comércios será derivado do Residências de Mirak, separado do original. Instalação e testes ainda em execução; Loja/ADM sem acesso aos repositórios.
