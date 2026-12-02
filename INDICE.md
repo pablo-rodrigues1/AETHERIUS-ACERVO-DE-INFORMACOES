@@ -336,3 +336,5 @@ Documentos regularizados que ainda não tinham entrada no índice:
 - `03-decisoes/ADR-0050-remocao-do-privado-e-entrega-de-continuidade.md` — Preservação do conhecimento após exclusão e nova autorização de reconstrução.
 
 - `02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md` — Cópia privada de Residências de Mirak para Comércios: cinco funcionários, estoque individual e finanças comerciais suspensas.
+
+- `03-decisoes/ADR-0051-comercios-privado-derivado-de-residencias.md` — Candidato privado comercial independente, cinco funcionários e finanças automáticas desativadas.
