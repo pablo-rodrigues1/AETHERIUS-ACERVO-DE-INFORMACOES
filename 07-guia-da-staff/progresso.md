@@ -101,3 +101,7 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 ## 02/12 — Reconstrução privada em andamento
 
 O ambiente anterior foi removido. A pedido do usuário, um novo laboratório está sendo montado com os módulos disponíveis; isso não altera o servidor público. Comércios partirá do Residências de Mirak e usará funcionários, preservando o residencial original. A implantação e os testes ainda não foram concluídos.
+
+## 02/12 — Comércios e novo privado
+
+Existe agora um piloto privado baseado no Residências de Mirak: o titular da Bannered Mare pode cadastrar até cinco funcionários e escolher quem acessa o estoque. Não cobra imposto comercial nem paga salários automaticamente nesta etapa, por escolha do usuário. A residência Breezehome continua separada, com suas regras próprias. Os testes comerciais passaram; a abertura do jogo está sendo corrigida após falha de um mod opcional. Loja/ADM e a restauração integral dos sistemas oficiais não estão confirmados. [Detalhes](../02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md).

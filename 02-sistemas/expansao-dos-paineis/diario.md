@@ -89,3 +89,12 @@ Próximo passo: Definir as políticas de crédito e aluguel e os parâmetros do 
 - Comércios usará como base Residências 0.5.3 de Mirak (eksmurf), em cópia independente, com funcionários. Planejamento de koy/ADR-0005 preservado.
 - Iniciada recuperação dos módulos disponíveis. Loja e Painel ADM retornam acesso indisponível; não há comprovação de restauração integral ou de teste humano nesta etapa.
 - Regras comerciais ainda indefinidas não herdarão automaticamente o IPTU residencial.
+
+## 2026-12-02 — Laboratório reconstruído e Comércios inicial (Melekyy / Codex)
+
+- Novo servidor isolado iniciado com Casas/Bancos, Residências e Comércios; morte, social, roubo, bolsa, murais, Tendas, Guildas, transformações e sincronização carregados no primeiro boot completo. Isso não altera o servidor público.
+- Comércios deriva de Residências 0.5.3 de Mirak/eksmurf, com cinco funcionários e acesso individual ao estoque. Imposto/salário automático desativados por confirmação do usuário. Sete testes comerciais e 31 testes SQL residenciais aprovados; fonte residencial intacta.
+- Preparadas Casa de Solitude, Casa Menor de Dragon Bridge, Breezehome e Bannered Mare como cadastros independentes.
+- Criado inicializador privado. Cliente abriu a tela de carregamento, mas caiu em AnimatedInteractions.dll; componente opcional desativado apenas no privado, nova abertura em andamento. Não declarar homologação em jogo ou com dois jogadores.
+- Loja e Painel ADM indisponíveis nos repositórios consultados. GameplayCore consultado; sua implantação completa depende dos contratos nativos do fork oficial, não comprovados neste laboratório.
+- Detalhes: [Comércios privado](../expansao-dos-paineis/comercios-privado-2026-12-02.md).

@@ -334,3 +334,5 @@ Documentos regularizados que ainda não tinham entrada no índice:
 - `02-sistemas/governos/guia-completo-reis-lordes-2026-12-02.md` — Guia detalhado em 17 seções dos painéis, economia e integração.
 - `02-sistemas/governos/encerramento-privado-e-entrega-2026-12-02.md` — Remoção, ZIP, pendências e solicitação do novo laboratório.
 - `03-decisoes/ADR-0050-remocao-do-privado-e-entrega-de-continuidade.md` — Preservação do conhecimento após exclusão e nova autorização de reconstrução.
+
+- `02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md` — Cópia privada de Residências de Mirak para Comércios: cinco funcionários, estoque individual e finanças comerciais suspensas.
