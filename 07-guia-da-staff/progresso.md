@@ -3,7 +3,7 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-01
+atualizado: 2026-12-02
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
@@ -76,7 +76,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | NPCs travando (IA quebrada) | 🟡 | Investigando: falta reproduzir com o kit de teste que registra a causa | 14/11/2026 |
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 | Revisar e testar em jogo os poderes e sons da forma de Lorde Vampiro | 20/11/2026 |
-| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | IPTU R24 testado no privado; cliente humano e integração pública pendentes | 01/12/2026 |
+| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | Privado anterior removido; guia entregue e novo laboratório solicitado | 01/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 📝 | Detalhar os contratos dos projetos, incluindo COMÉRCIO | 15/11/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
 | [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | 1.6.0 (kdu): construção L, Sacramento, Stendarr, Dawnguard, portais e marca de roubado; 195 testes, sem teste em jogo nem liberação | 30/11/2026 |
@@ -86,6 +86,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **02/12/2026:** Laboratório privado anterior removido para liberar espaço; fontes preservados e guia de Reis/Lordes entregue. Novo laboratório e Comércios derivado de Residências solicitados.
 - **01/12/2026:** Pelagens dos lobisomens especificadas: escolha permanente na tela Sobrenatural; Branca da Primeira Besta e Preta de líderes Alfa só pela staff. Ainda não estão implementadas. [Demanda](../02-sistemas/sobrenatural/demanda-pelagens-lobisomem.md).
 - **01/12/2026 (noite):** Cavalos: **alforje** (tecla Y, os itens ficam salvos) e **chamar o cavalo** (segurar Y). Tudo no servidor de teste, com roteiro pronto para o Mercurius testar.
 - **01/12/2026 (tarde):** Cavalos: compra com ouro (`/cavalo lista` e `/cavalo comprar`), com 30 cavalos, entre eles unicórnios, zebra e cavalos míticos do mod Witcher Horse Expansion. Tudo no servidor de teste; os preços ainda vão ser definidos.
@@ -95,5 +96,4 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **01/12/2026:** Casas R23: banco permanente por agência e baú por mandato; 20 membros, cidadania e lealdade, dívida/tributos. 462 testes aprovados e cinco pulos; cliente Skyrim e público ainda sem aceite.
 - **29/11/2026:** Interface nova (Northstar) registrada. No servidor de teste: Artífice faz picaretas, forcados, bolsa de alquimista e tochas; Alfaiate faz ataduras (1 couro vira 2); a Picareta Nórdica é só do Ferreiro Mestre e serve para minerar; o Herbalista agora cuida de 107 plantas (60 s agachado, volta em 72 h). O Fazendeiro usa forcado, não enxada.
 - **28/11/2026:** Guildas: os painéis passam para o kdu; Melekyy segue com Casas, Reis e Lords. Novidades combinadas: Guilda dos Ladrões com cofre e contrabandista, Vigilantes de Stendarr, Dawnguard e sanções semanais pagas pelas capitais, levadas numa carroça escoltada que os Ladrões podem assaltar. Nada disso está pronto ainda.
-- **28/11/2026:** Casas e Reis (Melekyy): Casa passa a 20 membros (guarda segue 60), IPTU a cada 15 dias, "Registrar cidadão" (compra de construção após 7 dias) e painel do Lorde sem guarda, com baú público e do Lorde.
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*

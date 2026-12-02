@@ -3,7 +3,7 @@ titulo: Diário de Residências e IPTU
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-01
+atualizado: 2026-12-02
 tags: [aetherius]
 relacionados: []
 ---
@@ -13,6 +13,10 @@ relacionados: []
 ## Resumo
 
 Histórico documental de Residências e IPTU, com a base de integração e o próximo passo.
+
+## 2026-12-02 — Ambiente privado anterior removido e nova implantação solicitada
+
+Remoção das instalações privadas confirmada; fontes e entregas preservados. ZIP completo de Reis/Lordes conferido com 462 aprovações e cinco pulos. O proprietário pediu em seguida novo laboratório, com Residências original e Comércios derivado com funcionários. [Registro e limites](../governos/encerramento-privado-e-entrega-2026-12-02.md).
 
 ## 2026-12-01 — Integração privada pelo lado de Casas
 

@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-01
+atualizado: 2026-12-02
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-02 — Encerramento do privado anterior e entrega de continuidade
+
+Instalações privadas removidas, fontes preservados, guia de Reis/Lordes em ZIP com 17 seções e suíte portátil aprovada (462 + cinco pulos). Reconstrução solicitada em seguida, incluindo Comércios a partir de Residências. [Registro](../02-sistemas/governos/encerramento-privado-e-entrega-2026-12-02.md).
 
 ## 2026-12-01 — Cabeçalhos do Acervo regularizados
 

@@ -328,3 +328,9 @@ Documentos regularizados que ainda não tinham entrada no índice:
 - `07-guia-da-staff/progressao/README.md` — Progressao.
 - `07-guia-da-staff/regras-de-roleplay/README.md` — Regras de roleplay.
 - `07-guia-da-staff/sobrenatural/README.md` — Sobrenatural.
+
+## Continuidade após remoção do privado — 02/12/2026
+
+- `02-sistemas/governos/guia-completo-reis-lordes-2026-12-02.md` — Guia detalhado em 17 seções dos painéis, economia e integração.
+- `02-sistemas/governos/encerramento-privado-e-entrega-2026-12-02.md` — Remoção, ZIP, pendências e solicitação do novo laboratório.
+- `03-decisoes/ADR-0050-remocao-do-privado-e-entrega-de-continuidade.md` — Preservação do conhecimento após exclusão e nova autorização de reconstrução.

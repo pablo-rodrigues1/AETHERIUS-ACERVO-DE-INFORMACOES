@@ -3,7 +3,7 @@ titulo: Governos, Reis, Lords e castelos
 tipo: sistema
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-01
+atualizado: 2026-12-02
 tags: [governos, casas, bancos, northstar]
 relacionados: [iptu-privado-r24.md, diario.md, validacao-paineis-2026-12-01.md, entrega-casas-r23.md, ../../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md, ../../03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md]
 fase: em-teste
@@ -14,6 +14,8 @@ depende_de: [../residencias/README.md, ../northstar/README.md]
 # Governos, Reis, Lords e castelos
 
 ## Resumo
+
+**02/12/2026:** ambiente privado anterior removido a pedido do proprietário; projetos preservados e nova implantação solicitada em seguida. [Entrega e estado atual](encerramento-privado-e-entrega-2026-12-02.md), [guia completo](guia-completo-reis-lordes-2026-12-02.md). As provas privadas abaixo descrevem o ambiente anterior.
 
 Melekyy responde pelos painéis de Casas/Reis/Lords e pelo banco do reino. A [R24 privada de IPTU](iptu-privado-r24.md) conecta Residências ao PostgreSQL real e passou no gancho da porta do servidor principal. A base **Casas R23**, incluída no **SkyPaineis público R12**, é a entrega anterior, validada em servidor SkyMP nativo e navegador. O cliente Skyrim não concluiu a inicialização na rodada R23; não houve aceite visual humano na R24. Instalação pública e aceite em jogo permanecem pendentes.
 

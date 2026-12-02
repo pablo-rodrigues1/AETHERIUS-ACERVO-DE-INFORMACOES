@@ -3,7 +3,7 @@ titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-01
+atualizado: 2026-12-02
 tags: [aetherius]
 relacionados: []
 ---
@@ -13,6 +13,10 @@ relacionados: []
 ## Resumo
 
 Histórico documental de Governos, Jarl e castelos, com a base de integração e o próximo passo.
+
+## 2026-12-02 — Ambiente privado anterior removido e nova implantação solicitada
+
+Remoção das instalações privadas confirmada; fontes e entregas preservados. ZIP completo de Reis/Lordes conferido com 462 aprovações e cinco pulos. O proprietário pediu em seguida novo laboratório, com Residências original e Comércios derivado com funcionários. [Registro e limites](encerramento-privado-e-entrega-2026-12-02.md).
 
 ## 2026-12-01 — IPTU R24 instalado e testado no privado (Melekyy / Codex)
 

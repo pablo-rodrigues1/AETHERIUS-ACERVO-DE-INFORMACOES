@@ -24,6 +24,8 @@ Cada sistema tem sua própria pasta (`kebab-case`):
 
 ## Quadro de status
 
+**02/12 — Laboratório de Melekyy:** instalações privadas anteriores removidas; código preservado, guia entregue e reconstrução solicitada. [Estado do ambiente](governos/encerramento-privado-e-entrega-2026-12-02.md). Isso não desativa servidores de outros desenvolvedores ou o servidor público.
+
 Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-processos/correcao-cabecalhos-2026-12-01.md), com fases, responsáveis de desenvolvimento e pendências de implantação preservados.
 
 > Atualizado pelas IAs a cada envio (REGRAS 10.2). Fases: planejado · em-desenvolvimento · em-teste · em-producao.
