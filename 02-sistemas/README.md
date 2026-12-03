@@ -89,3 +89,6 @@ flowchart LR
 **02/12 — Reconstrução em andamento:** novo laboratório privado autorizado; Comércios será derivado do Residências de Mirak, separado do original. Instalação e testes ainda em execução; Loja/ADM sem acesso aos repositórios.
 
 **02/12 — Comércios privado em teste:** [implementação derivada do Residências de Mirak](expansao-dos-paineis/comercios-privado-2026-12-02.md), cinco funcionários e estoque individual; sem imposto/salário automático. Servidor privado reconstruído; cliente em diagnóstico, público inalterado.
+
+
+**03/12 — Imóveis privado 0.3.0:** [Comércios](expansao-dos-paineis/comercios-privado-2026-12-02.md) com cinco funcionários, IPTU/revenda/retomada residencial e compra após sete dias reais de cidadania na capital. Seletor servidor para ADM externo; cinco painéis com tema Northstar. Instalado no privado e testes isolados aprovados; clique Skyrim, dois humanos e público pendentes. Planejamento oficial de koy não substituído.

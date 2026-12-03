@@ -11,6 +11,28 @@ relacionados: [comercio-empresas-e-profissoes.md, diario.md, ../residencias/READ
 
 # Comércios — implementação privada de testes
 
+## Estado atual — privado 0.3.0, 03/12/2026
+
+Esta seção substitui os limites das etapas históricas abaixo **somente no laboratório privado**. Não altera o planejamento oficial COMÉRCIO de koy nem comprova implantação pública.
+
+- Comércios mantém até cinco funcionários com estoque individual, incluindo permissão para os cinco. Residências conserva cinco pessoas, até dois familiares. O repositório original de Mirak/eksmurf continua sem alterações.
+- Compra inicial, revenda e retomada agora exigem sete dias reais completos de cidadania concedida pelo Rei, na hold correspondente, e imóvel na capital. Verificação autoritativa antes da reserva e no commit, inclusive nas rotas comerciais antigas. Propriedades existentes preservadas; nenhum cadastro do jogador foi retroagido.
+- Comércios passa a seguir o IPTU residencial: 10% do preço base cadastrado, arredondado para cima, por 15 dias reais; sem antecipação. Primeira parcela vencida invalida anúncio; duas suspendem acesso; três disponibilizam para retomada. O valor base é cadastrado pela staff, sem editor de IPTU no painel do Rei.
+- Revenda normal credita uma vez o anúncio ao vendedor, remove funcionários/chaves antigos e mantém conteúdo na propriedade. Novo comprador recebe prazo de 15 dias e IPTU pelo preço base. Venda instantânea e visita experimental permanecem desativadas no privado, como no residencial, aguardando adaptadores homologados. Folha comercial automática permanece desativada.
+- Coleta pelo Responsável da Moeda continua entregando ao inventário dele; não credita o tesouro automaticamente. A parcela paga de teste já foi recolhida e não está pendente.
+- Apenas a função servidor de seleção Residência/Comércio foi criada para o ADM externo: autorização da staff e encaminhamento às rotinas existentes. Não há novo painel de cadastro, posicionador ou conversão; integração externa ainda não conectada.
+- Rei, Lorde, Banco, Residências e Comércios receberam apresentação Northstar com ícones, preto, verde secundário e superfícies principais 80% opacas. Core e bundle preservados, funções existentes mantidas. Tributos no banco continua com rolagem.
+
+**Provas:** 203 testes de Casas; 10 PostgreSQL comerciais; 11 verificações da UI de produção conectadas a SkyMP nativo/PostgreSQL isolados; seis verificações visuais de Rei/Lorde/Banco/Residência e oito comerciais. Compra, limiar de cidadania, IPTU, revenda, retomada, pagamento ao vendedor e duplicação testados sem jogadores humanos.
+
+**Instalado:** servidor privado reiniciado e política/seletor confirmados. Posse de Miudezas, IPTU excepcional de 100 e vencimento em 18/12 às 07:03:52 Brasília preservados; tesouro −10 e Cyrodiil 20/24h com calendário original preservados. Próxima transferência calcula IPTU padrão 200 sobre base 2.000. O cliente privado reconectou: inventário integral idêntico ao anterior, 15.430 septins. A instalação principal foi preservada. Módulos visuais instalados; cliques no Skyrim continuam sem homologação.
+
+**Entrega:** ZIP local 0.3.0 com 144 arquivos conferidos por SHA-256; só esta documentação é publicada no Acervo. Clique na janela do Skyrim, dois jogadores humanos, integração pública e conexão ao ADM externo continuam pendentes.
+
+## Histórico das etapas anteriores
+
+
+
 Derivado do **Residências 0.5.3 de Mirak / eksmurf**, commit `180c414e3ea7d5cb345a72631e416325320188c8`. O código residencial original em `references/aetherius-residencias` permanece sem alterações. O arquivo `PROVENIENCIA.json` identifica os arquivos de origem.
 
 Documentação: [Acervo Aetherius](https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES/tree/main/02-sistemas/expansao-dos-paineis). Código e dados comerciais são independentes dos residenciais; esta entrega é local, sem repositório próprio publicado.

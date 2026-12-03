@@ -3,7 +3,7 @@ titulo: Expansão dos painéis
 tipo: sistema
 status: ativo
 responsaveis: [koy]
-atualizado: 2026-11-15
+atualizado: 2026-12-03
 tags: [expansao-dos-paineis]
 relacionados: [comercio-empresas-e-profissoes.md, ../../03-decisoes/ADR-0005-comercio-empresas-e-profissoes.md]
 fase: planejado
@@ -41,3 +41,8 @@ O cadastro comercial precede o aluguel. O levantamento de portões é independen
 ## Diário
 
 [Histórico da entrega e pendências](diario.md)
+
+
+## Laboratório privado — atualização 03/12/2026
+
+[Comércios 0.3.0 derivado de Residências](comercios-privado-2026-12-02.md) foi instalado apenas no laboratório: cinco funcionários, IPTU e revenda da base, compra com cidadania real de sete dias, função de seleção para ADM externo e apresentação Northstar. Não substitui o modelo oficial planejado por koy. Cliente humano, integração ADM e homologação pública pendentes.

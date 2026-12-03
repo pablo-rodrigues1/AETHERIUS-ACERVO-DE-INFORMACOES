@@ -3,7 +3,7 @@ titulo: Diário de Expansão dos painéis
 tipo: historico
 status: ativo
 responsaveis: [koy]
-atualizado: 2026-11-15
+atualizado: 2026-12-03
 tags: [aetherius]
 relacionados: []
 ---
@@ -98,3 +98,8 @@ Próximo passo: Definir as políticas de crédito e aluguel e os parâmetros do 
 - Criado inicializador privado. Cliente abriu a tela de carregamento, mas caiu em AnimatedInteractions.dll; componente opcional desativado apenas no privado, nova abertura em andamento. Não declarar homologação em jogo ou com dois jogadores.
 - Loja e Painel ADM indisponíveis nos repositórios consultados. GameplayCore consultado; sua implantação completa depende dos contratos nativos do fork oficial, não comprovados neste laboratório.
 - Detalhes: [Comércios privado](../expansao-dos-paineis/comercios-privado-2026-12-02.md).
+
+
+## 2026-12-03 — Comércios privado 0.3.0 e apresentação Northstar
+
+Paridade comercial com IPTU/15 dias, revenda e inadimplência residencial; cinco funcionários e estoque individual. Sete dias de cidadania na capital exigidos nas três modalidades de compra. Seletor servidor Residência/Comércio pronto para o ADM externo, ainda sem conexão. Novos visuais dos cinco painéis instalados no privado, sem alterar core. Testes isolados aprovados; cliente humano/público pendentes. [Estado atual e evidências](comercios-privado-2026-12-02.md). Planejamento oficial de koy preservado.

@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-03 — Paridade comercial, cidadania e apresentação privada
+
+Comércios 0.3.0 com IPTU/15 dias, revenda e retomada da base residencial; cidadania/7 dias real na capital validada também nas rotas antigas. Seletor servidor de tipo para ADM externo, sem editor novo. Northstar em Rei/Lorde/Banco/Residência/Comércio preserva funções e core. Implantação privada com backup e dados fiscais preservados. [Provas e pendências](../02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md).
+
 ## 2026-12-03 — Coleta comercial entregue ao Moeda
 
 IPTU comercial conectado à autoridade territorial de Casas e à entrega durável no inventário. Teste principal: 100 recolhidos pelo Moeda temporário, inventário 140 → 240, tesouro −10 preservado e sem crédito duplicado. Teste integrado dos botões passou com SkyMP nativo e PostgreSQL isolados; clique na janela do Skyrim permanece sem homologação. [Detalhes](../02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md).
