@@ -47,3 +47,11 @@ Corrigida uma colisão que só apareceu com os dois módulos instalados: a reser
 O teste nativo combinado inclui perfil residencial 1, Residências e Comércios no mesmo PostgreSQL. Passaram ainda sete testes comerciais em PostgreSQL e oito verificações do renderer. Na instância aberta, foram verificados os handlers reais de portas e estoque em Solitude: entrada de funcionário, entrada pública de visitante, bloqueio de estoque sem permissão, liberação individual e revogação imediata. O ensaio dos handlers não transferiu itens dos baús.
 
 Na residência de Solitude, uma parcela de teste de 500 septins foi paga uma vez e recolhida pelo Responsável da Moeda temporário ao próprio inventário. Repetir a interação não duplicou o crédito. O depósito presencial levou os mesmos 500 ao tesouro de Solitude. O saldo pessoal do jogador permaneceu 140, pois o ensaio concedeu e consumiu os mesmos 500; o cargo temporário foi removido. Compras, impostos comerciais e folha comercial permanecem desativados na base aprovada. Homologação pública e ensaio com dois clientes humanos continuam pendentes.
+
+## Compra presencial privada 0.2.0
+
+O adaptador privado commerce-purchases.cjs valida identidade, proximidade, revisão e preço do servidor. Reserva septins pelo diário nativo, efetua a compra na transação PostgreSQL e devolve valores se a operação falhar. Repetir o pedido não cobra novamente. O IPTU opt-in renova por 15 dias após pagamento; nenhum vencimento ou preço é aceito do cliente.
+
+Miudezas / Bits and Pieces, Solitude: 2.000 septins, IPTU de 100/15 dias, primeiro vencimento excepcional em 03/12/2026 às 07:03:52 de Brasília. Crédito de teste de 2.000, com recibo único. O personagem ficou em frente à porta e a oferta foi confirmada visível no cliente, sem realizar a compra em seu nome.
+
+Validação: oito testes PostgreSQL e seis verificações do renderer de compra; teste nativo integrado descontou exatamente 2.000 uma vez e 100 de IPTU com renovação por 15 dias. A compra manual do usuário e homologação pública continuam pendentes. O adaptador do laboratório não substitui a integração econômica e o protocolo do servidor público.
