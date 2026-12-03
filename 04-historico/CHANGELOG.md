@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-03 — Coleta comercial entregue ao Moeda
+
+IPTU comercial conectado à autoridade territorial de Casas e à entrega durável no inventário. Teste principal: 100 recolhidos pelo Moeda temporário, inventário 140 → 240, tesouro −10 preservado e sem crédito duplicado. Teste integrado dos botões passou com SkyMP nativo e PostgreSQL isolados; clique na janela do Skyrim permanece sem homologação. [Detalhes](../02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md).
+
 ## 2026-12-03 — Compra comercial e saldo devedor de Cyrodiil no privado
 
 Compra de 2.000 e IPTU de 100 testados pelo serviço autenticado na instância aberta, sem débito duplicado; renovação exata por 15 dias. Cobrança extra de Cyrodiil levou tesouro de 10 a −10, preservando taxa e calendário. Clique automatizado na UI ainda sem homologação. [Evidências e limites](../02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md).

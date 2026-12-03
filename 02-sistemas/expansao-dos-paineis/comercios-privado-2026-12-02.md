@@ -68,3 +68,14 @@ A oferta foi vista no Skyrim. A tentativa automatizada de clicar não concluiu a
 Teste extra solicitado no servidor privado de Solitude: tesouro 10 − taxa 20 = **−10 septins**, dívida 10 e saldo disponível zero. Reconciliação não repetiu a cobrança; o saldo negativo persistiu após reinício do servidor. A taxa continua 20 a cada 24 horas reais, e o calendário original foi preservado: próxima cobrança regular em 04/12/2026 às 00:31:54 de Brasília. O débito extra de teste permaneceu aplicado; não houve compensação nem alteração dos inventários dos jogadores.
 
 Provas locais: runtime/rebuild/cyrodiil-negative-live-test.json, cyrodiil-after-server-restart.json, commerce-purchase-running-test.json e commerce-owner-render-test.json. Credenciais, backups, código e saves permanecem locais; esta atualização do Acervo contém apenas documentação.
+
+
+## Coleta comercial 0.2.1 e reteste integrado
+
+Conectado o IPTU comercial ao Responsável da Moeda atual da cidade, com cidade canônica em cityBindings no config privado. O adaptador commerce-cities.cjs traduz o contrato comercial para a autoridade de Casas e reutiliza a fila durável de entrega ao inventário, com idempotência commerce-collection e recibos comerciais independentes. Residências original não foi alterado. Sem parcelas pendentes, o gancho preserva a interação normal da porta.
+
+Teste dos botões de produção em Chromium automatizado, conectado a SkyMP nativo e PostgreSQL reais isolados: voltar/cancelar sem cobrança, compra 2000, IPTU 100, renovação exata de 15 dias, reenvios sem débito duplicado e coleta exclusiva pelo Moeda. Os 100 foram ao inventário; tesouro e cofres não mudaram. Isso não equivale a clique homologado na janela do Skyrim. O teclado/mouse dessa janela permaneceu sem validação pela automação, mesmo após reiniciar o cliente privado.
+
+Confirmado também na instância principal do privado: perfil fictício 995897 nomeado temporariamente como Moeda recolheu a parcela comercial de 100 já paga. Inventário 140 → 240; tesouro −10 → −10; cofres e inventário do jogador preservados; segunda coleta não creditou novamente. Nomeação e vínculo temporários removidos; ator de QA desativado. O dinheiro coletado ficou no inventário desse ator de QA, com recibo. A parcela de teste foi recolhida e não continua pendente.
+
+Provas locais: runtime/rebuild/commerce-ui-native-test.json, runtime/iptu-native-postgres.json, runtime/rebuild/commerce-collection-running-test.json e runtime/rebuild/commerce-collection-final-state.json. Estado atual do jogador: titular de Miudezas, 15.430 septins após compra/IPTU; próxima parcela 18/12/2026 às 07:03:52 Brasília. Cyrodiil continua 20/24h, próxima cobrança 04/12 às 00:31:54; tesouro −10.
