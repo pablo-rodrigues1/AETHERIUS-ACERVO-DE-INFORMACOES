@@ -55,3 +55,16 @@ O adaptador privado commerce-purchases.cjs valida identidade, proximidade, revis
 Miudezas / Bits and Pieces, Solitude: 2.000 septins, IPTU de 100/15 dias, primeiro vencimento excepcional em 03/12/2026 às 07:03:52 de Brasília. Crédito de teste de 2.000, com recibo único. O personagem ficou em frente à porta e a oferta foi confirmada visível no cliente, sem realizar a compra em seu nome.
 
 Validação: oito testes PostgreSQL e seis verificações do renderer de compra; teste nativo integrado descontou exatamente 2.000 uma vez e 100 de IPTU com renovação por 15 dias. A compra manual do usuário e homologação pública continuam pendentes. O adaptador do laboratório não substitui a integração econômica e o protocolo do servidor público.
+
+
+## Reteste no servidor aberto — 03/12/2026, 07:25 Brasília
+
+Após autorização do usuário ausente, o serviço autenticado do privado comprou Miudezas para o perfil 1: 17.530 → 15.530 septins, preço 2.000. O pagamento do IPTU de 100 levou o inventário a 15.430; o vencimento passou de 03/12 às 07:03:52 para 18/12 às 07:03:52, exatamente 15 dias. Repetir ambos os pedidos com o mesmo identificador não duplicou débitos. Foram usados inventário nativo e PostgreSQL da instância em execução, com backup anterior.
+
+A oferta foi vista no Skyrim. A tentativa automatizada de clicar não concluiu a compra pela tela: mouse/teclado no CEF ainda precisam de homologação. Corrigido no adaptador o redesenho repetido a cada quadro; 120 quadros com a mesma sequência produzem apenas um desenho, e uma resposta nova volta a atualizar. Não declarar a interação completa da interface aprovada. O ZIP 0.2.0 anterior não contém essa correção posterior do adaptador.
+
+## Cobrança manual de Cyrodiil — 03/12/2026, 07:14:32 Brasília
+
+Teste extra solicitado no servidor privado de Solitude: tesouro 10 − taxa 20 = **−10 septins**, dívida 10 e saldo disponível zero. Reconciliação não repetiu a cobrança; o saldo negativo persistiu após reinício do servidor. A taxa continua 20 a cada 24 horas reais, e o calendário original foi preservado: próxima cobrança regular em 04/12/2026 às 00:31:54 de Brasília. O débito extra de teste permaneceu aplicado; não houve compensação nem alteração dos inventários dos jogadores.
+
+Provas locais: runtime/rebuild/cyrodiil-negative-live-test.json, cyrodiil-after-server-restart.json, commerce-purchase-running-test.json e commerce-owner-render-test.json. Credenciais, backups, código e saves permanecem locais; esta atualização do Acervo contém apenas documentação.
