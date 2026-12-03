@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-02
+atualizado: 2026-12-03
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-03 — IPTU e Comércios juntos no privado
+
+Corrigida colisão entre a reserva comercial e a transação residencial do perfil 1. Testados pagamento, coleta e depósito presencial de 500 septins sem duplicação, preservando saldo pessoal; portas e permissões de estoque comerciais verificadas nos handlers reais. Pilotos atribuídos em Solitude: casa de Vittoria Vici e Bits and Pieces. Código, credenciais, saves e ZIPs permanecem locais. [Detalhes e limites](../02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md).
 
 ## 2026-12-02 — Encerramento do privado anterior e entrega de continuidade
 

@@ -4,7 +4,7 @@ tipo: referencia
 status: ativo
 fase: em-teste
 responsaveis: [Melekyy]
-atualizado: 2026-12-02
+atualizado: 2026-12-03
 tags: [comercio, privado, residencias, funcionarios]
 relacionados: [comercio-empresas-e-profissoes.md, diario.md, ../residencias/README.md, ../governos/README.md]
 ---
@@ -30,7 +30,7 @@ Documentação: [Acervo Aetherius](https://github.com/pablo-rodrigues1/AETHERIUS
 
 O adaptador `integrations/residences-private/commerces.cjs` utiliza a identidade e a conexão PostgreSQL do laboratório. Aplica tabelas `aetherius_commerces` e `aetherius_commerce_*`, recibos separados e trava de instância própria. O módulo residencial conserva `aetherius_residences` e suas regras de IPTU.
 
-O piloto comercial é a **Bannered Mare, Whiterun**. A porta de entrada/saída, interior e armazenamentos são extraídos dos registros do Skyrim, não de coordenadas inventadas. O titular privado de teste é o perfil 1. A residência de teste é Breezehome; a Casa política de teste é a de Solitude. São três cadastros independentes.
+O piloto atual é a **Bits and Pieces, Solitude**, com 31 armazenamentos e até cinco funcionários. A residência de teste é a **casa de Vittoria Vici**, com três entradas e 32 armazenamentos. O perfil privado 1 é titular dos dois; a Casa política é a de Solitude. Os vínculos anteriores de Whiterun foram liberados, mantendo os recibos fiscais. A mudança usa as construções existentes próximas do personagem e referências extraídas dos registros do Skyrim; não altera coordenadas de bancos.
 
 ## Testes
 
@@ -39,3 +39,11 @@ O piloto comercial é a **Bannered Mare, Whiterun**. A porta de entrada/saída, 
 Para executar, defina `COMMERCES_TEST_CONFIG` com o caminho das credenciais **locais de teste** e execute `node --test comercios/tests/employees.test.cjs`. Nunca publique essas credenciais.
 
 Testes automatizados e carga do módulo não substituem a validação visual no Skyrim nem o ensaio com dois jogadores humanos.
+
+## Reteste integrado no privado
+
+Corrigida uma colisão que só apareceu com os dois módulos instalados: a reserva comercial `(174623,1)` bloqueava a transação residencial do perfil 1. A instalação/catálogo comerciais passam a usar namespace `174624`, e suas transações por perfil, `174625`. O código residencial original permanece intacto. A reserva da instância aberta foi transferida na mesma sessão PostgreSQL, adquirindo a nova antes de liberar a antiga; as funções comerciais já carregadas mantêm a serialização compartilhada por perfil até a próxima carga, com os arquivos corrigidos persistidos.
+
+O teste nativo combinado inclui perfil residencial 1, Residências e Comércios no mesmo PostgreSQL. Passaram ainda sete testes comerciais em PostgreSQL e oito verificações do renderer. Na instância aberta, foram verificados os handlers reais de portas e estoque em Solitude: entrada de funcionário, entrada pública de visitante, bloqueio de estoque sem permissão, liberação individual e revogação imediata. O ensaio dos handlers não transferiu itens dos baús.
+
+Na residência de Solitude, uma parcela de teste de 500 septins foi paga uma vez e recolhida pelo Responsável da Moeda temporário ao próprio inventário. Repetir a interação não duplicou o crédito. O depósito presencial levou os mesmos 500 ao tesouro de Solitude. O saldo pessoal do jogador permaneceu 140, pois o ensaio concedeu e consumiu os mesmos 500; o cargo temporário foi removido. Compras, impostos comerciais e folha comercial permanecem desativados na base aprovada. Homologação pública e ensaio com dois clientes humanos continuam pendentes.
