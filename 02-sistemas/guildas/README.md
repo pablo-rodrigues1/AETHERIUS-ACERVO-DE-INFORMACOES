@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [Melekyy, kdu]
 repositorio: null
 depende_de: [../gameplay-core/README.md]
-atualizado: 2026-11-30
+atualizado: 2026-12-03
 tags: [guildas, skyguilds, magos, alquimistas, companions]
 relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ../ui-core/README.md, ../painel-adm/README.md, ../../03-decisoes/ADR-0021-bau-coletivo-do-colegio.md, ../../03-decisoes/ADR-0022-preparacao-skymp-das-guildas.md, ../../07-guia-da-staff/regras-de-roleplay/guildas.md]
 ---
@@ -14,6 +14,8 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 # Guildas (SkyGuilds)
 
 ## Resumo
+
+**03/12 — privado:** [H1 reaproveitada e visual Norden corrigido](privado-h1-norden-2026-12-03.md). Quatro guildas e livros instalados; testes isolados passaram, mas cliente em reteste após crash nativo. Não confundir código instalado com homologação visual completa.
 
 [Pacote e evidências finais](entrega-dev-2026-11-30/entrega-e-evidencias.md).
 

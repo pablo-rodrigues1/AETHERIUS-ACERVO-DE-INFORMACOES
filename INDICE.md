@@ -338,3 +338,5 @@ Documentos regularizados que ainda não tinham entrada no índice:
 - `02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md` — Comércios privado 0.3.0: cinco funcionários, IPTU/revenda residencial, cidadania de sete dias e Northstar; homologação humana pendente.
 
 - `03-decisoes/ADR-0051-comercios-privado-derivado-de-residencias.md` — Decisão privada comercial, cinco funcionários; atualização 0.3.0 autoriza paridade fiscal e revenda residencial no laboratório.
+
+- `02-sistemas/guildas/privado-h1-norden-2026-12-03.md` — Conferência H1 privada, paleta Norden, livros e limites do reteste após crash.

@@ -103,3 +103,8 @@ Próximo passo: Definir as políticas de crédito e aluguel e os parâmetros do 
 ## 2026-12-03 — Comércios privado 0.3.0 e apresentação Northstar
 
 Paridade comercial com IPTU/15 dias, revenda e inadimplência residencial; cinco funcionários e estoque individual. Sete dias de cidadania na capital exigidos nas três modalidades de compra. Seletor servidor Residência/Comércio pronto para o ADM externo, ainda sem conexão. Novos visuais dos cinco painéis instalados no privado, sem alterar core. Testes isolados aprovados; cliente humano/público pendentes. [Estado atual e evidências](comercios-privado-2026-12-02.md). Planejamento oficial de koy preservado.
+
+
+## 2026-12-03 — correção da paleta e boot isento
+
+Paleta verde retirada em favor de Norden branco/preto/cinza, modelo mantido. Boot comercial agora aceita isenção com data legada sem inventar IPTU; prazo configurado antigo continua bloqueado. Onze testes SQL passaram. [Guildas e reteste privado](../guildas/privado-h1-norden-2026-12-03.md).

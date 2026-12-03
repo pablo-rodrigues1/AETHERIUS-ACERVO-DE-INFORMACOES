@@ -12,6 +12,8 @@ relacionados: [../02-sistemas/README.md]
 
 ## Resumo
 
+**03/12 — correção visual:** painéis seguem branco/preto/cinza do Norden, sem verde. As quatro Guildas usam o modelo H1 existente, com livros reativados no privado. Testes nativos passaram; jogo em reteste após crash, sem aceite visual completo. [Evidências](../02-sistemas/guildas/privado-h1-norden-2026-12-03.md).
+
 **03/12 — Imóveis no privado:** comércio pode ter cinco funcionários, estoque por pessoa e segue IPTU a cada 15 dias, revenda e consequências de atraso das residências. Nova compra exige uma semana real como cidadão da hold e imóvel na capital. Função de escolher Residência/Comércio pronta para o ADM existente, ainda precisa de conexão; não há novo posicionador. Rei, Lorde, Banco e imóveis receberam visual Northstar. Testes automatizados passaram e dados preservados no servidor privado; clique no Skyrim, dois humanos e público ainda pendentes. [Detalhes](../02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md).
 
 **01/12 — IPTU privado R24 (Melekyy):** pagamento e coleta na porta ligados ao PostgreSQL; o Moeda fictício recebeu 500 sem duplicação no servidor principal. 196 testes de Casas, 31 SQL e 13 cenários nativos aprovados. Compras, cliente humano e público ainda pendentes. [Evidências](../02-sistemas/governos/iptu-privado-r24.md).

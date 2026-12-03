@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-03 — Norden monocromático e Guildas privadas
+
+Paleta verde corrigida para o guia Northstar. Base H1 reaproveitada, livros reativados sem mudar ordem de plugins; correção de boot de comércio isento. Testes isolados aprovados; cliente em reteste após crash nativo. [Limites](../02-sistemas/guildas/privado-h1-norden-2026-12-03.md).
+
 ## 2026-12-03 — Paridade comercial, cidadania e apresentação privada
 
 Comércios 0.3.0 com IPTU/15 dias, revenda e retomada da base residencial; cidadania/7 dias real na capital validada também nas rotas antigas. Seletor servidor de tipo para ADM externo, sem editor novo. Northstar em Rei/Lorde/Banco/Residência/Comércio preserva funções e core. Implantação privada com backup e dados fiscais preservados. [Provas e pendências](../02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md).

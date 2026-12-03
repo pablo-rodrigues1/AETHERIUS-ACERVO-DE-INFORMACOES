@@ -92,3 +92,6 @@ flowchart LR
 
 
 **03/12 — Imóveis privado 0.3.0:** [Comércios](expansao-dos-paineis/comercios-privado-2026-12-02.md) com cinco funcionários, IPTU/revenda/retomada residencial e compra após sete dias reais de cidadania na capital. Seletor servidor para ADM externo; cinco painéis com tema Northstar. Instalado no privado e testes isolados aprovados; clique Skyrim, dois humanos e público pendentes. Planejamento oficial de koy não substituído.
+
+
+**03/12 — correção visual e Guildas H1 privadas:** [Norden monocromático e base reaproveitada](guildas/privado-h1-norden-2026-12-03.md); 164 testes e ensaios nativos aprovados. Primeiro cliente sofreu crash nativo, reteste pendente; não é homologação pública.
