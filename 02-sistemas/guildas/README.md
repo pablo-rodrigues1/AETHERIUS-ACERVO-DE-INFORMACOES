@@ -13,6 +13,8 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 
 # Guildas (SkyGuilds)
 
+**R35 privada — 04/12:** [onze painéis de gestão e cofre dos Ladrões](faccoes-privado-r35-2026-12-04.md). Sete adicionais instalados com backup, 196 testes, 247 referências e teste nativo com três bots. Cliente confirmou versão; inventário e quatro cadastros preservados. Gestão sobrenatural não concede maldição/poder/pelagem. Visual no Skyrim, dois humanos e público pendentes.
+
 **04/12 — em integração privada:** sete painéis adicionais autorizados: Stendarr, Dawnguard, Mão de Prata, Ladrões/cofre e os três grupos sobrenaturais. Gestão de facção e autoridade de maldição permanecem separadas. A existência no catálogo não certifica execução no servidor.
 
 **Correção posterior — 04/12:** falas dubladas da Mãe Noite agora alternam sem repetição imediata. Reforçado o isolamento de áudio/legenda por destinatário e função atual, mantendo apenas líder/Ouvinte autorizados. 190 testes passaram; serviço privado atualizado sem reinício, confirmação no cliente na próxima conexão. [Detalhes](irmandade-nativa-e-ouvinte-2026-12-04.md).

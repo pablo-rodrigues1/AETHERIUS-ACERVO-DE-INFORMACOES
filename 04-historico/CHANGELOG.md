@@ -162,3 +162,7 @@ Mudanças relevantes por versão, da mais recente para a mais antiga. Formato ba
 - ADR-0051 registra o candidato comercial derivado do Residências de Mirak, isolado do residencial original.
 - 1054 testes automatizados aprovados; bolsa aprovada em roteiro próprio; painéis de 12 perfis e finanças nativas aprovados em ambiente isolado. Cliente privado ainda em diagnóstico de abertura, sem aceite em jogo.
 - Novo inicializador privado preparado, preservando o servidor público.
+
+## 2026-12-04 — Guildas R35 privada
+
+Sete painéis adicionais de gestão e cofre dos Ladrões integrados ao sandbox, preservando a H1. 196 testes, preflight de 247 referências, três bots com recibos nativos e versão reconhecida pelo cliente. Sem poderes sobrenaturais concedidos, sem homologação pública e sem aceite visual novo no Skyrim. [Detalhes](../02-sistemas/guildas/faccoes-privado-r35-2026-12-04.md).

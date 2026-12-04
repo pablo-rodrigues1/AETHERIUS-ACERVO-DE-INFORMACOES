@@ -1,5 +1,8 @@
 # Índice do Acervo
 
+- `02-sistemas/guildas/faccoes-privado-r35-2026-12-04.md` — Onze painéis de gestão no privado, cofre testado com recibos, 196 testes e limites de Sobrenatural/visual.
+- `03-decisoes/ADR-0053-faccoes-e-cofre-privado-r35.md` — Separação de filiação e maldição; estoque único e lavagem pelo journal.
+
 - `02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md` — Porta por filiação sem missão, Ouvinte separado, cinco Oradores, HUD nativo, falas variadas e privadas, quatro painéis H1 e limites do reteste.
 
 - `02-sistemas/guildas/mae-noite-voz-contratos-2026-12-04.md` — Voz PT-BR, legendas, chamados privados, caixões e limites da integração.

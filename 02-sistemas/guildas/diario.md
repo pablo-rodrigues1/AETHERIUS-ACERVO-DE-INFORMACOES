@@ -10,6 +10,11 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+## 2026-12-04 — R35 instalada: onze painéis e cofre
+
+Integrados sete cadastros adicionais de gestão: Ladrões, Stendarr, Dawnguard, Mão de Prata, Vampiros, Bruxas e Lobisomens. Quatro guildas anteriores e inventário humano preservados; atualização sem reinício, sem tocar ESP/bundle. Cofre único dos Ladrões integrado ao InventoryJournal e marcas recuperáveis: 196 testes passaram, preflight de 247 referências e três clientes automatizados no servidor ativo confirmaram recibos, depósito, retirada parcial, variante, replay e perda imediata de permissão. Cliente real reconheceu R35; visual manual pendente porque o Windows não restaurou o jogo minimizado. Os três sobrenaturais são gestão de facção; telas pessoais/poderes dependem do módulo original não disponível. Marca não cria mão nativa; largar item roubado bloqueado enquanto falta rastreador de referência. Público e dois humanos pendentes. [Detalhes e limites](faccoes-privado-r35-2026-12-04.md).
+
+
 ## 2026-12-04 — Integração dos sete painéis solicitados
 
 O dev autorizou integrar Stendarr, Dawnguard, Mão de Prata, Ladrões com cofre, Vampiros, Bruxas e Lobisomens no privado. A base instalada tem quatro guildas; as diretrizes adicionais estão no Acervo. O ZIP 1.6.0 não foi localizado nesta máquina; seu registro documental não prova instalação. Reaproveitar a base H1 e as regras de lavagem, com recibos no mesmo InventoryJournal. Nunca conceder maldição, profissão ou pelagem por filiação/cargo. O repositório privado Sobrenatural não está acessível pela autenticação atual; o adaptador permanece independente. Preservar o jogo aberto, inventário e instalações oficiais. Implementação e validação em andamento; sem homologação pública.

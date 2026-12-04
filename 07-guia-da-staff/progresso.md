@@ -89,7 +89,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | Privado anterior removido; guia entregue e novo laboratório solicitado | 01/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 📝 | Detalhar os contratos dos projetos, incluindo COMÉRCIO | 15/11/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
-| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | Integrar sete painéis adicionais no privado; cofre e permissões em teste, público pendente | 04/12/2026 |
+| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R35 privada: 11 painéis, cofre testado com 3 bots; 196 testes. Falta visual no Skyrim, dois humanos e público | 04/12/2026 |
 | [Conjuração — Melekyy](classes/conjuracao.md) | 🟡 | Obter a base completa e testar a integração com dois jogadores no oficial | 15/11/2026 |
 
 ## Outros sistemas encontrados no código
