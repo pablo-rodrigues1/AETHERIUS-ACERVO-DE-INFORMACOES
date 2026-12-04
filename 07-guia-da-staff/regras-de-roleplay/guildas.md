@@ -11,6 +11,10 @@ relacionados: [../progresso.md]
 
 # Guildas de Magos, Alquimistas e Companions
 
+**Oradores — cinco vagas:** o líder da Irmandade nomeia e revoga Oradores em **Cargos principais**. A tela mostra quantas vagas estão ocupadas; não aceita um sexto titular. Revogar ou remover o membro libera a vaga. Oradores continuam sem acesso à Mãe Noite, salvo se tiverem também uma função que já autorize ouvi-la.
+
+**Avisos e falas:** os avisos das Guildas passam a aparecer como mensagens do próprio jogo no canto superior direito. A Mãe Noite usa voz e legenda do jogo, sem uma legenda sobreposta do painel. Essa apresentação já está instalada no privado; a conferência visual nova aguarda o jogo aberto. A regra da porta continua sem missão adicional.
+
 **Porta da Irmandade:** somente o vínculo atual definido no painel deve liberar a resposta correta no diálogo normal. Não há missão adicional, objetivo ou estágio para isso. A entrada continua revalidada no servidor. [Revisão sem missão e aceite atual](../../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
 
 **Regra atual de 04/12:** o líder nomeia ou revoga um Ouvinte separado. Apenas os dois ouvem a Mãe Noite; o Ouvinte não ganha gestão de membros, cargos, baú do líder ou trancas. A resposta certa deve aparecer no diálogo normal da Porta Negra somente para membros. [Estado e testes privados](../../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).

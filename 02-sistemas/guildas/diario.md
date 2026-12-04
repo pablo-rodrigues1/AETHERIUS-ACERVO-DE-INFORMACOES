@@ -10,6 +10,10 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+## 2026-12-04 — Oradores principais e HUD nativo
+
+Pedido expresso inclui Orador nos Cargos principais da Irmandade com cinco vagas. Limite aplicado no servidor e na tela; revogação individual e remoção liberam vaga. Mãe Noite permanece exclusiva de líder/Ouvinte. Avisos das Guildas passam à fila nativa no canto superior direito; voz e legenda da Mãe Noite usam motor de som e campo nativo do HUD, sem reprodução/legenda CEF. Instalações privadas com backup, sem substituir o bundle ou os demais sistemas. 187 testes e preflight de 199 referências passaram; servidor ativo confirmou instalação e quatro filiações preservadas. Conferência visual nova pendente: o dev confirmou o fechamento de Steam/MO2 durante as tentativas. Crash de transição anterior continua registrado. [Estado atual](irmandade-nativa-e-ouvinte-2026-12-04.md).
+
 ## 2026-12-04 — Alternativas nativas vistas; travessia em reteste
 
 Respostas corretas vistas e selecionadas nas duas Portas Negras, exclusivamente por condição sincronizada com o painel, sem missão nova. O privado bloqueia eventos Papyrus: adaptador acompanha pergunta/acolhimento da mesma conversa e só pede entrada após seu fechamento. Corrigidos os marcadores de chegada ignorados por a porta de origem estar oculta. 180 testes de Guildas, três do gerador e preflight de 199 referências aprovados. A viagem válida de Dawnstar iniciou, mas o cliente caiu em NavMeshObstacleManager às 14:32; v4 do limpador agora pausa também durante diálogo/fila de viagem, instalada com backup e em reteste real. Quatro filiações persistidas, liderança da Irmandade e inventário preservados. [Estado e limites](irmandade-nativa-e-ouvinte-2026-12-04.md).

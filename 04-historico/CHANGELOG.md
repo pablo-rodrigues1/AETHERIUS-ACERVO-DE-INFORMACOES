@@ -10,9 +10,13 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-04 — Oradores principais e apresentação nativa R34
+
+Irmandade com até cinco Oradores nomeados pela liderança, contador e revogação individual. Avisos das Guildas na fila nativa superior direita; voz e legenda da Mãe Noite pelo som/HUD do Skyrim. Mantidos foco, funções, quatro filiações e inventário. 187 testes e preflight aprovados, instalação confirmada no servidor privado ativo. Novo aceite visual e estabilidade da travessia pendentes. [Detalhes](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
+
 ## 2026-12-04 — Revisão privada da Irmandade
 
-Ouvinte separado; somente ele e o líder ouvem a Mãe Noite. Som nativo e caixões de ambas as sedes confirmados no Skyrim. Porta condicionada só à filiação pelo painel, sem missão adicional; alternativas nativas vistas nas duas portas; travessia em reteste após crash. 180 testes e preflight de 199 referências aprovados. Quatro painéis H1 confirmados e vínculos privados persistidos. [Estado e limites](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
+Ouvinte separado; somente ele e o líder ouvem a Mãe Noite. Som nativo e caixões de ambas as sedes confirmados no Skyrim. Porta condicionada só à filiação pelo painel, sem missão adicional; alternativas nativas vistas nas duas portas; travessia em reteste após crash. 187 testes e preflight de 199 referências aprovados. Quatro painéis H1 confirmados e vínculos privados persistidos. [Estado e limites](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
 
 ## 2026-12-03 — Norden monocromático e Guildas privadas
 

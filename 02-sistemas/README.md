@@ -11,7 +11,9 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
-**04/12 — Irmandade:** [Ouvinte separado e condição de filiação na porta](guildas/irmandade-nativa-e-ouvinte-2026-12-04.md), sem missão adicional. 180 testes e preflight de 199 referências aprovados; som nativo e ambos os caixões confirmados no cliente. Alternativas nativas vistas nas duas portas; crash de transição em reteste; quatro painéis H1 ativos no privado.
+**04/12 — R34 privada das Guildas:** Orador principal com cinco vagas; avisos no canto superior direito e voz/legenda da Mãe Noite pelo HUD nativo. 187 testes, preflight e instalação no servidor ativo conferidos. Nova aparência em jogo e estabilidade da travessia continuam pendentes. [Estado atual](guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
+
+**04/12 — Irmandade:** [Ouvinte separado e condição de filiação na porta](guildas/irmandade-nativa-e-ouvinte-2026-12-04.md), sem missão adicional. 187 testes e preflight de 199 referências aprovados; som nativo e ambos os caixões confirmados no cliente. Alternativas nativas vistas nas duas portas; crash de transição em reteste; quatro painéis H1 ativos no privado.
 
 **04/12 — Guildas no privado:** [Mãe Noite dublada e fila de chamados](guildas/mae-noite-voz-contratos-2026-12-04.md), caixões corrigidos e portas preservadas; 168 testes e preflight nativo passaram. Skyrim em conferência, ritual/público pendentes.
 
@@ -57,7 +59,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-01 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | planejado | koy (planejamento); implementação a definir | Planejamento dos painéis | 2026-11-15 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
-| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | Privado H1: 180 testes, respostas nativas vistas e crash de transição em reteste; candidato 1.6.0 separado, sem homologação pública | 2026-12-04 |
+| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | Privado H1/R34: cinco Oradores, HUD nativo e 187 testes; visual e crash de transição em reteste; candidato 1.6.0 separado | 2026-12-04 |
 
 Conciliação documental de feitiços concluída em 14/11/2026: 164 registros na planilha e nas fichas; [divergências dos JSONs](gameplay-core/feiticos-por-classe.md) permanecem pendentes de implementação. GameplayCore continua em desenvolvimento; ver [diário](gameplay-core/diario.md).
 
