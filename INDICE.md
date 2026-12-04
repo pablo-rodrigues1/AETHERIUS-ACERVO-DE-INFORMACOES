@@ -1,6 +1,6 @@
 # Índice do Acervo
 
-- `02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md` — Regra atual de Ouvinte separado, porta nativa, testes e limites.
+- `02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md` — Condição de filiação na porta sem missão, Ouvinte separado, som nativo, quatro painéis H1 e conferência real.
 
 - `02-sistemas/guildas/mae-noite-voz-contratos-2026-12-04.md` — Voz PT-BR, legendas, chamados privados, caixões e limites da integração.
 - `03-decisoes/ADR-0052-mae-noite-dublada-e-chamados.md` — Nova capacidade autorizada para a Mãe Noite, preservando as Portas Negras.

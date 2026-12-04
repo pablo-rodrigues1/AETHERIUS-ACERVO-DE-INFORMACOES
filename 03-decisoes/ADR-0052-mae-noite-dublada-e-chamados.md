@@ -31,3 +31,7 @@ Complementa o ADR-0036 apenas para a nova capacidade habilitada, preservando o r
 ## Orientação posterior do dev — 04/12
 
 Ouvinte deixa de ser o nome da liderança e passa a ser nomeação separada e única. Só líder e Ouvinte nomeado ouvem a Mãe Noite e recebem contratos. A porta passa ao diálogo nativo, com resposta correta condicionada à filiação e entrada revalidada no servidor. [Estado atual e limites](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
+
+## Esclarecimento final — sem missão de acesso
+
+O dev determinou somente a condição da resposta conforme o vínculo atual no painel. Retirar a missão técnica tentada durante o teste. Não criar QUST, objetivo ou estágio; preservar a conversa vanilla e a revalidação autoritativa. A marca nativa privada de filiação serve exclusivamente à condição da porta, sem conceder função ou ingresso em facções vanilla.

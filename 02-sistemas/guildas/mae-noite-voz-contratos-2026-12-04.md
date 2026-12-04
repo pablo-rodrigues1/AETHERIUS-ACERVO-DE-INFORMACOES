@@ -17,9 +17,9 @@ Pedido expresso de 04/12 substitui a etapa de conversa apenas textual no privado
 ## Contratos e permissões
 
 - Entrada exclusivamente pelo serviço de servidor `guilds.motherContracts.submit`, com `source`, `externalId`, `title`, `target`, `location` e `details`. Chave composta impede repetição da mesma solicitação. Não existe evento de navegador para criar contratos.
-- Fila no mesmo arquivo persistente de Guildas, com gravação atômica. Enquanto houver chamado pendente, apenas o Ouvinte atual recebe áudio/legenda privados. Se estiver desconectado ou indisponível, o chamado aguarda.
+- Fila no mesmo arquivo persistente de Guildas, com gravação atômica. Enquanto houver chamado pendente, somente o líder atual e o Ouvinte nomeado recebem áudio/legenda privados. Para quem estiver desconectado ou indisponível, o chamado aguarda.
 - Confirmação de término marca a notificação daquele Ouvinte. Mudança de liderança permite ao sucessor ouvir contratos ainda pendentes. Falha de áudio tem tentativas limitadas; interrupção antes da confirmação pode repetir o chamado ao reconectar.
-- A aba Mãe Noite mostra os detalhes somente ao Ouvinte. Receber o contrato exige estar próximo de um dos sarcófagos e revalida liderança, sessão e token. Recebimento encerra o chamado; não conclui assassinato, não paga recompensa e não movimenta inventários.
+- A aba Mãe Noite mostra os detalhes somente ao líder e ao Ouvinte nomeado. Receber o contrato exige estar próximo de um dos sarcófagos e revalida função atual, sessão e token. Recebimento encerra o chamado; não conclui assassinato, não paga recompensa e não movimenta inventários.
 - Contrato fictício identificado como teste deixado no privado para conferir voz, legenda e recebimento. Não há alvo real ou recompensa.
 - A conexão do Sacramento Negro/ritual ao método de entrada permanece separada: o H1 ativo não contém o produtor desse evento. Esta mudança não libera o ritual, seus materiais, teleportes ou efeitos.
 
@@ -27,11 +27,11 @@ Pedido expresso de 04/12 substitui a etapa de conversa apenas textual no privado
 
 O ponto antigo de Dawnstar era o altar `92e62`, com base STAT e modelo de altar de ruínas. Foi corrigido para o caixão verdadeiro `74766`, base DOOR `1c599`, e corpo `ff8c4`, na célula `193ee`. Falkreath usa caixão `50fe4` e corpo `ff8c3`, célula `ad5a1`. Nenhuma referência é duplicada em cada reinício.
 
-Visibilidade de caixões/corpos só é aplicada quando o jogador está na célula correspondente, pela fila `update`; objetos já habilitados não recebem novo `enable`. Nenhuma fase da campanha é concedida. As Portas Negras preservam pergunta, resposta, distância, tranca, filiação atual e chegada XTEL. Jogador removido perde a resposta e não reaproveita autorização antiga.
+Na revisão nativa, o plugin habilita os caixões/corpos originais no carregamento de cada célula; a rotina não os habilita durante a execução. Nenhuma fase da campanha é concedida. As Portas Negras preservam pergunta, resposta, distância, tranca, filiação atual e chegada XTEL. Jogador removido perde a resposta e não reaproveita autorização antiga. A comprovação visual atual de cada sede e da alternativa correta está no guia mais recente vinculado acima.
 
 ## Evidências e limites
 
-168 testes de Guildas passaram, incluindo fila, persistência, sucessão, privacidade, proximidade e respostas das portas. Ensaio de navegador reproduziu o WAV extraído, exibiu a legenda correspondente, recebeu término, impediu duplicação e parou a voz ao revogar o acesso. Preflight nativo no host privado aprovou 192 referências, sem erro ou aviso. Instalação com backup preservou os arquivos de mundo e quatro arquivos protegidos, incluindo carregamento e cliente compartilhado.
+Na etapa inicial, 168 testes passaram. A revisão mais recente aprovou 177 testes e preflight de 199 referências. A reprodução de produção usa Sound.play do Skyrim, com som local e legenda correspondente; o cliente confirmou início/término nativos sem erro. Ambos os caixões foram vistos no jogo. O ensaio de navegador é apenas evidência histórica: o CEF bloqueou reprodução automática sem clique e não é mais usado para tocar a voz. Instalações mantiveram backups e a separação do ambiente privado. O acesso pela porta depende só da filiação no painel, sem missão adicional; conferir o aceite da alternativa na orientação mais recente.
 
 Servidor privado reiniciado com a capacidade habilitada. Cliente iniciado para conferência real; esta primeira evidência ainda não constitui aceite de áudio/caixões dentro do Skyrim. Crashes exteriores anteriores continuam em investigação; não atribuir correção de estabilidade a esta mudança. Nenhuma implantação pública ou teste com dois humanos confirmado.
 

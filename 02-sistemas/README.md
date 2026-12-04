@@ -11,7 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
-**04/12 — Irmandade:** [Ouvinte separado e porta nativa no privado](guildas/irmandade-nativa-e-ouvinte-2026-12-04.md); 170 testes, preflight e primeiro áudio real aprovados, conferência visual/estabilidade em andamento.
+**04/12 — Irmandade:** [Ouvinte separado e condição de filiação na porta](guildas/irmandade-nativa-e-ouvinte-2026-12-04.md), sem missão adicional. 177 testes e preflight de 199 referências aprovados; som nativo e ambos os caixões confirmados no cliente. Alternativa final e estabilidade em reteste; quatro painéis H1 ativos no privado.
 
 **04/12 — Guildas no privado:** [Mãe Noite dublada e fila de chamados](guildas/mae-noite-voz-contratos-2026-12-04.md), caixões corrigidos e portas preservadas; 168 testes e preflight nativo passaram. Skyrim em conferência, ritual/público pendentes.
 

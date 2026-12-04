@@ -10,6 +10,14 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+## 2026-12-04 — Somente a condição do painel na porta
+
+O dev esclareceu que não quer missão adicional: somente o vínculo definido no painel controla a resposta correta. Retiradas a missão técnica e sua rotina de atualização; o plugin não cria QUST nem altera estágios. A conversa vanilla foi preservada e a marca de acesso acompanha entrada/saída da Irmandade. 177 testes e preflight de 199 referências passaram. Os dois caixões foram vistos no Skyrim; a alternativa final da porta está em conferência real. Os quatro vínculos do personagem privado foram persistidos, sem alterar inventário. [Estado atual](irmandade-nativa-e-ouvinte-2026-12-04.md).
+
+## 2026-12-04 — Som nativo, quatro vínculos e reteste visual
+
+Áudio passou do CEF para Sound.play nativo; cliente confirmou início/término sem erro. Caixão e corpo reais de Falkreath vistos e carregados. 172 testes passaram e preflight aprovou 194 referências; condição da alternativa correta da porta permanece em reteste após divergência visual. Personagem privado inscrito nos quatro painéis H1, preservando liderança da Irmandade e inventário. PostgreSQL inicia antes do socket do jogo e o índice de Tendas foi reconstruído para o plugin atualizado. Sem liberação pública nem conclusão de estabilidade. [Evidências e limites](irmandade-nativa-e-ouvinte-2026-12-04.md).
+
 ## 2026-12-04 — Ouvinte separado e porta nativa
 
 Pedido posterior separa Ouvinte da liderança e passa as opções para o diálogo normal da porta. Plugin/fragmentos próprios e entrada revalidada no servidor instalados no privado. 170 testes e preflight de 194 referências passaram. Voz PT-BR reproduzida no primeiro cliente, contrato de teste recebido. Crash NavMesh em investigação; mitigação do limpador e retomada do PostgreSQL não equivalem a estabilidade homologada. [Estado atual](irmandade-nativa-e-ouvinte-2026-12-04.md).
