@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-04 — Sequência e privacidade das falas da Mãe Noite
+
+Conversas alternam as gravações adequadas ao contexto, sem repetir a anterior; última escolha persistida e áudio em curso preservado. Propriedade privada no servidor e conferência local de perfil/permissão mantêm áudio e legenda somente para líder/Ouvinte. Perda de autorização interrompe ambos. 190 testes passaram; atualização do serviço em execução preservou fila e inventário, sem reinício. Cliente não estava mais aberto no aceite final: conferir esta reprodução na próxima conexão. [Detalhes](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
+
 ## 2026-12-04 — Oradores principais e apresentação nativa R34
 
 Irmandade com até cinco Oradores nomeados pela liderança, contador e revogação individual. Avisos das Guildas na fila nativa superior direita; voz e legenda da Mãe Noite pelo som/HUD do Skyrim. Mantidos foco, funções, quatro filiações e inventário. 187 testes e preflight aprovados, instalação confirmada no servidor privado ativo. Novo aceite visual e estabilidade da travessia pendentes. [Detalhes](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).

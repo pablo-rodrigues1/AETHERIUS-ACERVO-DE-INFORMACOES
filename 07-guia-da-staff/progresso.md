@@ -10,9 +10,9 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
-**04/12 — Oradores e avisos:** cinco vagas de Orador nos Cargos principais; avisos e falas/legendas da Mãe Noite pelo jogo. Instalação privada e 187 testes conferidos. Conferência visual nova pendente com o Skyrim fechado. [Guia](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
+**04/12 — Oradores e avisos:** cinco vagas de Orador nos Cargos principais; avisos e falas/legendas da Mãe Noite pelo jogo. Instalação privada e 190 testes conferidos. Falas da Mãe Noite agora variam, com áudio/legenda só para líder/Ouvinte. Conferência desta revisão na próxima conexão. [Guia](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
 
-**04/12 — atualização da Irmandade:** Ouvinte é nomeado separadamente; só ele e o líder ouvem a Mãe Noite. Som nativo e os dois caixões confirmados no cliente. A porta depende somente de estar setado no painel, sem missão adicional. 187 testes e preflight de 199 referências aprovados; alternativas nativas vistas nas duas portas; crash de transição em reteste. Quatro painéis H1 no privado. [Guia atual](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
+**04/12 — atualização da Irmandade:** Ouvinte é nomeado separadamente; só ele e o líder ouvem a Mãe Noite. Som nativo e os dois caixões confirmados no cliente. A porta depende somente de estar setado no painel, sem missão adicional. 190 testes e preflight de 199 referências aprovados; alternativas nativas vistas nas duas portas; crash de transição em reteste. Quatro painéis H1 no privado. [Guia atual](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
 
 **04/12 — Mãe Noite privada:** voz PT-BR e legenda do jogo, aviso de contratos só ao Ouvinte e recebimento perto do caixão. Caixões/corpos verdadeiros nas duas sedes; respostas das portas continuam só para membros. Testes automatizados e preflight passaram, jogo em conferência. Ainda não há conexão do ritual nem liberação pública. [Detalhes](../02-sistemas/guildas/mae-noite-voz-contratos-2026-12-04.md).
 

@@ -13,9 +13,11 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 
 # Guildas (SkyGuilds)
 
-**R34 privada — 04/12:** Orador passa a cargo principal da Irmandade com cinco vagas, limitadas no servidor e na interface. Avisos das Guildas usam a fila nativa no canto superior direito; voz e legenda da Mãe Noite usam som e HUD nativos. 187 testes e preflight de 199 referências aprovados; instalação conferida no servidor ativo, nova apresentação visual ainda pendente com o jogo fechado. [Detalhes e limites](irmandade-nativa-e-ouvinte-2026-12-04.md).
+**Correção posterior — 04/12:** falas dubladas da Mãe Noite agora alternam sem repetição imediata. Reforçado o isolamento de áudio/legenda por destinatário e função atual, mantendo apenas líder/Ouvinte autorizados. 190 testes passaram; serviço privado atualizado sem reinício, confirmação no cliente na próxima conexão. [Detalhes](irmandade-nativa-e-ouvinte-2026-12-04.md).
 
-**Orientação mais recente de 04/12:** [Ouvinte separado e condição de filiação na porta](irmandade-nativa-e-ouvinte-2026-12-04.md). Nenhuma missão adicional; a resposta correta depende apenas do vínculo definido no painel. Líder e Ouvinte nomeado ouvem a Mãe Noite. 187 testes e preflight de 199 referências passaram; som nativo e ambos os caixões confirmados no cliente. Alternativas nativas vistas nas duas portas; travessia em reteste após crash. Quatro painéis H1 confirmados no privado.
+**R34 privada — 04/12:** Orador passa a cargo principal da Irmandade com cinco vagas, limitadas no servidor e na interface. Avisos das Guildas usam a fila nativa no canto superior direito; voz e legenda da Mãe Noite usam som e HUD nativos. 190 testes e preflight de 199 referências aprovados; instalação conferida no servidor ativo, nova apresentação visual ainda pendente com o jogo fechado. [Detalhes e limites](irmandade-nativa-e-ouvinte-2026-12-04.md).
+
+**Orientação mais recente de 04/12:** [Ouvinte separado e condição de filiação na porta](irmandade-nativa-e-ouvinte-2026-12-04.md). Nenhuma missão adicional; a resposta correta depende apenas do vínculo definido no painel. Líder e Ouvinte nomeado ouvem a Mãe Noite. 190 testes e preflight de 199 referências passaram; som nativo e ambos os caixões confirmados no cliente. Alternativas nativas vistas nas duas portas; travessia em reteste após crash. Quatro painéis H1 confirmados no privado.
 
 **04/12 — Mãe Noite no privado:** [voz PT-BR, legendas, fila privada de contratos e caixões verdadeiros nas duas sedes](mae-noite-voz-contratos-2026-12-04.md). 168 testes e preflight nativo passaram; Skyrim em conferência. Portas preservadas. Produtor do ritual e público não são liberados por esta mudança.
 

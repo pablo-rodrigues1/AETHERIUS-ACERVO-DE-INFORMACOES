@@ -41,3 +41,5 @@ No cliente privado, manter o bloqueio global de eventos Papyrus. A resposta é r
 ## Complemento — avisos, legendas e Oradores
 
 Pedido posterior exige avisos nativos no canto superior direito e falas nativas da Mãe Noite. Usar a fila de mensagens do Skyrim na configuração Northstar instalada; usar ShowSubtitle/HideSubtitle no HUD real junto do som nativo já adotado. Retirar a faixa de aviso e a legenda sobreposta em CEF, preservando foco, funções e permissões. A limpeza da legenda deve respeitar outro falante. Orador passa a cargo principal com cinco titulares e validação autoritativa; essa nomeação não concede os poderes exclusivos de líder/Ouvinte.
+
+O dev confirmou que quer variação das gravações, mantendo privacidade. Alternar apenas gravações adequadas ao contexto, persistir a última escolha e não repetir de imediato. Não anunciar contrato inexistente para simular variedade. Manter envio somente ao destinatário e conferir perfil/permissão também no cliente, interrompendo ao revogar. Som e legenda permanecem locais, sem voz compartilhada por ator ou animação de rede.

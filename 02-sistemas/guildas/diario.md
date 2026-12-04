@@ -10,6 +10,10 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+## 2026-12-04 — Variação das gravações e isolamento da fala
+
+O dev relatou uma única frase e confirmou que quer variação. Corrigida a escolha fixa: duas gravações adequadas na conversa sem contrato e três havendo contrato, sem repetição imediata; histórico persistente e cliques durante áudio não avançam a fila. Reforçada a conferência local de destinatário/permissão, além da propriedade privada no servidor. Líder/Ouvinte continuam autorizados; demais perfis não recebem voz nem texto. 190 testes passaram, incluindo Orador/não membro, perda de função e pacote de outro perfil. Atualização do serviço em execução preservou fila e inventário, sem reinício. Cliente fechou antes do aceite da atualização local; próxima conexão recebe o código novo. [Estado atual](irmandade-nativa-e-ouvinte-2026-12-04.md).
+
 ## 2026-12-04 — Oradores principais e HUD nativo
 
 Pedido expresso inclui Orador nos Cargos principais da Irmandade com cinco vagas. Limite aplicado no servidor e na tela; revogação individual e remoção liberam vaga. Mãe Noite permanece exclusiva de líder/Ouvinte. Avisos das Guildas passam à fila nativa no canto superior direito; voz e legenda da Mãe Noite usam motor de som e campo nativo do HUD, sem reprodução/legenda CEF. Instalações privadas com backup, sem substituir o bundle ou os demais sistemas. 187 testes e preflight de 199 referências passaram; servidor ativo confirmou instalação e quatro filiações preservadas. Conferência visual nova pendente: o dev confirmou o fechamento de Steam/MO2 durante as tentativas. Crash de transição anterior continua registrado. [Estado atual](irmandade-nativa-e-ouvinte-2026-12-04.md).

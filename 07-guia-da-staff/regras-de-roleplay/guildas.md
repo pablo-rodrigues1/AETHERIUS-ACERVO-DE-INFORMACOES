@@ -11,6 +11,8 @@ relacionados: [../progresso.md]
 
 # Guildas de Magos, Alquimistas e Companions
 
+**Falas privadas da Mãe Noite:** as gravações agora variam nas interações, sem repetir a anterior nem cortar a que está tocando. Só o líder e o Ouvinte nomeado ouvem e leem a legenda. Oradores, outros membros e jogadores próximos não recebem a fala. Revogar a autorização interrompe áudio e legenda. O aviso de contrato só anuncia um contrato existente; as respostas das portas não mudam.
+
 **Oradores — cinco vagas:** o líder da Irmandade nomeia e revoga Oradores em **Cargos principais**. A tela mostra quantas vagas estão ocupadas; não aceita um sexto titular. Revogar ou remover o membro libera a vaga. Oradores continuam sem acesso à Mãe Noite, salvo se tiverem também uma função que já autorize ouvi-la.
 
 **Avisos e falas:** os avisos das Guildas passam a aparecer como mensagens do próprio jogo no canto superior direito. A Mãe Noite usa voz e legenda do jogo, sem uma legenda sobreposta do painel. Essa apresentação já está instalada no privado; a conferência visual nova aguarda o jogo aberto. A regra da porta continua sem missão adicional.
