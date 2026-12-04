@@ -21,3 +21,7 @@ O privado já tinha o mesmo código de lógica H1/1.4.0 do projeto indicado pelo
 Servidor privado reiniciado com backup. Inventário e 15.430 septins preservados; Miudezas/IPTU/vencimento/tesouro sem alterações. Nomeação de Ouvinte e destino perto da Porta Negra de Falkreath realizados por pedido expresso de teste, preservando demais vínculos. Não há implantação pública. O primeiro carregamento gerou crash nativo de chamada nula em câmera/oclusão, com HDT-SMP/Skyrim Platform na pilha; logs anteriores também apresentam crashes nativos. Causa não comprovada, cliente em reteste; não declarar estabilidade ou aceite visual completos.
 
 Ladrões, novos portais/ritual, tributos e demais contratos/backlog H1 permanecem separados da base ativa; funções puras de referência não são anunciadas como sistemas instalados. Não foram ativadas cobranças paralelas.
+
+## Reteste posterior — 03/12, cena exterior
+
+O usuário esclareceu que a última queda ocorreu ao caminhar no mapa após sair para Skyrim, e não ao abrir Y ou apertar E. O cliente permaneceu vários minutos no interior de Falkreath. O crash de 23:33:58 envolve NavMeshObstacleManager e FXAmbSnowBlowingSm.nif, diferente da assinatura anterior de câmera/oclusão. A assinatura anterior também reapareceu sem editor de livros e sem HDT-SMP; esses testes não demonstraram causa nesses componentes. A física original foi restaurada. Nenhuma correção de estabilidade em gameplay foi confirmada; manter o diagnóstico aberto, sem declarar homologação dos painéis no cliente.
