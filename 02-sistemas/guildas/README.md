@@ -13,6 +13,8 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 
 # Guildas (SkyGuilds)
 
+**04/12 — em integração privada:** sete painéis adicionais autorizados: Stendarr, Dawnguard, Mão de Prata, Ladrões/cofre e os três grupos sobrenaturais. Gestão de facção e autoridade de maldição permanecem separadas. A existência no catálogo não certifica execução no servidor.
+
 **Correção posterior — 04/12:** falas dubladas da Mãe Noite agora alternam sem repetição imediata. Reforçado o isolamento de áudio/legenda por destinatário e função atual, mantendo apenas líder/Ouvinte autorizados. 190 testes passaram; serviço privado atualizado sem reinício, confirmação no cliente na próxima conexão. [Detalhes](irmandade-nativa-e-ouvinte-2026-12-04.md).
 
 **R34 privada — 04/12:** Orador passa a cargo principal da Irmandade com cinco vagas, limitadas no servidor e na interface. Avisos das Guildas usam a fila nativa no canto superior direito; voz e legenda da Mãe Noite usam som e HUD nativos. 190 testes e preflight de 199 referências aprovados; instalação conferida no servidor ativo, nova apresentação visual ainda pendente com o jogo fechado. [Detalhes e limites](irmandade-nativa-e-ouvinte-2026-12-04.md).

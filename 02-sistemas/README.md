@@ -61,7 +61,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-01 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | planejado | koy (planejamento); implementação a definir | Planejamento dos painéis | 2026-11-15 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
-| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | Privado H1/R34: cinco Oradores, HUD nativo e 190 testes; visual e crash de transição em reteste; candidato 1.6.0 separado | 2026-12-04 |
+| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | H1 preservada; sete painéis adicionais e cofre dos Ladrões em integração privada; público pendente | 2026-12-04 |
 
 Conciliação documental de feitiços concluída em 14/11/2026: 164 registros na planilha e nas fichas; [divergências dos JSONs](gameplay-core/feiticos-por-classe.md) permanecem pendentes de implementação. GameplayCore continua em desenvolvimento; ver [diário](gameplay-core/diario.md).
 

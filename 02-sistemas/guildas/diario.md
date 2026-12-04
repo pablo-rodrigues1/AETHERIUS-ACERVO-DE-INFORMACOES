@@ -10,6 +10,11 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+## 2026-12-04 — Integração dos sete painéis solicitados
+
+O dev autorizou integrar Stendarr, Dawnguard, Mão de Prata, Ladrões com cofre, Vampiros, Bruxas e Lobisomens no privado. A base instalada tem quatro guildas; as diretrizes adicionais estão no Acervo. O ZIP 1.6.0 não foi localizado nesta máquina; seu registro documental não prova instalação. Reaproveitar a base H1 e as regras de lavagem, com recibos no mesmo InventoryJournal. Nunca conceder maldição, profissão ou pelagem por filiação/cargo. O repositório privado Sobrenatural não está acessível pela autenticação atual; o adaptador permanece independente. Preservar o jogo aberto, inventário e instalações oficiais. Implementação e validação em andamento; sem homologação pública.
+
+
 ## 2026-12-04 — Variação das gravações e isolamento da fala
 
 O dev relatou uma única frase e confirmou que quer variação. Corrigida a escolha fixa: duas gravações adequadas na conversa sem contrato e três havendo contrato, sem repetição imediata; histórico persistente e cliques durante áudio não avançam a fila. Reforçada a conferência local de destinatário/permissão, além da propriedade privada no servidor. Líder/Ouvinte continuam autorizados; demais perfis não recebem voz nem texto. 190 testes passaram, incluindo Orador/não membro, perda de função e pacote de outro perfil. Atualização do serviço em execução preservou fila e inventário, sem reinício. Cliente fechou antes do aceite da atualização local; próxima conexão recebe o código novo. [Estado atual](irmandade-nativa-e-ouvinte-2026-12-04.md).
