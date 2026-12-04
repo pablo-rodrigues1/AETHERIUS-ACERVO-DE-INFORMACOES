@@ -3,12 +3,14 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**04/12 — Mãe Noite privada:** voz PT-BR e legenda do jogo, aviso de contratos só ao Ouvinte e recebimento perto do caixão. Caixões/corpos verdadeiros nas duas sedes; respostas das portas continuam só para membros. Testes automatizados e preflight passaram, jogo em conferência. Ainda não há conexão do ritual nem liberação pública. [Detalhes](../02-sistemas/guildas/mae-noite-voz-contratos-2026-12-04.md).
 
 ## Resumo
 

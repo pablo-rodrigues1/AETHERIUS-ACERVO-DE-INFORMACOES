@@ -3,12 +3,16 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-04 — Mãe Noite dublada e chamados no privado
+
+Pedido expresso autoriza três gravações PT-BR instaladas, legendas correspondentes, fila durável de contratos somente ao Ouvinte e recebimento presencial. Dawnstar tinha ponto no altar: corrigido para caixão/corpo verdadeiros, sem duplicação. Portas continuam por filiação/tranca/distância. 168 testes, reprodução WAV no navegador e preflight de 192 referências passaram; instalação com backup e servidor reiniciado, cliente em conferência. Produtor do Sacramento e público continuam pendentes. [Detalhes e limites](mae-noite-voz-contratos-2026-12-04.md), [ADR-0052](../../03-decisoes/ADR-0052-mae-noite-dublada-e-chamados.md).
 
 ## 2026-12-01 — Regularização editorial dos cabeçalhos
 

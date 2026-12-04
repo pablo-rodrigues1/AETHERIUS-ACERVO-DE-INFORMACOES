@@ -6,12 +6,14 @@ fase: em-desenvolvimento
 responsaveis: [Melekyy, kdu]
 repositorio: null
 depende_de: [../gameplay-core/README.md]
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 tags: [guildas, skyguilds, magos, alquimistas, companions]
 relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ../ui-core/README.md, ../painel-adm/README.md, ../../03-decisoes/ADR-0021-bau-coletivo-do-colegio.md, ../../03-decisoes/ADR-0022-preparacao-skymp-das-guildas.md, ../../07-guia-da-staff/regras-de-roleplay/guildas.md]
 ---
 
 # Guildas (SkyGuilds)
+
+**04/12 — Mãe Noite no privado:** [voz PT-BR, legendas, fila privada de contratos e caixões verdadeiros nas duas sedes](mae-noite-voz-contratos-2026-12-04.md). 168 testes e preflight nativo passaram; Skyrim em conferência. Portas preservadas. Produtor do ritual e público não são liberados por esta mudança.
 
 ## Resumo
 

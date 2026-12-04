@@ -1,0 +1,29 @@
+---
+titulo: Mãe Noite dublada e chamados privados do Ouvinte
+tipo: decisao
+status: ativo
+decisao: aceito
+substitui: null
+responsaveis: [Melekyy, kdu]
+atualizado: 2026-12-04
+tags: [guildas, irmandade-sombria, mae-noite]
+relacionados: [ADR-0036-irmandade-sedes-e-mae-noite.md, ../02-sistemas/guildas/mae-noite-voz-contratos-2026-12-04.md]
+---
+
+# ADR-0052 — Mãe Noite dublada e chamados
+
+## Contexto
+
+O dev autorizou a nova etapa: voz da própria Mãe Noite em português e legendas quando houver contrato; manter respostas das Portas Negras exclusivas de membros e caixão nas duas sedes. A base ativa H1 não possui um produtor de contratos/ritual instalado. O ponto anterior de Dawnstar era um altar, não o caixão real.
+
+## Decisão
+
+- Substituir no privado a conversa exclusivamente textual por três gravações existentes na dublagem PT-BR local, com textos dos mesmos INFO da tradução instalada. Não sintetizar nomes nem reutilizar falas que mandam cumprir missões vanilla sem relação com o contrato.
+- Entrada por método de servidor idempotente; fila durável, notificação privada e recebimento presencial apenas pelo Ouvinte atual. Não criar poderes para Orador/membro comum.
+- Não adicionar assassinato, pagamento, recompensa ou ritual implícitos. Conectar o produtor real ao método documentado quando ele existir no host.
+- Corrigir Dawnstar para as referências vanilla verdadeiras, habilitar os dois caixões/corpos só nas células correspondentes e preservar as portas por filiação/tranca/distância.
+- Publicar somente Markdown. Áudio convertido permanece local. Distinguir teste de navegador, preflight nativo e observação real do Skyrim.
+
+## Consequências
+
+Complementa o ADR-0036 apenas para a nova capacidade habilitada, preservando o restante das Guildas e as portas. Os 200 textos legados não ganham dublagem automática. Contratos interrompidos antes da confirmação podem ser notificados de novo; recebimento é persistido. Integração pública, produtor do ritual e homologação com dois humanos continuam pendentes.

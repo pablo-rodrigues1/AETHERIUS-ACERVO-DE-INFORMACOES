@@ -1,5 +1,8 @@
 # Índice do Acervo
 
+- `02-sistemas/guildas/mae-noite-voz-contratos-2026-12-04.md` — Voz PT-BR, legendas, chamados privados, caixões e limites da integração.
+- `03-decisoes/ADR-0052-mae-noite-dublada-e-chamados.md` — Nova capacidade autorizada para a Mãe Noite, preservando as Portas Negras.
+
 > Mantenha esta lista atualizada a cada commit. Formato: `caminho` — resumo de uma linha.
 
 ## 00 — Guia

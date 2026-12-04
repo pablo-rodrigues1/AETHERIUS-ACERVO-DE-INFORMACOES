@@ -3,12 +3,14 @@ titulo: Irmandade Sombria e seus santuários
 tipo: referencia
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-11-30
+atualizado: 2026-12-04
 tags: [guildas, irmandade-sombria, mae-noite]
 relacionados: [README.md, mae-noite-frases.md, validacao-skymp.md, ../../03-decisoes/ADR-0036-irmandade-sedes-e-mae-noite.md]
 ---
 
 # Irmandade Sombria e seus santuários
+
+**Atualização de 04/12 no privado:** a nova capacidade de [Mãe Noite dublada e chamados de contratos](mae-noite-voz-contratos-2026-12-04.md) substitui, quando habilitada, a etapa apenas textual descrita abaixo. Dawnstar agora usa o caixão verdadeiro e seu corpo. Portas e demais funções preservadas; não significa integração do ritual ou liberação pública.
 
 ## Resumo
 

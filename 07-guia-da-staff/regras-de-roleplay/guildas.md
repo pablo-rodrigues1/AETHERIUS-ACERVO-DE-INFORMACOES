@@ -3,13 +3,15 @@ titulo: Guildas de Magos Alquimistas e Companions
 tipo: guia-staff
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-11-30
+atualizado: 2026-12-04
 tags: [staff, guildas]
 fonte_tecnica: [../../02-sistemas/guildas/README.md]
 relacionados: [../progresso.md]
 ---
 
 # Guildas de Magos, Alquimistas e Companions
+
+**04/12 — teste privado da Mãe Noite:** o Ouvinte atual recebe o chamado dublado e legendado quando há contrato na fila; os detalhes ficam na aba Mãe Noite e ele recebe perto de um dos dois caixões. Outros membros não ouvem nem recebem os detalhes. Áudio usa gravações existentes, não diz nomes novos. O contrato demonstrativo não paga recompensa. Portas continuam exclusivas de membros com a resposta correta. Ritual e liberação pública dependem de integração/aceite. [Guia](../../02-sistemas/guildas/mae-noite-voz-contratos-2026-12-04.md).
 
 ## Resumo
 

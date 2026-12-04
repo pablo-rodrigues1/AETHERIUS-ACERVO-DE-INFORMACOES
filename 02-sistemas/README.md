@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-01
+atualizado: 2026-12-04
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**04/12 — Guildas no privado:** [Mãe Noite dublada e fila de chamados](guildas/mae-noite-voz-contratos-2026-12-04.md), caixões corrigidos e portas preservadas; 168 testes e preflight nativo passaram. Skyrim em conferência, ritual/público pendentes.
 
 Cada sistema tem sua própria pasta (`kebab-case`):
 
