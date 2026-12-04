@@ -12,7 +12,7 @@ relacionados: []
 
 ## 2026-12-04 — Revisão privada da Irmandade
 
-Ouvinte separado; somente ele e o líder ouvem a Mãe Noite. Som nativo e caixões de ambas as sedes confirmados no Skyrim. Porta condicionada só à filiação pelo painel, sem missão adicional; alternativa final em conferência. 177 testes e preflight de 199 referências aprovados. Quatro painéis H1 confirmados e vínculos privados persistidos. [Estado e limites](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
+Ouvinte separado; somente ele e o líder ouvem a Mãe Noite. Som nativo e caixões de ambas as sedes confirmados no Skyrim. Porta condicionada só à filiação pelo painel, sem missão adicional; alternativas nativas vistas nas duas portas; travessia em reteste após crash. 180 testes e preflight de 199 referências aprovados. Quatro painéis H1 confirmados e vínculos privados persistidos. [Estado e limites](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
 
 ## 2026-12-03 — Norden monocromático e Guildas privadas
 

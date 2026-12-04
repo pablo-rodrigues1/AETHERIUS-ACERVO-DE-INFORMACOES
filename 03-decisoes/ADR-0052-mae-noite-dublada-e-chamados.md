@@ -35,3 +35,5 @@ Ouvinte deixa de ser o nome da liderança e passa a ser nomeação separada e ú
 ## Esclarecimento final — sem missão de acesso
 
 O dev determinou somente a condição da resposta conforme o vínculo atual no painel. Retirar a missão técnica tentada durante o teste. Não criar QUST, objetivo ou estágio; preservar a conversa vanilla e a revalidação autoritativa. A marca nativa privada de filiação serve exclusivamente à condição da porta, sem conceder função ou ingresso em facções vanilla.
+
+No cliente privado, manter o bloqueio global de eventos Papyrus. A resposta é reconhecida pela sequência pergunta/acolhimento do diálogo nativo na mesma sessão; o pedido só sai após fechar a conversa. Não substituir isso por missão técnica nem liberar eventos da campanha. Conferência das alternativas não equivale a aceite da viagem: o crash de carregamento continua registrado no guia atual.

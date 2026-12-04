@@ -24,9 +24,22 @@ Somente o líder e o Ouvinte nomeado recebem os chamados, ouvem as falas, veem o
 
 `SkyGuilds-BlackDoors.esp` e dois fragmentos Papyrus próprios usam o **Dialogue Menu**, preservando pergunta, alternativas e dublagem. A condição de filiação é sincronizada com o painel por uma marca nativa privada, adicionada ou removida do jogador conforme o vínculo atual. Não concede cargo nem ingresso em facções vanilla e não se responde pelo painel da guilda. O plugin é separado do SkyGuilds.esp existente e não altera arquivos originais de Skyrim.
 
-A conversa mantém os vínculos vanilla, sem iniciar ou alterar missões. A resposta envia um evento local; o cliente aguarda o fechamento do diálogo antes de pedir a mudança de célula, e o servidor revalida sessão, token, membro atual, distância e tranca. Copiar o evento ou manipular a opção local não concede entrada a quem deixou a Irmandade. As duas sedes mantêm suas respostas e os destinos XTEL originais.
+A conversa mantém os vínculos vanilla, sem iniciar ou alterar missões. O cliente aguarda o fechamento do diálogo antes de pedir a mudança de célula, e o servidor revalida sessão, token, membro atual, distância e tranca. Copiar o evento ou manipular a opção local não concede entrada a quem deixou a Irmandade. As duas sedes mantêm suas respostas e os destinos XTEL originais.
 
-O recurso nativo está instalado no privado, aguardando conferência visual real nesta revisão; código/registro válidos não provam que todas as opções apareceram no Skyrim. O produtor do ritual continua separado, conforme o guia de voz e contratos.
+| Sede | Resposta normal no diálogo, exclusiva de membro atual |
+|---|---|
+| Falkreath | Silêncio, meu irmão. |
+| Dawnstar | Inocência, meu irmão. |
+
+O cliente privado bloqueia eventos Papyrus da campanha. Essa proteção permanece ativa. Para esse ambiente, o adaptador acompanha a pergunta e a fala de acolhimento do próprio diálogo nativo, na mesma sessão; resposta errada, cancelamento, acolhimento antigo ou token substituído não solicitam entrada. O evento do fragmento continua compatível com hosts que o executem. Não há botão de resposta no painel nem nova missão técnica.
+
+### Marcadores de viagem do cliente privado
+
+O ensaio detectou que aceitar a resposta no servidor não bastava: faltavam os marcadores de chegada aos interiores. A tabela de viagens ignorava a ligação de portas externas ocultas. O gerador agora aceita a ligação de origem oculta quando o destino existe e está habilitado, preservando a origem oculta. Os interiores das duas sedes entram na tabela; nenhum objeto é habilitado por esse gerador.
+
+A instalação guarda backup e, somente com o Skyrim fechado, troca a tabela de marcadores dentro do cliente existente. A conferência reversa garante que as demais alterações do bundle foram preservadas. O teste deve conferir a célula real do personagem no cliente, além da posição registrada pelo servidor.
+
+As alternativas corretas foram vistas e selecionadas no diálogo nativo de ambas as portas, com as falas de acolhimento originais. A seleção válida de Dawnstar foi aceita pelo servidor e iniciou o carregamento do destino original; o cliente caiu durante essa transição. Portanto, opção visível/selecionável está conferida, mas a travessia completa ainda não está aceita. O produtor do ritual continua separado, conforme o guia de voz e contratos.
 
 ## Voz, caixões e testes
 
@@ -34,13 +47,15 @@ As três gravações da dublagem PT-BR e suas legendas continuam locais. A repro
 
 Falkreath e Dawnstar usam caixões/corpos vanilla verdadeiros. Os quatro objetos são habilitados pelo plugin ao carregar suas células, sem inserir geometria em tempo de execução e sem duplicá-los. As portas de teleporte externas originalmente ocultas permanecem ocultas; a conversa usa os ativadores visíveis. Corrigida a guarda do observador para aceitar apenas booleano `true`, em vez de tratar uma função inicial de armazenamento como observador já instalado. Chamadas nativas permanecem no `update`. Os dois caixões foram vistos no Skyrim, e os dois pares caixão/corpo foram confirmados carregados e habilitados nas respectivas sedes.
 
-**177 testes de Guildas passaram**, incluindo nomeação/substituição/revogação do Ouvinte, acesso do líder e do titular, rejeição dos demais, sessão e reuso de token, reprodução nativa, formato do plugin sem missões, sincronização/revogação da filiação, espera pelo fechamento do diálogo e proteção dos atores de rede. O preflight foi ampliado para rejeitar plugin antigo ou descritores de voz ausentes. No cliente real, as revisões anteriores abriram somente as alternativas erradas; a revisão final por filiação nativa está em reteste. Dois clientes humanos e implantação pública não foram homologados.
+**180 testes de Guildas passaram**, incluindo nomeação/substituição/revogação do Ouvinte, acesso do líder e do titular, rejeição dos demais, sessão e reuso de token, reprodução nativa, formato do plugin sem missões, sincronização/revogação da filiação, resposta nativa errada/cancelada/antiga, espera pelo fechamento do diálogo e proteção dos atores de rede durante viagens. Três testes do gerador de marcadores também passaram. O preflight aprovou 199 referências e rejeita plugin antigo ou descritores de voz ausentes. Dois clientes humanos e implantação pública não foram homologados.
 
 ## Painéis encontrados no privado
 
 A configuração H1 efetivamente carregada contém quatro painéis: Guilda dos Magos, Guilda dos Alquimistas, Guilda dos Companions e Irmandade Sombria. O personagem de teste foi inscrito nos quatro, preservando sua liderança da Irmandade e o inventário. Filiação simultânea não concede automaticamente liderança nem funções especiais nas outras guildas. Stendarr, Dawnguard e Ladrões descritos em outros candidatos do Acervo não devem ser anunciados como instalados nesta instância H1.
 
 ## Crash e retomada
+
+Às 14:32 de 04/12, o crash voltou a ocorrer ao carregar Dawnstar depois da resposta correta, em Skyrim+04C3914/NavMeshObstacleManager. A revisão v3 que preservava referências não resolveu a estabilidade. A v4 suspende o limpador também durante o diálogo e a fila de viagem, antes da tela de carregamento, e mantém o período de estabilização. Seus testes passaram; foi instalada com o cliente fechado e backup. Retomada em Falkreath, sem mudar inventário ou vínculos. Não afirmar que essa mitigação resolveu a causa sem repetir a travessia real.
 
 O crash de 04/12 às 00:23 voltou a envolver NavMeshObstacleManager, agora na célula de Dawnstar. A presença de física/Skyrim Platform na pilha não comprova a origem. O log e o estado observado não demonstram que o áudio foi a causa. Mantida investigação aberta.
 
