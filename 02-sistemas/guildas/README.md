@@ -13,6 +13,8 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 
 # Guildas (SkyGuilds)
 
+**Orientação mais recente de 04/12:** [Ouvinte separado da liderança e porta no diálogo nativo](irmandade-nativa-e-ouvinte-2026-12-04.md). Líder e Ouvinte nomeado ouvem a Mãe Noite; demais membros não. 170 testes passaram; conferência visual nativa em curso.
+
 **04/12 — Mãe Noite no privado:** [voz PT-BR, legendas, fila privada de contratos e caixões verdadeiros nas duas sedes](mae-noite-voz-contratos-2026-12-04.md). 168 testes e preflight nativo passaram; Skyrim em conferência. Portas preservadas. Produtor do ritual e público não são liberados por esta mudança.
 
 ## Resumo

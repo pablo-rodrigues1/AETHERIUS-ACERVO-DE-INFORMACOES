@@ -10,6 +10,8 @@ relacionados: [irmandade-sombria.md, privado-h1-norden-2026-12-03.md, ../../03-d
 
 # Mãe Noite — voz e contratos
 
+**Orientação posterior do dev:** [líder e Ouvinte separado podem ouvir; portas usam diálogo nativo](irmandade-nativa-e-ouvinte-2026-12-04.md). As exclusividades descritas nesta primeira etapa devem ser lidas com essa correção.
+
 Pedido expresso de 04/12 substitui a etapa de conversa apenas textual no privado. A Mãe Noite usa três gravações da dublagem PT-BR já instalada: saudação, chamado e convite para se aproximar. As legendas vêm das respostas correspondentes na tradução instalada. Não há geração de voz nem áudio novo com nomes de jogadores. Os detalhes variáveis ficam escritos no painel do Ouvinte. Os 200 textos ambientais anteriores continuam como biblioteca legada quando a nova capacidade está desligada; não são anunciados como 200 falas dubladas.
 
 ## Contratos e permissões

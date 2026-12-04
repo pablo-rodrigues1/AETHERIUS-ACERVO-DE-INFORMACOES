@@ -10,6 +10,10 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+## 2026-12-04 — Ouvinte separado e porta nativa
+
+Pedido posterior separa Ouvinte da liderança e passa as opções para o diálogo normal da porta. Plugin/fragmentos próprios e entrada revalidada no servidor instalados no privado. 170 testes e preflight de 194 referências passaram. Voz PT-BR reproduzida no primeiro cliente, contrato de teste recebido. Crash NavMesh em investigação; mitigação do limpador e retomada do PostgreSQL não equivalem a estabilidade homologada. [Estado atual](irmandade-nativa-e-ouvinte-2026-12-04.md).
+
 ## 2026-12-04 — Mãe Noite dublada e chamados no privado
 
 Pedido expresso autoriza três gravações PT-BR instaladas, legendas correspondentes, fila durável de contratos somente ao Ouvinte e recebimento presencial. Dawnstar tinha ponto no altar: corrigido para caixão/corpo verdadeiros, sem duplicação. Portas continuam por filiação/tranca/distância. 168 testes, reprodução WAV no navegador e preflight de 192 referências passaram; instalação com backup e servidor reiniciado, cliente em conferência. Produtor do Sacramento e público continuam pendentes. [Detalhes e limites](mae-noite-voz-contratos-2026-12-04.md), [ADR-0052](../../03-decisoes/ADR-0052-mae-noite-dublada-e-chamados.md).

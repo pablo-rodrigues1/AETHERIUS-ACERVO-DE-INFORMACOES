@@ -10,6 +10,8 @@ relacionados: [README.md, mae-noite-frases.md, validacao-skymp.md, ../../03-deci
 
 # Irmandade Sombria e seus santuários
 
+**Regra atual de 04/12:** [Ouvinte é uma função separada e as respostas migram para o diálogo nativo](irmandade-nativa-e-ouvinte-2026-12-04.md). Esta regra prevalece sobre os títulos e o painel de respostas históricos abaixo.
+
 **Atualização de 04/12 no privado:** a nova capacidade de [Mãe Noite dublada e chamados de contratos](mae-noite-voz-contratos-2026-12-04.md) substitui, quando habilitada, a etapa apenas textual descrita abaixo. Dawnstar agora usa o caixão verdadeiro e seu corpo. Portas e demais funções preservadas; não significa integração do ritual ou liberação pública.
 
 ## Resumo
