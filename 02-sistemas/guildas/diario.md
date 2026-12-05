@@ -10,6 +10,11 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+## 2026-12-05 — Versão paralela do kdu descartada; segue a do Melekyy
+
+O Sanguine pediu ao kdu (02/12) cinco painéis no padrão Stendarr/Dawnguard: Mãos de Prata, Castelo Volkihar, Toca das Bruxas, Lobisomens e Thalmor. O kdu montou uma versão sobre os zips oficiais de 05/12 sem saber que as R35/R36/R40 do Melekyy já cobriam essas facções no privado. **Decisão do kdu: vale a versão do Melekyy;** a do kdu não foi entregue nem instalada.
+
+Fica disponível, se o Melekyy quiser aproveitar: catálogo de sede da **Embaixada Thalmor** (18 passagens / 27 referências, Skyrim.esm ThalmorEmbassy01..05, sem celas nem a vitrine `DisplayCaseLgAngled01`, que é registro de porta), conferido contra Skyrim.esm com a mesma checagem do `hall.js`. Bruxas e Lobisomens continuam sem local de sede: o Sanguine vai mostrar no servidor.
 <!-- R40-2026-12-05 -->
 ## 2026-12-05 — Brasões limpos e tema R40
 
