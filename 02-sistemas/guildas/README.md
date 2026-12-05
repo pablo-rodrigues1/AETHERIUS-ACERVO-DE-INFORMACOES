@@ -13,6 +13,9 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 
 # Guildas (SkyGuilds)
 
+<!-- R39-2026-12-05 -->
+**05/12 — orientação vigente R39:** [ritual, bilhetes, chamados por login e estandartes](ritual-bilhetes-e-estandartes-r39.md). Líder e Ouvinte recebem lembrete enquanto houver pendência; receber é explícito e recusar é definitivo no livro nativo do caixão. Sem teleporte de assassino ou missão adicional. Avisos comuns no HUD, símbolos detalhados Northstar e funções preservadas. [Passo a passo público](replicacao-publica-r39.md); apenas documentação publicada.
+
 **R36 privada:** [sedes, E nativo e identidade visual](sedes-e-visual-r36.md). 199 testes e regressão de foco aprovados, 290 referências e bots nativos; sem homologação visual/pública.
 
 **R35 privada — 04/12:** [onze painéis de gestão e cofre dos Ladrões](faccoes-privado-r35-2026-12-04.md). Sete adicionais instalados com backup, 196 testes, 247 referências e teste nativo com três bots. Cliente confirmou versão; inventário e quatro cadastros preservados. Gestão sobrenatural não concede maldição/poder/pelagem. Visual no Skyrim, dois humanos e público pendentes.

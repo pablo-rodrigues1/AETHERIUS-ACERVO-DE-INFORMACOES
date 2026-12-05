@@ -1,5 +1,10 @@
 # Índice do Acervo
 
+<!-- R39-2026-12-05 -->
+- `02-sistemas/guildas/ritual-bilhetes-e-estandartes-r39.md` — Sacramento pela Construção, bilhetes nativos, chamados por login, recusa definitiva e identidade Northstar.
+- `02-sistemas/guildas/replicacao-publica-r39.md` — Passo a passo técnico para integrar ao público, dependências, recibos, instalação, rollback e homologação.
+- `03-decisoes/ADR-0055-sacramento-bilhetes-e-avisos-nativos.md` — Ritual com bilhete, líder/Ouvinte, avisos nativos e emblemas detalhados.
+
 - `02-sistemas/guildas/sedes-e-visual-r36.md` — Sedes, baús, entradas, E nativo e identidade visual privada.
 - `02-sistemas/expansao-dos-paineis/propriedades-unificadas-r36.md` — Residência/comércio no TAB, oferta de teste e provas de compra.
 - `03-decisoes/ADR-0054-paineis-propriedades-e-sedes-r36.md` — Unificação visual/privada sem substituir fontes oficiais.

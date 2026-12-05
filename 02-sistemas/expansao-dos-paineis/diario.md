@@ -10,6 +10,11 @@ relacionados: []
 
 # Diário de Expansão dos painéis
 
+<!-- R39-2026-12-05 -->
+## 2026-12-05 — Identidade, portas e Sacramento R39
+
+Rei, Lorde, Banco, Propriedades, Compra e Construção receberam símbolos próprios sobre a base Northstar, preservando funções. Trancar/Destrancar explicita o acesso público anterior de imóveis. Ensaio fiscal preparou IPTU de 100 pago por dono fictício para coleta manual pelo Responsável da Moeda, sem coleta automática ou regra pública nova. [R39 e limites](../guildas/ritual-bilhetes-e-estandartes-r39.md), [replicação pública](../guildas/replicacao-publica-r39.md). Casas: 204 testes aprovados; aceite humano e público pendentes.
+
 ## 2026-12-05 — Propriedades e oferta R36 concluídas no laboratório
 
 TAB/Propriedades reúne residência e comércio com uma vaga independente para cada. Controladores preservados, consultas serializadas, confirmação protegida e visual Northstar de Rei/Lorde/Banco/compra. Casa de Addvar ofertada por 3.000; teste de botões de produção com backend nativo/SQL confirmou cobrança única, cancelamento e cidadania. 204 testes de Casas e verificações visuais passaram. Cliente fechado, público pendente. [Detalhes](propriedades-unificadas-r36.md).

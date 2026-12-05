@@ -11,6 +11,9 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+<!-- R39-2026-12-05 -->
+**05/12 — R39 privada:** [Sacramento e bilhetes](guildas/ritual-bilhetes-e-estandartes-r39.md), chamado ao líder/Ouvinte a cada login pendente, recusa definitiva no caixão, estandartes detalhados e avisos no HUD. 210 testes de Guildas, 204 de Casas e 136 de Construção; ensaio nativo com recibos e nove referências aprovado. Aceite visual real e público pendentes. [Replicação pública](guildas/replicacao-publica-r39.md).
+
 **04/12 — falas privadas da Mãe Noite:** corrigida a repetição de uma só gravação; histórico por perfil e bloqueio local de áudio/legenda para destinatário ou função indevidos. 190 testes e aplicação no serviço privado em execução, sem reiniciar o jogo. Confirmação desta revisão na próxima conexão. [Estado atual](guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
 
 **04/12 — R34 privada das Guildas:** Orador principal com cinco vagas; avisos no canto superior direito e voz/legenda da Mãe Noite pelo HUD nativo. 190 testes, preflight e instalação no servidor ativo conferidos. Nova aparência em jogo e estabilidade da travessia continuam pendentes. [Estado atual](guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
@@ -61,7 +64,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-01 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | planejado | koy (planejamento); implementação a definir | Planejamento dos painéis | 2026-11-15 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
-| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | R36 privada: sedes, E nativo e visual; 199 testes e bots; visual humano/público pendentes | 2026-12-05 |
+| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | R39 privada: ritual/bilhetes, recusa e login; 210 testes e ensaio nativo; visual humano/público pendentes | 2026-12-05 |
 
 Conciliação documental de feitiços concluída em 14/11/2026: 164 registros na planilha e nas fichas; [divergências dos JSONs](gameplay-core/feiticos-por-classe.md) permanecem pendentes de implementação. GameplayCore continua em desenvolvimento; ver [diário](gameplay-core/diario.md).
 

@@ -11,6 +11,13 @@ relacionados: [../progresso.md]
 
 # Guildas de Magos, Alquimistas e Companions
 
+<!-- R39-2026-12-05 -->
+## 05/12 — Ritual e avisos R39 no laboratório
+
+Qualquer jogador com os materiais pode montar o Sacramento Negro pela Construção e assinar um pedido. Somente líder e Ouvinte ouvem o chamado e leem o bilhete. A cada login, se ainda houver pedido pendente, são avisados novamente. No caixão: E recebe; R oferece recusa definitiva com confirmação. Apenas abrir ou folhear não retira o pedido. Oradores não ouvem a Mãe Noite.
+
+Avisos comuns como Livro criado ficam no canto superior direito. Voz e legenda da Mãe Noite continuam separadas. Painéis mantêm funções, com emblemas Northstar detalhados e estandarte animado. [Guia completo](../../02-sistemas/guildas/ritual-bilhetes-e-estandartes-r39.md). Instalado e testado por automação/ensaio nativo no privado; conferência visual humana e servidor público ainda pendentes. Não prometer teleporte, assassinato ou recompensa automáticos.
+
 **Falas privadas da Mãe Noite:** as gravações agora variam nas interações, sem repetir a anterior nem cortar a que está tocando. Só o líder e o Ouvinte nomeado ouvem e leem a legenda. Oradores, outros membros e jogadores próximos não recebem a fala. Revogar a autorização interrompe áudio e legenda. O aviso de contrato só anuncia um contrato existente; as respostas das portas não mudam.
 
 **Oradores — cinco vagas:** o líder da Irmandade nomeia e revoga Oradores em **Cargos principais**. A tela mostra quantas vagas estão ocupadas; não aceita um sexto titular. Revogar ou remover o membro libera a vaga. Oradores continuam sem acesso à Mãe Noite, salvo se tiverem também uma função que já autorize ouvi-la.

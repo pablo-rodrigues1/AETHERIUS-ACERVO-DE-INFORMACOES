@@ -10,6 +10,9 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+<!-- R39-2026-12-05 -->
+**05/12 — R39 privada:** [Sacramento e bilhetes](../02-sistemas/guildas/ritual-bilhetes-e-estandartes-r39.md), chamado ao líder/Ouvinte a cada login pendente, recusa definitiva no caixão, estandartes detalhados e avisos no HUD. 210 testes de Guildas, 204 de Casas e 136 de Construção; ensaio nativo com recibos e nove referências aprovado. Aceite visual real e público pendentes. [Replicação pública](../02-sistemas/guildas/replicacao-publica-r39.md).
+
 **04/12 — Oradores e avisos:** cinco vagas de Orador nos Cargos principais; avisos e falas/legendas da Mãe Noite pelo jogo. Instalação privada e 190 testes conferidos. Falas da Mãe Noite agora variam, com áudio/legenda só para líder/Ouvinte. Conferência desta revisão na próxima conexão. [Guia](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
 
 **04/12 — atualização da Irmandade:** Ouvinte é nomeado separadamente; só ele e o líder ouvem a Mãe Noite. Som nativo e os dois caixões confirmados no cliente. A porta depende somente de estar setado no painel, sem missão adicional. 190 testes e preflight de 199 referências aprovados; alternativas nativas vistas nas duas portas; crash de transição em reteste. Quatro painéis H1 no privado. [Guia atual](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).

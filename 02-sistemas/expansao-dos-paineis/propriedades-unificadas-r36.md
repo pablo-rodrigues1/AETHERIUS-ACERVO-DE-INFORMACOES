@@ -11,6 +11,11 @@ depende_de: [../residencias/README.md, ../governos/README.md, ../northstar/READM
 
 # Propriedades e compra — R36 privada
 
+<!-- R39-2026-12-05 -->
+## Complemento R39 — 05/12
+
+[Identidades e portas](../guildas/ritual-bilhetes-e-estandartes-r39.md): símbolos próprios em Rei, Lorde, Banco, Propriedades e Compra; Trancar/Destrancar preserva a operação de acesso público, permissões fiscais e saída livre. Miudezas deixou de pertencer ao personagem por pedido de teste, com proprietário fictício e 100 de IPTU disponível para coleta manual. Essa preparação não altera a regra pública nem a residência que ele conserva. 204 testes de Casas passaram; visual humano/público pendentes.
+
 ## Resumo
 
 O menu Propriedades reúne residência e comércio, com uma vaga independente de cada tipo e os controles anteriores. Rei, Lorde, Banco e compra receberam identidade Northstar; a oferta de teste de Addvar foi validada no servidor privado, sem substituir as integrações oficiais.

@@ -10,6 +10,11 @@ relacionados: []
 
 # Changelog
 
+<!-- R39-2026-12-05 -->
+## 2026-12-05 — Sacramento e apresentação R39
+
+[ADR-0055](../03-decisoes/ADR-0055-sacramento-bilhetes-e-avisos-nativos.md): ritual com bilhete assinado e recibos, chamado privado a cada login pendente, receber/recusar explicitamente no caixão, estandartes detalhados e avisos operacionais nativos. Identidades institucionais e portas preservam os sistemas. 210/204/136 testes de Guildas/Casas/Construção e ensaio nativo do ritual aprovados. Incidente de colisão de QA recuperado com backup e último inventário válido; cliente/aceite visual ainda em conferência. [Guia de replicação pública](../02-sistemas/guildas/replicacao-publica-r39.md). Apenas Markdown, sem implantação pública.
+
 ## 2026-12-04 — Sequência e privacidade das falas da Mãe Noite
 
 Conversas alternam as gravações adequadas ao contexto, sem repetir a anterior; última escolha persistida e áudio em curso preservado. Propriedade privada no servidor e conferência local de perfil/permissão mantêm áudio e legenda somente para líder/Ouvinte. Perda de autorização interrompe ambos. 190 testes passaram; atualização do serviço em execução preservou fila e inventário, sem reinício. Cliente não estava mais aberto no aceite final: conferir esta reprodução na próxima conexão. [Detalhes](../02-sistemas/guildas/irmandade-nativa-e-ouvinte-2026-12-04.md).
