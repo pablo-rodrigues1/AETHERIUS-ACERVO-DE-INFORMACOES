@@ -13,6 +13,9 @@ relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ..
 
 # Guildas (SkyGuilds)
 
+<!-- R40-2026-12-05 -->
+**R40 — apresentação:** [brasões limpos e tema compartilhado](../expansao-dos-paineis/estandartes-e-tema-r40.md), mantendo R39, filiações, voz e permissões. Referência visual do solicitante substitui ícones inadequados; ordens sem brasão definido usam criação própria. 213 testes aprovados; Thalmors acrescentado como décimo segundo painel e brasões individuais atualizados. Integração física de estandartes e aceite multiplayer pendentes.
+
 <!-- R39-2026-12-05 -->
 **05/12 — orientação vigente R39:** [ritual, bilhetes, chamados por login e estandartes](ritual-bilhetes-e-estandartes-r39.md). Líder e Ouvinte recebem lembrete enquanto houver pendência; receber é explícito e recusar é definitivo no livro nativo do caixão. Sem teleporte de assassino ou missão adicional. Avisos comuns no HUD, símbolos detalhados Northstar e funções preservadas. [Passo a passo público](replicacao-publica-r39.md); apenas documentação publicada.
 

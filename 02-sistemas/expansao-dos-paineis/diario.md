@@ -10,6 +10,11 @@ relacionados: []
 
 # Diário de Expansão dos painéis
 
+<!-- R40-2026-12-05 -->
+## 2026-12-05 — R40 visual e estandartes
+
+Solicitante confirmou líder/Mão como editores. Implementados catálogo com mais de 20 escolhas por fator, 33 brasões autorais, nove símbolos de Hold vetoriais segundo a referência fornecida, padrão preto das Menores, tema compartilhado e entrega à Construção existente. Casas: 213 testes, navegador em quatro larguras e cliente com CSS/revisão 40 confirmados; inventário/cadastros/saldos preservados. Contrato de rede e posicionamento implementado/testado, mas capacidade 3D permanece falsa sem renderizador/NIF/XML homologados. Galeria de 99 imagens distingue telas, diagramas e dois conceitos 3D. [Especificação](estandartes-e-tema-r40.md) e [guia público](replicacao-publica-r40.md). Apenas documentação publicada; sem implantação pública.
+
 <!-- R39-2026-12-05 -->
 ## 2026-12-05 — Identidade, portas e Sacramento R39
 
@@ -122,3 +127,7 @@ Paridade comercial com IPTU/15 dias, revenda e inadimplência residencial; cinco
 ## 2026-12-03 — correção da paleta e boot isento
 
 Paleta verde retirada em favor de Norden branco/preto/cinza, modelo mantido. Boot comercial agora aceita isenção com data legada sem inventar IPTU; prazo configurado antigo continua bloqueado. Onze testes SQL passaram. [Guildas e reteste privado](../guildas/privado-h1-norden-2026-12-03.md).
+
+### R40 — catálogo final, borda e Thalmors
+
+73 símbolos de referência substituem os 33 autorais; 20 cores, ornamento nórdico comum e os quatro brasões de facções enviados. Bruxas usa a última runa. Thalmors é o 12º painel, com gestão genérica e permissões de liderança. Casas: 215 testes; Guildas: 213. Cliente privado confirmou Casas/controles e Thalmors. 100 imagens de prévia; parte física 3D e público permanecem pendentes. [Regras e evidências](../expansao-dos-paineis/estandartes-e-tema-r40.md).

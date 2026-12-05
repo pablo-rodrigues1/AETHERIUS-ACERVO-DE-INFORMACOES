@@ -10,6 +10,11 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+<!-- R40-2026-12-05 -->
+## 2026-12-05 — Brasões limpos e tema R40
+
+Atualização de apresentação autorizada na mesma frente: vetores legíveis da Mão Negra/Colégio e referências institucionais, criações próprias onde não há identidade definida, cores nos tecidos e preto translúcido arredondado nos painéis. Sacramento, contratos, voz, Ouvinte/Oradores, registros, baús e portas preservados. 210 testes aprovados e atualização privada sem reinício. [Guia de integração e limites 3D](../expansao-dos-paineis/replicacao-publica-r40.md).
+
 ## 2026-12-05 — R36 instalada e validada no sandbox
 
 Sedes de Dawnguard/Volkihar/Stendarr/Mão de Prata com coletivo e privado; Ladrões exige filiação nas entradas. E nativo nas Portas Negras e caixões sem marcadores ou sessão CEF, preservando voz/legenda e funções. Identidades visuais discretas por facção. 199 testes completos e regressão de foco passaram; preflight de 290 referências e bots nativos aprovados. Onze lideranças e estoques preservados. Aceite no Skyrim/público pendentes. [Detalhes](sedes-e-visual-r36.md).
@@ -560,3 +565,7 @@ Pedido do dev ampliado e refinado ao longo dos testes: ritual pessoal com assina
 **Instalação:** R39, Construção 51 e estilo institucional 38 aplicados ao sandbox com backups; hashes protegidos e cargos preservados. Houve uma colisão de ID do avatar de QA com personagem salvo não reconhecido no primeiro boot. A instância foi parada, personagem recuperado de backup com inventário da última transação válida e recibo correspondente; nova inicialização sem pendências. Roteiro agora exige personagem humano previamente carregado e valida ID antes de qualquer ensaio. A recuperação também retomou a posição do backup do personagem. Não ocultar esse incidente como teste sem alterações.
 
 **Cliente:** conectado à revisão R39, renderer confirmado e confirmação ended da fala nativa recebida. As nove posições do ritual também foram comparadas com o estado nativo. O controle de janela não conseguiu trazer o Skyrim à frente (failed to activate captured window); não houve aceite visual humano desta revisão. Oito testes dirigidos finais passaram após a correção nativa e expansão dos avisos. Não anunciar estabilidade, duas pessoas ou implantação pública. Somente Markdown neste acervo; recursos extraídos e dados privados permanecem locais.
+
+### R40 — catálogo final, borda e Thalmors
+
+73 símbolos de referência substituem os 33 autorais; 20 cores, ornamento nórdico comum e os quatro brasões de facções enviados. Bruxas usa a última runa. Thalmors é o 12º painel, com gestão genérica e permissões de liderança. Casas: 215 testes; Guildas: 213. Cliente privado confirmou Casas/controles e Thalmors. 100 imagens de prévia; parte física 3D e público permanecem pendentes. [Regras e evidências](../expansao-dos-paineis/estandartes-e-tema-r40.md).

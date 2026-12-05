@@ -3,12 +3,17 @@ titulo: Diário de Residências e IPTU
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-02
+atualizado: 2026-12-05
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Residências e IPTU
+
+<!-- R40-2026-12-05 -->
+## 2026-12-05 — Impacto visual R40
+
+Tema compartilhado de painéis arredondados/pretos translúcidos e identidades limpas aplicado somente ao laboratório. Nenhuma fórmula de imposto, cronograma, cidadania, permissão de tesouro ou operação de imóvel foi alterada nesta revisão. [Especificação e limites](../expansao-dos-paineis/estandartes-e-tema-r40.md); integração física de bandeiras e público pendentes.
 
 ## Resumo
 

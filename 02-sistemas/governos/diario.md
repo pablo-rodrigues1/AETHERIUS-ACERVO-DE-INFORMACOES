@@ -3,12 +3,17 @@ titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-02
+atualizado: 2026-12-05
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Governos, Jarl e castelos
+
+<!-- R40-2026-12-05 -->
+## 2026-12-05 — Impacto visual R40
+
+Tema compartilhado de painéis arredondados/pretos translúcidos e identidades limpas aplicado somente ao laboratório. Nenhuma fórmula de imposto, cronograma, cidadania, permissão de tesouro ou operação de imóvel foi alterada nesta revisão. [Especificação e limites](../expansao-dos-paineis/estandartes-e-tema-r40.md); integração física de bandeiras e público pendentes.
 
 ## Resumo
 
@@ -91,3 +96,7 @@ Próximo passo: Validar no jogo as 28 passagens e a troca de autoridade do Rei.
 - Criado inicializador privado. Cliente abriu a tela de carregamento, mas caiu em AnimatedInteractions.dll; componente opcional desativado apenas no privado, nova abertura em andamento. Não declarar homologação em jogo ou com dois jogadores.
 - Loja e Painel ADM indisponíveis nos repositórios consultados. GameplayCore consultado; sua implantação completa depende dos contratos nativos do fork oficial, não comprovados neste laboratório.
 - Detalhes: [Comércios privado](../expansao-dos-paineis/comercios-privado-2026-12-02.md).
+
+### R40 — catálogo final, borda e Thalmors
+
+73 símbolos de referência substituem os 33 autorais; 20 cores, ornamento nórdico comum e os quatro brasões de facções enviados. Bruxas usa a última runa. Thalmors é o 12º painel, com gestão genérica e permissões de liderança. Casas: 215 testes; Guildas: 213. Cliente privado confirmou Casas/controles e Thalmors. 100 imagens de prévia; parte física 3D e público permanecem pendentes. [Regras e evidências](../expansao-dos-paineis/estandartes-e-tema-r40.md).

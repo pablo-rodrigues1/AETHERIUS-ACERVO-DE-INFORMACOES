@@ -10,6 +10,9 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+<!-- R40-2026-12-05 -->
+**05/12 — R40 privada:** tema preto translúcido com cantos arredondados, brasões vetoriais limpos, 33 criações autorais e editor de estandartes restrito a líder/Mão. Casas 213, Guildas 210 e Construção 136 testes; CSS/revisão confirmados no cliente. Mastro e acessório nas costas ainda desabilitados: renderizador/FSMP 3D e dois clientes humanos pendentes. [Especificação](../02-sistemas/expansao-dos-paineis/estandartes-e-tema-r40.md) · [Guia do dev](../02-sistemas/expansao-dos-paineis/replicacao-publica-r40.md).
+
 <!-- R39-2026-12-05 -->
 **05/12 — R39 privada:** [Sacramento e bilhetes](../02-sistemas/guildas/ritual-bilhetes-e-estandartes-r39.md), chamado ao líder/Ouvinte a cada login pendente, recusa definitiva no caixão, estandartes detalhados e avisos no HUD. 210 testes de Guildas, 204 de Casas e 136 de Construção; ensaio nativo com recibos e nove referências aprovado. Aceite visual real e público pendentes. [Replicação pública](../02-sistemas/guildas/replicacao-publica-r39.md).
 
@@ -40,7 +43,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 4 · 🟢 4 · 🟡 20 · 📝 4 · ⚪ 1 · ⛔ 0
+**Visão geral:** ✅ 4 · 🟢 4 · 🟡 21 · 📝 3 · ⚪ 1 · ⛔ 0
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
@@ -90,9 +93,9 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 | Revisar e testar em jogo os poderes e sons da forma de Lorde Vampiro | 20/11/2026 |
 | [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | R36 no novo privado; conferir Rei, Lorde e Banco no Skyrim | 05/12/2026 |
-| [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 📝 | Detalhar os contratos dos projetos, incluindo COMÉRCIO | 15/11/2026 |
+| [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 🟡 | R40: editor/tema no privado; concluir bandeiras 3D e homologar | 05/12/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
-| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R36 privada: sedes, E nativo e identidade visual; 199 testes, bots; conferir no Skyrim antes do público | 05/12/2026 |
+| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R40: brasões limpos e tema; 210 testes; conferir visual e concluir integração física | 05/12/2026 |
 | [Conjuração — Melekyy](classes/conjuracao.md) | 🟡 | Obter a base completa e testar a integração com dois jogadores no oficial | 15/11/2026 |
 
 ## Outros sistemas encontrados no código

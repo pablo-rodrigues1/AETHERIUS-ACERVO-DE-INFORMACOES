@@ -1,5 +1,11 @@
 # Índice do Acervo
 
+<!-- R40-2026-12-05 -->
+- `02-sistemas/expansao-dos-paineis/estandartes-e-tema-r40.md` — Aparência, coleção de brasões, editor, permissões e capacidade 3D ainda pendente.
+- `02-sistemas/expansao-dos-paineis/replicacao-publica-r40.md` — Instalação, migração de clientes conectados, contrato nativo, desempenho, rollback e homologação pública.
+- `03-decisoes/ADR-0056-estandartes-e-identidade-r40.md` — Estado autoritativo, física local e bloqueio sem capacidade nativa validada.
+- `07-guia-da-staff/estandartes-das-casas.md` — Regras em linguagem simples e limites do laboratório.
+
 <!-- R39-2026-12-05 -->
 - `02-sistemas/guildas/ritual-bilhetes-e-estandartes-r39.md` — Sacramento pela Construção, bilhetes nativos, chamados por login, recusa definitiva e identidade Northstar.
 - `02-sistemas/guildas/replicacao-publica-r39.md` — Passo a passo técnico para integrar ao público, dependências, recibos, instalação, rollback e homologação.

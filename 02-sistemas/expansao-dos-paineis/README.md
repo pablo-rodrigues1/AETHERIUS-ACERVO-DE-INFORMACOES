@@ -3,15 +3,18 @@ titulo: Expansão dos painéis
 tipo: sistema
 status: ativo
 responsaveis: [koy]
-atualizado: 2026-12-03
+atualizado: 2026-12-05
 tags: [expansao-dos-paineis]
 relacionados: [comercio-empresas-e-profissoes.md, ../../03-decisoes/ADR-0005-comercio-empresas-e-profissoes.md]
-fase: planejado
+fase: em-desenvolvimento
 repositorio: null
 depende_de: [../residencias/README.md, ../governos/README.md, ../painel-adm/README.md, ../gameplay-core/README.md]
 ---
 
 # Expansão dos painéis
+
+<!-- R40-2026-12-05 -->
+**Laboratório R40:** [tema e estandartes](estandartes-e-tema-r40.md) aplicados no privado, com coleção vetorial limpa e editor restrito a Rei/Lorde/Mão. O planejamento comercial geral abaixo continua separado da implementação do laboratório. Mastro e estandarte nas costas aguardam renderizador nativo/FSMP e homologação. [Replicação pública](replicacao-publica-r40.md).
 
 ## Resumo
 

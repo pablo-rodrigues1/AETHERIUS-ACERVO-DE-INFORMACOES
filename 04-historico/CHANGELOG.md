@@ -10,6 +10,11 @@ relacionados: []
 
 # Changelog
 
+<!-- R40-2026-12-05 -->
+## 2026-12-05 — Tema, brasões e editor R40
+
+[ADR-0056](../03-decisoes/ADR-0056-estandartes-e-identidade-r40.md): preto translúcido arredondado, nove identidades de Hold limpas, 33 brasões autorais, editor interno restrito a líder/Mão e entrada na Construção existente. 213/210/136 testes e confirmação do cliente privado; 99 imagens individuais e coleção SVG/PNG local. Renderizador físico/FSMP de mastros e acessórios ainda pendente e desabilitado. Documentação apenas, sem implantação pública.
+
 <!-- R39-2026-12-05 -->
 ## 2026-12-05 — Sacramento e apresentação R39
 

@@ -11,6 +11,11 @@ relacionados: [../progresso.md]
 
 # Guildas de Magos, Alquimistas e Companions
 
+<!-- R40-2026-12-05 -->
+## R40 — Brasões e estandartes
+
+Os painéis privados receberam brasões limpos e cores discretas nos tecidos. O funcionamento de guildas, portas, baús e Mãe Noite continua o mesmo. [Estandartes das Casas](../estandartes-das-casas.md): líder/Mão editam, enquanto bandeiras físicas no cenário e nas costas ainda não estão liberadas. Não anunciar essa parte como concluída.
+
 <!-- R39-2026-12-05 -->
 ## 05/12 — Ritual e avisos R39 no laboratório
 
