@@ -10,6 +10,11 @@ relacionados: []
 
 # Diário de Expansão dos painéis
 
+<!-- R42-2026-12-05 -->
+## 2026-12-05 — Correção do caminho real R42
+
+Auditoria após reclamação do solicitante confirmou que a view isolada não recebia o patch do documento pai. Corrigidos catálogo no contexto CEF, manifesto e carregamento interno, com editor/nome/brasões demonstrados no cliente real. [Evidência e escopo](correcao-janela-isolada-r42.md). Casas: 234 testes. O trabalho continua na parte física e no mapa; não declarar tudo concluído.
+
 <!-- R41-2026-12-05 -->
 ## 2026-12-05 — R41, jurisdição e entrega documentada
 

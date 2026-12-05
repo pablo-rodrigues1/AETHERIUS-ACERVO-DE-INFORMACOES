@@ -11,6 +11,9 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+<!-- R42-2026-12-05 -->
+**05/12 — R42 em andamento:** a [janela isolada](expansao-dos-paineis/correcao-janela-isolada-r42.md) recebe catálogo, editor, nome e ornamentos. R41 havia verificado o painel direto. Casas: 234 testes e editor aberto na view real do Skyrim sem salvar escolhas do jogador. Física e mapa local seguem em desenvolvimento.
+
 <!-- R41-2026-12-05 -->
 **05/12 — R41 privada:** nove escolhas de lealdade/15 dias, Responsável da Moeda do Lorde e coleta municipal por líder/Mão/Moeda, comércios comprados sem bancadas, nome cosmético de alteração única. Casas 230 + Guildas 213 + Construção 136 = 579 testes aprovados. Inventário/cargos/saldos preservados; painel verificado no cliente. Física dos estandartes e desenho/hover de zona local no mapa ainda pendentes e desabilitados. [Regras](expansao-dos-paineis/regras-e-integracao-r41.md) · [Instalação pública](expansao-dos-paineis/replicacao-publica-r41.md).
 
