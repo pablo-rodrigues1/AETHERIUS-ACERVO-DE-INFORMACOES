@@ -10,6 +10,11 @@ relacionados: []
 
 # Diário de Residências e IPTU
 
+<!-- R41-2026-12-05 -->
+## 2026-12-05 — Dependência municipal R41
+
+O adaptador de Casas permite coleta por líder/Mão/Responsável da Moeda da cidade física, inclusive Casas Menores, com revalidação transacional e crédito no inventário. Nenhuma alteração foi feita no repositório oficial de Residências nesta rodada. [Contrato e homologação](../expansao-dos-paineis/replicacao-publica-r41.md). Comércios mantém recibos/tabelas próprios e alimenta uma lista somente de leitura no Território.
+
 <!-- R40-2026-12-05 -->
 ## 2026-12-05 — Impacto visual R40
 

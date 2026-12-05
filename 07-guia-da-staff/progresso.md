@@ -10,6 +10,9 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+<!-- R41-2026-12-05 -->
+**05/12 — R41 privada:** afiliação dos Lordes às nove holds, comércio comprado na própria cidade, nome visual único e coleta de IPTU restrita à cidade para líder/Mão/Moeda. 579 testes aprovados e painel conferido no cliente. Mastro/costas com física e zona local desenhada no mapa continuam pendentes; sem implantação pública. [Guia simples](casas-territorio-e-iptu-r41.md) · [Guia técnico](../02-sistemas/expansao-dos-paineis/replicacao-publica-r41.md).
+
 <!-- R40-2026-12-05 -->
 **05/12 — R40 privada:** tema preto translúcido com cantos arredondados, brasões vetoriais limpos, 33 criações autorais e editor de estandartes restrito a líder/Mão. Casas 213, Guildas 210 e Construção 136 testes; CSS/revisão confirmados no cliente. Mastro e acessório nas costas ainda desabilitados: renderizador/FSMP 3D e dois clientes humanos pendentes. [Especificação](../02-sistemas/expansao-dos-paineis/estandartes-e-tema-r40.md) · [Guia do dev](../02-sistemas/expansao-dos-paineis/replicacao-publica-r40.md).
 

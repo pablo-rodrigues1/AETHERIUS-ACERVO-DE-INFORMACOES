@@ -11,6 +11,9 @@ relacionados: []
 
 # Estandartes das Casas
 
+<!-- R41-2026-12-05 -->
+**Atualização R41:** nome do cabeçalho pode mudar uma vez pelo líder. Costas têm duração de 30 minutos reais; mastro no chão não expira e exige E por dez segundos para remoção próxima por aliado/inimigo. Zona local usa cor do tecido. As regras foram testadas no servidor, mas os componentes gráficos continuam pendentes. [Guia atualizado](casas-territorio-e-iptu-r41.md).
+
 ## Em uma frase
 
 O Rei, Lorde ou Mão desenha o estandarte da Casa; os demais integrantes usam a identidade escolhida.

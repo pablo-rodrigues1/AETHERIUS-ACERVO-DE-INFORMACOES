@@ -10,6 +10,11 @@ relacionados: []
 
 # Diário de Governos, Jarl e castelos
 
+<!-- R41-2026-12-05 -->
+## 2026-12-05 — Casas R41 no laboratório reconstruído
+
+Aplicadas regras de Lordes, nome cosmético, território comercial e coleta fiscal municipal. Novas decisões atualizam a coleta somente por Moeda para permitir líder/Mão/Moeda da própria cidade. [Especificação atual](../expansao-dos-paineis/regras-e-integracao-r41.md). 230 testes de Casas aprovados; UI/controle verificados no cliente. Sem alteração no servidor público; 3D e desenho/hover de mapa pendentes.
+
 <!-- R40-2026-12-05 -->
 ## 2026-12-05 — Impacto visual R40
 

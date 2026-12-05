@@ -1,5 +1,11 @@
 # Índice do Acervo
 
+<!-- R41-2026-12-05 -->
+- [Casas R41: regras atuais](02-sistemas/expansao-dos-paineis/regras-e-integracao-r41.md) — Nove lealdades, jurisdição municipal, comércios comprados, nomes e estandartes.
+- [Passo a passo público R41](02-sistemas/expansao-dos-paineis/replicacao-publica-r41.md) — Instalação, contratos, testes, dependências gráficas pendentes e rollback.
+- [ADR-0057](03-decisoes/ADR-0057-jurisdicao-e-estandartes-r41.md) — Geografia fiscal, nome cosmético e equipamento.
+- [Guia da Staff R41](07-guia-da-staff/casas-territorio-e-iptu-r41.md) — Regras e limites atuais.
+
 <!-- R40-2026-12-05 -->
 - `02-sistemas/expansao-dos-paineis/estandartes-e-tema-r40.md` — Aparência, coleção de brasões, editor, permissões e capacidade 3D ainda pendente.
 - `02-sistemas/expansao-dos-paineis/replicacao-publica-r40.md` — Instalação, migração de clientes conectados, contrato nativo, desempenho, rollback e homologação pública.

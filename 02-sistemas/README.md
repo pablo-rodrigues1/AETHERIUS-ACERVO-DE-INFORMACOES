@@ -11,6 +11,9 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+<!-- R41-2026-12-05 -->
+**05/12 — R41 privada:** nove escolhas de lealdade/15 dias, Responsável da Moeda do Lorde e coleta municipal por líder/Mão/Moeda, comércios comprados sem bancadas, nome cosmético de alteração única. Casas 230 + Guildas 213 + Construção 136 = 579 testes aprovados. Inventário/cargos/saldos preservados; painel verificado no cliente. Física dos estandartes e desenho/hover de zona local no mapa ainda pendentes e desabilitados. [Regras](expansao-dos-paineis/regras-e-integracao-r41.md) · [Instalação pública](expansao-dos-paineis/replicacao-publica-r41.md).
+
 <!-- R40-2026-12-05 -->
 **05/12 — R40 privada:** tema preto translúcido com cantos arredondados, brasões vetoriais limpos, 33 criações autorais e editor de estandartes restrito a líder/Mão. Casas 213, Guildas 210 e Construção 136 testes; CSS/revisão confirmados no cliente. Mastro e acessório nas costas ainda desabilitados: renderizador/FSMP 3D e dois clientes humanos pendentes. [Especificação](expansao-dos-paineis/estandartes-e-tema-r40.md) · [Guia do dev](expansao-dos-paineis/replicacao-publica-r40.md).
 

@@ -13,6 +13,9 @@ depende_de: [../residencias/README.md, ../governos/README.md, ../painel-adm/READ
 
 # Expansão dos painéis
 
+<!-- R41-2026-12-05 -->
+**Estado atual R41:** [regras do laboratório](regras-e-integracao-r41.md) e [replicação pública](replicacao-publica-r41.md). Permissões/território/UI aplicados no privado; parte física e mapa nativo ainda não concluídos. Planejamento comercial de koy permanece separado das regras de teste do laboratório.
+
 <!-- R40-2026-12-05 -->
 **Laboratório R40:** [tema e estandartes](estandartes-e-tema-r40.md) aplicados no privado, com coleção vetorial limpa e editor restrito a Rei/Lorde/Mão. O planejamento comercial geral abaixo continua separado da implementação do laboratório. Mastro e estandarte nas costas aguardam renderizador nativo/FSMP e homologação. [Replicação pública](replicacao-publica-r40.md).
 

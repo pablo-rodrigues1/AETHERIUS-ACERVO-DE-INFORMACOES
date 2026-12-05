@@ -10,6 +10,11 @@ relacionados: []
 
 # Changelog
 
+<!-- R41-2026-12-05 -->
+## 2026-12-05 — Casas e integração R41
+
+Nove juramentos/15 dias, nome cosmético de alteração única, Moeda do Lorde, IPTU municipal por líder/Mão/Moeda e comércio comprado sem bancadas. Aplicado no privado, 579 testes entre Casas/Guildas/Construção e prova do painel no cliente. Regras/transporte de duração/remoção/zonas de estandartes implementados; gráficos 3D e camada local do mapa ainda pendentes. [Passo a passo público](../02-sistemas/expansao-dos-paineis/replicacao-publica-r41.md). Apenas documentação publicada.
+
 <!-- R40-2026-12-05 -->
 ## 2026-12-05 — Tema, brasões e editor R40
 

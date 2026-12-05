@@ -10,6 +10,11 @@ relacionados: []
 
 # Diário de Expansão dos painéis
 
+<!-- R41-2026-12-05 -->
+## 2026-12-05 — R41, jurisdição e entrega documentada
+
+Concluídas/aplicadas no laboratório as nove escolhas de lealdade, nome visual alterável uma vez, listagem comercial autoritativa por cidade e coleta por líder/Mão/Responsável da Moeda com bloqueio de outras cidades. Criados contratos de costas de 30 minutos, retirada do chão por E de dez segundos e zona local colorida. Casas 230, Guildas 213, Construção 136 testes aprovados; cliente confirmou painel/controles e inventário preservado. [Regras e limites](regras-e-integracao-r41.md), [guia público](replicacao-publica-r41.md) e [ADR-0057](../../03-decisoes/ADR-0057-jurisdicao-e-estandartes-r41.md). Física 3D e desenho/hover nativo ainda pendentes; não são anunciados como concluídos.
+
 <!-- R40-2026-12-05 -->
 ## 2026-12-05 — R40 visual e estandartes
 

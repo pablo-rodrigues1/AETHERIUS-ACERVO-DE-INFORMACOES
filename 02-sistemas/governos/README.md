@@ -13,6 +13,9 @@ depende_de: [../residencias/README.md, ../northstar/README.md]
 
 # Governos, Reis, Lords e castelos
 
+<!-- R41-2026-12-05 -->
+**Atualização 05/12 — laboratório R41:** [regras atuais](../expansao-dos-paineis/regras-e-integracao-r41.md) e [passo a passo público](../expansao-dos-paineis/replicacao-publica-r41.md). Esta revisão é posterior à remoção/reconstrução relatada abaixo. Aplicação privada preservou cadastros/saldos/inventários; física de estandartes e mapa local continuam pendentes.
+
 ## Resumo
 
 **02/12/2026:** ambiente privado anterior removido a pedido do proprietário; projetos preservados e nova implantação solicitada em seguida. [Entrega e estado atual](encerramento-privado-e-entrega-2026-12-02.md), [guia completo](guia-completo-reis-lordes-2026-12-02.md). As provas privadas abaixo descrevem o ambiente anterior.
