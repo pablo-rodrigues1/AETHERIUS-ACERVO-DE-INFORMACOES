@@ -10,6 +10,10 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+## 2026-12-04 — Sedes e identidade visual em revisão privada
+
+Novos pedidos autorizam revisar os baús coletivo/líder e trancas de Dawnguard, acrescentar Castelo Volkihar aos Vampiros e confirmar Salão dos Vigilantes/Rocha da Forca para Stendarr/Mão de Prata. Entradas dos Ladrões exigem filiação atual. Portas Negras e caixões devem usar E nativo, sem dica flutuante ou painel, preservando respostas, voz, legendas e permissões. Em paralelo: identidades visuais por facção com preto/branco Northstar e cores secundárias discretas, sem mudar funções. Implementação e testes em andamento, sem aceite público.
+
 ## 2026-12-04 — R35 instalada: onze painéis e cofre
 
 Integrados sete cadastros adicionais de gestão: Ladrões, Stendarr, Dawnguard, Mão de Prata, Vampiros, Bruxas e Lobisomens. Quatro guildas anteriores e inventário humano preservados; atualização sem reinício, sem tocar ESP/bundle. Cofre único dos Ladrões integrado ao InventoryJournal e marcas recuperáveis: 196 testes passaram, preflight de 247 referências e três clientes automatizados no servidor ativo confirmaram recibos, depósito, retirada parcial, variante, replay e perda imediata de permissão. Cliente real reconheceu R35; visual manual pendente porque o Windows não restaurou o jogo minimizado. Os três sobrenaturais são gestão de facção; telas pessoais/poderes dependem do módulo original não disponível. Marca não cria mão nativa; largar item roubado bloqueado enquanto falta rastreador de referência. Público e dois humanos pendentes. [Detalhes e limites](faccoes-privado-r35-2026-12-04.md).

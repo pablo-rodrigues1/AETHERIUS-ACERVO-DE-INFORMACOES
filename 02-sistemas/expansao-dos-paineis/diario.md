@@ -10,6 +10,10 @@ relacionados: []
 
 # Diário de Expansão dos painéis
 
+## 2026-12-04 — Propriedades unificado e nova aparência privada em execução
+
+Solicitado um imóvel residencial e um comercial por jogador (limites já independentes no servidor), Comércio também dentro de TAB/Propriedades, aparência própria para Propriedades/compra, Rei/Lorde/Banco e facções, mantendo funções. Pedido de casa de teste à venda por 3.000 septins foi esclarecido como a residência mais próxima ao banco de Solitude; identificação pelo catálogo e validação em andamento. Não alterar o planejamento comercial oficial de koy nem fontes de Mirak; somente os adaptadores e temas privados. Testes e implantação ainda não concluídos.
+
 ## Resumo
 
 Histórico documental de Expansão dos painéis, com a base de integração e o próximo passo.
