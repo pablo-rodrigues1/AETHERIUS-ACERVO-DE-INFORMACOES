@@ -4,7 +4,7 @@ tipo: guia
 status: ativo
 fase: planejado
 responsaveis: [koy]
-atualizado: 2026-11-15
+atualizado: 2026-12-05
 tags: [staff, planejamento, comercio, profissoes, impostos]
 fonte_tecnica: [../../02-sistemas/expansao-dos-paineis/comercio-empresas-e-profissoes.md]
 relacionados: [README.md, ../profissoes/README.md, casas-e-iptu.md, governos-e-castelos.md]
@@ -58,3 +58,7 @@ O planejamento do COMÉRCIO prevê estabelecimentos administrados por jogadores,
 ## Quer o detalhe técnico?
 
 Consulte o [modelo completo aprovado](../../02-sistemas/expansao-dos-paineis/comercio-empresas-e-profissoes.md) e o [ADR-0005](../../03-decisoes/ADR-0005-comercio-empresas-e-profissoes.md).
+
+## 05/12 — Laboratório de imóveis R36
+
+Somente no privado: TAB/Propriedades reúne uma residência e um comércio por jogador, em vagas separadas. Funções anteriores de familiares/funcionários, estoque, IPTU e revenda permanecem. Casa de Addvar em Solitude ofertada a 3.000 para teste, ainda exige cidadania real de sete dias e vaga residencial. O planejamento COMÉRCIO oficial não foi substituído. [Detalhes](../../02-sistemas/expansao-dos-paineis/propriedades-unificadas-r36.md).

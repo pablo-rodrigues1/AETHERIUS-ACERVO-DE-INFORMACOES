@@ -3,12 +3,17 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-05 — R36 instalada e validada no sandbox
+
+Sedes de Dawnguard/Volkihar/Stendarr/Mão de Prata com coletivo e privado; Ladrões exige filiação nas entradas. E nativo nas Portas Negras e caixões sem marcadores ou sessão CEF, preservando voz/legenda e funções. Identidades visuais discretas por facção. 199 testes completos e regressão de foco passaram; preflight de 290 referências e bots nativos aprovados. Onze lideranças e estoques preservados. Aceite no Skyrim/público pendentes. [Detalhes](sedes-e-visual-r36.md).
+
 
 ## 2026-12-04 — Sedes e identidade visual em revisão privada
 

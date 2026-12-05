@@ -6,12 +6,14 @@ fase: em-desenvolvimento
 responsaveis: [Melekyy, kdu]
 repositorio: null
 depende_de: [../gameplay-core/README.md]
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 tags: [guildas, skyguilds, magos, alquimistas, companions]
 relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ../ui-core/README.md, ../painel-adm/README.md, ../../03-decisoes/ADR-0021-bau-coletivo-do-colegio.md, ../../03-decisoes/ADR-0022-preparacao-skymp-das-guildas.md, ../../07-guia-da-staff/regras-de-roleplay/guildas.md]
 ---
 
 # Guildas (SkyGuilds)
+
+**R36 privada:** [sedes, E nativo e identidade visual](sedes-e-visual-r36.md). 199 testes e regressão de foco aprovados, 290 referências e bots nativos; sem homologação visual/pública.
 
 **R35 privada — 04/12:** [onze painéis de gestão e cofre dos Ladrões](faccoes-privado-r35-2026-12-04.md). Sete adicionais instalados com backup, 196 testes, 247 referências e teste nativo com três bots. Cliente confirmou versão; inventário e quatro cadastros preservados. Gestão sobrenatural não concede maldição/poder/pelagem. Visual no Skyrim, dois humanos e público pendentes.
 

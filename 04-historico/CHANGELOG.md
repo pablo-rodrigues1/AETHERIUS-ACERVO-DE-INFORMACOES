@@ -3,7 +3,7 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 tags: [changelog]
 relacionados: []
 ---
@@ -166,3 +166,7 @@ Mudanças relevantes por versão, da mais recente para a mais antiga. Formato ba
 ## 2026-12-04 — Guildas R35 privada
 
 Sete painéis adicionais de gestão e cofre dos Ladrões integrados ao sandbox, preservando a H1. 196 testes, preflight de 247 referências, três bots com recibos nativos e versão reconhecida pelo cliente. Sem poderes sobrenaturais concedidos, sem homologação pública e sem aceite visual novo no Skyrim. [Detalhes](../02-sistemas/guildas/faccoes-privado-r35-2026-12-04.md).
+
+## 2026-12-05 — Painéis R36 privados
+
+[Guildas](../02-sistemas/guildas/sedes-e-visual-r36.md): sedes e armazenamento, entrada por filiação, E nativo e visual por facção, preservando sistemas. [Propriedades](../02-sistemas/expansao-dos-paineis/propriedades-unificadas-r36.md): residência/comércio juntos, oferta Addvar a 3.000 e temas próprios de Rei/Lorde/Banco/compra. Testes/bots aprovados, aceites humano/público pendentes.

@@ -3,7 +3,7 @@ titulo: Guildas de Magos Alquimistas e Companions
 tipo: guia-staff
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 tags: [staff, guildas]
 fonte_tecnica: [../../02-sistemas/guildas/README.md]
 relacionados: [../progresso.md]
@@ -124,3 +124,7 @@ A revisão de nomes usa Arquimago, Mestre Alquimista, Arauto e Ouvinte, além do
 ## 04/12 — Facções no privado R35
 
 Sete painéis de gestão novos no privado: Stendarr, Dawnguard, Mão de Prata, Ladrões, Vampiros, Bruxas e Lobisomens. Somam onze com as quatro guildas anteriores. Filiação/cargo não dá maldição, poder ou pelagem. O líder gerencia membros/cargos; os Contrabandistas nomeados pelo Mestre dos Ladrões só recebem a atribuição do cofre. Membros entregam itens roubados na porta fechada; somente Mestre/Contrabandistas retiram na tesouraria. Retirada limpa apenas a quantidade confirmada, não rende dinheiro extra. Trocas/baús preservam a marca; largar itens marcados está bloqueado por faltar rastreador de referência neste host. Não anunciar ícone de roubado nativo ou funcionamento universal de itens de missão sem os adaptadores correspondentes. Testes com três bots passaram; conferência no Skyrim e público não concluídos. [Detalhes](../../02-sistemas/guildas/faccoes-privado-r35-2026-12-04.md).
+
+## 05/12 — Sedes e E nativo privados
+
+Dawnguard no Forte, Vampiros no Castelo Volkihar, Stendarr no Salão dos Vigilantes e Mão de Prata na Rocha da Forca. Coletivo exige membro atual; privado exige líder atual. Ladrões só entra quem está no painel. Portas Negras e caixões usam E do jogo, sem dica ou painel sobreposto; respostas e voz/legenda para líder/Ouvinte foram preservadas. O atalho inativo vanilla não foi forçado. Não prometer teste humano ou liberação oficial; [estado R36](../../02-sistemas/guildas/sedes-e-visual-r36.md).

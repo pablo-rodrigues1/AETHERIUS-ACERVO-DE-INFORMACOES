@@ -3,7 +3,7 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
@@ -61,7 +61,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-01 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | planejado | koy (planejamento); implementação a definir | Planejamento dos painéis | 2026-11-15 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
-| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | R35 privada: 11 painéis de gestão, cofre com recibos; 196 testes e 3 bots; poderes Sobrenatural/visual/público pendentes | 2026-12-04 |
+| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | R36 privada: sedes, E nativo e visual; 199 testes e bots; visual humano/público pendentes | 2026-12-05 |
 
 Conciliação documental de feitiços concluída em 14/11/2026: 164 registros na planilha e nas fichas; [divergências dos JSONs](gameplay-core/feiticos-por-classe.md) permanecem pendentes de implementação. GameplayCore continua em desenvolvimento; ver [diário](gameplay-core/diario.md).
 
@@ -103,3 +103,5 @@ flowchart LR
 
 
 **03/12 — correção visual e Guildas H1 privadas:** [Norden monocromático e base reaproveitada](guildas/privado-h1-norden-2026-12-03.md); 164 testes e ensaios nativos aprovados. Primeiro cliente sofreu crash nativo, reteste pendente; não é homologação pública.
+
+**R36 privada — 05/12:** [Propriedades unificado e oferta Addvar](expansao-dos-paineis/propriedades-unificadas-r36.md), uma residência e um comércio independentes, apresentação e compra preservadas; 204 testes e fluxo de produção com bots nativos/SQL aprovados. Público não homologado.

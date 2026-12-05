@@ -3,12 +3,17 @@ titulo: Diário de Expansão dos painéis
 tipo: historico
 status: ativo
 responsaveis: [koy]
-atualizado: 2026-12-03
+atualizado: 2026-12-05
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Expansão dos painéis
+
+## 2026-12-05 — Propriedades e oferta R36 concluídas no laboratório
+
+TAB/Propriedades reúne residência e comércio com uma vaga independente para cada. Controladores preservados, consultas serializadas, confirmação protegida e visual Northstar de Rei/Lorde/Banco/compra. Casa de Addvar ofertada por 3.000; teste de botões de produção com backend nativo/SQL confirmou cobrança única, cancelamento e cidadania. 204 testes de Casas e verificações visuais passaram. Cliente fechado, público pendente. [Detalhes](propriedades-unificadas-r36.md).
+
 
 ## 2026-12-04 — Propriedades unificado e nova aparência privada em execução
 

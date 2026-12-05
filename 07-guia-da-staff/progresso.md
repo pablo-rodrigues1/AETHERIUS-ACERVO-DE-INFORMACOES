@@ -3,7 +3,7 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
@@ -37,7 +37,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 4 · 🟢 4 · 🟡 18 · 📝 4 · ⚪ 1 · ⛔ 0
+**Visão geral:** ✅ 4 · 🟢 4 · 🟡 20 · 📝 4 · ⚪ 1 · ⛔ 0
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
@@ -86,10 +86,10 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | NPCs travando (IA quebrada) | 🟡 | Investigando: falta reproduzir com o kit de teste que registra a causa | 14/11/2026 |
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 | Revisar e testar em jogo os poderes e sons da forma de Lorde Vampiro | 20/11/2026 |
-| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | Privado anterior removido; guia entregue e novo laboratório solicitado | 01/12/2026 |
+| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | R36 no novo privado; conferir Rei, Lorde e Banco no Skyrim | 05/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 📝 | Detalhar os contratos dos projetos, incluindo COMÉRCIO | 15/11/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
-| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R35 privada: 11 painéis, cofre testado com 3 bots; 196 testes. Falta visual no Skyrim, dois humanos e público | 04/12/2026 |
+| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R36 privada: sedes, E nativo e identidade visual; 199 testes, bots; conferir no Skyrim antes do público | 05/12/2026 |
 | [Conjuração — Melekyy](classes/conjuracao.md) | 🟡 | Obter a base completa e testar a integração com dois jogadores no oficial | 15/11/2026 |
 
 ## Outros sistemas encontrados no código
@@ -115,3 +115,5 @@ O ambiente anterior foi removido. A pedido do usuário, um novo laboratório est
 ## 02/12 — Comércios e novo privado
 
 Existe agora um piloto privado baseado no Residências de Mirak: o titular da Bannered Mare pode cadastrar até cinco funcionários e escolher quem acessa o estoque. Não cobra imposto comercial nem paga salários automaticamente nesta etapa, por escolha do usuário. A residência Breezehome continua separada, com suas regras próprias. Os testes comerciais passaram; a abertura do jogo está sendo corrigida após falha de um mod opcional. Loja/ADM e a restauração integral dos sistemas oficiais não estão confirmados. [Detalhes](../02-sistemas/expansao-dos-paineis/comercios-privado-2026-12-02.md).
+
+**05/12 — Propriedades no privado:** uma residência + um comércio, ambos no TAB/Propriedades; Addvar a 3.000 para teste. Compra, cancelamento e repetição validados em bots/SQL. [Detalhes](../02-sistemas/expansao-dos-paineis/propriedades-unificadas-r36.md).

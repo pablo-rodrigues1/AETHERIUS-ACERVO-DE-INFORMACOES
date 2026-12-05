@@ -1,5 +1,9 @@
 # Índice do Acervo
 
+- `02-sistemas/guildas/sedes-e-visual-r36.md` — Sedes, baús, entradas, E nativo e identidade visual privada.
+- `02-sistemas/expansao-dos-paineis/propriedades-unificadas-r36.md` — Residência/comércio no TAB, oferta de teste e provas de compra.
+- `03-decisoes/ADR-0054-paineis-propriedades-e-sedes-r36.md` — Unificação visual/privada sem substituir fontes oficiais.
+
 - `02-sistemas/guildas/faccoes-privado-r35-2026-12-04.md` — Onze painéis de gestão no privado, cofre testado com recibos, 196 testes e limites de Sobrenatural/visual.
 - `03-decisoes/ADR-0053-faccoes-e-cofre-privado-r35.md` — Separação de filiação e maldição; estoque único e lavagem pelo journal.
 
