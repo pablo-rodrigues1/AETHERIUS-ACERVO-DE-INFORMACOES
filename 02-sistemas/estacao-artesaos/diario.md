@@ -13,6 +13,10 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-06 — Alfaiate
+
+- Início da bancada 3D do Alfaiate sobre o sim e a DLL v3 do Artífice. A frente cobre fiação e tecelagem, tingimento, corte e costura e acabamento. A infraestrutura de convivência tem implementação compartilhada com Cozinheiro e Curtidor.
+
 ## 2026-11-30 (pablo-rodrigues1 / Claude Opus 5.5 orquestrador, Gemini 4 Neon)
 - **Feito:**
   - Início do sistema. Orquestração: Opus 5.5 Low; Gemini 4 Neon executa e revisa; Opus 5.5 Low assume entregas insuficientes; Haiku 5.5 High faz consultas houseCARL para os Gemini.
