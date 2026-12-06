@@ -11,6 +11,9 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+<!-- GUILDAS-R43-INICIO -->
+**06/12 — R43 em correção:** Reis/Lordes e estandartes físicos pausados por pedido do solicitante. Foco em Irmandade, caixões e entrada das duas Portas Negras; preservar os estandartes/brasões e a estética R40/R42 das guildas sobre o contrato Northstar do kdu. Identificados catálogo/serviço Guildas ausentes no host privado antigo; ponte autenticada e regressões de sessão/chegada em validação. ZIP consolidado para o dev e publicação somente Markdown ao concluir; sem implantação pública ou aceite humano anunciados.
+
 <!-- R42-2026-12-05 -->
 **05/12 — R42 em andamento:** a [janela isolada](expansao-dos-paineis/correcao-janela-isolada-r42.md) recebe catálogo, editor, nome e ornamentos. R41 havia verificado o painel direto. Casas: 234 testes e editor aberto na view real do Skyrim sem salvar escolhas do jogador. Física e mapa local seguem em desenvolvimento.
 

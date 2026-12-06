@@ -10,6 +10,9 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+<!-- GUILDAS-R43-INICIO -->
+**06/12 — R43 em correção:** Reis/Lordes e estandartes físicos pausados por pedido do solicitante. Foco em Irmandade, caixões e entrada das duas Portas Negras; preservar os estandartes/brasões e a estética R40/R42 das guildas sobre o contrato Northstar do kdu. Identificados catálogo/serviço Guildas ausentes no host privado antigo; ponte autenticada e regressões de sessão/chegada em validação. ZIP consolidado para o dev e publicação somente Markdown ao concluir; sem implantação pública ou aceite humano anunciados.
+
 ## 2026-12-05 — Versão paralela do kdu descartada; segue a do Melekyy
 
 O Sanguine pediu ao kdu (02/12) cinco painéis no padrão Stendarr/Dawnguard: Mãos de Prata, Castelo Volkihar, Toca das Bruxas, Lobisomens e Thalmor. O kdu montou uma versão sobre os zips oficiais de 05/12 sem saber que as R35/R36/R40 do Melekyy já cobriam essas facções no privado. **Decisão do kdu: vale a versão do Melekyy;** a do kdu não foi entregue nem instalada.

@@ -10,6 +10,9 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+<!-- GUILDAS-R43-INICIO -->
+**06/12 — R43 em correção:** Reis/Lordes e estandartes físicos pausados por pedido do solicitante. Foco em Irmandade, caixões e entrada das duas Portas Negras; preservar os estandartes/brasões e a estética R40/R42 das guildas sobre o contrato Northstar do kdu. Identificados catálogo/serviço Guildas ausentes no host privado antigo; ponte autenticada e regressões de sessão/chegada em validação. ZIP consolidado para o dev e publicação somente Markdown ao concluir; sem implantação pública ou aceite humano anunciados.
+
 <!-- R42-2026-12-05 -->
 **05/12 — R42:** corrigido o carregamento na janela interna do Northstar. Editor e brasões demonstrados no jogo; renomeação única não consumida. [Correção e limites](../02-sistemas/expansao-dos-paineis/correcao-janela-isolada-r42.md). Mastro/costas com física e área local no mapa continuam em desenvolvimento.
 
