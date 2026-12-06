@@ -3,7 +3,7 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-05
+atualizado: 2026-12-06
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
@@ -13,6 +13,15 @@ relacionados: [README.md]
 <!-- GUILDAS-R43-INICIO -->
 **06/12 — R43 em correção:** Reis/Lordes e estandartes físicos pausados por pedido do solicitante. Foco em Irmandade, caixões e entrada das duas Portas Negras; preservar os estandartes/brasões e a estética R40/R42 das guildas sobre o contrato Northstar do kdu. Identificados catálogo/serviço Guildas ausentes no host privado antigo; ponte autenticada e regressões de sessão/chegada em validação. ZIP consolidado para o dev e publicação somente Markdown ao concluir; sem implantação pública ou aceite humano anunciados.
 
+## 2026-12-06 — Melekyy pede juntar as duas versões (kdu / Claude)
+
+Mudança da decisão de 05/12: o Melekyy pediu ao kdu juntar a versão dele com a do kdu, **com a aparência da dele** (R40/R42), só na parte dos painéis de guilda, e mandar para ele conferir antes de qualquer outra pessoa. Ele vai passar no servidor o local das sedes que faltam.
+
+O que o kdu tem a somar: a sede da Embaixada Thalmor (18 passagens / 27 referências, com baú coletivo e baú do líder criados por `spawn`), que a R40 deixou sem parte física, e os portais da Irmandade da 1.6.0. Nas sedes de Volkihar e Mão de Prata, os catálogos do Melekyy (37/40 e 14/15) são maiores e prevalecem.
+
+Irmandade "parou de funcionar": o pacote oficial de 05/12 traz o código do H1 com a 1.6.0 do kdu. Faltam nele as mudanças privadas R33–R43: Ouvinte separado do líder, cinco Oradores, E nativo nas Portas Negras e nos caixões, voz da Mãe Noite pelo som nativo e fila de contratos. Por exemplo, o oficial ainda exige liderança para falar com a Mãe Noite e não tem `Sound.play`. A versão que estiver no servidor oficial fica sem essas funções enquanto o código do Melekyy não for integrado.
+
+Bloqueio: o código R41–R43 do Melekyy (pacote "Aetherius-Paineis-R41-Dev.zip" ou o ZIP consolidado da R43) não está na máquina do kdu. A junção começa quando ele chegar.
 ## 2026-12-05 — Versão paralela do kdu descartada; segue a do Melekyy
 
 O Sanguine pediu ao kdu (02/12) cinco painéis no padrão Stendarr/Dawnguard: Mãos de Prata, Castelo Volkihar, Toca das Bruxas, Lobisomens e Thalmor. O kdu montou uma versão sobre os zips oficiais de 05/12 sem saber que as R35/R36/R40 do Melekyy já cobriam essas facções no privado. **Decisão do kdu: vale a versão do Melekyy;** a do kdu não foi entregue nem instalada.
