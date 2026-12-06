@@ -1,5 +1,12 @@
 # Índice do Acervo
 
+<!-- COMBATE-SYNC-NG-2026-12-06 -->
+- [Sincronização de Combate NG](02-sistemas/combate-sync-ng/README.md) — Movimento, animações, golpes, bloqueio, combo determinístico e AMR/TDM entre clientes; duas entregas atrás de flags.
+- [Combat Sync NG: entregas e componentes](02-sistemas/combate-sync-ng/entregas-e-componentes.md) — C1–C10, problema atacado, achados e ordem de teste.
+- [Diário do Combat Sync NG](02-sistemas/combate-sync-ng/diario.md) — Registro cronológico.
+- [ADR-0058](03-decisoes/ADR-0058-sincronizacao-de-combate-ng.md) — Duas entregas cumulativas, protocolo opcional, flags desligadas.
+- [Guia da Staff: combate sincronizado](07-guia-da-staff/combate-sincronizado.md) — O que muda na luta, em linguagem simples.
+
 <!-- R42-2026-12-05 -->
 - [R42: janela isolada Northstar](02-sistemas/expansao-dos-paineis/correcao-janela-isolada-r42.md) — Corrige editor/nome na view real e atualiza o alcance das provas R41.
 

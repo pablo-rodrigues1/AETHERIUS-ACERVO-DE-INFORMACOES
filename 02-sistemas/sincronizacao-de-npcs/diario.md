@@ -3,7 +3,7 @@ titulo: Diário da Sincronização de NPCs
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-11-15
+atualizado: 2026-12-06
 tags: [diario, npc]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-06, impacto do Combat Sync NG (pablo-rodrigues1 / Claude)
+
+- **Impacto:** o novo sistema [Sincronização de Combate NG](../combate-sync-ng/README.md) toca o hosting de NPCs: streams de sequência reiniciam na troca de host (C2), o filtro de ataques remotos limpa autorizações na troca de hosting (C4) e o bloqueio passa a valer para NPC hospedado (C7). Não altera a criação/destruição de NPCs investigada aqui. Tudo atrás de flags `aetheriusCombat.syncNG.*`, desligadas por padrão; com elas desligadas, o comportamento atual é preservado.
+- **Recomendação:** combinar com pablo-rodrigues1 antes de mexer nos mesmos pontos ou ligar as flags no oficial.
+- **Decisão:** [ADR-0058](../../03-decisoes/ADR-0058-sincronizacao-de-combate-ng.md).
 
 ## 2026-11-15, impacto do complemento de conjuração (Melekyy / Codex)
 

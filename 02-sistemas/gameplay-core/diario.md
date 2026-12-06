@@ -3,7 +3,7 @@ titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
 responsaveis: [mercurius17, kdu, Melekyy]
-atualizado: 2026-11-18
+atualizado: 2026-12-06
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md, ../profissoes/README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-06, impacto do Combat Sync NG (pablo-rodrigues1 / Claude)
+
+- **Impacto:** o novo sistema [Sincronização de Combate NG](../combate-sync-ng/README.md) estende a validação de hit do servidor (C6): compensação de latência no alcance, cooldown por golpe com `swingId`, `AttackEvidence` configurável para BFCO NG/For Honor e Papyrus `OnHit` depois da validação. Lê as `aetheriusCombatFixes` (`meleeReach`, `powerAttackEvidence`) existentes. Tudo atrás de flags `aetheriusCombat.syncNG.*`, desligadas por padrão; com elas desligadas, o comportamento atual é preservado.
+- **Recomendação:** combinar com pablo-rodrigues1 antes de mexer nos mesmos pontos ou ligar as flags no oficial.
+- **Decisão:** [ADR-0058](../../03-decisoes/ADR-0058-sincronizacao-de-combate-ng.md).
 
 ## 2026-11-18, documentação de profissões consolidada no Acervo (Gemini)
 

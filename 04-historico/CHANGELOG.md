@@ -10,6 +10,11 @@ relacionados: []
 
 # Changelog
 
+<!-- COMBATE-SYNC-NG-2026-12-06 -->
+## 2026-12-06 — Sincronização de Combate NG
+
+[ADR-0058](../03-decisoes/ADR-0058-sincronizacao-de-combate-ng.md): duas entregas atrás de flags desligadas. Entrega 1 (C1–C8) compilada em Release com testes unitários SyncNG aprovados; Entrega 2 cumulativa com combo determinístico (C9) e AMR/TDM (C10). Nada testado em execução; integração e testes no servidor pelo dev. [Sistema](../02-sistemas/combate-sync-ng/README.md).
+
 <!-- R41-2026-12-05 -->
 ## 2026-12-05 — Casas e integração R41
 

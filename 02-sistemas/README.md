@@ -77,6 +77,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | em-desenvolvimento | koy (planejamento), Melekyy e kdu (laboratório) | R40 privada: tema/editor; integração física e público pendentes | 2026-12-05 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
 | [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | R40 privada: brasões e tema, ritual R39 preservado; 210 testes; 3D/homologação pendentes | 2026-12-05 |
+| [Sincronização de Combate NG](combate-sync-ng/README.md) | em-desenvolvimento | pablo-rodrigues1 | Local (sem repositório); entrega em pasta autossuficiente com duas entregas (C1–C8; C9/C10 cumulativa), patches sobre os oficiais (ADR-0058) | 2026-12-06 |
 
 Conciliação documental de feitiços concluída em 14/11/2026: 164 registros na planilha e nas fichas; [divergências dos JSONs](gameplay-core/feiticos-por-classe.md) permanecem pendentes de implementação. GameplayCore continua em desenvolvimento; ver [diário](gameplay-core/diario.md).
 
