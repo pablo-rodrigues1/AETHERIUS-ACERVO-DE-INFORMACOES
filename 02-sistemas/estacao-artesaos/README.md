@@ -43,7 +43,7 @@ A base visual foi rebaseada no AetheriusForja, derivado do Hearthbrew e GPL-3.0,
 
 O pacote final de 223 arquivos foi instalado no perfil local do MO2; o plugin compartilhado AETHERIUS - PROFISSOES.esp com flag ESL e Água 000800 está ativo no perfil e na ordem de TESTE. O smoke resolve o registro, mas ainda é preciso iniciar cliente e servidor com a mesma ordem e testar em jogo.
 
-A entrega prevê o mod Update Visual - Comidas e JK Understone Keep, independente da lógica e do ESL das profissões. Seu ESP ocupa slot; a instrução da entrega é deixar mod e plugin por último. A cópia completa, permissões para distribuição pública e ordem em jogo ainda precisam de verificação.
+A entrega prevê o mod Update Visual - Comidas e JK Understone Keep, independente da lógica e do ESL das profissões. Seu ESP ocupa slot; a instrução da entrega é deixar mod e plugin por último. A cópia local em `ESTACAO_DE_TRABALHO_ARTESAOS/ENTREGA/` foi conferida por SHA-256 nos 453 arquivos. A ordem em jogo e as permissões para distribuição pública seguem pendentes.
 
 ## Catálogos e progressão
 
@@ -68,4 +68,4 @@ Ver [`diario.md`](diario.md).
 - Servidor precisa aceitar **grupo de itens alternativos** num insumo (garrafa do Animarium).
 - Faster HDT-SMP (física do Nirn Necessities): verificar compatibilidade com o cliente SkyrimPlatform e custo de performance.
 - Aceite conectado das quatro bancadas, foco/Alt+Tab, veto, saldo e XP; confirmar convivência com Ferreiro, Hearthbrew e Frame Generation.
-- Testar as 35 bebidas, Água e Leite no cliente e servidor reiniciados; validar a ordem da entrega visual e copiar o mod visual para a entrega.
+- Testar as 35 bebidas, Água e Leite no cliente e servidor reiniciados; ativar o mod visual e seu plugin por último e validar o resultado em jogo.
