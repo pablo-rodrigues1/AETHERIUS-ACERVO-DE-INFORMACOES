@@ -28,6 +28,8 @@ A campanha “Um novo amanhecer” tem fundo estático ou em vídeo e trilha em 
 
 Configurações compartilha a barra lateral e o rodapé da janela principal. Perfis, INIs, voz, jogo, acessibilidade, manutenção e atalhos usam os mesmos comandos, com controles Northstar e escurecimento do tema na página.
 
+O painel deixa a linha de status vazia e reservada nas duas telas. O componente ServerStatus recebe dados opcionais e não faz consulta. O responsável pelo servidor fará a integração.
+
 ## Dependências
 
 Tauri 2, WebView2, API de autenticação do Aetherius, releases do launcher e dos mods e instalação do Skyrim Special Edition. A camada visual segue os mockups de lançamento e as [diretrizes Northstar](https://github.com/pablo-rodrigues1/AetheriusUI_Northstar/blob/main/docs/DESIGN.md).
@@ -42,5 +44,5 @@ Ver [diário de desenvolvimento](diario.md).
 
 ## Pendências conhecidas
 
-- Confirmar a fonte pública de status do Aetherius.
+- Integrar os dados do servidor ao componente ServerStatus quando o responsável disponibilizar a conexão.
 - Homologar autenticação, downloads privados e execução do Skyrim com a configuração oficial.

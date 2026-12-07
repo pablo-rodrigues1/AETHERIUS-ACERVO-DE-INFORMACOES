@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-07 — Linha reservada ao status no launcher
+
+O painel do launcher mantém espaço para o status, com consulta pública removida e integração a cargo do servidor. [Sistema](../02-sistemas/launcher/README.md).
+
 ## 2026-12-07 — Configurações Northstar do launcher
 
 Página integrada à janela principal, com seletores e interruptores monocromáticos, fundo escurecido e rolagem própria. Capturas e interações verificadas em 1280 × 720 no WebView2. [Sistema e diário](../02-sistemas/launcher/README.md).

@@ -14,6 +14,12 @@ relacionados: [README.md]
 
 Registro cronológico do desenvolvimento.
 
+## 2026-12-07 (Sol) — Integração futura do status
+
+- **Decisão do responsável pelo servidor:** o launcher não consulta o status. O cabeçalho e a altura da linha permanecem, com conteúdo vazio até a integração.
+- **Feito:** removida a consulta pública e sua permissão de rede. ServerStatus expõe as props opcionais de estado e jogadores. A configuração ativa do tema aponta para a coroa em vídeo.
+- **Próximo:** o responsável pelo servidor fornecerá os dados ao componente.
+
 ## 2026-12-07 (Sol) — Configurações Northstar
 
 - **Início:** adaptação da tela de configurações para a grade do launcher, preservando navegação, preferências e manutenção.
