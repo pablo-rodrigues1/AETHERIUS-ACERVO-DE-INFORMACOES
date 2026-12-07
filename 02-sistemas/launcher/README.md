@@ -32,7 +32,7 @@ Tauri 2, WebView2, API de autenticação do Aetherius, releases do launcher e do
 
 ## Decisões relacionadas
 
-- [ADR-0066 sobre tema e janela](../../03-decisoes/ADR-0066-tema-e-janela-do-launcher.md).
+- [ADR-0067 sobre tema e janela](../../03-decisoes/ADR-0067-tema-e-janela-do-launcher.md).
 
 ## Diário
 

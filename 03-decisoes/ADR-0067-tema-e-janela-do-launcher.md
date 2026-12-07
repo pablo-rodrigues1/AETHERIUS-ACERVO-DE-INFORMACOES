@@ -10,7 +10,7 @@ tags: [launcher, tauri]
 relacionados: [../02-sistemas/launcher/README.md]
 ---
 
-# ADR-0066 — Tema externo e janela compacta do launcher
+# ADR-0067 — Tema externo e janela compacta do launcher
 
 ## Resumo
 
