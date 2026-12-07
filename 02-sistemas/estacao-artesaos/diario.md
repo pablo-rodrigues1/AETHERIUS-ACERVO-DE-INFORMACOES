@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-07 — Cestos abertos e composição do Alfaiate
+
+- A tinturaria e a costura usam cestas abertas do Skyrim. Tecido, carretel e retalho são objetos visíveis e separados. O jogador retira o tecido do cesto e o estende no tampo ou mergulha na tina conforme a estação. Carretel e retalho usam as operações já existentes de arremate e reforço, sem mudar a reserva de insumos do servidor.
+- As câmeras foram aproximadas das ferramentas e usam ângulos mais inclinados. A luz principal de fiação ilumina a roca e o tear, e o cesto de acabamento fica junto do ferro e do manequim no enquadramento. A captura D3D11 e a DLL leem o mesmo preset de câmera e luz.
+- A checagem geométrica amostra o fundo das cestas sob cada insumo e verifica interseções e DDS. CTest 1/1, Node 37/37 e os 17 replays do Artífice passaram. As novas capturas e a análise estão no README local do Alfaiate. A integração no pacote e o aceite no Skyrim ficam com a orquestração.
+
 ## 2026-12-07 — Layout do Curtidor
 
 - Ajuste visual solicitado pelo dev. A forja vanilla com fole usa a mesma escala do Artífice, o mini curtume subiu ao tampo, a estante aproximou 23 unidades e o baú aberto agora encara o jogador. Couro e tiras podem ser arrastados da bolsa aberta para a mesa e devolvidos.
