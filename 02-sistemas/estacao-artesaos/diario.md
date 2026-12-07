@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-07 — Materiais do ateliê do Alfaiate
+
+- A revisão visual substituiu a madeira alaranjada da roca pelo par de DDS dos tampos SMIM vencido por Weathered Furniture. O tear e os utensílios de madeira usam o mesmo par. O kit de costura de Divine Elegance e o carretel com linha do Ghostshelf Keep substituíram os modelos próprios.
+- O corte e a passadoria receberam malha com dobras do Ghostshelf Keep e DDS de linho vencidos por Skyland AIO. A bancada de tingimento usa um tecido dobrado nativo do Ghostshelf Keep. Os caminhos foram verificados em leitura pelo houseCARL no perfil AETHERIUS - ARTIFICE LOCAL.
+- A DLL, o CTest e os 37 testes Node passaram. Os 17 replays do Artífice preservaram os hashes. As capturas do renderer passaram na checagem de apoio, interseções e DDS e estão vinculadas no README do Alfaiate.
+
 ## 2026-12-07 — Conclusão compartilhada do Alfaiate
 
 - A correção da revisão Terra integra o Alfaiate ao passe de apresentação e ao card do Artífice pelo registro V3. O sucesso mostra a peça giratória com iluminação e profundidade próprias sobre a oficina desfocada e atenuada. O card recebe a qualidade ou a dica decidida pelo servidor. O modelo de linho é o fallback visual.
