@@ -10,6 +10,11 @@ relacionados: [README.md]
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-07 — Baldes de tingimento e enxágue do Alfaiate
+
+- As duas tinas de cobre deram lugar ao balde de madeira vanilla. A água usa a malha compartilhada com o Curtidor e os DDS do Skyrim. O corante aplicado dá um tom leve só ao banho, enquanto a água de enxágue permanece neutra. O sim e os replays mantêm as mesmas regras.
+- O README do Alfaiate mostra as capturas D3D11 com água limpa e banho vermelho. A entrega muda a DLL e retira o antigo `bath.nif` do Data do Alfaiate. O pacote único deve manter o asset de água do Curtidor.
+
 ## 2026-12-07 — Pacote final dos ajustes visuais
 
 - Pacote Release reconstruído com 231 arquivos conferidos por SHA-256. A montagem inclui os quatro NIFs, seis DDS e duas licenças da cozinha, o carretel do Alfaiate e a água do barril do Curtidor. O antigo pigment.nif saiu do pacote.
