@@ -18,6 +18,7 @@ Registro cronológico do desenvolvimento.
 
 - **Decisão do responsável pelo servidor:** o launcher não consulta o status. O cabeçalho e a altura da linha permanecem, com conteúdo vazio até a integração.
 - **Feito:** removida a consulta pública e sua permissão de rede. ServerStatus expõe as props opcionais de estado e jogadores. A configuração ativa do tema aponta para a coroa em vídeo.
+- **Validação:** captura nativa em 1280 × 720 com vídeo ativo. A linha fica vazia e com a mesma altura nas duas telas. Nenhuma consulta de status ocorreu no ensaio.
 - **Próximo:** o responsável pelo servidor fornecerá os dados ao componente.
 
 ## 2026-12-07 (Sol) — Configurações Northstar
