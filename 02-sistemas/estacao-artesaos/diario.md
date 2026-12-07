@@ -10,6 +10,11 @@ relacionados: [README.md]
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-07 — Materiais originais no Alfaiate
+
+- A auditoria retirou os multiplicadores artificiais e as substituições de materiais por shape. A roca de Grand Solitude mantém a madeira original. O corte e a passadoria adotam as folhas de linho do Skyrim, e os corantes aparecem como ingredientes do jogo em nove tigelas Dwemer. A interface identifica o ingrediente por cor durante o arrasto e no banho.
+- A DLL Release e o CTest passaram. A suíte integrada passou 37/37, e os 17 replays legados preservaram os hashes e 4.924 pontos de estado e eventos. A validação via D3D11 WARP verificou DDS, apoios e bounds das 107 shapes. O pacote único precisa ser remontado com a DLL atual e sem o NIF de pigmento aposentado.
+
 ## 2026-12-07 — Cesto de costura vanilla no Alfaiate
 
 - A referência do dev apontou o kit estampado com rótulos. A revisão substituiu o kit por cesta de vime vanilla com linho e peças metálicas do jogo, substituiu os rolos dos cestos por clutter vanilla e adotou os manequins de Hearthfire. O carretel simples usa madeira e linho do jogo, sem rótulo.
