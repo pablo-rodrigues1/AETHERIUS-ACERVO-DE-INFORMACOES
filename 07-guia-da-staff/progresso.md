@@ -14,6 +14,8 @@ relacionados: [../02-sistemas/README.md]
 **06/12 — Combate sincronizado (novo):** pronto para teste no servidor, ainda desligado. Primeira entrega deixa o movimento suave, não perde golpes e confere o dano na posição certa; a segunda (só se precisar) faz o combo sair igual nas duas telas e corrige o deslize ao correr de lado. Compilado e com testes automáticos aprovados; nada testado dentro do jogo. [Guia simples](combate-sincronizado.md).
 
 <!-- GUILDAS-R43-INICIO -->
+**07/12 — R44 (Ladrões e Tributos, kdu):** cofre dos Ladrões limpa os itens em 1 hora, gazuas com 30% de chance, aviso de carregamentos por região e aba Tributos para Magos, Alquimistas e Companions, que os painéis dos Reis poderão ler. Ainda não testado no jogo; aguardando o Melekyy revisar.
+
 **07/12 — R43.3 privada (Irmandade):** execução furtiva (recarga de 1 h) e Manto das Sombras com pegadas que somem em ~5 s, visão e sussurros só do assassino. Portas, caixão, preces, Sacramento com custo e Tributos funcionando no privado. 263 testes e confirmação no jogo por um humano; dois humanos e público pendentes. [Detalhes](../02-sistemas/guildas/irmandade-r43-3-2026-12-07.md).
 
 **06/12 — R43 em correção:** Reis/Lordes e estandartes físicos pausados por pedido do solicitante. Foco em Irmandade, caixões e entrada das duas Portas Negras; preservar os estandartes/brasões e a estética R40/R42 das guildas sobre o contrato Northstar do kdu. Identificados catálogo/serviço Guildas ausentes no host privado antigo; ponte autenticada e regressões de sessão/chegada em validação. ZIP consolidado para o dev e publicação somente Markdown ao concluir; sem implantação pública ou aceite humano anunciados.

@@ -10,6 +10,16 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+<!-- GUILDAS-R44-2026-12-07 -->
+## 2026-12-07 — kdu / Claude — R44 (Ladrões e Tributos)
+
+O Melekyy mandou a R43.3 e pediu ao kdu o que faltava dos Ladrões e a aba Tributos de Magos, Alquimistas e Companions. Feito sobre a R43.3, sem tocar na Irmandade. Detalhes em [ladroes-e-tributos-r44-2026-12-07.md](ladroes-e-tributos-r44-2026-12-07.md).
+
+- **Feito:** cofre com 1 hora de limpeza, gazuas (5 minérios → 1, fechaduras Mestre, 30% por gazua), boatos de carregamento por região e Tributos semanais por região com leitura para os Reis.
+- **Decisões:** mudar o valor do tributo vale só a partir da semana seguinte; o guarda paga o total exato, uma vez por semana por região; as abas novas vão pelo painel oficial (TAB), porque o painel antigo estava no limite de tamanho.
+- **Bloqueio:** o cliente SkyMP destranca tudo o que recebe, então as fechaduras das gazuas dependem de um ajuste no cliente.
+- **Situação:** 269 testes aprovados, nada visto em jogo. Aguarda revisão do Melekyy antes de ir para qualquer outra pessoa.
+
 <!-- GUILDAS-R43-3-2026-12-07 -->
 ## 2026-12-07 — Melekyy / Claude
 
