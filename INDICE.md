@@ -1,5 +1,13 @@
 # Índice do Acervo
 
+<!-- ESTACAO-ARTESAOS-V3 -->
+- [ADR-0059](03-decisoes/ADR-0059-rebase-ferreiro-gpl.md) — Decisão da Estação dos Artesãos.
+- [ADR-0060](03-decisoes/ADR-0060-politica-falha-artesaos.md) — Decisão da Estação dos Artesãos.
+- [ADR-0061](03-decisoes/ADR-0061-replay-sim-registro-profissoes.md) — Decisão da Estação dos Artesãos.
+- [ADR-0062](03-decisoes/ADR-0062-plugin-esl-profissoes.md) — Decisão da Estação dos Artesãos.
+- [ADR-0063](03-decisoes/ADR-0063-materiais-jogo-bancadas.md) — Decisão da Estação dos Artesãos.
+- [ADR-0064](03-decisoes/ADR-0064-medidores-faixa-ideal.md) — Decisão da Estação dos Artesãos.
+
 <!-- COMBATE-SYNC-NG-2026-12-06 -->
 - [Sincronização de Combate NG](02-sistemas/combate-sync-ng/README.md) — Movimento, animações, golpes, bloqueio, combo determinístico e AMR/TDM entre clientes; duas entregas atrás de flags.
 - [Combat Sync NG: entregas e componentes](02-sistemas/combate-sync-ng/entregas-e-componentes.md) — C1–C10, problema atacado, achados e ordem de teste.

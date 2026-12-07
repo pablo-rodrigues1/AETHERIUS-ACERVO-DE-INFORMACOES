@@ -118,6 +118,37 @@ Registro cronológico do desenvolvimento, do mais recente para o mais antigo. En
 - O catálogo por grau forneceu 819 entradas elegíveis. Couro segue corte e acabamento. Fibra acrescenta fiação/tecelagem e tecido com cor explícita acrescenta tingimento. Corantes da cena preservam os insumos aprovados pelo catálogo.
 - Release e CTest passaram, bem como os 10 replays MSVC/WASM do Alfaiate, quatro decisões do avaliador, o registro de receitas e o veto nativo em cópia do hook do TESTE. Os 17 replays do Artífice conservaram seus hashes. O pacote único, a revisão cruzada e o aceite no Skyrim ficam com a orquestração. Evidências em `ESTACAO_DE_TRABALHO_ARTESAOS/alfaiate/README.md` e `artifice/referencias/alfaiate_07-12/`.
 
+## 2026-12-07 — Bebidas e entrega visual
+
+- O README local do Cozinheiro registra 35 saídas em TESTE: cinco anteriores, 28 propostas aprovadas, Jarra de Leite e Água. A jarra usa trigo e vasilhame como leite vegetal; Água usa garrafa vazia e registro AETHERIUS - PROFISSOES.esp|000800. Energizing Drink fica desabilitada. A ativação do ESL e o próximo boot conectado devem ser confirmados.
+- A entrega prevê Update Visual - Comidas e JK Understone Keep, independente do ESL de profissões, com ESP e BSA. A instrução é colocá-lo por último; o checklist ainda pede cópia completa e teste em jogo, além de verificar permissões de distribuição pública.
+
+## 2026-12-05 — Rebase, versões e foco
+
+- No teste da v6, duas tentativas passaram pela rota nativa e foram recusadas no servidor; não há evidência de entrega. A correção suspende entrada sem foco, recupera o relógio, protege saídas por veto e reenvia inventário. Alt+Tab e composição do Community Shaders/Frame Generation exigem reteste real; desenhar no buffer de cena é causa compatível com o ghosting observado.
+- O dev decidiu falha terminal por mão queimada ou produto errado; desvios restantes afetam qualidade e avisos. Cancelamento após compromisso mantém política própria de débito. Medidores com faixa ideal são permanentes e o passo a passo é de teste.
+- O resfriamento foi reduzido à metade no ar e na bigorna, passando a SIM_VERSION 2; relatados 159 testes por plataforma, 18 replays, 17 testes do avaliador e 41 do servidor. A troca exige cliente e servidor compatíveis.
+- Estudo do AetheriusForja e decisão posterior de rebase: GPL-3.0, fonte e créditos; render, cena, áudio e input são herdados, mantendo replay autoritativo. SPEC 25 define SIM_VERSION 3 e rollback conjunto. Revisões locais registram achados e correções; convivência em jogo segue pendente.
+
+## 2026-12-04 — Cena e abertura
+
+- O dev abriu a bancada em jogo. A cena 6BC foi retrabalhada com oficina opaca, DDS, seis estações e efeitos mínimos; Release, CTest 8/8, paridade de 18 logs e pacote com 90 hashes conferidos foram registrados. A revisão Neon e o teste integrado permaneciam necessários.
+
+## 2026-12-03 — Ambiente local e identidade
+
+- Teste isolado encontrou conflito de ABI entre CEF do Skyrim Platform e Meridian; cópia local da UI sem Meridian permitiu boot. A análise identificou login local sem vínculo de identidade oficial, bloqueando snapshots de Ofícios e Classes antes da seleção da bancada. O F7 tinha bloqueio de sessão separado. Não se atribuiu a falha visual do RaceMenu a causa sem evidência.
+- Builds e suítes foram verificados em ambiente isolado; a sessão autenticada e o aceite da bancada ficaram pendentes à época.
+
+## 2026-12-02 — Fases 4, 5 e 6
+
+- SPEC 22 e 23 entregaram servidor e ponte TypeScript; correções de integração passaram por revisão final Neon sem achados. Foram relatados 37 testes de servidor, 13 de cliente, 17 de avaliador e nove patches Northstar. A adaptação ao oficial com gate SkyGuilds fail-closed foi revisada; o dev confirmou as cinco receitas do Animarium.
+- SPEC 24 e fases 6A–6E produziram DLL, cena, transporte e arrastar e soltar. Revisões Neon registraram achados corrigidos; pacote 6BC e suítes passaram offline. Gestos e integração em jogo seguiram pendentes. Em GAP longo/CLOCK_LAG decidiu-se manter a cobrança e avisar conexão instável.
+
+## 2026-12-01 — Simulação e avaliador
+
+- Design e contrato foram revisados; modelos 3D v2.1 e partes vanilla tiveram correções registradas. SIM_VERSION 1 foi congelada com 159 testes MSVC/WASM e 18 replays idênticos. Avaliador da fase 3 foi corrigido e congelado com 17 testes e 11 gabaritos. A revisão independente da fase 3 usou outra instância Neon mediante autorização expressa do dev.
+- Foram preparados contratos da bridge e catálogos por grau; propostas dos graus superiores ainda exigiam avaliação do dev.
+
 ## 2026-11-30 (pablo-rodrigues1 / Claude Opus 5.5 orquestrador, Gemini 4 Neon)
 - **Feito:**
   - Início do sistema. Orquestração: Opus 5.5 Low; Gemini 4 Neon executa e revisa; Opus 5.5 Low assume entregas insuficientes; Haiku 5.5 High faz consultas houseCARL para os Gemini.

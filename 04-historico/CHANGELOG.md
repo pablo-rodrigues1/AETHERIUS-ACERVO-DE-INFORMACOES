@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-07 — Estação dos Artesãos V3
+
+Consolidadas as quatro bancadas e decisões sobre replay, rebase GPL, falha, plugin, materiais e medidores; registradas bebidas e entrega visual. Aceite em jogo pendente.
+
 <!-- COMBATE-SYNC-NG-2026-12-06 -->
 ## 2026-12-06 — Sincronização de Combate NG
 
