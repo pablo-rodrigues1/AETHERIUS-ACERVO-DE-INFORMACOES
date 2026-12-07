@@ -13,6 +13,11 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-07 — Layout do Curtidor
+
+- Ajuste visual solicitado pelo dev. A forja vanilla com fole usa a mesma escala do Artífice, o mini curtume subiu ao tampo, a estante aproximou 23 unidades e o baú aberto agora encara o jogador. Couro e tiras podem ser arrastados da bolsa aberta para a mesa e devolvidos.
+- A composição recebeu novos enquadramentos e luz de preenchimento. Build Release, testes e 17 replays legados passaram. As capturas D3D11 e a lista de decisões estão em ESTACAO_DE_TRABALHO_ARTESAOS/curtidor/README.md. O teste dentro do Skyrim fica para o pacote integrado.
+
 ## 2026-12-07 — Materiais do ateliê do Alfaiate
 
 - A revisão visual substituiu a madeira alaranjada da roca pelo par de DDS dos tampos SMIM vencido por Weathered Furniture. O tear e os utensílios de madeira usam o mesmo par. O kit de costura de Divine Elegance e o carretel com linha do Ghostshelf Keep substituíram os modelos próprios.
