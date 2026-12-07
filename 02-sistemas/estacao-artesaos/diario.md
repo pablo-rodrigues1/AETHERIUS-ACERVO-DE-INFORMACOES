@@ -10,6 +10,13 @@ relacionados: [README.md]
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-07 — Entrega autossuficiente e travas
+
+- A revisão de código corrigiu acesso ao readback de vértices, preservação do plano reservado de custos, vetores de posição inválidos, ausência do dono da trava e validação de comandos nativos. O veto por saída cobre CraftItem e o evento COBJ e, no addon recompilado, AddItem e PlaceAtMe; replay, journal e recibo complementam a defesa.
+- A revisão independente GPT-6.1 Terra aprovou os caminhos examinados sem exploit confirmado: 94/94 testes Node, 17 replays com 4.924 pontos equivalentes MSVC/WASM e CTest 2/2 e 1/1. Ela não comprova cobertura de mutadores externos, execução nativa ponta a ponta ou durabilidade sob queda. O encerramento posterior registra TESTE reiniciado com o addon novo; faltam testes em dois clientes e recuperação com PostgreSQL.
+- A entrega autossuficiente de aproximadamente 635 MB contém três mods, patches e addon, fontes, guia, roteiro e 1.496 hashes. Integração em cópia limpa dos espelhos iniciou quatro bancadas e Animarium 5/5, com testes de servidor, cliente e governador aprovados; nenhuma sessão em jogo foi aberta.
+- O mapeamento curado reúne 147 FormKeys, pelo menos 100 unidades de cada e 49.995 recomendadas no total. O seed portátil foi exercitado em dados descartáveis, criou backup e mostrou idempotência; o smoke de 148 insumos mede combinações do catálogo. A revisão cruzada do seed continua pendente no relatório.
+
 ## 2026-12-07 — Encerramento: auditoria, XP e pacote final
 
 - A auditoria inicial identificou receitas sem estação ou insumos e 17 componentes cíclicos. Após correções no TESTE, 2.427 receitas habilitadas passaram no adaptador, 2.417 foram resolvidas e dez coroas foram omitidas por plugin opcional; não restaram ciclos no grafo nem issues no smoke. Corrigidos custos e conversões, roteamento de ferramentas, coleta, pool de gemas perfeitas e 12 receitas de fundição. Margens foram ajustadas nominalmente; obtenção e preços reais ainda exigem teste.

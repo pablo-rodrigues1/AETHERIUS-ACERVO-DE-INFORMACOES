@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-07 — Entrega V3 e travas de bancada
+
+Entrega autossuficiente validada em cópia limpa, com seed portátil e addon recompilado. A revisão aprovou as rotas examinadas; teste em jogo, concorrência e recuperação de banco permanecem pendentes. Ver [entrega](../02-sistemas/estacao-artesaos/entrega-v3-seguranca-e-teste.md) e [ADR-0066](../03-decisoes/ADR-0066-defesa-bancadas.md).
+
 <!-- GUILDAS-R43-3-2026-12-07 -->
 ## 2026-12-07 — Guildas R43.3: Irmandade
 

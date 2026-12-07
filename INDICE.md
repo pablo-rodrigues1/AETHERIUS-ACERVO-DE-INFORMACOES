@@ -1,5 +1,8 @@
 # Índice do Acervo
 
+- [Entrega V3: segurança e teste](02-sistemas/estacao-artesaos/entrega-v3-seguranca-e-teste.md) — Pacote, integração em cópia limpa, controles e materiais.
+- [ADR-0066](03-decisoes/ADR-0066-defesa-bancadas.md) — Defesa em camadas contra fabricação sem bancada e limites de cobertura.
+
 - [ADR-0065](03-decisoes/ADR-0065-meta-xp-profissoes.md) — Meta de progressão profissional até Mestre e condições do modelo.
 
 <!-- ESTACAO-ARTESAOS-V3 -->

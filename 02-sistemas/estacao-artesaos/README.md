@@ -8,7 +8,7 @@ repositorio: "local: C:\\Code\\Aetherius - New Systems\\ESTACAO_DE_TRABALHO_ARTE
 depende_de: [../profissoes/README.md, ../northstar/README.md]
 atualizado: 2026-12-07
 tags: [profissoes, artesanato, artifice, cozinheiro, alfaiate, skse, minigame, catalogo]
-relacionados: [../../03-decisoes/ADR-0065-meta-xp-profissoes.md,../../03-decisoes/ADR-0059-rebase-ferreiro-gpl.md, ../../03-decisoes/ADR-0060-politica-falha-artesaos.md, ../../03-decisoes/ADR-0061-replay-sim-registro-profissoes.md, ../../03-decisoes/ADR-0062-plugin-esl-profissoes.md, ../../03-decisoes/ADR-0063-materiais-jogo-bancadas.md, ../../03-decisoes/ADR-0064-medidores-faixa-ideal.md, diario.md, bancada-artifice.md, catalogo-artifice.md, ../../03-decisoes/ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md, ../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md]
+relacionados: [entrega-v3-seguranca-e-teste.md, ../../03-decisoes/ADR-0066-defesa-bancadas.md, ../../03-decisoes/ADR-0065-meta-xp-profissoes.md,../../03-decisoes/ADR-0059-rebase-ferreiro-gpl.md, ../../03-decisoes/ADR-0060-politica-falha-artesaos.md, ../../03-decisoes/ADR-0061-replay-sim-registro-profissoes.md, ../../03-decisoes/ADR-0062-plugin-esl-profissoes.md, ../../03-decisoes/ADR-0063-materiais-jogo-bancadas.md, ../../03-decisoes/ADR-0064-medidores-faixa-ideal.md, diario.md, bancada-artifice.md, catalogo-artifice.md, ../../03-decisoes/ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md, ../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md]
 ---
 
 # Estação de Trabalho dos Artesãos
@@ -20,7 +20,7 @@ A base visual foi rebaseada no AetheriusForja, derivado do Hearthbrew e GPL-3.0,
 
 ## Onde está o código
 - Desenvolvimento local: `C:\Code\Aetherius - New Systems\ESTACAO_DE_TRABALHO_ARTESAOS` (`AGENTES.md`, `RETOMADA.md`, `artifice/`, `docs/`).
-- Ao final: pasta `ENTREGA/` autossuficiente para o dev oficial integrar.
+- Entrega autossuficiente: `ENTREGA/ESTACOES_V3_07-12-2026/`, com guia de integração, patches, binários, fontes e roteiro. Ver [entrega, segurança e teste](entrega-v3-seguranca-e-teste.md).
 
 ## Escopo
 - Inclui: menu nativo de escolha de receita, bancada 3D por profissão, minigames, contrato cliente↔servidor, revisão dos catálogos de Artífice/Cozinheiro/Alfaiate/Curtidor, objetos novos (moldes, Animarium).
@@ -44,6 +44,10 @@ A base visual foi rebaseada no AetheriusForja, derivado do Hearthbrew e GPL-3.0,
 O pacote final de 223 arquivos foi instalado no perfil local do MO2; o plugin compartilhado AETHERIUS - PROFISSOES.esp com flag ESL e Água 000800 está ativo no perfil e na ordem de TESTE. O smoke resolve o registro, mas ainda é preciso iniciar cliente e servidor com a mesma ordem e testar em jogo.
 
 A entrega prevê o mod Update Visual - Comidas e JK Understone Keep, independente da lógica e do ESL das profissões. Seu ESP ocupa slot; a instrução da entrega é deixar mod e plugin por último. A cópia local em `ESTACAO_DE_TRABALHO_ARTESAOS/ENTREGA/` foi conferida por SHA-256 nos 453 arquivos. A ordem em jogo e as permissões para distribuição pública seguem pendentes.
+
+## Entrega e defesa
+
+A entrega V3 inclui os três mods, servidor, fontes e seed portátil de 147 materiais. Integração em cópia limpa iniciou as quatro bancadas com addon recompilado e testes aprovados; aceite em jogo permanece pendente. Os controles contra craft sem bancada e seus limites estão no [ADR-0066](../../03-decisoes/ADR-0066-defesa-bancadas.md). O TESTE foi reiniciado com o addon novo conforme o registro local; mutadores externos, dois clientes e recuperação de banco ainda exigem validação.
 
 ## Catálogos e progressão
 
