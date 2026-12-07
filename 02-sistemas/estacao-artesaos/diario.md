@@ -10,6 +10,12 @@ relacionados: [README.md]
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-07 — Pacote com baldes vanilla e registros de ferro
+
+- A DLL Release inclui o fogareiro atualizado e o especular ambiente compartilhado. O registro da cozinha referencia Iron01, e o Alfaiate usa baldes vanilla e a malha de água do Curtidor.
+- A montagem limpa conferiu 228 arquivos por SHA-256 e excluiu os dois DDS de latão, bath.nif e pigment.nif. Os dois manifestos de segurança receberam o novo hash da DLL enquanto o TESTE seguiu ativo.
+- Passaram os 17 replays legados, 61 testes Node, testes nativos e smoke de veto das quatro profissões. A instalação e o aceite em jogo seguem pendentes.
+
 ## 2026-12-07 — Baldes de tingimento e enxágue do Alfaiate
 
 - As duas tinas de cobre deram lugar ao balde de madeira vanilla. A água usa a malha compartilhada com o Curtidor e os DDS do Skyrim. O corante aplicado dá um tom leve só ao banho, enquanto a água de enxágue permanece neutra. O sim e os replays mantêm as mesmas regras.
