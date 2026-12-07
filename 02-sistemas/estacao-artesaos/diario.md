@@ -32,6 +32,10 @@ Registro cronológico do desenvolvimento, do mais recente para o mais antigo. En
 
 - Início da bancada 3D do Alfaiate sobre o sim e a DLL v3 do Artífice. A frente cobre fiação e tecelagem, tingimento, corte e costura e acabamento. A infraestrutura de convivência tem implementação compartilhada com Cozinheiro e Curtidor.
 
+- Implementação local concluída. A bancada do Alfaiate compartilha a DLL e o sim V3 com o Artífice e reserva ações 1100–1119. O ateliê tem quatro estações, medidores permanentes, avisos de processo e decisão por replay no servidor.
+- O catálogo por grau forneceu 819 entradas elegíveis. Couro segue corte e acabamento. Fibra acrescenta fiação/tecelagem e tecido com cor explícita acrescenta tingimento. Corantes da cena preservam os insumos aprovados pelo catálogo.
+- Release e CTest passaram, bem como os 10 replays MSVC/WASM do Alfaiate, quatro decisões do avaliador, o registro de receitas e o veto nativo em cópia do hook do TESTE. Os 17 replays do Artífice conservaram seus hashes. O pacote único, a revisão cruzada e o aceite no Skyrim ficam com a orquestração. Evidências em `ESTACAO_DE_TRABALHO_ARTESAOS/alfaiate/README.md` e `artifice/referencias/alfaiate_07-12/`.
+
 ## 2026-11-30 (pablo-rodrigues1 / Claude Opus 5.5 orquestrador, Gemini 4 Neon)
 - **Feito:**
   - Início do sistema. Orquestração: Opus 5.5 Low; Gemini 4 Neon executa e revisa; Opus 5.5 Low assume entregas insuficientes; Haiku 5.5 High faz consultas houseCARL para os Gemini.
