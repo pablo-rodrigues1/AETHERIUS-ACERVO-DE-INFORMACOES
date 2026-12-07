@@ -3,7 +3,7 @@ titulo: Diário da Estação de Trabalho dos Artesãos
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-11-30
+atualizado: 2026-12-06
 tags: [diario]
 relacionados: [README.md]
 ---
@@ -12,6 +12,10 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-06 — Curtidor
+
+- Início da bancada 3D do Curtidor na mesma DLL e no mesmo replay v3 do Artífice. O catálogo TESTE usa a profissão `tanner`. Os fluxos cobrem curtume, corte e costura, forja de peças e montagem. A seleção nativa continua regida pelo catálogo e o servidor decide pela reprodução das ações.
 
 ## 2026-12-06 — Alfaiate
 
