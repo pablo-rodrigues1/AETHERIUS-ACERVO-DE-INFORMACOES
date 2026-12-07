@@ -2,7 +2,7 @@
 titulo: Launcher Aetherius Roleplay
 tipo: sistema
 status: ativo
-fase: em-desenvolvimento
+fase: em-teste
 responsaveis: [Sol]
 repositorio: https://github.com/AetheriusRP/aetherius-launcher
 depende_de: []
@@ -40,5 +40,5 @@ Ver [diário de desenvolvimento](diario.md).
 
 ## Pendências conhecidas
 
-- Validar janela nativa e as duas variantes de tema.
 - Confirmar a fonte pública de status do Aetherius.
+- Homologar autenticação, downloads privados e execução do Skyrim com a configuração oficial.

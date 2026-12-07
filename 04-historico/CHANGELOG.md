@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-07 — Launcher de lançamento em teste
+
+A campanha “Um novo amanhecer” tem tema estático ou animado editável em tempo de execução. Login compacto e silencioso, trilha só na janela principal e sombra discreta de leitura. Capturas validadas no Tauri com respostas de teste. [Sistema e diário](../02-sistemas/launcher/README.md).
+
 ## 2026-12-07 — Entrega V3 e travas de bancada
 
 Entrega autossuficiente validada em cópia limpa, com seed portátil e addon recompilado. A revisão aprovou as rotas examinadas; teste em jogo, concorrência e recuperação de banco permanecem pendentes. Ver [entrega](../02-sistemas/estacao-artesaos/entrega-v3-seguranca-e-teste.md) e [ADR-0066](../03-decisoes/ADR-0066-defesa-bancadas.md).

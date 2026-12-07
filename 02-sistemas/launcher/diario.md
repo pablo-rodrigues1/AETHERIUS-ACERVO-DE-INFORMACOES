@@ -14,6 +14,13 @@ relacionados: [README.md]
 
 Registro cronológico do desenvolvimento.
 
+## 2026-12-07 (Sol) — Validação visual
+
+- **Feito:** login compacto nativo em 380 × 420 e transição para 1280 × 720 verificados. Temas estático e animado checados no WebView2 em 1280 × 720, com testes adicionais em 1600 × 900 e 1920 × 1080. A música toca em loop só após login, e o vídeo externo roda mudo em loop.
+- **Ajuste final:** sombra de leitura limitada aos textos do centro e do painel de instalação. As capturas estáticas antes e depois confirmaram que a mudança ficou nas duas regiões solicitadas.
+- **Próximo:** homologar o ambiente autenticado e a inicialização do Skyrim.
+- **Bloqueios:** não foi identificada uma entrada Aetherius na listagem pública SkyMP durante o teste. Login e instalação usaram respostas de teste nas capturas.
+
 ## 2026-12-07 (Sol) — Janela e som
 
 - **Feito:** implementado login compacto e mudo com janela sem moldura. A autenticação abre a tela de campanha de 1280 × 720.
