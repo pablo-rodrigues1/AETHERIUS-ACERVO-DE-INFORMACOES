@@ -13,6 +13,11 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-07 — Conclusão compartilhada do Alfaiate
+
+- A correção da revisão Terra integra o Alfaiate ao passe de apresentação e ao card do Artífice pelo registro V3. O sucesso mostra a peça giratória com iluminação e profundidade próprias sobre a oficina desfocada e atenuada. O card recebe a qualidade ou a dica decidida pelo servidor. O modelo de linho é o fallback visual.
+- Validação offline: DLL Release, CTest 1/1, suíte conjunta Node 37/37 e 17 replays do Artífice byte-idênticos. Foram inspecionadas capturas D3D11 da túnica, do capuz, do linho como fallback e da falha. Evidências no README local do Alfaiate e em artifice/referencias/alfaiate_07-12/. A validação no Skyrim fica para o pacote conjunto.
+
 ## 2026-12-07 — Conclusão compartilhada do Curtidor
 
 - A revisão independente encontrou a peça girando acima da mesa. O Curtidor e o Artífice passaram a usar o mesmo card e o mesmo passe de apresentação do produto, com fundo desfocado e escurecido, iluminação dedicada e profundidade própria. O contrato também foi liberado para Alfaiate e Cozinheiro.
