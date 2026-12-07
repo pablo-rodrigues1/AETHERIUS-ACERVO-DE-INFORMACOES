@@ -13,6 +13,13 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-06 — Cozinheiro e convivência das bancadas
+
+- Núcleo V3, avaliador e renderer passam a selecionar a profissão na mesma DLL e no mesmo servidor. O replay do Artífice conserva o envelope e o hash. O Cozinheiro usa operações e eventos de 1000 a 1099.
+- Panela, forno, grelha e preparo simples cobrem as 109 receitas do canário auditado. Fermentador e refinador têm gabaritos verificados. As bebidas sem estação ou insumos, incluindo skooma, continuam indisponíveis conforme ADR-0039.
+- Os erros de processo reduzem a qualidade. Queimar a mão ou finalizar um produto diferente causa falha terminal. Medidores e avisos permanecem visíveis durante o trabalho. O passo a passo fica habilitado no INI de TESTE.
+- Validação offline: 17 replays do Artífice com 4.924 pontos idênticos, seis gabaritos do Cozinheiro em MSVC/WASM, CTest da DLL, 28 testes Node e cinco capturas D3D11 com bounds aprovados. Revisão cruzada, integração do menu/veto no pacote e aceite em jogo ficam para a validação conjunta. Design e reprodução em `ESTACAO_DE_TRABALHO_ARTESAOS/cook/README.md`.
+
 ## 2026-12-06 — Curtidor
 
 - Implementação local no V3. A bancada usa o slot de cena compartilhado, a faixa 1200–1299 e o replay autoritativo. O envelope PRF1 inclui a física compartilhada apenas para drivers que a usam. A forja lê o carvão reservado pelo servidor. O catálogo tem 647 entradas habilitadas com materiais mapeadas; 12 escudos continuam sem insumos definidos.

@@ -53,6 +53,10 @@ A rodada de 06/12 acrescenta o Curtidor à mesma DLL do Artífice V3. O jogador 
 - [ADR-0044](../../03-decisoes/ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md) — estações nativas SKSE substituem a oficina CEF nas três profissões.
 - [ADR-0045](../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md) — catálogo do Artífice v2 (Novato e Aprendiz).
 
+## Cozinheiro
+
+O catálogo de TESTE já tem receitas selecionáveis para panela, forno, grelha e preparo simples. Fermentação e destilação têm lógica validada em replay. Bebidas sem receita executável ficam indisponíveis. A entrega local usa a DLL e o protocolo V3 compartilhados e aguarda pacote integrado e validação em Skyrim.
+
 ## Diário
 Ver [`diario.md`](diario.md).
 
