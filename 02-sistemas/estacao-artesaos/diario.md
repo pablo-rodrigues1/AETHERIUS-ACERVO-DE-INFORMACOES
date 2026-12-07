@@ -29,6 +29,12 @@ Registro cronológico do desenvolvimento, do mais recente para o mais antigo. En
 - A revisão independente encontrou a peça girando acima da mesa. O Curtidor e o Artífice passaram a usar o mesmo card e o mesmo passe de apresentação do produto, com fundo desfocado e escurecido, iluminação dedicada e profundidade própria. O contrato também foi liberado para Alfaiate e Cozinheiro.
 - Build Release da DLL e do capturador, três testes CTest, seis testes Node e 17 replays legados passaram. A imagem D3D11 do couro e do card ficou em ESTACAO_DE_TRABALHO_ARTESAOS/artifice/referencias/curtidor_07-12/render_resultado.png. A validação no Skyrim segue para o pacote integrado.
 
+## 2026-12-06 — Materiais da cozinha 3D
+
+- O forno usa Hearthfires com o override Embers XD. A bandeja e o prato vêm do clutter de Skyrim. O alambique usa o NIF e os DDS vencedores do Grand Solitude. O fogareiro usa o fogo do Embers XD com suporte e caldeirão do Skyrim.
+- Tábua, rolo, espátula, concha e válvulas reaproveitam os meshes dos mods de referência com DDS já existentes no VFS. O staging gera NIFs e preserva as licenças dos mods. O capturador valida as texturas e a montagem do caldeirão.
+- A revisão mantém as receitas e os replays. Release, CTest, 56 testes Node e 17 replays legados MSVC/WASM passaram. O procedimento e as seis capturas D3D11 estão no relatório local do Cozinheiro. O pacote aguarda integração e aceite em jogo.
+
 ## 2026-12-06 — Bebidas do Cozinheiro no TESTE
 
 - Cinco propostas com insumo e estação confirmados: Hidromel Nórdico, Hidromel Honningbrew, Cerveja Ale e Vinho Alto no fermentador, e Vinho Tinto Especiado no fermentador e refinador. As entradas mantêm os FormIDs e graus do catálogo. A estação física de entrada continua sendo CraftingCookpot. Skooma fica fora da seleção.
