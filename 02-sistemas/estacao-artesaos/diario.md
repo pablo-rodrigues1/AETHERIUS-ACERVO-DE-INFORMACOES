@@ -10,6 +10,12 @@ relacionados: [README.md]
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-07 — Pacote com bebidas e catálogo auditado
+
+- O pacote Release reuniu 222 arquivos conferidos por SHA-256. Os dois manifestos de segurança do TESTE receberam o hash da DLL reconstruída. O plugin de profissões permanece em mod separado e a Água foi resolvida pelo servidor na receita da bancada.
+- O boot isolado registrou prontidão das quatro profissões, zero ocorrências no catálogo e quatro avisos de plugins opcionais. Os dois inventários sintéticos receberam o seed das bebidas e foram conferidos para os 148 insumos do catálogo atual.
+- Passaram 17 replays legados, 101 testes Node incluindo catálogo e XP por grau, testes nativos e veto das quatro bancadas. O TESTE segue parado. A instalação e o aceite em jogo seguem pendentes.
+
 ## 2026-12-07 — Pacote com baldes vanilla e registros de ferro
 
 - A DLL Release inclui o fogareiro atualizado e o especular ambiente compartilhado. O registro da cozinha referencia Iron01, e o Alfaiate usa baldes vanilla e a malha de água do Curtidor.
