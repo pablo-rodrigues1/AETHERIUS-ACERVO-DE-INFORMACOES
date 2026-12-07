@@ -14,6 +14,12 @@ relacionados: [README.md]
 
 Registro cronológico do desenvolvimento.
 
+## 2026-12-07 (Sol) — Janela e som
+
+- **Feito:** implementado login compacto e mudo com janela sem moldura. A autenticação abre a tela de campanha de 1280 × 720.
+- **Decisões:** [ADR-0066](../../03-decisoes/ADR-0066-tema-e-janela-do-launcher.md).
+- **Próximo:** registrar evidências das duas variantes na janela Tauri.
+
 ## 2026-12-07 (Sol)
 
 - **Feito:** iniciada a reformulação visual na cópia local isolada.

@@ -30,6 +30,10 @@ A campanha “Um novo amanhecer” tem fundo estático ou em vídeo e trilha em 
 
 Tauri 2, WebView2, API de autenticação do Aetherius, releases do launcher e dos mods e instalação do Skyrim Special Edition. A camada visual segue os mockups de lançamento e as [diretrizes Northstar](https://github.com/pablo-rodrigues1/AetheriusUI_Northstar/blob/main/docs/DESIGN.md).
 
+## Decisões relacionadas
+
+- [ADR-0066 sobre tema e janela](../../03-decisoes/ADR-0066-tema-e-janela-do-launcher.md).
+
 ## Diário
 
 Ver [diário de desenvolvimento](diario.md).

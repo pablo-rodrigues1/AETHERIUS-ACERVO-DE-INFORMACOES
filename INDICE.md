@@ -62,6 +62,8 @@
 - `01-visao-geral/README.md` — Visão do servidor Aetherius e mapa da arquitetura.
 - `01-visao-geral/repositorios.md` — Repositórios do projeto e responsabilidade de cada um.
 
+- [ADR-0066](03-decisoes/ADR-0066-tema-e-janela-do-launcher.md) — Tema externo e janela compacta do launcher.
+
 ## 02 — Sistemas
 - [Launcher Aetherius Roleplay](02-sistemas/launcher/README.md) — Aplicativo Windows e tema do lançamento editável em tempo de execução.
 - [Diário do launcher](02-sistemas/launcher/diario.md) — Desenvolvimento e validação.
