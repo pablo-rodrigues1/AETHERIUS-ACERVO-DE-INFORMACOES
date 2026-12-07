@@ -19,6 +19,10 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-07 — Conjunto compacto do Curtidor
+
+- A revisão dos enquadramentos colocou a bigorna no vão entre a forja e a mesa. O fole vanilla e a escala foram preservados, o carvão ficou à frente e as câmeras foram reenquadradas. Os bounds de repouso passaram no perfil de referência. O Release, os testes Node e os 17 replays legados passaram. A validação em jogo fica com o pacote integrado.
+
 ## 2026-12-07 — Cestos abertos e composição do Alfaiate
 
 - A tinturaria e a costura usam cestas abertas do Skyrim. Tecido, carretel e retalho são objetos visíveis e separados. O jogador retira o tecido do cesto e o estende no tampo ou mergulha na tina conforme a estação. Carretel e retalho usam as operações já existentes de arremate e reforço, sem mudar a reserva de insumos do servidor.
