@@ -1,5 +1,7 @@
 # Índice do Acervo
 
+- [ADR-0065](03-decisoes/ADR-0065-meta-xp-profissoes.md) — Meta de progressão profissional até Mestre e condições do modelo.
+
 <!-- ESTACAO-ARTESAOS-V3 -->
 - [ADR-0059](03-decisoes/ADR-0059-rebase-ferreiro-gpl.md) — Decisão da Estação dos Artesãos.
 - [ADR-0060](03-decisoes/ADR-0060-politica-falha-artesaos.md) — Decisão da Estação dos Artesãos.

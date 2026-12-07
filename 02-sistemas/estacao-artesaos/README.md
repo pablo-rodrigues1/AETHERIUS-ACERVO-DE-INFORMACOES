@@ -8,7 +8,7 @@ repositorio: "local: C:\\Code\\Aetherius - New Systems\\ESTACAO_DE_TRABALHO_ARTE
 depende_de: [../profissoes/README.md, ../northstar/README.md]
 atualizado: 2026-12-07
 tags: [profissoes, artesanato, artifice, cozinheiro, alfaiate, skse, minigame, catalogo]
-relacionados: [../../03-decisoes/ADR-0059-rebase-ferreiro-gpl.md, ../../03-decisoes/ADR-0060-politica-falha-artesaos.md, ../../03-decisoes/ADR-0061-replay-sim-registro-profissoes.md, ../../03-decisoes/ADR-0062-plugin-esl-profissoes.md, ../../03-decisoes/ADR-0063-materiais-jogo-bancadas.md, ../../03-decisoes/ADR-0064-medidores-faixa-ideal.md, diario.md, bancada-artifice.md, catalogo-artifice.md, ../../03-decisoes/ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md, ../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md]
+relacionados: [../../03-decisoes/ADR-0065-meta-xp-profissoes.md,../../03-decisoes/ADR-0059-rebase-ferreiro-gpl.md, ../../03-decisoes/ADR-0060-politica-falha-artesaos.md, ../../03-decisoes/ADR-0061-replay-sim-registro-profissoes.md, ../../03-decisoes/ADR-0062-plugin-esl-profissoes.md, ../../03-decisoes/ADR-0063-materiais-jogo-bancadas.md, ../../03-decisoes/ADR-0064-medidores-faixa-ideal.md, diario.md, bancada-artifice.md, catalogo-artifice.md, ../../03-decisoes/ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md, ../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md]
 ---
 
 # Estação de Trabalho dos Artesãos
@@ -37,13 +37,19 @@ A base visual foi rebaseada no AetheriusForja, derivado do Hearthbrew e GPL-3.0,
 | Profissão | Fluxos e situação |
 |---|---|
 | Artífice | Forja, joias, costura e Animarium; propostas de graus superiores ainda exigem confirmação. |
-| Cozinheiro | Panela, forno, grelha, preparo, fermentador e refinador. O README local registra 35 saídas de bebidas em TESTE, incluindo água e leite; confirmar no próximo boot. |
+| Cozinheiro | Panela, forno, grelha, preparo, fermentador e refinador. São 35 bebidas aprovadas em TESTE, incluindo Água e Leite, sem recipientes como custo; Energizing Drink permanece desabilitada. |
 | Alfaiate | Fiação/tecelagem, tingimento, corte/costura e acabamento. |
 | Curtidor | Curtume, costura, forja e montagem; receitas sem insumos mapeados continuam indisponíveis. |
 
-O smoke inicial registrou respectivamente 176, 70, 819 e 647 receitas mapeadas, antes da ampliação das bebidas. Testes offline não confirmam integração no jogo. O plugin compartilhado AETHERIUS - PROFISSOES.esp tem flag ESL e contém Água 000800; o mesmo arquivo e masters devem estar no cliente e servidor.
+O pacote final de 223 arquivos foi instalado no perfil local do MO2; o plugin compartilhado AETHERIUS - PROFISSOES.esp com flag ESL e Água 000800 está ativo no perfil e na ordem de TESTE. O smoke resolve o registro, mas ainda é preciso iniciar cliente e servidor com a mesma ordem e testar em jogo.
 
 A entrega prevê o mod Update Visual - Comidas e JK Understone Keep, independente da lógica e do ESL das profissões. Seu ESP ocupa slot; a instrução da entrega é deixar mod e plugin por último. A cópia completa, permissões para distribuição pública e ordem em jogo ainda precisam de verificação.
+
+## Catálogos e progressão
+
+A auditoria inicial encontrou entradas sem estação ou insumo e ciclos; após correções, o smoke aceitou 2.427 receitas habilitadas, resolveu 2.417 e não encontrou issues nem ciclos no grafo examinado. As dez coroas restantes dependem de plugin opcional ausente. Foram corrigidas conversões, ferramentas, insumos, margens nominais, coleta e fundição no TESTE; os patches para o oficial estão em ESTACAO_DE_TRABALHO_ARTESAOS/docs/patches_oficial_profissoes/ e ainda não equivalem à implantação oficial. A obtenção efetiva de insumos, preços e bônus requer teste em jogo.
+
+O perfil de XP de TESTE visa aproximadamente 60 dias corridos até Mestre em ritmo máximo sustentável. O modelo e a revisão projetam 59,28–62,58 dias com atividade, sucesso e abastecimento contínuos; não é previsão para jogador típico. Veja [ADR-0065](../../03-decisoes/ADR-0065-meta-xp-profissoes.md) para parâmetros e pré-requisitos de implantação.
 
 ## Dependências
 | Depende de | Por quê |
@@ -62,4 +68,4 @@ Ver [`diario.md`](diario.md).
 - Servidor precisa aceitar **grupo de itens alternativos** num insumo (garrafa do Animarium).
 - Faster HDT-SMP (física do Nirn Necessities): verificar compatibilidade com o cliente SkyrimPlatform e custo de performance.
 - Aceite conectado das quatro bancadas, foco/Alt+Tab, veto, saldo e XP; confirmar convivência com Ferreiro, Hearthbrew e Frame Generation.
-- Confirmar ativação do ESL e das bebidas no próximo boot e validar a ordem da entrega visual.
+- Testar as 35 bebidas, Água e Leite no cliente e servidor reiniciados; validar a ordem da entrega visual e copiar o mod visual para a entrega.

@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-07 — Encerramento da Estação dos Artesãos
+
+Catálogos corrigidos e auditados, calibração de XP até Mestre e pacote V3 instalado no perfil local; 35 bebidas aprovadas. A integração oficial e o teste conectado permanecem pendentes; ver [ADR-0065](../03-decisoes/ADR-0065-meta-xp-profissoes.md) e [diário](../02-sistemas/estacao-artesaos/diario.md).
+
 ## 2026-12-07 — Estação dos Artesãos V3
 
 Consolidadas as quatro bancadas e decisões sobre replay, rebase GPL, falha, plugin, materiais e medidores; registradas bebidas e entrega visual. Aceite em jogo pendente.

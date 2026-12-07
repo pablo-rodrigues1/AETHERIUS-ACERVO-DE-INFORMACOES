@@ -10,6 +10,12 @@ relacionados: [README.md]
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-07 — Encerramento: auditoria, XP e pacote final
+
+- A auditoria inicial identificou receitas sem estação ou insumos e 17 componentes cíclicos. Após correções no TESTE, 2.427 receitas habilitadas passaram no adaptador, 2.417 foram resolvidas e dez coroas foram omitidas por plugin opcional; não restaram ciclos no grafo nem issues no smoke. Corrigidos custos e conversões, roteamento de ferramentas, coleta, pool de gemas perfeitas e 12 receitas de fundição. Margens foram ajustadas nominalmente; obtenção e preços reais ainda exigem teste.
+- O perfil calibrado de XP projeta 59,28–62,58 dias até Mestre nas dez profissões em atividade máxima sustentada com suprimento e sucesso contínuos. A revisão independente GPT-6.1 Terra aprovou com ressalva documental: o README local do Cozinheiro tinha custos e estado do plugin antigos. O teste com resolver passou; patches do oficial foram checados em cópia, sem implantação. O perfil de XP exige primeiro coleta/fundição e catálogos corrigidos; rebuild pode restaurar o baseline.
+- As 35 bebidas aprovadas incluem Leite (2 trigos) e Água (1 carvão, registro ESL); não consomem jarra ou garrafa. O pacote final de 223 arquivos e o ESL estão instalados e ativos no perfil local, mas esta versão não foi aceita em jogo. Próximo passo: testar as quatro bancadas, Alt+Tab/Frame Generation, veto, materiais, bebidas, consumo e card; copiar o mod visual para a entrega.
+
 ## 2026-12-07 — Pacote com bebidas e catálogo auditado
 
 - O pacote Release reuniu 222 arquivos conferidos por SHA-256. Os dois manifestos de segurança do TESTE receberam o hash da DLL reconstruída. O plugin de profissões permanece em mod separado e a Água foi resolvida pelo servidor na receita da bancada.
@@ -126,7 +132,7 @@ Registro cronológico do desenvolvimento, do mais recente para o mais antigo. En
 
 ## 2026-12-07 — Bebidas e entrega visual
 
-- O README local do Cozinheiro registra 35 saídas em TESTE: cinco anteriores, 28 propostas aprovadas, Jarra de Leite e Água. A jarra usa trigo e vasilhame como leite vegetal; Água usa garrafa vazia e registro AETHERIUS - PROFISSOES.esp|000800. Energizing Drink fica desabilitada. A ativação do ESL e o próximo boot conectado devem ser confirmados.
+- O README local do Cozinheiro registra 35 saídas em TESTE: cinco anteriores, 28 propostas aprovadas, Jarra de Leite e Água. O diagnóstico anterior de vasilhames foi superado: Leite usa 2 trigos e Água usa 1 carvão, ambos com recipiente incluso; Água usa o registro AETHERIUS - PROFISSOES.esp|000800. Energizing Drink fica desabilitada; o próximo boot conectado precisa ser testado.
 - A entrega prevê Update Visual - Comidas e JK Understone Keep, independente do ESL de profissões, com ESP e BSA. A instrução é colocá-lo por último; o checklist ainda pede cópia completa e teste em jogo, além de verificar permissões de distribuição pública.
 
 ## 2026-12-05 — Rebase, versões e foco
