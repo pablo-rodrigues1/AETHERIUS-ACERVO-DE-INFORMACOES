@@ -1,0 +1,40 @@
+---
+titulo: Launcher Aetherius Roleplay
+tipo: sistema
+status: ativo
+fase: em-desenvolvimento
+responsaveis: [Sol]
+repositorio: https://github.com/AetheriusRP/aetherius-launcher
+depende_de: []
+atualizado: 2026-12-07
+tags: [launcher, tauri, windows]
+relacionados: [../northstar/README.md]
+---
+
+# Launcher Aetherius Roleplay
+
+## Resumo
+
+O aplicativo Windows autentica a conta do Aetherius, prepara a instalação do Skyrim e inicia o jogo. A tela inicial passa a apresentar o tema do evento de lançamento.
+
+## Onde está o código
+
+- [Repositório do launcher](https://github.com/AetheriusRP/aetherius-launcher).
+- Redesign preparado em cópia local isolada. Entradas em src/App.tsx, src/Components/Home.tsx e src-tauri/src/lib.rs.
+
+## Escopo e funcionamento
+
+A campanha “Um novo amanhecer” tem fundo estático ou em vídeo e trilha em loop. Ao abrir, o launcher procura tema/tema.json ao lado do executável. O JSON aponta para mídias locais e define título, subtítulo, comunicados e volume. A mídia ausente volta ao recurso integrado. Os comandos atuais de login, disco, verificação e execução continuam ligados ao aplicativo.
+
+## Dependências
+
+Tauri 2, WebView2, API de autenticação do Aetherius, releases do launcher e dos mods e instalação do Skyrim Special Edition. A camada visual segue os mockups de lançamento e as [diretrizes Northstar](https://github.com/pablo-rodrigues1/AetheriusUI_Northstar/blob/main/docs/DESIGN.md).
+
+## Diário
+
+Ver [diário de desenvolvimento](diario.md).
+
+## Pendências conhecidas
+
+- Validar janela nativa e as duas variantes de tema.
+- Confirmar a fonte pública de status do Aetherius.

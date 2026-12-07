@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+**07/12 — [Launcher](launcher/README.md) em desenvolvimento:** redesign do tema de lançamento, com mídia e textos editáveis junto ao executável.
+
 <!-- GUILDAS-R43-INICIO -->
 **06/12 — R43 em correção:** Reis/Lordes e estandartes físicos pausados por pedido do solicitante. Foco em Irmandade, caixões e entrada das duas Portas Negras; preservar os estandartes/brasões e a estética R40/R42 das guildas sobre o contrato Northstar do kdu. Identificados catálogo/serviço Guildas ausentes no host privado antigo; ponte autenticada e regressões de sessão/chegada em validação. ZIP consolidado para o dev e publicação somente Markdown ao concluir; sem implantação pública ou aceite humano anunciados.
 

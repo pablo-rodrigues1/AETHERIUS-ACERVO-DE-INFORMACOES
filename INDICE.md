@@ -60,6 +60,8 @@
 - `01-visao-geral/repositorios.md` — Repositórios do projeto e responsabilidade de cada um.
 
 ## 02 — Sistemas
+- [Launcher Aetherius Roleplay](02-sistemas/launcher/README.md) — Aplicativo Windows e tema do lançamento editável em tempo de execução.
+- [Diário do launcher](02-sistemas/launcher/diario.md) — Desenvolvimento e validação.
 - `02-sistemas/README.md` — Quadro de status, estrutura de pastas e mapa de dependências dos sistemas.
 - `02-sistemas/gameplay-core/README.md` — AetheriusGameplayCore: lógica autoritativa de gameplay, módulos, parâmetros e pendências.
 - `02-sistemas/gameplay-core/diario.md` — Diário do GameplayCore (sincronizações SYNC-1102 e SYNC-1114).

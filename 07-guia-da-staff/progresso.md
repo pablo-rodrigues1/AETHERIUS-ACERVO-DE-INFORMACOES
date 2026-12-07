@@ -69,7 +69,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
-| Launcher do servidor | ✅ | — | 11/09/2026 |
+| Launcher do servidor | 🟡 | Validar o novo visual e os temas de lançamento. | 07/12/2026 |
 | Integração Launcher + Mod Organizer 2 | ✅ | — | 11/09/2026 |
 | Sincronização de mods cliente × servidor | ✅ | — | 11/09/2026 |
 
