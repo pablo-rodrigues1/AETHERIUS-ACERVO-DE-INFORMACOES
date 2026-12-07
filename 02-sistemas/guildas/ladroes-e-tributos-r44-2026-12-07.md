@@ -1,16 +1,27 @@
 ---
-titulo: R44.1 — Ladrões (cofre de 1 hora, gazuas, carregamentos) e Tributos de Magos, Alquimistas e Companions
+titulo: R44.2 — Ladrões (cofre de 1 hora, gazuas, carregamentos) e Tributos de Magos, Alquimistas e Companions
 tipo: referencia
 status: em-teste
 responsaveis: [kdu, Melekyy]
 atualizado: 2026-12-07
-tags: [guildas, ladroes, gazuas, carregamentos, tributos, reis, privado]
+tags: [guildas, bruxas, ladroes, gazuas, carregamentos, tributos, reis, privado]
 relacionados: [README.md, diario.md, irmandade-r43-3-2026-12-07.md]
 ---
 
 # R44 — Ladrões e Tributos das guildas principais (07/12/2026)
 
 <!-- GUILDAS-R44-2026-12-07 -->
+**R44.2 (mesmo dia):**
+
+- **Sede das Bruxas:** é o covil da Árvore de Sangue, na Rocha Órfã, do mod *HAG - Occult Orphan Rock*, que já está no load order oficial.
+  - A porta só deixa passar Bruxas, nos dois sentidos.
+  - O baú do vídeo virou o Baú do Círculo, só para Bruxas. A Staff precisa esvaziar o tesouro antes de abrir.
+  - A líder ganhou um baú só dela.
+  - O livro no fundo do covil leva qualquer Bruxa de volta à Rocha Órfã. Para a **Bibliotecária do Círculo** (nova função, nomeada pela líder ou pela Staff) e para a líder, ele também fabrica livros de feitiço igual à Biblioteca dos Magos.
+- **Bancada de gazuas:** fica na mesa da área de treino da Cisterna, com aviso no jogo.
+- **Ajuste do cliente:** feito pela sessão aetherius-af, mantém as trancas para o minijogo abrir e vai junto no pacote para o dev aplicar.
+- **Testes:** 274 aprovados, 1 pulado. Nada visto em jogo.
+
 **R44.1 (mesmo dia):** cada unidade roubada jogada no cofre paga **15 septins** a quem jogou, no mesmo recibo. Item limpo não entra nem paga. Também foi conferido que **só o roubo com mãos erguidas (tecla B)** marca itens como roubados; troca, baú, chão e morte só levam a marca que já existe. Testes: 270 aprovados, 1 pulado.
 
 Feita pelo kdu sobre a R43.3 do Melekyy, a pedido dele em 07/12. Toca só Ladrões e Tributos; nenhum arquivo da Irmandade mudou. **Nada foi visto em jogo.** Os testes automatizados passam: 269 aprovados e 1 pulado, o mesmo da R43.3. O código vai em ZIP separado para o Melekyy revisar antes de qualquer outra pessoa.
