@@ -10,6 +10,12 @@ relacionados: [README.md]
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-07 — Pacote final dos ajustes visuais
+
+- Pacote Release reconstruído com 231 arquivos conferidos por SHA-256. A montagem inclui os quatro NIFs, seis DDS e duas licenças da cozinha, o carretel do Alfaiate e a água do barril do Curtidor. O antigo pigment.nif saiu do pacote.
+- O TESTE seguiu em execução com o mesmo processo. A montagem atualizou os dois manifestos de segurança e reutilizou o cliente e a UI Bridge já compilados. O WASM local reconstruído coincide com as duas cópias do servidor.
+- Passaram os 17 replays legados, os 61 testes Node, o CTest da DLL e da bridge, e o smoke isolado com veto nas quatro profissões. Instalação e aceite em jogo seguem pendentes.
+
 ## 2026-12-07 — Materiais originais no Alfaiate
 
 - A auditoria retirou os multiplicadores artificiais e as substituições de materiais por shape. A roca de Grand Solitude mantém a madeira original. O corte e a passadoria adotam as folhas de linho do Skyrim, e os corantes aparecem como ingredientes do jogo em nove tigelas Dwemer. A interface identifica o ingrediente por cor durante o arrasto e no banho.
