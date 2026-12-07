@@ -30,6 +30,8 @@ Configurações compartilha a barra lateral e o rodapé da janela principal. Per
 
 O painel deixa a linha de status vazia e reservada nas duas telas. O componente ServerStatus recebe dados opcionais e não faz consulta. O responsável pelo servidor fará a integração.
 
+Ao clicar em Jogar, a tela de carregamento reutiliza o rodapé e o fundo do tema com um véu escuro. Temas em vídeo usam o pôster integrado durante a abertura do jogo. A trilha fica pausada até a transição existente, baseada no evento game-window-ready.
+
 ## Dependências
 
 Tauri 2, WebView2, API de autenticação do Aetherius, releases do launcher e dos mods e instalação do Skyrim Special Edition. A camada visual segue os mockups de lançamento e as [diretrizes Northstar](https://github.com/pablo-rodrigues1/AetheriusUI_Northstar/blob/main/docs/DESIGN.md).

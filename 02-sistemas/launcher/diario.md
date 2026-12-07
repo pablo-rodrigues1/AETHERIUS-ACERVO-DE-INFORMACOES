@@ -14,6 +14,12 @@ relacionados: [README.md]
 
 Registro cronológico do desenvolvimento.
 
+## 2026-12-07 (Sol) — Tela de abertura do Skyrim
+
+- **Feito:** tela de carregamento Northstar com o rodapé compartilhado, logotipo a 42% da altura, pulso dourado e indicador de progresso indeterminado.
+- **Decisão:** escurecer o fundo igual a Configurações e manter a imagem estática durante a abertura. O tema em vídeo usa o pôster integrado.
+- **Validação:** no WebView2 em 1280 × 720, o fluxo de teste confirmou música pausada e retorno ao login com game-window-ready. Os comandos nativos de execução e janela em primeiro plano permanecem como estavam.
+
 ## 2026-12-07 (Sol) — Integração futura do status
 
 - **Decisão do responsável pelo servidor:** o launcher não consulta o status. O cabeçalho e a altura da linha permanecem, com conteúdo vazio até a integração.

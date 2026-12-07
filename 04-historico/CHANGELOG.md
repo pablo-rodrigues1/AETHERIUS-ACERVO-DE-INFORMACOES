@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-07 — Tela de abertura do Skyrim
+
+O launcher exibe o tema escurecido, o rodapé compartilhado e um indicador indeterminado durante a abertura do jogo. [Sistema](../02-sistemas/launcher/README.md).
+
 ## 2026-12-07 — Linha reservada ao status no launcher
 
 O painel do launcher mantém espaço para o status, com consulta pública removida e integração a cargo do servidor. [Sistema](../02-sistemas/launcher/README.md).
