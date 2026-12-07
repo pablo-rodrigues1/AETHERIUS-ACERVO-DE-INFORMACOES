@@ -1,5 +1,5 @@
 ---
-titulo: R44 — Ladrões (cofre de 1 hora, gazuas, carregamentos) e Tributos de Magos, Alquimistas e Companions
+titulo: R44.1 — Ladrões (cofre de 1 hora, gazuas, carregamentos) e Tributos de Magos, Alquimistas e Companions
 tipo: referencia
 status: em-teste
 responsaveis: [kdu, Melekyy]
@@ -11,6 +11,8 @@ relacionados: [README.md, diario.md, irmandade-r43-3-2026-12-07.md]
 # R44 — Ladrões e Tributos das guildas principais (07/12/2026)
 
 <!-- GUILDAS-R44-2026-12-07 -->
+**R44.1 (mesmo dia):** cada unidade roubada jogada no cofre paga **15 septins** a quem jogou, no mesmo recibo. Item limpo não entra nem paga. Também foi conferido que **só o roubo com mãos erguidas (tecla B)** marca itens como roubados; troca, baú, chão e morte só levam a marca que já existe. Testes: 270 aprovados, 1 pulado.
+
 Feita pelo kdu sobre a R43.3 do Melekyy, a pedido dele em 07/12. Toca só Ladrões e Tributos; nenhum arquivo da Irmandade mudou. **Nada foi visto em jogo.** Os testes automatizados passam: 269 aprovados e 1 pulado, o mesmo da R43.3. O código vai em ZIP separado para o Melekyy revisar antes de qualquer outra pessoa.
 
 ## Ladrões
