@@ -63,7 +63,7 @@
 - `02-sistemas/profissoes/artesanato.md` — `crafting-system`: bancadas isoladas, workflows tolerantes de Ferreiro/Curtidor, conversões, sets, kits e diretrizes visuais CEF.
 - `02-sistemas/profissoes/refino-e-encantamento.md` — `refinement-system` (Tiers I–III por instância, risco/regressão) e `enchantment-system` (fora da release Alpha).
 - `02-sistemas/profissoes/housecarl-e-persistencia.md` — Housecarl/`StableFormKey`, política de balanceamento configurável, UI Core e migrations `0013`/`0014`.
-- `02-sistemas/estacao-artesaos/README.md` — Estação de Trabalho dos Artesãos: bancadas 3D nativas (SKSE) para Artífice, Cozinheiro e Alfaiate, sem hand holding, servidor autoritativo.
+- `02-sistemas/estacao-artesaos/README.md` — Estação de Trabalho dos Artesãos: bancadas 3D nativas (SKSE) para Artífice, Cozinheiro, Alfaiate e Curtidor, com servidor autoritativo.
 - `02-sistemas/estacao-artesaos/diario.md` — Diário da Estação dos Artesãos.
 - `02-sistemas/estacao-artesaos/bancada-artifice.md` — Bancada do Artífice: objetos, regras de falha, fluxos por tipo de item e Animarium.
 - `02-sistemas/estacao-artesaos/catalogo-artifice.md` — Catálogo do Artífice v2 (Novato fechado, Aprendiz).

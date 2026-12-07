@@ -15,6 +15,10 @@ Registro cronológico do desenvolvimento, do mais recente para o mais antigo. En
 
 ## 2026-12-06 — Curtidor
 
+- Implementação local no V3. A bancada usa o slot de cena compartilhado, a faixa 1200–1299 e o replay autoritativo. O envelope PRF1 inclui a física compartilhada apenas para drivers que a usam. A forja lê o carvão reservado pelo servidor. O catálogo tem 647 entradas habilitadas com materiais mapeadas; 12 escudos continuam sem insumos definidos.
+- Validação offline: Release da DLL única sem warnings, 17 replays do Artífice com hash idêntico, seis gabaritos e nove replays do Curtidor em MSVC e WASM, 28 testes Node e cinco capturas D3D11 com bounds aprovados. Faltam revisão cruzada, pacote e aceite em jogo. README local em ESTACAO_DE_TRABALHO_ARTESAOS/curtidor/README.md.
+
+
 - Início da bancada 3D do Curtidor na mesma DLL e no mesmo replay v3 do Artífice. O catálogo TESTE usa a profissão `tanner`. Os fluxos cobrem curtume, corte e costura, forja de peças e montagem. A seleção nativa continua regida pelo catálogo e o servidor decide pela reprodução das ações.
 
 ## 2026-12-06 — Alfaiate
