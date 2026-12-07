@@ -6,12 +6,15 @@ fase: em-desenvolvimento
 responsaveis: [Melekyy, kdu]
 repositorio: null
 depende_de: [../gameplay-core/README.md]
-atualizado: 2026-12-05
+atualizado: 2026-12-07
 tags: [guildas, skyguilds, magos, alquimistas, companions]
 relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ../ui-core/README.md, ../painel-adm/README.md, ../../03-decisoes/ADR-0021-bau-coletivo-do-colegio.md, ../../03-decisoes/ADR-0022-preparacao-skymp-das-guildas.md, ../../07-guia-da-staff/regras-de-roleplay/guildas.md]
 ---
 
 # Guildas (SkyGuilds)
+
+<!-- GUILDAS-R43-3-2026-12-07 -->
+**07/12 — R43.3 privada (Irmandade):** [portas, Mãe Noite, Sacramento, Tributos, execução furtiva e Manto das Sombras](irmandade-r43-3-2026-12-07.md). Execução furtiva com adaga, agachado e pelas costas, com animação para todos e recarga de 1 hora. Manto das Sombras: invisível por até 5 min, pegadas da Mão Negra que somem em ~5 s, e visão turva e sussurros só para o assassino. 263 testes e confirmação no jogo por um jogador humano; dois humanos e público pendentes. ZIP R43.3 entregue ao dev; aqui só documentação.
 
 <!-- R40-2026-12-05 -->
 **R40 — apresentação:** [brasões limpos e tema compartilhado](../expansao-dos-paineis/estandartes-e-tema-r40.md), mantendo R39, filiações, voz e permissões. Referência visual do solicitante substitui ícones inadequados; ordens sem brasão definido usam criação própria. 213 testes aprovados; Thalmors acrescentado como décimo segundo painel e brasões individuais atualizados. Integração física de estandartes e aceite multiplayer pendentes.

@@ -3,12 +3,17 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-05
+atualizado: 2026-12-07
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+<!-- GUILDAS-R43-3-2026-12-07 -->
+## 2026-12-07 — Guildas R43.3: Irmandade
+
+No privado: Portas Negras e portas internas corrigidas, caixão com tampa e preces, 26 falas da Mãe Noite, Sacramento com custo e aba Tributos, execução furtiva com recarga de 1 hora e Manto das Sombras com pegadas, visão e sussurros. 263 testes e confirmação no jogo por um humano; dois humanos e público pendentes. [Documento](../02-sistemas/guildas/irmandade-r43-3-2026-12-07.md).
 
 ## 2026-12-07 — Encerramento da Estação dos Artesãos
 

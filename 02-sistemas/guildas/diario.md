@@ -3,12 +3,29 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-06
+atualizado: 2026-12-07
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+<!-- GUILDAS-R43-3-2026-12-07 -->
+## 2026-12-07 — Melekyy / Claude
+
+R43.3 da Irmandade no servidor privado, testada no jogo pelo Melekyy junto com um jogador fictício. Detalhes em [irmandade-r43-3-2026-12-07.md](irmandade-r43-3-2026-12-07.md).
+
+- **Pedidos do dia:** execução furtiva estilo morte furtiva vanilla, só para a Irmandade e sincronizada para quem estiver perto. Manto das Sombras: invisível ao agachar por 5 min, com recarga de 1 h. Pegadas de mão pequenas que somem, visão turva leve e sussurros. Baús sem o nome da cidade, e o Baú do Ouvinte só para líder e Ouvinte.
+- **Ajustes pedidos durante o teste:**
+  - **Visibilidade:** invisível total, inclusive para si mesmo.
+  - **Pegadas:** tamanho de pegada, sem fundo preto, giradas 180°, depois 30% maiores e sumindo em 5 s.
+  - **Sussurros e visão:** sussurros a cada 2 min, mais baixos e graduais; visão um pouco mais aparente.
+  - **Execução:** recarga de 1 hora.
+- **Aprendizados técnicos:**
+  - O jogo não desenha marcas colocadas por script, só as de impacto.
+  - A duração das marcas de impacto é conferida enquanto elas existem, então o tempo curto precisa ficar ativo até a última pegada sumir.
+  - Trocar o plugin exige reconstruir o índice do Modo Construção.
+- **Resultado:** o usuário confirmou "funcionou tudo". Faltam dois jogadores humanos e a integração pública.
 
 <!-- GUILDAS-R43-INICIO -->
 **06/12 — R43 em correção:** Reis/Lordes e estandartes físicos pausados por pedido do solicitante. Foco em Irmandade, caixões e entrada das duas Portas Negras; preservar os estandartes/brasões e a estética R40/R42 das guildas sobre o contrato Northstar do kdu. Identificados catálogo/serviço Guildas ausentes no host privado antigo; ponte autenticada e regressões de sessão/chegada em validação. ZIP consolidado para o dev e publicação somente Markdown ao concluir; sem implantação pública ou aceite humano anunciados.

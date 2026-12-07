@@ -3,7 +3,7 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-06
+atualizado: 2026-12-07
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
@@ -14,6 +14,8 @@ relacionados: [../02-sistemas/README.md]
 **06/12 — Combate sincronizado (novo):** pronto para teste no servidor, ainda desligado. Primeira entrega deixa o movimento suave, não perde golpes e confere o dano na posição certa; a segunda (só se precisar) faz o combo sair igual nas duas telas e corrige o deslize ao correr de lado. Compilado e com testes automáticos aprovados; nada testado dentro do jogo. [Guia simples](combate-sincronizado.md).
 
 <!-- GUILDAS-R43-INICIO -->
+**07/12 — R43.3 privada (Irmandade):** execução furtiva (recarga de 1 h) e Manto das Sombras com pegadas que somem em ~5 s, visão e sussurros só do assassino. Portas, caixão, preces, Sacramento com custo e Tributos funcionando no privado. 263 testes e confirmação no jogo por um humano; dois humanos e público pendentes. [Detalhes](../02-sistemas/guildas/irmandade-r43-3-2026-12-07.md).
+
 **06/12 — R43 em correção:** Reis/Lordes e estandartes físicos pausados por pedido do solicitante. Foco em Irmandade, caixões e entrada das duas Portas Negras; preservar os estandartes/brasões e a estética R40/R42 das guildas sobre o contrato Northstar do kdu. Identificados catálogo/serviço Guildas ausentes no host privado antigo; ponte autenticada e regressões de sessão/chegada em validação. ZIP consolidado para o dev e publicação somente Markdown ao concluir; sem implantação pública ou aceite humano anunciados.
 
 <!-- R42-2026-12-05 -->
@@ -107,7 +109,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | R36 no novo privado; conferir Rei, Lorde e Banco no Skyrim | 05/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 🟡 | R40: editor/tema no privado; concluir bandeiras 3D e homologar | 05/12/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
-| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R40: brasões limpos e tema; 210 testes; conferir visual e concluir integração física | 05/12/2026 |
+| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R43.3: Irmandade com execução furtiva e Manto das Sombras no privado; 263 testes; faltam dois humanos e público | 07/12/2026 |
 | [Combate sincronizado](combate-sincronizado.md) | 🟡 | Pronto para teste: ligar no servidor aos poucos, começando pela primeira entrega | 06/12/2026 |
 | [Conjuração — Melekyy](classes/conjuracao.md) | 🟡 | Obter a base completa e testar a integração com dois jogadores no oficial | 15/11/2026 |
 

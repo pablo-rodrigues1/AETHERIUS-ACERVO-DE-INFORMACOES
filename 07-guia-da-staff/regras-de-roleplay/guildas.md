@@ -3,13 +3,27 @@ titulo: Guildas de Magos Alquimistas e Companions
 tipo: guia-staff
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-05
+atualizado: 2026-12-07
 tags: [staff, guildas]
 fonte_tecnica: [../../02-sistemas/guildas/README.md]
 relacionados: [../progresso.md]
 ---
 
 # Guildas de Magos, Alquimistas e Companions
+
+<!-- GUILDAS-R43-3-2026-12-07 -->
+## 07/12 — Irmandade: execução furtiva e Manto das Sombras (privado)
+
+Ainda só no servidor privado. Não prometa no público antes da liberação.
+
+- **Execução furtiva:** só membro da Irmandade, agachado, pelas costas e com adaga. Mata na hora, com a animação vanilla vista por todos por perto. Uma por hora por assassino; fora disso, o golpe é normal.
+- **Manto das Sombras:** membro da Irmandade que agacha fica invisível para todos por até 5 minutos. Qualquer ação além de andar agachado o revela; atravessar porta de carregamento não. Recarga de 1 hora, sem aviso de tempo.
+- **Como perceber um assassino invisível:** mãos negras pequenas no chão, uma por passo, que somem em cerca de 5 segundos. Elas são a pista legítima: não trate quem as segue como metagaming.
+- **Só o assassino** vê a tela turva e ouve sussurros. Outros jogadores não ouvem nada.
+- **Sacramento Negro:** custa uma adaga de ferro (não é gasta) e 50 septims, que vão para os Tributos da Irmandade. Só líder e Ouvinte veem e retiram. O ritual no chão some em 10 minutos.
+- **Baú do Ouvinte:** só o líder e o Ouvinte atuais abrem.
+
+[Detalhes](../../02-sistemas/guildas/irmandade-r43-3-2026-12-07.md).
 
 <!-- R40-2026-12-05 -->
 ## R40 — Brasões e estandartes
