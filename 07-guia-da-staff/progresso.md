@@ -119,6 +119,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **07/12/2026:** Configurações ganhou o mesmo visual do launcher, com fundo mais escuro para leitura. As opções continuam disponíveis. [Launcher](../02-sistemas/launcher/README.md).
 - **07/12/2026:** Launcher de lançamento testado com tela de entrada compacta e dois fundos. A música começa após o login. [Sistema](../02-sistemas/launcher/README.md).
 - **02/12/2026:** Laboratório privado anterior removido para liberar espaço; fontes preservados e guia de Reis/Lordes entregue. Novo laboratório e Comércios derivado de Residências solicitados.
 - **01/12/2026:** Pelagens dos lobisomens especificadas: escolha permanente na tela Sobrenatural; Branca da Primeira Besta e Preta de líderes Alfa só pela staff. Ainda não estão implementadas. [Demanda](../02-sistemas/sobrenatural/demanda-pelagens-lobisomem.md).

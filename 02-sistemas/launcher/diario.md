@@ -17,6 +17,8 @@ Registro cronológico do desenvolvimento.
 ## 2026-12-07 (Sol) — Configurações Northstar
 
 - **Início:** adaptação da tela de configurações para a grade do launcher, preservando navegação, preferências e manutenção.
+- **Entrega:** preferências em duas colunas com seletores retos, interruptores monocromáticos e rolagem escura. O tema usa véu de 76% e vinheta apenas em Configurações. As capturas nativas registram topo, fim e a prévia de acessibilidade em 1280 × 720.
+- **Validação:** respostas de teste do Tauri confirmaram perfil, INIs, voz, física, acessibilidade, remapeamento de atalhos e cancelamento da confirmação de manutenção.
 
 ## 2026-12-07 (Sol) — Validação visual
 

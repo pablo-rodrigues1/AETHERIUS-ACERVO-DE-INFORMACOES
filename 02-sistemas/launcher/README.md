@@ -26,6 +26,8 @@ O aplicativo Windows autentica a conta do Aetherius, prepara a instalação do S
 
 A campanha “Um novo amanhecer” tem fundo estático ou em vídeo e trilha em loop. Ao abrir, o launcher procura tema/tema.json ao lado do executável. O JSON aponta para mídias locais e define título, subtítulo, comunicados e volume. A mídia ausente volta ao recurso integrado. Os comandos atuais de login, disco, verificação e execução continuam ligados ao aplicativo.
 
+Configurações compartilha a barra lateral e o rodapé da janela principal. Perfis, INIs, voz, jogo, acessibilidade, manutenção e atalhos usam os mesmos comandos, com controles Northstar e escurecimento do tema na página.
+
 ## Dependências
 
 Tauri 2, WebView2, API de autenticação do Aetherius, releases do launcher e dos mods e instalação do Skyrim Special Edition. A camada visual segue os mockups de lançamento e as [diretrizes Northstar](https://github.com/pablo-rodrigues1/AetheriusUI_Northstar/blob/main/docs/DESIGN.md).

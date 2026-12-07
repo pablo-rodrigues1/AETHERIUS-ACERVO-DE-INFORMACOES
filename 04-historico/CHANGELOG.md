@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-07 — Configurações Northstar do launcher
+
+Página integrada à janela principal, com seletores e interruptores monocromáticos, fundo escurecido e rolagem própria. Capturas e interações verificadas em 1280 × 720 no WebView2. [Sistema e diário](../02-sistemas/launcher/README.md).
+
 ## 2026-12-07 — Launcher de lançamento em teste
 
 A campanha “Um novo amanhecer” tem tema estático ou animado editável em tempo de execução. Login compacto e silencioso, trilha só na janela principal e sombra discreta de leitura. Capturas validadas no Tauri com respostas de teste. [Sistema e diário](../02-sistemas/launcher/README.md).
