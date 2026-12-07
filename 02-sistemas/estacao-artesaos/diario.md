@@ -25,6 +25,11 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-07 — Materiais do Curtidor
+
+- O saco do Curtidor agora usa o MiscSackLarge vanilla com abertura recortada, e os dois materiais usam os modelos oficiais de Leather01 e LeatherStrips. A água do balde usa a geometria vanilla de LargeRainBarrelWater com material compatível e duas DDS do Skyrim. Os tints da cena foram removidos.
+- O Release, os replays do Curtidor e do Artífice e as capturas D3D11 foram verificados. O novo NIF da água entra em assets-v3/tanner/Data no pacote local.
+
 ## 2026-12-07 — Conjunto compacto do Curtidor
 
 - A revisão dos enquadramentos colocou a bigorna no vão entre a forja e a mesa. O fole vanilla e a escala foram preservados, o carvão ficou à frente e as câmeras foram reenquadradas. Os bounds de repouso passaram no perfil de referência. O Release, os testes Node e os 17 replays legados passaram. A validação em jogo fica com o pacote integrado.
