@@ -3,7 +3,7 @@ titulo: Diário da Estação de Trabalho dos Artesãos
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-06
+atualizado: 2026-12-07
 tags: [diario]
 relacionados: [README.md]
 ---
@@ -12,6 +12,11 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-07 — Conclusão compartilhada do Curtidor
+
+- A revisão independente encontrou a peça girando acima da mesa. O Curtidor e o Artífice passaram a usar o mesmo card e o mesmo passe de apresentação do produto, com fundo desfocado e escurecido, iluminação dedicada e profundidade própria. O contrato também foi liberado para Alfaiate e Cozinheiro.
+- Build Release da DLL e do capturador, três testes CTest, seis testes Node e 17 replays legados passaram. A imagem D3D11 do couro e do card ficou em ESTACAO_DE_TRABALHO_ARTESAOS/artifice/referencias/curtidor_07-12/render_resultado.png. A validação no Skyrim segue para o pacote integrado.
 
 ## 2026-12-06 — Cozinheiro e convivência das bancadas
 
