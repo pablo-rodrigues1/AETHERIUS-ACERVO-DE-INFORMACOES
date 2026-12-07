@@ -10,6 +10,12 @@ relacionados: [README.md]
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-07 — Cesto de costura vanilla no Alfaiate
+
+- A referência do dev apontou o kit estampado com rótulos. A revisão substituiu o kit por cesta de vime vanilla com linho e peças metálicas do jogo, substituiu os rolos dos cestos por clutter vanilla e adotou os manequins de Hearthfire. O carretel simples usa madeira e linho do jogo, sem rótulo.
+- O corte, a tinturaria e o acabamento mantêm os gestos e a autoridade do replay. A roca e o tecido estendido mantêm as malhas de mod com materiais de madeira e linho já verificados. Os cestos, as tinas e a paleta dos corantes foram conferidos nas capturas.
+- DLL Release, CTest 1/1 e a suíte do Alfaiate passaram. Os 17 replays legados preservaram os hashes. O README do Alfaiate reúne as capturas D3D11 e os detalhes de origem. O pacote único precisa incluir o novo NIF do carretel.
+
 ## 2026-12-06 — Pacote único das quatro profissões
 
 - O pacote Release local reúne DLL compartilhada, UI Bridge, cliente JS, assets, créditos e licenças. O arquivo SHA256 lista 225 artefatos e os manifestos de segurança nas duas árvores do TESTE incluem os hashes das DLLs. O relatório local está em ESTACAO_DE_TRABALHO_ARTESAOS/TESTE/PACOTE_4_PROFISSOES.md.
