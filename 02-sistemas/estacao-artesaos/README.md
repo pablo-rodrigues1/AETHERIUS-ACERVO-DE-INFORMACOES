@@ -55,7 +55,7 @@ A rodada de 06/12 acrescenta o Curtidor à mesma DLL do Artífice V3. O jogador 
 
 ## Cozinheiro
 
-O catálogo de TESTE já tem receitas selecionáveis para panela, forno, grelha e preparo simples. Fermentação e destilação têm lógica validada em replay. Bebidas sem receita executável ficam indisponíveis. A entrega local usa a DLL e o protocolo V3 compartilhados e aguarda pacote integrado e validação em Skyrim.
+O catálogo de TESTE já tem receitas selecionáveis para panela, forno, grelha e preparo simples. Fermentação e refinamento têm cinco propostas de bebida ativadas apenas na configuração de TESTE e validadas em replay. As demais bebidas sem receita executável ficam indisponíveis. A entrega local usa a DLL e o protocolo V3 compartilhados e aguarda pacote integrado e validação em Skyrim.
 
 ## Diário
 Ver [`diario.md`](diario.md).

@@ -18,6 +18,12 @@ Registro cronológico do desenvolvimento, do mais recente para o mais antigo. En
 - A revisão independente encontrou a peça girando acima da mesa. O Curtidor e o Artífice passaram a usar o mesmo card e o mesmo passe de apresentação do produto, com fundo desfocado e escurecido, iluminação dedicada e profundidade própria. O contrato também foi liberado para Alfaiate e Cozinheiro.
 - Build Release da DLL e do capturador, três testes CTest, seis testes Node e 17 replays legados passaram. A imagem D3D11 do couro e do card ficou em ESTACAO_DE_TRABALHO_ARTESAOS/artifice/referencias/curtidor_07-12/render_resultado.png. A validação no Skyrim segue para o pacote integrado.
 
+## 2026-12-06 — Bebidas do Cozinheiro no TESTE
+
+- Cinco propostas com insumo e estação confirmados: Hidromel Nórdico, Hidromel Honningbrew, Cerveja Ale e Vinho Alto no fermentador, e Vinho Tinto Especiado no fermentador e refinador. As entradas mantêm os FormIDs e graus do catálogo. A estação física de entrada continua sendo CraftingCookpot. Skooma fica fora da seleção.
+- O Cozinheiro passou a usar a conclusão compartilhada com fundo escurecido, pedestal, produto giratório e card. A captura D3D11 mostra o Vinho Tinto Especiado com o mesh vencedor do USSEP. A mudança atende ao achado da revisão independente.
+- Validado offline: cinco replays das novas receitas em MSVC/WASM, 56 testes Node, Release e CTest. O ambiente de TESTE recebeu os dados de configuração, sem instalação no MO2 nem reinício do servidor. Validação em Skyrim conectado pendente.
+
 ## 2026-12-06 — Cozinheiro e convivência das bancadas
 
 - Núcleo V3, avaliador e renderer passam a selecionar a profissão na mesma DLL e no mesmo servidor. O replay do Artífice conserva o envelope e o hash. O Cozinheiro usa operações e eventos de 1000 a 1099.
