@@ -10,6 +10,12 @@ relacionados: [README.md]
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-06 — Pacote único das quatro profissões
+
+- O pacote Release local reúne DLL compartilhada, UI Bridge, cliente JS, assets, créditos e licenças. O arquivo SHA256 lista 225 artefatos e os manifestos de segurança nas duas árvores do TESTE incluem os hashes das DLLs. O relatório local está em ESTACAO_DE_TRABALHO_ARTESAOS/TESTE/PACOTE_4_PROFISSOES.md.
+- O patch de convivência preserva o veto do Artífice desde a criação do mundo. Antes do ajuste, a lista ficava vazia até a conexão da bancada. O smoke isolado cobriu o veto em todas as saídas de receitas mapeadas das quatro profissões e a delegação de saídas externas ao catálogo.
+- Passaram 61 testes Node, os testes nativos e os 17 replays de referência do Artífice, com 4.924 pontos iguais em MSVC e WASM. O smoke de V2 confirmou o Artífice legado. O servidor TESTE ficou parado e o pacote aguarda instalação e aceite em jogo.
+
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
