@@ -3,13 +3,15 @@ titulo: "Decisões (ADRs)"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-01
+atualizado: 2026-12-08
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Decisões (ADRs)
+
+- [ADR-0068](ADR-0068-build-fiel-e-politica-visual-ied.md) — Build fiel e política visual remota do IED, aceito em 08/12/2026; implementação bloqueada por dependências ausentes.
 
 - [ADR-0035](ADR-0035-jorrvaskr-e-skyforge-por-filiacao.md) — Jorrvaskr, baús e Skyforge por filiação, aceito em 24/11/2026.
 - [ADR-0036](ADR-0036-irmandade-sedes-e-mae-noite.md) — Duas sedes da Irmandade e Mãe Noite exclusiva do Ouvinte, aceito em 24/11/2026.

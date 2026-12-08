@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**08/12 — [Sincronização IED](sincronizacao-ied/README.md) bloqueada:** investigação de instalação/fontes concluída parcialmente; faltam recursos nativos compatíveis para recompilar. Log também mostra DefaultConfig sem carga e hash/versão divergentes. Sem fork adaptado, DLL, implantação ou testes multiplayer.
 
 **07/12 — [Launcher](launcher/README.md) em teste:** janela compacta de login, Configurações Northstar e tema animado validados no Tauri. A linha de status fica reservada para integração pelo responsável pelo servidor. A homologação de autenticação e instalação oficiais está pendente.
 
@@ -81,6 +83,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
 | [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | R40 privada: brasões e tema, ritual R39 preservado; 210 testes; 3D/homologação pendentes | 2026-12-05 |
 | [Sincronização de Combate NG](combate-sync-ng/README.md) | em-desenvolvimento | pablo-rodrigues1 | Local (sem repositório); entrega em pasta autossuficiente com duas entregas (C1–C8; C9/C10 cumulativa), patches sobre os oficiais (ADR-0058) | 2026-12-06 |
+| [Sincronização IED](sincronizacao-ied/README.md) | em-desenvolvimento (bloqueado) | pablo-rodrigues1 | Investigação local; recursos nativos compatíveis ausentes, sem DLL adaptada | 2026-12-08 |
 
 Conciliação documental de feitiços concluída em 14/11/2026: 164 registros na planilha e nas fichas; [divergências dos JSONs](gameplay-core/feiticos-por-classe.md) permanecem pendentes de implementação. GameplayCore continua em desenvolvimento; ver [diário](gameplay-core/diario.md).
 

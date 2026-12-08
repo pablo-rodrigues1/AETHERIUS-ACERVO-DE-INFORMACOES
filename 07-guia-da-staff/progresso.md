@@ -3,7 +3,7 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
@@ -59,7 +59,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 3 · 🟢 5 · 🟡 22 · 📝 4 · ⚪ 1 · ⛔ 0
+**Visão geral:** ✅ 3 · 🟢 5 · 🟡 22 · 📝 4 · ⚪ 1 · ⛔ 1
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
@@ -69,6 +69,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
+| [Equipamentos visíveis entre jogadores (IED)](../02-sistemas/sincronizacao-ied/README.md) | ⛔ Travado | Obter as bibliotecas necessárias para recompilar o mod. | 08/12/2026 |
 | Launcher do servidor | 🟢 | Testar o login e a instalação com o ambiente oficial. | 07/12/2026 |
 | Integração Launcher + Mod Organizer 2 | ✅ | — | 11/09/2026 |
 | Sincronização de mods cliente × servidor | ✅ | — | 11/09/2026 |
@@ -120,6 +121,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **08/12/2026:** Equipamentos visíveis entre jogadores (IED): investigação encontrou bibliotecas ausentes para recompilar; integração e testes continuam pendentes. [Estado](../02-sistemas/sincronizacao-ied/README.md).
 - **07/12/2026:** Edição Integral do Regulamento de Guerras publicada com orientações para a Staff e para quem for desenvolver o sistema. [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md).
 - **07/12/2026:** A tela exibida depois de clicar em Jogar usa o visual do launcher e mantém a música pausada durante a abertura. [Launcher](../02-sistemas/launcher/README.md).
 - **07/12/2026:** O launcher reserva uma linha vazia para o status até a integração pelo responsável pelo servidor. [Launcher](../02-sistemas/launcher/README.md).
@@ -129,7 +131,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **01/12/2026:** Pelagens dos lobisomens especificadas: escolha permanente na tela Sobrenatural; Branca da Primeira Besta e Preta de líderes Alfa só pela staff. Ainda não estão implementadas. [Demanda](../02-sistemas/sobrenatural/demanda-pelagens-lobisomem.md).
 - **01/12/2026 (noite):** Cavalos: **alforje** (tecla Y, os itens ficam salvos) e **chamar o cavalo** (segurar Y). Tudo no servidor de teste, com roteiro pronto para o Mercurius testar.
 - **01/12/2026 (tarde):** Cavalos: compra com ouro (`/cavalo lista` e `/cavalo comprar`), com 30 cavalos, entre eles unicórnios, zebra e cavalos míticos do mod Witcher Horse Expansion. Tudo no servidor de teste; os preços ainda vão ser definidos.
-- **01/12/2026:** Documentação: corrigidos 91 cabeçalhos ausentes, 15 índices README e três títulos YAML. Textos técnicos e fases dos sistemas preservados; [registro da manutenção](../05-processos/correcao-cabecalhos-2026-12-01.md).
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento

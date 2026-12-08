@@ -1,5 +1,10 @@
 # Índice do Acervo
 
+- [Sincronização IED](02-sistemas/sincronizacao-ied/README.md) — Investigação local; build bloqueado por dependências nativas ausentes, sem DLL adaptada.
+- [Diário IED](02-sistemas/sincronizacao-ied/diario.md) — Investigação inicial, orientação do usuário e bloqueios de 08/12.
+- [Investigação IED de 08/12](02-sistemas/sincronizacao-ied/investigacao-2026-12-08.md) — Versões, preset, fontes, logs e bloqueios.
+- [ADR-0068](03-decisoes/ADR-0068-build-fiel-e-politica-visual-ied.md) — Recompilação fiel e política visual remota separada da identidade local.
+
 - [Entrega V3: segurança e teste](02-sistemas/estacao-artesaos/entrega-v3-seguranca-e-teste.md) — Pacote, integração em cópia limpa, controles e materiais.
 - [ADR-0066](03-decisoes/ADR-0066-defesa-bancadas.md) — Defesa em camadas contra fabricação sem bancada e limites de cobertura.
 
