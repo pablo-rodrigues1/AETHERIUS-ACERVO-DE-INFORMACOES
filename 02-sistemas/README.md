@@ -3,7 +3,7 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-05
+atualizado: 2026-12-07
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
@@ -76,6 +76,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Residências e IPTU](residencias/README.md) | em-desenvolvimento | A confirmar | [aetherius-residencias](https://github.com/eksmurf/aetherius-residencias) | 2026-11-14 |
 | [Painel administrativo](painel-adm/README.md) | em-teste | A confirmar | [painel-oficial](https://github.com/eksmurf/painel-oficial) | 2026-11-14 |
 | [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-01 |
+| [Guerras de Reinos e Lordes](guerras/README.md) | planejado | Mercurius (Hermaeus Mora), autoria do regulamento | Regulamento de RP e especificação no Acervo. Declaração e mapa por Hold identificados em `sky-houses`. | 2026-12-07 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | em-desenvolvimento | koy (planejamento), Melekyy e kdu (laboratório) | R40 privada: tema/editor; integração física e público pendentes | 2026-12-05 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
 | [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | R40 privada: brasões e tema, ritual R39 preservado; 210 testes; 3D/homologação pendentes | 2026-12-05 |
@@ -95,6 +96,9 @@ flowchart LR
   painel[Painel ADM] --> loja
   painel --> residencias
   governos[Governos] --> residencias
+  guerras[Guerras] --> governos
+  guerras --> expansao
+  guerras --> guildas
   expansao[Expansão dos painéis] --> governos
   guildas[Guildas / SkyGuilds] --> gameplay-core
   expansao --> painel

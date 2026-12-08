@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-07 — Regulamento de Guerras no Acervo
+
+Publicada a Edição Integral em PDF, junto com a especificação dos 66 itens, cenários para desenvolvimento e guia da Staff. [Sistema de Guerras](../02-sistemas/guerras/README.md).
+
 ## 2026-12-07 — Tela de abertura do Skyrim
 
 O launcher exibe o tema escurecido, o rodapé compartilhado e um indicador indeterminado durante a abertura do jogo. [Sistema](../02-sistemas/launcher/README.md).

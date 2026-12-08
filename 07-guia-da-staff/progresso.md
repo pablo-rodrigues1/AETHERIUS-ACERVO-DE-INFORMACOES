@@ -59,7 +59,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 3 · 🟢 5 · 🟡 22 · 📝 3 · ⚪ 1 · ⛔ 0
+**Visão geral:** ✅ 3 · 🟢 5 · 🟡 22 · 📝 4 · ⚪ 1 · ⛔ 0
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
@@ -114,11 +114,13 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R43.3: Irmandade com execução furtiva e Manto das Sombras no privado; 263 testes; faltam dois humanos e público | 07/12/2026 |
 | [Combate sincronizado](combate-sincronizado.md) | 🟡 | Pronto para teste: ligar no servidor aos poucos, começando pela primeira entrega | 06/12/2026 |
 | [Conjuração — Melekyy](classes/conjuracao.md) | 🟡 | Obter a base completa e testar a integração com dois jogadores no oficial | 15/11/2026 |
+| [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md) | 📝 | Regulamento publicado. Confirmar as decisões em aberto antes de automatizar. | 07/12/2026 |
 
 ## Outros sistemas encontrados no código
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **07/12/2026:** Edição Integral do Regulamento de Guerras publicada com orientações para a Staff e para quem for desenvolver o sistema. [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md).
 - **07/12/2026:** A tela exibida depois de clicar em Jogar usa o visual do launcher e mantém a música pausada durante a abertura. [Launcher](../02-sistemas/launcher/README.md).
 - **07/12/2026:** O launcher reserva uma linha vazia para o status até a integração pelo responsável pelo servidor. [Launcher](../02-sistemas/launcher/README.md).
 - **07/12/2026:** Configurações ganhou o mesmo visual do launcher, com fundo mais escuro para leitura. As opções continuam disponíveis. [Launcher](../02-sistemas/launcher/README.md).
@@ -128,11 +130,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **01/12/2026 (noite):** Cavalos: **alforje** (tecla Y, os itens ficam salvos) e **chamar o cavalo** (segurar Y). Tudo no servidor de teste, com roteiro pronto para o Mercurius testar.
 - **01/12/2026 (tarde):** Cavalos: compra com ouro (`/cavalo lista` e `/cavalo comprar`), com 30 cavalos, entre eles unicórnios, zebra e cavalos míticos do mod Witcher Horse Expansion. Tudo no servidor de teste; os preços ainda vão ser definidos.
 - **01/12/2026:** Documentação: corrigidos 91 cabeçalhos ausentes, 15 índices README e três títulos YAML. Textos técnicos e fases dos sistemas preservados; [registro da manutenção](../05-processos/correcao-cabecalhos-2026-12-01.md).
-- **01/12/2026:** IPTU R24: PostgreSQL conectado a Casas/Residências original no privado, pagamento e porta testados com 500 ao Moeda fictício; fontes e autoridades preservadas. Cliente humano e público pendentes.
-- **01/12/2026:** Cavalos: agora dá para montar, quem monta controla o cavalo e os outros veem a pessoa na sela (servidor de teste, falta teste em jogo). Corrigido também o olhar dos jogadores, que podia congelar o boneco de quem olhava para algo. Os mods de cavalo pedidos pelo Mercurius vêm depois.
-- **01/12/2026:** Casas R23: banco permanente por agência e baú por mandato; 20 membros, cidadania e lealdade, dívida/tributos. 462 testes aprovados e cinco pulos; cliente Skyrim e público ainda sem aceite.
-- **29/11/2026:** Interface nova (Northstar) registrada. No servidor de teste: Artífice faz picaretas, forcados, bolsa de alquimista e tochas; Alfaiate faz ataduras (1 couro vira 2); a Picareta Nórdica é só do Ferreiro Mestre e serve para minerar; o Herbalista agora cuida de 107 plantas (60 s agachado, volta em 72 h). O Fazendeiro usa forcado, não enxada.
-- **28/11/2026:** Guildas: os painéis passam para o kdu; Melekyy segue com Casas, Reis e Lords. Novidades combinadas: Guilda dos Ladrões com cofre e contrabandista, Vigilantes de Stendarr, Dawnguard e sanções semanais pagas pelas capitais, levadas numa carroça escoltada que os Ladrões podem assaltar. Nada disso está pronto ainda.
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento

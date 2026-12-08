@@ -65,6 +65,10 @@
 - [ADR-0066](03-decisoes/ADR-0067-tema-e-janela-do-launcher.md) — Tema externo e janela compacta do launcher.
 
 ## 02 — Sistemas
+- [Sistema de Guerras](02-sistemas/guerras/README.md) — Regulamento de RP entre Reinos e Lordes e referências para implementação.
+- [Funcionamento das guerras](02-sistemas/guerras/funcionamento.md) — Declaração, mobilização, dois turnos, pontuação, anexação e trégua.
+- [Critérios de implementação das guerras](02-sistemas/guerras/criterios-de-implementacao.md) — Estados, prazos, integrações, cenários de aceite e decisões pendentes.
+- [Diário do Sistema de Guerras](02-sistemas/guerras/diario.md) — Histórico e revisão da documentação.
 - [Launcher Aetherius Roleplay](02-sistemas/launcher/README.md) — Aplicativo Windows e tema do lançamento editável em tempo de execução.
 - [Diário do launcher](02-sistemas/launcher/diario.md) — Desenvolvimento e validação.
 - `02-sistemas/README.md` — Quadro de status, estrutura de pastas e mapa de dependências dos sistemas.
@@ -204,6 +208,7 @@
 - `05-processos/sincronizacao-dos-cores.md` — Passo a passo para sincronizar GameplayCore e UI Core com as cópias oficiais.
 
 ## 06 — Referências
+- [Regulamento e Manual de Guerras — Edição Integral](06-referencias/regulamento-de-guerras.md) — PDF original, autoria, integridade e índice dos 66 itens.
 - `06-referencias/README.md` — Resumos de material externo.
 - `06-referencias/planilha-classes-efeitos-encantamentos.md` — Planilha de design de classes, leveling, raças, poções, encantamentos e maldições, conferida contra o código.
 - `06-referencias/documentacao-das-entregas.md` — Catálogo por revisão dos 123 documentos de origem em cinco repositórios.
@@ -212,6 +217,7 @@
 - `06-referencias/inventario-aetherius.md` — Mapa das entregas preparadas para integração ao servidor oficial e dos estudos e planejamentos que as acompanham.
 
 ## 07 — Guia da Staff
+- [Guerras de Reinos e Lordes](07-guia-da-staff/regras-de-roleplay/guerras.md) — Guia de aplicação e fiscalização no RP.
 - `07-guia-da-staff/README.md` — Explicações simples de mecânicas do jogo para toda a Staff.
 - `07-guia-da-staff/progresso.md` — Painel com a situação atual de cada sistema.
 - `07-guia-da-staff/glossario.md` — Termos do jogo em linguagem leiga.

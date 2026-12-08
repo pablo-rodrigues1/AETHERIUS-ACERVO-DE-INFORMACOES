@@ -3,7 +3,7 @@ titulo: "Guia da Staff"
 tipo: "guia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-11-14
+atualizado: 2026-12-07
 tags: ["staff","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
@@ -32,6 +32,7 @@ Situação atual de cada sistema, atualizada a cada mudança.
 | [`economia/`](economia/README.md) | Moeda, preços, comércio entre jogadores e lojas. |
 | [`regras-de-roleplay/`](regras-de-roleplay/README.md) | Regras de RP do servidor e como a Staff deve aplicá-las. |
 | [Guildas](regras-de-roleplay/guildas.md) | Magos, Alquimistas e Companions, em desenvolvimento por Melekyy. |
+| [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md) | Declaração, marcha, batalhas, conquistas e fiscalização do RP. |
 | [`perguntas-frequentes/`](perguntas-frequentes/README.md) | Dúvidas comuns de jogadores e as respostas oficiais. |
 
 Novos temas são bem-vindos: crie uma subpasta e use o modelo [`_modelos/GUIA-STAFF.md`](../_modelos/GUIA-STAFF.md).
