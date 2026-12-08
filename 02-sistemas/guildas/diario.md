@@ -20,6 +20,7 @@ O Melekyy mandou a R43.3 e pediu ao kdu o que faltava dos Ladrões e a aba Tribu
 - **Bloqueio:** o cliente SkyMP destranca tudo o que recebe, então as fechaduras das gazuas dependem de um ajuste no cliente.
 - **R44.1:** pela mensagem completa do Melekyy, 15 septins por unidade roubada jogada no cofre; conferido que só o roubo pelo B marca itens como roubados.
 - **R44.2:** sede das Bruxas no mod HAG - Occult Orphan Rock (porta e baús só para Bruxas, Bibliotecária do Círculo, livro que fabrica e leva de volta para cima), bancada de gazuas na Cisterna e ajuste de trancas do cliente (sessão aetherius-af).
+- **R44.3 (08/12):** o kdu reclamou que as prints não seguiam o visual do Melekyy (prévia R41 das Bruxas). Os arquivos dele (panels-r40.css / panel-ornaments-r40.js) não estão no zip R43.3 nem na máquina, então foi feita uma réplica em `integrations/northstar/client/modules/guilds/guilds-r41-skin.css`: moldura de runas em cima e embaixo, cantoneiras, preto translúcido, cantos de 16 px, abas em pílula e fonte Sovngarde. Vale também no jogo; se o Melekyy já carrega os originais, basta tirar o arquivo da lista assets. As 6 prints foram refeitas. Testes: 274 aprovados, 1 pulado. Nada visto em jogo.
 - **Situação:** 274 testes aprovados, nada visto em jogo. Aguarda revisão do Melekyy antes de ir para qualquer outra pessoa.
 
 <!-- GUILDAS-R43-3-2026-12-07 -->

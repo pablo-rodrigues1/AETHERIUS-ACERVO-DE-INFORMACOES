@@ -11,6 +11,8 @@ relacionados: [README.md, diario.md, irmandade-r43-3-2026-12-07.md]
 # R44 — Ladrões e Tributos das guildas principais (07/12/2026)
 
 <!-- GUILDAS-R44-2026-12-07 -->
+**R44.3 (08/12):** o visual do painel passou a imitar a prévia R41 do Melekyy (runas, cantoneiras, cantos de 16 px, abas em pílula, Sovngarde), num arquivo de tema separado que pode ser desligado. Prints refeitas. Ainda não visto em jogo.
+
 **R44.2 (mesmo dia):**
 
 - **Sede das Bruxas:** é o covil da Árvore de Sangue, na Rocha Órfã, do mod *HAG - Occult Orphan Rock*, que já está no load order oficial.
