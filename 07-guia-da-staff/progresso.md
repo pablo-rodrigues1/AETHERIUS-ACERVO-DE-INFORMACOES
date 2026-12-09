@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**08/12 — [Guarda](../02-sistemas/profissoes/entrega-guarda.md):** no teste local, dá para montar guarda e fazer patrulhas nas nove capitais. O reino define o salário de cada guarda. A integração com o servidor oficial está pendente.
+
 <!-- COMBATE-SYNC-NG-2026-12-06 -->
 **06/12 — Combate sincronizado (novo):** pronto para teste no servidor, ainda desligado. Primeira entrega deixa o movimento suave, não perde golpes e confere o dano na posição certa; a segunda (só se precisar) faz o combo sair igual nas duas telas e corrige o deslize ao correr de lado. Compilado e com testes automáticos aprovados; nada testado dentro do jogo. [Guia simples](combate-sincronizado.md).
 

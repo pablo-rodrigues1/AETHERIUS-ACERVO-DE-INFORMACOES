@@ -46,6 +46,7 @@ Decididos pelo dev durante a [AetheriusUI Northstar](../northstar/README.md); ai
 - [Artesanato (`crafting-system`)](artesanato.md) — autorização de bancadas, isolamento de receitas, workflows tolerantes de Ferreiro e Curtidor, conversão de materiais, orçamentos de sets, kits e diretrizes visuais CEF.
 - [Refino e Encantamento (`refinement-system` / `enchantment-system`)](refino-e-encantamento.md) — conceito de refino por instância (Tiers I–III), risco/regressão, relação com `damage-system` e estado do Encantamento (fora da Alpha).
 - [Housecarl, Balanceamento e Persistência](housecarl-e-persistencia.md) — `StableFormKey`, política transversal de balanceamento configurável, auditoria de equipamentos e migrations `0013`/`0014`.
+- [Entrega da Guarda](entrega-guarda.md) — pacote de código-fonte testado no ambiente local, com integração oficial pendente.
 - [Diário de desenvolvimento](diario.md) — linha do tempo das entregas documentais e sincronizações.
 - [Guia da Staff](../../07-guia-da-staff/profissoes/README.md) — explicação simples para toda a Staff.
 

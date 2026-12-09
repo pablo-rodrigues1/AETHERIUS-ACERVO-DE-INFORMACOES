@@ -14,6 +14,11 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
 
+## 2026-12-08 — Entrega da Guarda
+
+- Guarda por pontos ou postura, patrulhas em nove reinos e salário pelo tesouro testados no ambiente local.
+- O [registro da entrega](entrega-guarda.md) reúne o ZIP, a revisão de código e o guia de integração. A integração oficial está pendente.
+
 ## 2026-12-01 — Guildas do catálogo de itens (pablo-rodrigues1 / Claude Opus 5.5)
 
 - **Decisão do dev:** a lista de guildas é fechada: Dawnguard, Vigilantes de Stendarr, Guilda dos Ladrões (Thieves Guild + Master Thief), Companheiros (Wolf Armor, incl. Companions Armor Redone), Colégio de Winterhold (robes/botas/capuz por nível), Irmandade Sombria (Shrouded) e Mão de Prata. Nightingale fica desativado temporariamente. Ver [ADR-0046](../../03-decisoes/ADR-0046-guildas-do-catalogo-de-profissoes.md).

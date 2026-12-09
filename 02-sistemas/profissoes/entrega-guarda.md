@@ -1,0 +1,29 @@
+---
+titulo: Entrega da profissão Guarda
+tipo: referencia
+status: ativo
+responsaveis: [AndreSoldera]
+atualizado: 2026-12-08
+tags: [profissoes, guarda, patrulha, tesouro]
+relacionados: [README.md]
+fonte: https://github.com/AndreSoldera/AetheriusProfessionSystem
+---
+
+# Entrega da profissão Guarda
+
+A revisão [e0adc8b](https://github.com/AndreSoldera/AetheriusProfessionSystem/commit/e0adc8b060d96c9758398570880c4421af4adf72) está nas branches `andre` e `main`. A entrega foi testada no ambiente local. A integração com o servidor oficial ainda está pendente.
+
+## Download
+
+- [ZIP de código-fonte da entrega](https://github.com/AndreSoldera/AetheriusProfessionSystem/releases/download/guarda-e0adc8b/aetherius-profissoes-guarda-e0adc8b.zip). O download exige acesso ao repositório privado de Profissões.
+- Guia técnico de integração no arquivo `docs/GUARDA.md` do pacote.
+- SHA-256 do ZIP: `9eb56ed0d67079a69b8e9413ab32154b6976401e742b0c81ed60be43fd71bc51`.
+
+## O que foi entregue
+
+- Guarda por pontos ou por postura. No teste local, cada serviço concluído em 15 segundos rende 4 Septins.
+- Patrulhas nos nove reinos. Cada chegada após a partida, incluindo a volta à capital, rende 10 Septins. Solitude e Winterhold têm duas paradas fora da capital.
+- Salário por guarda definido pelo reino e debitado do tesouro. O salário vence a cada 30 minutos, com intervalo de um minuto no teste local.
+- O G da bússola indica o destino. A entrega usa os nomes originais dos locais no mapa.
+
+A verificação incluiu a compilação e 141 testes automatizados. As rotas e os adaptadores ainda precisam de validação no ambiente oficial.

@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+**08/12 — [Profissão Guarda](profissoes/entrega-guarda.md) em teste local:** patrulhas nos nove reinos, guarda por pontos ou postura e salário pelo tesouro. Pacote disponível para integração.
+
 **08/12 — [Sincronização IED](sincronizacao-ied/README.md) bloqueada:** investigação de instalação/fontes concluída parcialmente; faltam recursos nativos compatíveis para recompilar. Log também mostra DefaultConfig sem carga e hash/versão divergentes. Sem fork adaptado, DLL, implantação ou testes multiplayer.
 
 **07/12 — [Launcher](launcher/README.md) em teste:** janela compacta de login, Configurações Northstar e tema animado validados no Tauri. A linha de status fica reservada para integração pelo responsável pelo servidor. A homologação de autenticação e instalação oficiais está pendente.

@@ -83,6 +83,7 @@
 - `02-sistemas/gameplay-core/correcoes-de-dano.md` — Correções de dano no servidor: chaves por fase, armadura, resistências, pendências.
 - `02-sistemas/gameplay-core/conjuracao.md` — Conjuração separada dos painéis de Guildas, com acompanhamento e duas criaturas confirmada no privado; adaptação v0.38 e homologação oficial pendentes.
 - `02-sistemas/profissoes/README.md` — Visão geral das profissões no AetheriusGameplayCore: governador, coleta, artesanato, refino, encantamento e persistência.
+- [Entrega da Guarda](02-sistemas/profissoes/entrega-guarda.md) — ZIP de código-fonte, testes locais e estado da integração.
 - `02-sistemas/profissoes/diario.md` — Diário cronológico da documentação e sincronizações das profissões.
 - `02-sistemas/profissoes/catalogo-e-progressao.md` — Governador `profession-system`, 5 ranks, XP, Vigor Profissional, penalidade abaixo do rank e progressão das profissões.
 - `02-sistemas/profissoes/coleta.md` — `gathering-system`: Minerador, Herbalista, Caçador e Fazendeiro, estoques, cooldowns, carcaças, pools e sessões CEF.
