@@ -73,7 +73,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
-| [Doenças](doencas.md) | 🟡 Em andamento | Testar no privado com dois jogadores. | 08/12/2026 |
+| [Doenças](doencas.md) | 🟡 Em andamento | 3 pragas prontas; testar no privado com dois jogadores. | 09/12/2026 |
 | [Equipamentos visíveis entre jogadores (IED)](../02-sistemas/sincronizacao-ied/README.md) | ⛔ Travado | Obter as bibliotecas necessárias para recompilar o mod. | 08/12/2026 |
 | Launcher do servidor | 🟢 | Testar o login e a instalação com o ambiente oficial. | 07/12/2026 |
 | Integração Launcher + Mod Organizer 2 | ✅ | — | 11/09/2026 |

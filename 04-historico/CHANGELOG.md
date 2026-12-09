@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-08
+atualizado: 2026-12-09
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-09 — Doenças: três pragas e contágio jogador → jogador
+
+Peste do Sangue (vampiro, tosse, regeneração de Vida −50%), Agonia Pestilenta (lobisomem, coceira, Vigor −50%) e Praga Louca (bruxa, risos e alucinação, Magia −50%). Sorteio no primeiro contato a 10 m (sobrenatural 50%, doente 30%, Crítico 50%), Crítico com 1 h e status a 20%, sons gravados com direção e aviso nativo a cada 5 min. [Sistema](../02-sistemas/doencas/README.md).
 
 ## 2026-12-08 — Sistema de Doenças para SkyMP
 

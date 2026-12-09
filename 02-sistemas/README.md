@@ -11,7 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
-**08/12 — [Sistema de Doenças](doencas/README.md) em teste no privado:** contágio 50% por vampiro/lobisomem e 30% entre jogadores, perda de status persistente, Poção de Curar Doença e tosse a cada 3 min ouvida por todos. 20 testes aprovados no Node do privado; pacote e guia do dev entregues. Teste com dois jogadores pendente.
+**09/12 — [Sistema de Doenças](doencas/README.md) em teste no privado:** três pragas (Peste do Sangue, Agonia Pestilenta, Praga Louca) passadas de jogador sobrenatural para jogador comum no primeiro contato a 10 m, com sintomas gravados, regeneração −50%, perda de status e cura por poção. 35 testes aprovados; pacote e guia do dev entregues. Teste com dois jogadores pendente.
 
 **08/12 — [Profissão Guarda](profissoes/entrega-guarda.md) em teste local:** patrulhas nos nove reinos, guarda por pontos ou postura e salário pelo tesouro. Pacote disponível para integração.
 

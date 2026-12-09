@@ -3,7 +3,7 @@ titulo: Diário do Sistema de Doenças
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-08
+atualizado: 2026-12-09
 tags: [diario, doencas]
 relacionados: [README.md]
 ---
@@ -18,3 +18,13 @@ Registro cronológico do desenvolvimento, do mais recente para o mais antigo. En
 - **Próximo:** reinício limpo do privado (a gravação do `gamemode.js` provocou recarga a quente que quebrou módulos antigos), conferência em jogo e teste com dois jogadores.
 - **Bloqueios:** nenhum no módulo. A recarga a quente do gamemode não é suportada pelos módulos Casas, Roubo, Social e Guildas: sempre reiniciar o servidor ao mudar o `gamemode.js`.
 - **Decisões:** chances 50%/30% definidas pelo solicitante.
+
+## 2026-12-09
+
+- Tosse trocada por gravações reais (2 masculinas, 2 femininas), mais baixas, com entrada/saída suaves, direção do som (HRTF), reflexões e eco de ambiente; intensidade cresce com o estágio.
+- Aviso "estou doente" agora é a notificação nativa do Skyrim (canto superior), a cada 5 min; HUD fixo removido.
+- Causa dos sistemas quebrados no privado: salvar o `gamemode.js` com o servidor ligado dispara o hot reload do SkyMP, que os módulos antigos não aguentam. Regra: parar, editar, ligar.
+- Balanceamento pedido pelo dono: estágio Crítico começa com 1 h online, derruba Vida/Magia/Vigor para 20% e transmite 50% a até 10 m.
+- Separado em 3 doenças a pedido do dono: Peste do Sangue (vampiros, tosse, regen de Vida −50%), Agonia Pestilenta (lobisomens, coceira IdleScratching, regen de Vigor −50%) e Praga Louca (bruxas/Corvo-Bruxa, risos macabros com ecos alucinados, regen de Magia −50%). A doença antiga `aetherius_corruption` migra para Peste do Sangue.
+- Contágio jogador→jogador: sorteio único no primeiro contato a até 10 m. Jogador sobrenatural (vampiro pela raça, lobisomem pelo SkyTransform `private.skyTransformAllowed`, bruxa pela ponte do Sobrenatural) passa a doença da sua maldição com 50%; jogador doente 30% (Crítico 50%).
+- Ponte de leitura com o Sobrenatural documentada no guia do dev, conforme `02-sistemas/sobrenatural/decisoes.md` (keyword só no servidor).
