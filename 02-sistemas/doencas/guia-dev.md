@@ -147,6 +147,7 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
   * **animação** vanilla `IdleUncontrollableCough` (Skyrim.esm `000D8736`), tocada com `PlayIdle` no ator; o esqueleto feminino usa a variante feminina. Masculino e feminino são configuráveis em separado (`symptoms.<sintoma>.male` / `female`; `idle` pode ser uma lista, e uma é sorteada);
   * **som gravado de verdade** em `assets/sons/`: tosses (2 masc., 2 fem.), risos (2 masc., 2 fem.) e coceira, sorteados a cada vez com variação leve de tom. O sexo vem do NPC base do personagem;
   * as gravações vão para o cliente **uma vez**, divididas em partes de ~90 KB nas propriedades `aetheriusDiseaseSnd0..N` (visíveis só ao dono). Cada parte guarda o seu pedaço em `sp.storage`; quando todas chegam, o cliente monta o banco. Os scripts do dono e dos vizinhos não carregam áudio.
+  * **Direção:** o som de outro jogador é posicionado em relação ao ouvinte com HRTF. Em 3ª pessoa a orientação vem da câmera (via `sp.worldPointToScreenPoint`), não da frente do corpo; em 1ª pessoa, ou se a projeção falhar, usa `getAngleZ`. Frente/atrás só se percebe bem com fone.
   * **Limite do SkyMP:** cada script `updateOwner`/`updateNeighbor` aceita no máximo 102400 caracteres. Se passar, `makeProperty` recusa e o módulo inteiro não instala. `client.build` falha com mensagem clara e há teste cobrindo isso. Ao adicionar sons, rode `npm test`.
 * **Som ambiente com direção** (navegador do SkyMP, WebAudio):
   * a posição do infectado é convertida para o referencial de quem ouve (direita/esquerda, frente/trás, altura) e tocada com **HRTF**: quem está à sua direita tosse no ouvido direito, atrás soa atrás;
@@ -186,7 +187,7 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
 | `diseases.*.carriers` | vampiro/lobisomem | Quem transmite no golpe |
 | `cure.immunityMs` | 30 min | Imunidade após curar |
 | `cough.intervalMs` | 180000 | Tosse a cada 3 min |
-| `cough.volume` | 0.45 | Volume geral da tosse (0 a 1) |
+| `cough.volume` | 0.3 | Volume geral da tosse (0 a 1). Baixado de 0.45 a pedido do dono em 2026-12-09 |
 | `cough.stages` | 0.6 / 0.85 / 1.0 | Intensidade por estágio e pigarro antes (Grave/Crítico) |
 | `cough.fadeInMs` / `fadeOutMs` | 120 / 450 | Entrada e saída suaves do som |
 | `cough.hearingUnits` | 3500 | Até onde a tosse é ouvida (≈ 50 m) |
