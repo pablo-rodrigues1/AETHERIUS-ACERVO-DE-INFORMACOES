@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+**08/12 — [Sistema de Doenças](doencas/README.md) em teste no privado:** contágio 50% por vampiro/lobisomem e 30% entre jogadores, perda de status persistente, Poção de Curar Doença e tosse a cada 3 min ouvida por todos. 20 testes aprovados no Node do privado; pacote e guia do dev entregues. Teste com dois jogadores pendente.
+
 **08/12 — [Profissão Guarda](profissoes/entrega-guarda.md) em teste local:** patrulhas nos nove reinos, guarda por pontos ou postura e salário pelo tesouro. Pacote disponível para integração.
 
 **08/12 — [Sincronização IED](sincronizacao-ied/README.md) bloqueada:** investigação de instalação/fontes concluída parcialmente; faltam recursos nativos compatíveis para recompilar. Log também mostra DefaultConfig sem carga e hash/versão divergentes. Sem fork adaptado, DLL, implantação ou testes multiplayer.

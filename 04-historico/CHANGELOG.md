@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-08 — Sistema de Doenças para SkyMP
+
+Módulo `aetherius-doencas`: contágio 50% por vampiro/lobisomem e 30% entre jogadores, perda de status persistente, Poção de Curar Doença e tosse a cada 3 min. [Sistema](../02-sistemas/doencas/README.md) · [Guia do dev](../02-sistemas/doencas/guia-dev.md).
 
 ## 2026-12-07 — Regulamento de Guerras no Acervo
 

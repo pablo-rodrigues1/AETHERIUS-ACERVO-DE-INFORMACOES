@@ -70,6 +70,9 @@
 - [ADR-0066](03-decisoes/ADR-0067-tema-e-janela-do-launcher.md) — Tema externo e janela compacta do launcher.
 
 ## 02 — Sistemas
+- [Sistema de Doenças](02-sistemas/doencas/README.md) — Contágio 50%/30%, perda de status, Poção de Curar Doença e tosse para SkyMP.
+- [Guia do dev — Doenças](02-sistemas/doencas/guia-dev.md) — Onde colocar cada arquivo, linha do gamemode, configuração e testes.
+- [Diário de Doenças](02-sistemas/doencas/diario.md) — Desenvolvimento e validação.
 - [Sistema de Guerras](02-sistemas/guerras/README.md) — Regulamento de RP entre Reinos e Lordes e referências para implementação.
 - [Funcionamento das guerras](02-sistemas/guerras/funcionamento.md) — Declaração, mobilização, dois turnos, pontuação, anexação e trégua.
 - [Critérios de implementação das guerras](02-sistemas/guerras/criterios-de-implementacao.md) — Estados, prazos, integrações, cenários de aceite e decisões pendentes.
@@ -223,6 +226,7 @@
 - `06-referencias/inventario-aetherius.md` — Mapa das entregas preparadas para integração ao servidor oficial e dos estudos e planejamentos que as acompanham.
 
 ## 07 — Guia da Staff
+- [Como funcionam as doenças](07-guia-da-staff/doencas.md) — Contágio, fraqueza, tosse e cura em linguagem simples.
 - [Guerras de Reinos e Lordes](07-guia-da-staff/regras-de-roleplay/guerras.md) — Guia de aplicação e fiscalização no RP.
 - `07-guia-da-staff/README.md` — Explicações simples de mecânicas do jogo para toda a Staff.
 - `07-guia-da-staff/progresso.md` — Painel com a situação atual de cada sistema.
