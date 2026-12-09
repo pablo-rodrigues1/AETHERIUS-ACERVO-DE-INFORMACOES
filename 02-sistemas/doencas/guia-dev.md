@@ -146,7 +146,8 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
 * **Todos os clientes que têm o infectado carregado** (vizinhos do SkyMP, inclusive o próprio) tocam:
   * **animação** vanilla `IdleUncontrollableCough` (Skyrim.esm `000D8736`), tocada com `PlayIdle` no ator; o esqueleto feminino usa a variante feminina. Masculino e feminino são configuráveis em separado (`symptoms.<sintoma>.male` / `female`; `idle` pode ser uma lista, e uma é sorteada);
   * **som gravado de verdade** em `assets/sons/`: tosses (2 masc., 2 fem.), risos (2 masc., 2 fem.) e coceira, sorteados a cada vez com variação leve de tom. O sexo vem do NPC base do personagem;
-  * as gravações vão para o cliente **uma vez** dentro do script do dono (ficam em `sp.storage`); o script dos vizinhos não as repete.
+  * as gravações vão para o cliente **uma vez**, divididas em partes de ~90 KB nas propriedades `aetheriusDiseaseSnd0..N` (visíveis só ao dono). Cada parte guarda o seu pedaço em `sp.storage`; quando todas chegam, o cliente monta o banco. Os scripts do dono e dos vizinhos não carregam áudio.
+  * **Limite do SkyMP:** cada script `updateOwner`/`updateNeighbor` aceita no máximo 102400 caracteres. Se passar, `makeProperty` recusa e o módulo inteiro não instala. `client.build` falha com mensagem clara e há teste cobrindo isso. Ao adicionar sons, rode `npm test`.
 * **Som ambiente com direção** (navegador do SkyMP, WebAudio):
   * a posição do infectado é convertida para o referencial de quem ouve (direita/esquerda, frente/trás, altura) e tocada com **HRTF**: quem está à sua direita tosse no ouvido direito, atrás soa atrás;
   * **distância**: volume cai com a distância, agudos são abafados (ar), até `hearingUnits` (≈ 50 m);
