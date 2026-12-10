@@ -11,7 +11,7 @@ relacionados: [README.md, guia-dev.md]
 # Instalação no servidor SkyMP: passo a passo para o dev
 
 Sistema de Doenças do Aetherius RP: **Peste do Sangue**, **Agonia Pestilenta** e **Praga Louca**.
-Testado no servidor privado do Aetherius em 2026-12-10: 56 testes automáticos e 72 verificações das 3 doenças passaram.
+Testado no servidor privado do Aetherius em 2026-12-10: 61 testes automáticos e 87 verificações das 3 doenças passaram.
 
 Tempo estimado: 15 minutos, mais 5 minutos se for gerar a risada do Cicero.
 
@@ -84,7 +84,7 @@ Na pasta `server`:
 .\node.exe systems\aetherius-doencas\tools\verificar-doencas.cjs
 ```
 
-O esperado é `# fail 0` e `Tudo certo: 72 verificações passaram`. No Windows, liste os 3 arquivos de teste como acima, porque o Node 22 não expande `*.test.cjs`.
+O esperado é `# fail 0` e `Tudo certo: 87 verificações passaram`. No Windows, liste os 3 arquivos de teste como acima, porque o Node 22 não expande `*.test.cjs`.
 
 ## 5. (Opcional) Ponte com o Sobrenatural, para reconhecer bruxas
 
@@ -162,13 +162,15 @@ Para trocar de doença, curar ou criar boneco sem reiniciar, use `config/comando
 - [ ] Goodberry e Medicina de Sathare disponíveis no mundo
 - [ ] (Opcional) ponte do Sobrenatural instalada; jogador bruxa transmite Praga Louca
 - [ ] (Opcional) `riso-cicero-1..4.ogg` gerados
+- [ ] `tools/scan-mascaras.cjs` rodado: as máscaras do servidor aparecem na lista (ajuste `masks.includeIds` se faltar alguma)
 
 ## 11. Regras do jogo (resumo para a staff)
 
 - **Contágio:** sorteio único no primeiro contato a até 10 m. Jogador vampiro, lobisomem ou bruxa passa a doença dele com 50%. Jogador doente passa a dele com 30%, ou 50% no Crítico. Na incubação (10 min) ninguém transmite.
 - **Perda de status:** os máximos de Vida, Magia e Vigor caem para 80% aos 10 min, 60% aos 25 min, 40% aos 40 min e 20% com 1 h (Crítico). Poções comuns enchem a barra só até esse teto. A regeneração do atributo da doença cai pela metade.
-- **Tempo:** conta só online e vivo. Sair do jogo ou ficar caído pausa. Morrer não cura.
-- **Cura:** só a cura da própria doença. Dá 30 min de imunidade.
+- **Tempo:** conta só online e vivo. Sair do jogo ou ficar caído pausa. Morrer não cura nem devolve o status perdido.
+- **Máscara:** qualquer máscara, no saudável ou no doente, baixa o contágio para 10%.
+- **Cura:** só a cura da própria doença. Dá 2 dias de imunidade; depois disso, quem chegar perto de um doente pode pegar de novo.
 - **Sintomas a cada 3 min**, vistos e ouvidos por quem está perto: tosse (Peste), braços cruzados com insetos (Agonia), risada do Cicero (Praga). Na Praga, o doente ainda ouve risadas sinistras na cabeça.
 
 ## 12. Desinstalar

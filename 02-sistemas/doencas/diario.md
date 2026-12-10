@@ -13,6 +13,10 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-10 (noite) (Melekyy / Claude)
+- **Feito:** imunidade após a cura passa de 30 min para 2 dias (48 h, tempo real); depois disso o contato volta a sortear. Morte (caído, fantasma, renascer) não tira a doença nem a perda de status: o cliente reaplica a perda se o jogo zerar os modificadores. Qualquer máscara (no saudável ou no doente) baixa o contágio para 10%; ferramenta `tools/scan-mascaras.cjs` lista as máscaras do load order. 61 testes e 87 verificações aprovados.
+- **Decisões:** imunidade de 2 dias, morte sem tirar o efeito e máscara a 10% pedidas pelo dono em 10/12.
+
 ## 2026-12-10 (Melekyy / Claude)
 - **Feito:** perda de status em degraus fixos 80/60/40/20% (10 min, 25 min, 40 min, 1 h); poções comuns enchem até o máximo reduzido. Uma cura própria por doença (Poção de Curar Doença, Goodberry, Medicina de Sathare). Coceira trocada por `IdleWarmArms` + enxame de insetos, porque idles sob `NPCIdleRoot` não tocam em jogadores. Risada da Praga com 4 cortes da voz do Cicero sorteados (masc. e fem.), gerados no servidor pela ferramenta `extrair-cicero.cjs`; o pacote leva só risadas livres (CC0) como reserva. Comando ao vivo `config/comando-teste.json` para infectar, curar, criar bonecos e tocar sintoma sem reiniciar. 56 testes automáticos e 72 verificações das 3 doenças aprovados; teste dos bonecos no privado (12 bonecos ao lado de 3 doentes) mostrou que só a primeira fonte sorteava quando várias estavam perto do mesmo alvo; corrigido para cada fonte ter o seu sorteio, com teste novo. No 2º teste, os 12 bonecos novos pegaram doença em menos de 2 min (6 Peste do Sangue, 4 Agonia Pestilenta, 2 Praga Louca), com cada doente passando a sua e um boneco doente passando adiante. Guia de instalação passo a passo ([instalacao.md](instalacao.md)).
 - **Próximo:** instalar no servidor oficial e testar com dois jogadores humanos.

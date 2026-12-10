@@ -10,7 +10,7 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
-**10/12 — [Doenças](doencas.md):** vampiros, lobisomens e bruxas passam doença (50%), doentes passam para quem fica perto (30%). Vida, Magia e Vigor caem para 80%, 60%, 40% e 20% com o tempo, e cada doença tem a sua cura (Poção de Curar Doença, Goodberry ou Medicina de Sathare). Testado no servidor privado; pacote pronto para o dev.
+**10/12 — [Doenças](doencas.md):** vampiros, lobisomens e bruxas passam doença (50%), doentes passam para quem fica perto (30%). Vida, Magia e Vigor caem para 80%, 60%, 40% e 20% com o tempo, e cada doença tem a sua cura (Poção de Curar Doença, Goodberry ou Medicina de Sathare), que dá 2 dias de imunidade. Máscara baixa o contágio para 10% e morrer não cura. Testado no servidor privado; pacote pronto para o dev.
 
 **08/12 — [Guarda](../02-sistemas/profissoes/entrega-guarda.md):** no teste local, dá para montar guarda e fazer patrulhas nas nove capitais. O reino define o salário de cada guarda. A integração com o servidor oficial está pendente.
 

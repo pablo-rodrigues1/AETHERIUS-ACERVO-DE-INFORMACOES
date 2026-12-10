@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-10 — Doenças: máscaras, imunidade de 2 dias e morte sem cura
+
+Qualquer máscara baixa o contágio para 10%; a cura dá 2 dias de imunidade; morrer não tira a doença nem devolve o status perdido. [Sistema](../02-sistemas/doencas/README.md).
+
 ## 2026-12-10 — Doenças: degraus de status, curas próprias e guia de instalação
 
 Vida/Magia/Vigor máximos caem em degraus (80%, 60%, 40%, 20% com 1 h); cada doença tem a sua cura (Poção de Curar Doença, Goodberry, Medicina de Sathare). Novos sintomas da Agonia (braços cruzados + enxame) e risada do Cicero na Praga Louca. 56 testes e 72 verificações aprovados. [Instalação passo a passo](../02-sistemas/doencas/instalacao.md).

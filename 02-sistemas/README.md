@@ -11,7 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
-**10/12 — [Sistema de Doenças](doencas/README.md) testado no privado:** três pragas (Peste do Sangue, Agonia Pestilenta, Praga Louca) com contágio jogador → jogador a 10 m, perda de status em degraus 80/60/40/20%, regeneração −50% e uma cura própria por doença. 56 testes e 72 verificações aprovados; pacote e [instalação passo a passo](doencas/instalacao.md) entregues. Falta instalar no oficial e testar com dois jogadores.
+**10/12 — [Sistema de Doenças](doencas/README.md) testado no privado:** três pragas (Peste do Sangue, Agonia Pestilenta, Praga Louca) com contágio jogador → jogador a 10 m, perda de status em degraus 80/60/40/20%, regeneração −50%, uma cura própria por doença (2 dias de imunidade) e máscara reduzindo o contágio para 10%. 61 testes e 87 verificações aprovados; pacote e [instalação passo a passo](doencas/instalacao.md) entregues. Falta instalar no oficial e testar com dois jogadores.
 
 **08/12 — [Profissão Guarda](profissoes/entrega-guarda.md) em teste local:** patrulhas nos nove reinos, guarda por pontos ou postura e salário pelo tesouro. Pacote disponível para integração.
 

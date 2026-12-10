@@ -104,10 +104,12 @@ Degraus fixos de perda (`diseases.<id>.steps`, pedido do dono em 2026-12-10):
 * **Poções comuns** (Vida, Magia, Vigor) continuam funcionando: enchem a barra, mas **só até o máximo reduzido**. O máximo só volta a 100% com a **cura certa** da doença.
 
 * **Offline**: o relógio para. Ao relogar, a doença volta de onde parou.
-* **Caído/fantasma** (sistema de Morte): o relógio também para. **Morrer não cura.**
+* **Caído/fantasma** (sistema de Morte): o relógio também para. **Morrer não cura e não tira a perda de status.** Se o jogo zerar os modificadores ao renascer, o cliente percebe (os três máximos voltam de uma vez exatamente o que a doença tinha tirado) e aplica a perda de novo.
 * A doença **nunca causa dano direto** e nunca mata sozinha. A perda de status cura antes o mesmo valor que tira, então um ferido não morre quando o máximo cai.
 
 ### Contágio (foco: jogador → jogador no SkyMP)
+
+* **Máscara:** quem estiver usando qualquer máscara (o saudável ou o doente) tem o contágio reduzido para **10%**, inclusive de sobrenatural e de golpe. Vale qualquer armadura cujo EditorID ou nome tenha "mask", "máscara", "bandana", "balaclava" etc. (`masks.namePattern`). Rode `tools/scan-mascaras.cjs` na pasta `server` para ver a lista das máscaras do seu load order e as peças de rosto (slot 44) que talvez precisem entrar em `masks.includeIds`.
 
 A chance é sorteada **uma vez, no primeiro contato**: no momento em que um jogador saudável chega a até **10 m** (`contagion.radiusMeters`) da fonte. Quem continua perto não é sorteado de novo; afastar e voltar conta como contato novo (no máximo 1 sorteio a cada 10 min pelo mesmo par, `pairCooldownMs`, e 60 s por vítima, `targetCooldownMs`). Golpe também sorteia (60 s por vítima, `hitCooldownMs`).
 
@@ -158,7 +160,7 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
 
 * São as **únicas 3 ALCH com efeito Curar Doença** nos 132 plugins do Aetherius (conferido com `tools/scan-plugins.cjs`). Goodberry e Medicina de Sathare **não têm venda nem loot**: a staff precisa colocá-las em mercadores/baús. Se um desses plugins não estiver no load order, o módulo avisa no log (`poção de cura de X ignorada`) e continua funcionando.
 * Configurado em `diseases.<id>.cureItems` (`"hexId:Plugin.esp"` ou `{ "id", "name" }`) com `"acceptCureDiseaseEffect": false`. Com `true`, qualquer poção de Curar Doença também curaria.
-* Depois de curar: **30 min de imunidade** (`cure.immunityMs`), status volta ao normal.
+* Depois de curar: **2 dias (48 h, tempo real) de imunidade** (`cure.immunityMs`), status volta ao normal. Passado esse prazo, contato com doente volta a sortear normalmente.
 * Segurança: o cliente só avisa "bebi a poção X". O servidor confere se a poção existe no inventário do personagem e se ela cura essa doença. Se o SkyMP já debitou a poção, aceita; se não, o servidor debita uma.
 
 ### Sintoma: tosse, coceira ou riso (a cada 3 min)
@@ -208,7 +210,8 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
 | `diseases.*.criticalMultiplier` | 0.2 | Status no Crítico (20% dos máximos) |
 | `contagion.critical` | 50% / 10 m | Chance e raio de quem está no Crítico |
 | `diseases.*.carriers` | vampiro/lobisomem | Quem transmite no golpe |
-| `cure.immunityMs` | 30 min | Imunidade após curar |
+| `cure.immunityMs` | 48 h (172800000) | Imunidade após curar, em tempo real |
+| `masks` | 10%, `who: both` | Qualquer máscara vestida baixa o contágio para 10% (`chance`). `who`: `both` (máscara no saudável **ou** no doente), `target` (só no saudável) ou `source` (só no doente). Máscara = armadura cujo EditorID ou nome bate com `namePattern`; `includeIds`/`excludeIds` (`"61C8B:Skyrim.esm"`) ajustam. Liste as do seu load order com `tools/scan-mascaras.cjs` |
 | `cough.intervalMs` | 180000 | Tosse a cada 3 min |
 | `cough.volume` | 0.3 | Volume geral da tosse (0 a 1). Baixado de 0.45 a pedido do dono em 2026-12-09 |
 | `cough.stages` | 0.6 / 0.85 / 1.0 | Intensidade por estágio e pigarro antes (Grave/Crítico) |
@@ -247,7 +250,7 @@ cd 'server\systems\aetherius-doencas'
 & '..\..\node.exe' --test tests/*.test.cjs
 ```
 
-São 56 testes automáticos, mais `node tools/verificar-doencas.cjs` (72 verificações das 3 doenças com a config real). Os testes cobrem: primeiro contato a 10 m, jogador lobisomem/vampiro/bruxa contaminando jogador comum, as 3 doenças por fonte (vampiro/lobisomem/bruxa), regeneração lenta e cura, risos com alucinação, coceira, 50%/30%, distância, incubação, tosse a cada 3 min, direção do som (direita/esquerda), própria tosse fora da cabeça, aviso a cada 5 min, crítico (1 h, 20%, 50% a 10 m), morte pausando o relógio, logout, poção certa/errada, perda de status sem matar ferido, seed do privado e reload do gamemode.
+São 61 testes automáticos, mais `node tools/verificar-doencas.cjs` (87 verificações das 3 doenças com a config real). Os testes cobrem: primeiro contato a 10 m, jogador lobisomem/vampiro/bruxa contaminando jogador comum, as 3 doenças por fonte (vampiro/lobisomem/bruxa), regeneração lenta e cura, risos com alucinação, coceira, 50%/30%, distância, incubação, tosse a cada 3 min, direção do som (direita/esquerda), própria tosse fora da cabeça, aviso a cada 5 min, crítico (1 h, 20%, 50% a 10 m), morte pausando o relógio sem tirar a doença, renascer sem perder a perda de status, máscara baixando o contágio para 10%, imunidade de 2 dias, logout, poção certa/errada, perda de status sem matar ferido, seed do privado e reload do gamemode.
 
 ### No jogo (privado)
 

@@ -29,14 +29,15 @@ Três doenças contagiosas do Aetherius RP para o SkyMP, passadas **de jogador s
 - Instalação passo a passo: [instalacao.md](instalacao.md). Funcionamento interno: [guia-dev.md](guia-dev.md).
 
 ## Funcionamento
-1. **Contágio (sorteio único no primeiro contato a até 10 m):** jogador sobrenatural → 50% (passa a doença da sua maldição); jogador doente → 30%; jogador doente no Crítico → 50%. Ficar perto não sorteia de novo; afastar e voltar é contato novo (10 min por par). Com várias fontes por perto, cada uma tem o seu sorteio (no máximo um sorteio por alvo a cada 60 s). Golpe também sorteia. NPC vampiro/lobisomem/Corvo-Bruxa passa no golpe (50%).
+1. **Contágio (sorteio único no primeiro contato a até 10 m):** jogador sobrenatural → 50% (passa a doença da sua maldição); jogador doente → 30%; jogador doente no Crítico → 50%. Ficar perto não sorteia de novo; afastar e voltar é contato novo (10 min por par). Com várias fontes por perto, cada uma tem o seu sorteio (no máximo um sorteio por alvo a cada 60 s). Golpe também sorteia. NPC vampiro/lobisomem/Corvo-Bruxa passa no golpe (50%). **Máscara:** qualquer máscara vestida pelo saudável ou pelo doente baixa qualquer chance de contágio para **10%** (`masks`; máscara = armadura cujo EditorID ou nome tem "mask", "máscara", "bandana" etc.; lista do load order com `tools/scan-mascaras.cjs`).
 2. **Quem é sobrenatural:** pela keyword só do servidor do [Sobrenatural](../sobrenatural/decisoes.md) (`JogadorVampiro`, `JogadorLobisomem`, `JogadorBruxa`, `JogadorLordeVampiro`) via ponte `mp.__aetheriusSupernatural.keywordOf`; sem a ponte, vampiro pela raça vampírica e lobisomem pelo SkyTransform (`private.skyTransformAllowed`).
-3. **Estágios** (só tempo online e vivo): Incubando 0–10 min → Infectado 10–25 min → Grave 25 min–1 h → Crítico 1 h+.
-4. **Perda de status em degraus fixos (`steps`):** Vida/Magia/Vigor máximos caem para **80%** aos 10 min (fim da incubação), **60%** aos 25 min (Grave), **40%** aos 40 min e **20%** com 1 h (Crítico). Poções comuns recuperam Vida/Magia/Vigor normalmente, mas só até o máximo reduzido; o máximo só volta com a cura certa. Nunca mata.
-5. **Sintoma:** a cada 3 min, animação vanilla + som gravado masculino/feminino, com direção (HRTF), distância, eco e intensidade crescente por estágio. A risada da Praga usa 4 cortes da voz do Cicero sorteados (masc. e fem.), gerados no próprio servidor a partir do `Skyrim - Voices_en0.bsa` (áudio da Bethesda não vai no pacote); sem eles, usa risadas livres (CC0).
-6. **Aviso:** notificação nativa do Skyrim (canto superior) ao adoecer/piorar e a cada 5 min. Sem HUD fixo.
-7. **Cura:** só o item da própria doença cura (tabela acima); o servidor confere o consumo pelo inventário. Item errado não cura. 30 min de imunidade depois da cura.
-8. **Comando ao vivo (só privado/teste):** com o seed de teste ligado, gravar `config/comando-teste.json` infecta, cura, cria bonecos vítimas ou toca um sintoma em ~2 s, sem reiniciar. Detalhes no [guia do dev](guia-dev.md).
+3. **Morte:** cair, virar fantasma ou renascer não cura e não devolve o status perdido; se o jogo zerar os modificadores ao renascer, o cliente reaplica a perda.
+4. **Estágios** (só tempo online e vivo): Incubando 0–10 min → Infectado 10–25 min → Grave 25 min–1 h → Crítico 1 h+.
+5. **Perda de status em degraus fixos (`steps`):** Vida/Magia/Vigor máximos caem para **80%** aos 10 min (fim da incubação), **60%** aos 25 min (Grave), **40%** aos 40 min e **20%** com 1 h (Crítico). Poções comuns recuperam Vida/Magia/Vigor normalmente, mas só até o máximo reduzido; o máximo só volta com a cura certa. Nunca mata.
+6. **Sintoma:** a cada 3 min, animação vanilla + som gravado masculino/feminino, com direção (HRTF), distância, eco e intensidade crescente por estágio. A risada da Praga usa 4 cortes da voz do Cicero sorteados (masc. e fem.), gerados no próprio servidor a partir do `Skyrim - Voices_en0.bsa` (áudio da Bethesda não vai no pacote); sem eles, usa risadas livres (CC0).
+7. **Aviso:** notificação nativa do Skyrim (canto superior) ao adoecer/piorar e a cada 5 min. Sem HUD fixo.
+8. **Cura:** só o item da própria doença cura (tabela acima); o servidor confere o consumo pelo inventário. Item errado não cura. **2 dias (48 h, tempo real) de imunidade** depois da cura; passado o prazo, contato com doente volta a sortear normalmente.
+9. **Comando ao vivo (só privado/teste):** com o seed de teste ligado, gravar `config/comando-teste.json` infecta, cura, cria bonecos vítimas ou toca um sintoma em ~2 s, sem reiniciar. Detalhes no [guia do dev](guia-dev.md).
 
 ## Parâmetros e fórmulas
 | Parâmetro | Valor | Descrição |
@@ -52,7 +53,8 @@ Três doenças contagiosas do Aetherius RP para o SkyMP, passadas **de jogador s
 | `diseases.*.cureItems` | um item por doença | Única cura aceita |
 | `diseases.*.regen` | 0,5 | Regeneração que sobra |
 | `cough.intervalMs` / `notice.intervalMs` | 3 min / 5 min | Sintoma / aviso |
-| `cure.immunityMs` | 30 min | Imunidade |
+| `cure.immunityMs` | 48 h | Imunidade após a cura (tempo real) |
+| `masks.chance` / `masks.who` | 0,1 / `both` | Contágio com máscara no saudável ou no doente |
 
 ## Dependências
 | Depende de | Por quê |
