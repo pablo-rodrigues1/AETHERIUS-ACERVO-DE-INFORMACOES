@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-10 (Melekyy / Claude)
+- **Feito:** perda de status em degraus fixos 80/60/40/20% (10 min, 25 min, 40 min, 1 h); poções comuns enchem até o máximo reduzido. Uma cura própria por doença (Poção de Curar Doença, Goodberry, Medicina de Sathare). Coceira trocada por `IdleWarmArms` + enxame de insetos, porque idles sob `NPCIdleRoot` não tocam em jogadores. Risada da Praga com 4 cortes da voz do Cicero sorteados (masc. e fem.), gerados no servidor pela ferramenta `extrair-cicero.cjs`; o pacote leva só risadas livres (CC0) como reserva. Comando ao vivo `config/comando-teste.json` para infectar, curar, criar bonecos e tocar sintoma sem reiniciar. 56 testes automáticos e 72 verificações das 3 doenças aprovados; teste dos bonecos no privado (12 bonecos ao lado de 3 doentes) mostrou que só a primeira fonte sorteava quando várias estavam perto do mesmo alvo; corrigido para cada fonte ter o seu sorteio, com teste novo. No 2º teste, os 12 bonecos novos pegaram doença em menos de 2 min (6 Peste do Sangue, 4 Agonia Pestilenta, 2 Praga Louca), com cada doente passando a sua e um boneco doente passando adiante. Guia de instalação passo a passo ([instalacao.md](instalacao.md)).
+- **Próximo:** instalar no servidor oficial e testar com dois jogadores humanos.
+- **Bloqueios:** nenhum.
+- **Decisões:** degraus, curas, coceira e risada definidos pelo dono em 09–10/12.
+
 ## 2026-12-08 (Melekyy / Claude)
 - **Feito:** parte de doença extraída do candidato ACS de 03/12 e reescrita como módulo próprio `aetherius-doencas`. Contágio direto 50% e entre jogadores 30%, perda de status persistente, Poção de Curar Doença (`000AE723`) como cura, tosse a cada 3 min com som masculino/feminino ouvida por todos os jogadores próximos. IDs conferidos no Skyrim.esm do privado. 20 testes aprovados no Node 22.23.3 do privado. Instalado no privado com seed de teste: perfil 1 infectado, 5 poções e boneco vítima.
 - **Próximo:** reinício limpo do privado (a gravação do `gamemode.js` provocou recarga a quente que quebrou módulos antigos), conferência em jogo e teste com dois jogadores.

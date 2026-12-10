@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-09
+atualizado: 2026-12-10
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-10 — Doenças: degraus de status, curas próprias e guia de instalação
+
+Vida/Magia/Vigor máximos caem em degraus (80%, 60%, 40%, 20% com 1 h); cada doença tem a sua cura (Poção de Curar Doença, Goodberry, Medicina de Sathare). Novos sintomas da Agonia (braços cruzados + enxame) e risada do Cicero na Praga Louca. 56 testes e 72 verificações aprovados. [Instalação passo a passo](../02-sistemas/doencas/instalacao.md).
 
 ## 2026-12-09 — Doenças: três pragas e contágio jogador → jogador
 

@@ -6,36 +6,37 @@ fase: em-teste
 responsaveis: [Melekyy]
 repositorio: "pacote: Aetherius-Doencas-SkyMP.zip → server/systems/aetherius-doencas"
 depende_de: [../sobrenatural/README.md]
-atualizado: 2026-12-09
+atualizado: 2026-12-10
 tags: [doencas, skymp, contagio, pocoes, sobrenatural]
-relacionados: [guia-dev.md, diario.md, ../../07-guia-da-staff/doencas.md, ../sobrenatural/decisoes.md]
+relacionados: [instalacao.md, guia-dev.md, diario.md, ../../07-guia-da-staff/doencas.md, ../sobrenatural/decisoes.md]
 ---
 
 # Sistema de Doenças
 
 ## Resumo
-Três doenças contagiosas do Aetherius RP para o SkyMP, passadas **de jogador sobrenatural para jogador comum** e depois entre jogadores. Cada uma reduz Vida/Magia/Vigor máximos com o tempo, deixa uma regeneração 50% mais lenta e tem um sintoma visível e audível por quem está perto. Cura com Poção de Curar Doença.
+Três doenças contagiosas do Aetherius RP para o SkyMP, passadas **de jogador sobrenatural para jogador comum** e depois entre jogadores. Cada uma reduz Vida/Magia/Vigor máximos com o tempo, deixa uma regeneração 50% mais lenta e tem um sintoma visível e audível por quem está perto. Cada doença tem a sua própria cura.
 
-| Doença | Fonte | Sintoma (a cada 3 min) | Efeito próprio |
-|---|---|---|---|
-| **Peste do Sangue** | Vampiro | Tosse | Regeneração de Vida −50% |
-| **Agonia Pestilenta** | Lobisomem | Se coçar (`IdleScratching` e variações) | Regeneração de Vigor −50% |
-| **Praga Louca** | Bruxa | Risos macabros; o doente ouve ecos alucinados ao redor | Regeneração de Magia −50% |
+| Doença | Fonte | Sintoma (a cada 3 min) | Efeito próprio | Única cura |
+|---|---|---|---|---|
+| **Peste do Sangue** | Vampiro | Tosse (`IdleUncontrollableCough`) + som | Regeneração de Vida −50% | Poção de Curar Doença `0AE723` (Skyrim.esm) |
+| **Agonia Pestilenta** | Lobisomem | Braços cruzados tremendo (`IdleWarmArms`) + enxame de insetos (`FXSprigganSwarmObject` `09AA42`, 6 s) + som de coceira | Regeneração de Vigor −50% | Goodberry `2844D3` (Triumvirate - Mage Archetypes.esp) |
+| **Praga Louca** | Bruxa | Risada de louco (`IdleLaugh`) que todos ouvem; o doente ouve risos sinistros só na cabeça | Regeneração de Magia −50% | Medicina de Sathare `06B758` (Amol Village.esp) |
 
 ## Onde está o código
 - Pacote: `Aetherius-Doencas-SkyMP.zip` entregue ao dev (pasta `aetherius-doencas`).
 - Instalação: `server/systems/aetherius-doencas/`, ligado no `gamemode.js` por `bootstrap.cjs`.
 - Pontos de entrada: `src/index.js` (servidor), `src/engine.js` (regras), `src/client.js` (perda de status, regeneração, aviso nativo, sintomas, poção), `src/sounds.js` + `assets/sons/` (gravações livres).
-- Passo a passo: [guia-dev.md](guia-dev.md).
+- Instalação passo a passo: [instalacao.md](instalacao.md). Funcionamento interno: [guia-dev.md](guia-dev.md).
 
 ## Funcionamento
-1. **Contágio (sorteio único no primeiro contato a até 10 m):** jogador sobrenatural → 50% (passa a doença da sua maldição); jogador doente → 30%; jogador doente no Crítico → 50%. Ficar perto não sorteia de novo; afastar e voltar é contato novo (10 min por par). Golpe também sorteia. NPC vampiro/lobisomem/Corvo-Bruxa passa no golpe (50%).
+1. **Contágio (sorteio único no primeiro contato a até 10 m):** jogador sobrenatural → 50% (passa a doença da sua maldição); jogador doente → 30%; jogador doente no Crítico → 50%. Ficar perto não sorteia de novo; afastar e voltar é contato novo (10 min por par). Com várias fontes por perto, cada uma tem o seu sorteio (no máximo um sorteio por alvo a cada 60 s). Golpe também sorteia. NPC vampiro/lobisomem/Corvo-Bruxa passa no golpe (50%).
 2. **Quem é sobrenatural:** pela keyword só do servidor do [Sobrenatural](../sobrenatural/decisoes.md) (`JogadorVampiro`, `JogadorLobisomem`, `JogadorBruxa`, `JogadorLordeVampiro`) via ponte `mp.__aetheriusSupernatural.keywordOf`; sem a ponte, vampiro pela raça vampírica e lobisomem pelo SkyTransform (`private.skyTransformAllowed`).
 3. **Estágios** (só tempo online e vivo): Incubando 0–10 min → Infectado 10–25 min → Grave 25 min–1 h → Crítico 1 h+.
-4. **Perda de status:** máximos caem para 75% ao fim da incubação e mais 25% a cada 5 min, piso 40%; no Crítico caem para **20%**. Nunca mata.
-5. **Sintoma:** a cada 3 min, animação vanilla + som gravado masculino/feminino, com direção (HRTF), distância, eco e intensidade crescente por estágio.
+4. **Perda de status em degraus fixos (`steps`):** Vida/Magia/Vigor máximos caem para **80%** aos 10 min (fim da incubação), **60%** aos 25 min (Grave), **40%** aos 40 min e **20%** com 1 h (Crítico). Poções comuns recuperam Vida/Magia/Vigor normalmente, mas só até o máximo reduzido; o máximo só volta com a cura certa. Nunca mata.
+5. **Sintoma:** a cada 3 min, animação vanilla + som gravado masculino/feminino, com direção (HRTF), distância, eco e intensidade crescente por estágio. A risada da Praga usa 4 cortes da voz do Cicero sorteados (masc. e fem.), gerados no próprio servidor a partir do `Skyrim - Voices_en0.bsa` (áudio da Bethesda não vai no pacote); sem eles, usa risadas livres (CC0).
 6. **Aviso:** notificação nativa do Skyrim (canto superior) ao adoecer/piorar e a cada 5 min. Sem HUD fixo.
-7. **Cura:** poção com efeito Cure Disease (`000AE723`), conferida no inventário pelo servidor. 30 min de imunidade.
+7. **Cura:** só o item da própria doença cura (tabela acima); o servidor confere o consumo pelo inventário. Item errado não cura. 30 min de imunidade depois da cura.
+8. **Comando ao vivo (só privado/teste):** com o seed de teste ligado, gravar `config/comando-teste.json` infecta, cura, cria bonecos vítimas ou toca um sintoma em ~2 s, sem reiniciar. Detalhes no [guia do dev](guia-dev.md).
 
 ## Parâmetros e fórmulas
 | Parâmetro | Valor | Descrição |
@@ -47,7 +48,8 @@ Três doenças contagiosas do Aetherius RP para o SkyMP, passadas **de jogador s
 | `contagion.pairCooldownMs` / `targetCooldownMs` / `hitCooldownMs` | 10 min / 60 s / 60 s | Limites |
 | `incubationMs` / `tickMs` | 10 min / 5 min | Ritmo |
 | `severeMs` / `criticalMs` | 25 min / 1 h | Estágios |
-| Multiplicador | `max(0,4; 0,75^etapas)`; Crítico 0,2 | Máximos de Vida/Magia/Vigor |
+| `diseases.*.steps` | 10 min → 0,8 · 25 min → 0,6 · 40 min → 0,4 · 1 h → 0,2 | Máximos de Vida/Magia/Vigor |
+| `diseases.*.cureItems` | um item por doença | Única cura aceita |
 | `diseases.*.regen` | 0,5 | Regeneração que sobra |
 | `cough.intervalMs` / `notice.intervalMs` | 3 min / 5 min | Sintoma / aviso |
 | `cure.immunityMs` | 30 min | Imunidade |
@@ -68,6 +70,10 @@ Três doenças contagiosas do Aetherius RP para o SkyMP, passadas **de jogador s
 Ver [`diario.md`](diario.md).
 
 ## Pendências conhecidas
-- Teste com dois jogadores humanos no privado.
+- Teste com dois jogadores humanos no servidor oficial.
 - Ponte `keywordOf` no `supernatural-service.js` do servidor oficial (trecho no guia do dev). Sem ela, bruxa não é reconhecida.
-- Conferir em jogo se `IdleScratching`, `IdleLaugh` e `IdleCiceroAgitated` tocam em jogadores no SkyMP.
+- Colocar Goodberry e Medicina de Sathare à venda ou no mundo (os plugins precisam estar no servidor e nos clientes).
+
+## Limites conhecidos
+- Idles que ficam sob `NPCIdleRoot` (como `idle_A_scratch_back` e `idle_A_swat_flies`) não tocam em jogadores no SkyMP; por isso a coceira usa `IdleWarmArms` + enxame.
+- Áudio do jogo só toca depois que o jogador interage com a interface (chat), por política do navegador do SkyrimPlatform.

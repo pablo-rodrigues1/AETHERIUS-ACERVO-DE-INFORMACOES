@@ -71,6 +71,7 @@
 
 ## 02 — Sistemas
 - [Sistema de Doenças](02-sistemas/doencas/README.md) — Peste do Sangue, Agonia Pestilenta e Praga Louca: contágio jogador → jogador, sintomas, perda de status e cura para SkyMP.
+- [Instalação — Doenças](02-sistemas/doencas/instalacao.md) — Passo a passo para o dev instalar o pacote no servidor SkyMP.
 - [Guia do dev — Doenças](02-sistemas/doencas/guia-dev.md) — Onde colocar cada arquivo, linha do gamemode, configuração e testes.
 - [Diário de Doenças](02-sistemas/doencas/diario.md) — Desenvolvimento e validação.
 - [Sistema de Guerras](02-sistemas/guerras/README.md) — Regulamento de RP entre Reinos e Lordes e referências para implementação.
@@ -226,7 +227,7 @@
 - `06-referencias/inventario-aetherius.md` — Mapa das entregas preparadas para integração ao servidor oficial e dos estudos e planejamentos que as acompanham.
 
 ## 07 — Guia da Staff
-- [Como funcionam as doenças](07-guia-da-staff/doencas.md) — As três pragas, contágio, sintomas e cura em linguagem simples.
+- [Como funcionam as doenças](07-guia-da-staff/doencas.md) — As três pragas, contágio, sintomas, perda de status e a cura de cada uma em linguagem simples.
 - [Guerras de Reinos e Lordes](07-guia-da-staff/regras-de-roleplay/guerras.md) — Guia de aplicação e fiscalização no RP.
 - `07-guia-da-staff/README.md` — Explicações simples de mecânicas do jogo para toda a Staff.
 - `07-guia-da-staff/progresso.md` — Painel com a situação atual de cada sistema.

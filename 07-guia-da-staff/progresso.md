@@ -3,14 +3,14 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-08
+atualizado: 2026-12-10
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
 
-**08/12 — [Doenças](doencas.md):** vampiros e lobisomens passam doença (50%), doentes passam para quem fica perto (30%), tossem a cada 3 minutos e ficam mais fracos até tomar a Poção de Curar Doença. Em teste no servidor privado.
+**10/12 — [Doenças](doencas.md):** vampiros, lobisomens e bruxas passam doença (50%), doentes passam para quem fica perto (30%). Vida, Magia e Vigor caem para 80%, 60%, 40% e 20% com o tempo, e cada doença tem a sua cura (Poção de Curar Doença, Goodberry ou Medicina de Sathare). Testado no servidor privado; pacote pronto para o dev.
 
 **08/12 — [Guarda](../02-sistemas/profissoes/entrega-guarda.md):** no teste local, dá para montar guarda e fazer patrulhas nas nove capitais. O reino define o salário de cada guarda. A integração com o servidor oficial está pendente.
 
@@ -73,7 +73,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
-| [Doenças](doencas.md) | 🟡 Em andamento | 3 pragas prontas; testar no privado com dois jogadores. | 09/12/2026 |
+| [Doenças](doencas.md) | 🟡 Em andamento | Testado no privado; instalar no oficial e testar com dois jogadores. | 10/12/2026 |
 | [Equipamentos visíveis entre jogadores (IED)](../02-sistemas/sincronizacao-ied/README.md) | ⛔ Travado | Obter as bibliotecas necessárias para recompilar o mod. | 08/12/2026 |
 | Launcher do servidor | 🟢 | Testar o login e a instalação com o ambiente oficial. | 07/12/2026 |
 | Integração Launcher + Mod Organizer 2 | ✅ | — | 11/09/2026 |

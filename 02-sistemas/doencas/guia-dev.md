@@ -3,14 +3,16 @@ titulo: Guia do dev — Sistema de Doenças no SkyMP
 tipo: processo
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-09
+atualizado: 2026-12-10
 tags: [doencas, skymp, instalacao]
-relacionados: [README.md]
+relacionados: [README.md, instalacao.md]
 ---
 
 # Guia do dev — Sistema de Doenças no SkyMP
 
 Este pacote é **só o sistema de doenças** do Aetherius RP. Não traz território, rituais nem o ACS completo. Ele roda inteiro em JavaScript no servidor SkyMP (gamemode) e manda scripts pequenos para o cliente pelo próprio SkyMP. **Não precisa de ESP novo, de SKSE nem de Papyrus.**
+
+> **Instalação passo a passo:** veja primeiro [`instalacao.md`](instalacao.md). Este guia explica como tudo funciona por dentro.
 
 ## 1. Onde colocar cada arquivo
 
@@ -33,10 +35,16 @@ server/
 │     │  ├─ client.js                  ← scripts do cliente: perda de status, aviso, tosse, poção
 │     │  └─ sounds.js                  ← carrega os sons gravados de assets/sons
 │     ├─ assets/sons/                  ← tosses, risos e coceira prontos (.ogg) + CREDITOS.md
-│     ├─ assets-src/                   ← gravações originais (só referência, pode apagar no servidor)
 │     ├─ tests/                        ← node --test (não vai para produção, mas não atrapalha)
-│     ├─ tools/extract-ids.cjs         ← lê o Skyrim.esm e lista IDs de poções/animações
-│     └─ docs/GUIA-DEV.md              ← este arquivo
+│     ├─ tools/
+│     │  ├─ verificar-doencas.cjs      ← verificação completa das 3 doenças (relatório ✅/❌)
+│     │  ├─ extrair-cicero.cjs         ← gera a risada do Cicero a partir do SEU Skyrim (ver INSTALACAO)
+│     │  ├─ scan-plugins.cjs           ← lista poções de cura reais da load order
+│     │  ├─ scan-idles.cjs / scan-visual.cjs ← animações de humano e efeitos de insetos/doença
+│     │  └─ extract-ids.cjs            ← leitor simples do Skyrim.esm
+│     └─ docs/
+│        ├─ INSTALACAO.md              ← passo a passo para o dev
+│        └─ GUIA-DEV.md                ← este arquivo
 └─ world/
    └─ aetherius-doencas/state.json     ← criado sozinho (só guarda os bonecos de teste)
 ```
@@ -51,16 +59,16 @@ Adicione **depois** do sistema de Morte (`skymp-aetheriu-death`), porque a doen�
 install('Doenças',()=>require(path.resolve('systems/aetherius-doencas/bootstrap.cjs')).install(mp,{serverRoot:process.cwd()}));
 ```
 
-No privado do Aetherius a linha usa o caminho absoluto, igual às outras:
+Se o seu `gamemode.js` usa caminhos absolutos nas outras linhas `install(...)`, use o mesmo estilo:
 
 ```js
-install('Doenças',()=>require("<pasta do servidor>\\systems\\aetherius-doencas\\bootstrap.cjs").install(mp,{serverRoot:process.cwd()}));
+install('Doenças',()=>require("C:\\CAMINHO\\DO\\SEU\\server\\systems\\aetherius-doencas\\bootstrap.cjs").install(mp,{serverRoot:process.cwd()}));
 ```
 
 Reinicie o servidor. No log deve aparecer:
 
 ```
-[Doenças] instalado: 1 doença(s), direto 50%, jogador 30%, tosse a cada 3 min.
+[Doenças] instalado: 3 doença(s), direto 50%, jogador 30%, tosse a cada 3 min.
 ```
 
 O módulo aguenta recarregar o gamemode: remove o ciclo e os ganchos antigos antes de instalar de novo.
@@ -74,8 +82,8 @@ O módulo aguenta recarregar o gamemode: remove o ciclo e os ganchos antigos ant
 | Doença (id) | Quem transmite direto | Sintoma (a cada 3 min) | Efeito próprio |
 | --- | --- | --- | --- |
 | **Peste do Sangue** (`peste_do_sangue`) | Vampiros: NPC com keyword `Vampire`, raça `DLC1VampireBeastRace` (Lorde Vampiro), jogador `JogadorVampiro` / `JogadorLordeVampiro` | **Tosse** (`IdleUncontrollableCough` + tosse gravada) | Regeneração de **Vida** 50% mais lenta |
-| **Agonia Pestilenta** (`agonia_pestilenta`) | Lobisomens: raça `WerewolfBeastRace` ou `DLC2WerebearBeastRace`, jogador `JogadorLobisomem` | **Coceira** (sorteia `IdleScratching` 000F5BB8, `IdleScratch` 000A67E2 ou `idle_A_scratch_back` 000515A0 + som de coçar) | Regeneração de **Vigor** 50% mais lenta |
-| **Praga Louca** (`praga_louca`) | Bruxas: raça `HagravenRace` (Corvo-Bruxa), jogador `JogadorBruxa` | **Risos macabros** (`IdleLaugh` 00075C5F ou `IdleCiceroAgitated` 00103655 + risada gravada). O próprio doente ainda ouve **ecos alucinados** do riso vindos de direções aleatórias ao redor (só ele) | Regeneração de **Magia** 50% mais lenta |
+| **Agonia Pestilenta** (`agonia_pestilenta`) | Lobisomens: raça `WerewolfBeastRace` ou `DLC2WerebearBeastRace`, jogador `JogadorLobisomem` | **Coceira/pulgas**: animação `IdleWarmArms` (braços cruzados esfregando, Skyrim.esm 019793) + **enxame de insetos** em volta do corpo por 6 s (ARTO `FXSprigganSwarmObject` 09AA42) + som de coçar. Volta ao normal com `IdleForceDefaultState` aos 8 s | Regeneração de **Vigor** 50% mais lenta |
+| **Praga Louca** (`praga_louca`) | Bruxas: raça `HagravenRace` (Corvo-Bruxa), jogador `JogadorBruxa` | **Risada do Cicero** (4 trechos sorteados, homem e mulher) com `IdleLaugh`, que todos ouvem. O próprio doente ainda ouve **risadas sinistras** (`riso-sinistro-*`) em volta da cabeça (só ele) | Regeneração de **Magia** 50% mais lenta |
 
 * As três têm os mesmos estágios, perda de Vida/Magia/Vigor máximos, contágio e cura. A regeneração lenta (`diseases.<id>.regen`, 0.5 = metade) só vale depois da incubação; é aplicada nos valores `HealRateMult` / `StaminaRateMult` / `MagickaRateMult` do jogo e some na cura.
 * Quem pega de outro jogador pega a **mesma** doença dele.
@@ -83,13 +91,17 @@ O módulo aguenta recarregar o gamemode: remove o ciclo e os ganchos antigos ant
 
 ### Estágios (contam só tempo **online e vivo**)
 
-| Estágio | Quando | Efeito |
-| --- | --- | --- |
-| Incubando | 0 a 10 min | Nada visível. Não transmite e não tosse. |
-| Infectado | 10 a 25 min | −25% dos máximos de Vida/Magia/Vigor. Tosse. Transmite. |
-| (a cada 5 min) | | Mais −25% sobre o que sobrou (0,75 → 0,56 → 0,42…) |
-| Grave | 25 min a 1 h | Chega ao piso de **40%** dos máximos (`minMultiplier`) e para. Tosse mais forte |
-| Crítico | **1 h+** (`criticalMs`) | Vida, Magia e Vigor máximos caem para **20%** (`criticalMultiplier`). Transmite **50% a até 10 m** (`contagion.critical`). Tosse no máximo |
+Degraus fixos de perda (`diseases.<id>.steps`, pedido do dono em 2026-12-10):
+
+| Estágio | Quando | Vida/Magia/Vigor máximos | Outros efeitos |
+| --- | --- | --- | --- |
+| Incubando | 0 a 10 min | 100% | Nada visível. Não transmite e não tem sintoma |
+| Infectado | 10 min | **80%** | Sintoma a cada 3 min, regeneração da doença −50%, transmite 30% |
+| Grave | 25 min | **60%** | Sintoma mais forte |
+| Grave | 40 min | **40%** | |
+| Crítico | **1 h** | **20%** | Transmite **50%** (`contagion.critical`) |
+
+* **Poções comuns** (Vida, Magia, Vigor) continuam funcionando: enchem a barra, mas **só até o máximo reduzido**. O máximo só volta a 100% com a **cura certa** da doença.
 
 * **Offline**: o relógio para. Ao relogar, a doença volta de onde parou.
 * **Caído/fantasma** (sistema de Morte): o relógio também para. **Morrer não cura.**
@@ -102,7 +114,8 @@ A chance é sorteada **uma vez, no primeiro contato**: no momento em que um joga
 | Fonte | Chance | Doença que passa |
 | --- | --- | --- |
 | **Jogador sobrenatural** (vampiro, lobisomem, bruxa) | **50%** (`contagion.directChance`) | A da maldição dele: vampiro → Peste do Sangue, lobisomem → Agonia Pestilenta, bruxa → Praga Louca |
-| **Jogador doente** (Infectado/Grave) | **30%** (`contagion.playerChance`) | A mesma doença dele |
+| **Jogador doente** (Infectado/Grave) | **30%** (`contagion.playerChance`), até 10 m | A mesma doença dele |
+| **Sobrenatural doente** | 50% da maldição e, se falhar, 30% (50% crítico) da que carrega (`contagion.sickSupernatural`) | Uma só: a primeira que pegar |
 | **Jogador doente no Crítico** | **50%** (`contagion.critical.playerChance`) | A mesma doença dele |
 | NPC vampiro/lobisomem/Corvo-Bruxa (só no golpe) | 50% | A da criatura |
 
@@ -135,8 +148,16 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
 
 ### Cura
 
-* Beber **qualquer poção cujo efeito seja Cure Disease** cura **todas** as doenças do pacote. A principal é a **Poção de Curar Doença** do Skyrim: `ALCH 000AE723` (editor id `CureDisease`, efeito `AlchCureDisease 000AE722`). Console: `player.additem 000AE723 5`.
-* Para uma poção exclusiva por doença, ponha o FormID em `diseases.<id>.cureItems` (ex.: `["0x000AE723"]` ou `["800:AETHERIUS - SOBREVIVENCIA.esp"]`). Para aceitar **só** a poção exclusiva, use `"acceptCureDiseaseEffect": false`.
+* **Uma cura para cada doença** (decisão do dono, 2026-12-09). Só ela cura; as outras não:
+
+| Doença | Cura | FormID | Plugin |
+| --- | --- | --- | --- |
+| Peste do Sangue | Poção de Curar Doença | `0AE723` | Skyrim.esm (vendida em todo alquimista) |
+| Agonia Pestilenta | Goodberry | `2844D3` | Triumvirate - Mage Archetypes.esp |
+| Praga Louca | Medicina de Sathare | `06B758` | Amol Village.esp |
+
+* São as **únicas 3 ALCH com efeito Curar Doença** nos 132 plugins do Aetherius (conferido com `tools/scan-plugins.cjs`). Goodberry e Medicina de Sathare **não têm venda nem loot**: a staff precisa colocá-las em mercadores/baús. Se um desses plugins não estiver no load order, o módulo avisa no log (`poção de cura de X ignorada`) e continua funcionando.
+* Configurado em `diseases.<id>.cureItems` (`"hexId:Plugin.esp"` ou `{ "id", "name" }`) com `"acceptCureDiseaseEffect": false`. Com `true`, qualquer poção de Curar Doença também curaria.
 * Depois de curar: **30 min de imunidade** (`cure.immunityMs`), status volta ao normal.
 * Segurança: o cliente só avisa "bebi a poção X". O servidor confere se a poção existe no inventário do personagem e se ela cura essa doença. Se o SkyMP já debitou a poção, aceita; se não, o servidor debita uma.
 
@@ -147,8 +168,9 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
   * **animação** vanilla `IdleUncontrollableCough` (Skyrim.esm `000D8736`), tocada com `PlayIdle` no ator; o esqueleto feminino usa a variante feminina. Masculino e feminino são configuráveis em separado (`symptoms.<sintoma>.male` / `female`; `idle` pode ser uma lista, e uma é sorteada);
   * **som gravado de verdade** em `assets/sons/`: tosses (2 masc., 2 fem.), risos (2 masc., 2 fem.) e coceira, sorteados a cada vez com variação leve de tom. O sexo vem do NPC base do personagem;
   * as gravações vão para o cliente **uma vez**, divididas em partes de ~90 KB nas propriedades `aetheriusDiseaseSnd0..N` (visíveis só ao dono). Cada parte guarda o seu pedaço em `sp.storage`; quando todas chegam, o cliente monta o banco. Os scripts do dono e dos vizinhos não carregam áudio.
+  * **Áudio travado no início da sessão:** o Chromium do SkyrimPlatform (CEF 108) segue a política de autoplay do Chrome e não tem a opção que a desliga. O áudio do navegador só começa depois que o jogador interage com a interface (abre o chat e digita, ou clica num menu da UI). Até lá, o cliente não agenda nenhum som, para que as tosses perdidas não toquem todas juntas depois. Para conferir: `http://localhost:9000/json` no PC do jogador abre o DevTools remoto do jogo; `window.__aetheriusCoughAudio.state` deve ser `running`.
   * **Direção:** o som de outro jogador é posicionado em relação ao ouvinte com HRTF. Em 3ª pessoa a orientação vem da câmera (via `sp.worldPointToScreenPoint`), não da frente do corpo; em 1ª pessoa, ou se a projeção falhar, usa `getAngleZ`. Frente/atrás só se percebe bem com fone.
-  * **Limite do SkyMP:** cada script `updateOwner`/`updateNeighbor` aceita no máximo 102400 caracteres. Se passar, `makeProperty` recusa e o módulo inteiro não instala. `client.build` falha com mensagem clara e há teste cobrindo isso. Ao adicionar sons, rode `npm test`.
+  * **Limite do SkyMP:** cada script `updateOwner`/`updateNeighbor` aceita no máximo 102400 caracteres. Se passar, `makeProperty` recusa e o módulo inteiro não instala (aconteceu em 2026-12-09 com o banco de sons inteiro num script só). `client.build` agora falha com mensagem clara e há teste cobrindo isso. Ao adicionar sons, rode `npm test`.
 * **Som ambiente com direção** (navegador do SkyMP, WebAudio):
   * a posição do infectado é convertida para o referencial de quem ouve (direita/esquerda, frente/trás, altura) e tocada com **HRTF**: quem está à sua direita tosse no ouvido direito, atrás soa atrás;
   * **distância**: volume cai com a distância, agudos são abafados (ar), até `hearingUnits` (≈ 50 m);
@@ -163,7 +185,7 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
 
 * Sem HUD fixo na tela. O aviso aparece **no canto superior esquerdo**, na notificação nativa do jogo (`Debug.Notification`), só para o próprio doente.
 * Aparece quando os sintomas começam ou o estágio piora, e depois **uma vez a cada 5 minutos** (`notice.intervalMs`). Também avisa uma vez quando a poção cura e quando a imunidade acaba.
-* Textos em `labels.notify` (`{doenca}` vira o nome da doença).
+* Textos em `labels.notify`: um texto ou uma lista (cada item vira uma mensagem nativa, na ordem). `{doenca}` vira o nome da doença, `{sintoma}` o texto de `labels.symptom`, e `{recuperacao}` o atributo cuja regeneração a doença reduz (`labels.recovery`: Vida, Magia ou Vigor). Pedido do dono: a 1ª mensagem é sempre "Você está doente, seus atributos e sua recuperação de {recuperacao} foram reduzidos."
 
 ### Persistência
 
@@ -177,10 +199,11 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
 | --- | --- | --- |
 | `contagion.directChance` | 0.5 | Chance do golpe de vampiro/lobisomem |
 | `contagion.playerChance` | 0.3 | Chance entre jogadores |
-| `contagion.radiusMeters` / `unitsPerMeter` | 3 / 70 | Distância da proximidade (1 m ≈ 70 unidades do Skyrim) |
-| `contagion.exposureMs` | 15000 | Tempo junto para rolar |
-| `diseases.*.incubationMs` / `tickMs` | 10 min / 5 min | Ritmo da doença |
-| `diseases.*.remainingMultiplier` / `minMultiplier` | 0.75 / 0.4 | Quanto o status cai por etapa e o piso |
+| `contagion.sickSupernatural` | both | Sobrenatural que também está doente: `both` sorteia a doença da maldição e, se não pegar, a que ele carrega; `curse` só a da maldição; `carried` só a que carrega (proposta 2026-12-09, aguardando decisão do dono) |
+| `contagion.radiusMeters` / `unitsPerMeter` | 10 / 70 | Distância da proximidade (1 m ≈ 70 unidades do Skyrim) |
+| `contagion.exposureMs` | 0 | 0 = sorteia no primeiro contato |
+| `diseases.*.incubationMs` | 10 min | Incubação |
+| `diseases.*.steps` | 10 min 80%, 25 min 60%, 40 min 40%, 1 h 20% | Degraus de perda de status (`[[aPartirDeMs, multiplicador], …]`). Sem `steps`, vale o modelo antigo `remainingMultiplier`/`minMultiplier` |
 | `diseases.*.severeMs` / `criticalMs` | 25 min / 1 h | Quando começam o Grave e o Crítico |
 | `diseases.*.criticalMultiplier` | 0.2 | Status no Crítico (20% dos máximos) |
 | `contagion.critical` | 50% / 10 m | Chance e raio de quem está no Crítico |
@@ -192,6 +215,8 @@ Ajuste `registry.get` e `entry.lord` aos nomes reais do serviço. A doença cham
 | `cough.fadeInMs` / `fadeOutMs` | 120 / 450 | Entrada e saída suaves do som |
 | `cough.hearingUnits` | 3500 | Até onde a tosse é ouvida (≈ 50 m) |
 | `symptoms.<sintoma>.files` | listas | Arquivos de `assets/sons/` sorteados (masc./fem.) |
+| `symptoms.<sintoma>.fallbackFiles` | riso-coringa-* | Reserva livre quando os arquivos principais não estão na pasta (ex.: Cicero não gerado) |
+| `symptoms.<sintoma>.<sexo>.animation` / `art` / `shader` / `effectMs` / `stopAfterMs` | ver config | Evento de animação, efeito visual (ArtObject ou EffectShader) no corpo, duração e volta ao normal |
 | `symptoms.<sintoma>.volume` | coceira 0.55 | Volume extra do sintoma |
 | `symptoms.laugh.hallucination` | 2 ecos, 2,5–7 m | Ecos alucinados que só o doente da Praga Louca ouve |
 | `diseases.<id>.regen` | 0.5 | Regeneração que sobra (Vida/Vigor/Magia) |
@@ -222,24 +247,41 @@ cd 'server\systems\aetherius-doencas'
 & '..\..\node.exe' --test tests/*.test.cjs
 ```
 
-São 35 testes: primeiro contato a 10 m, jogador lobisomem/vampiro/bruxa contaminando jogador comum, as 3 doenças por fonte (vampiro/lobisomem/bruxa), regeneração lenta e cura, risos com alucinação, coceira, 50%/30%, distância, incubação, tosse a cada 3 min, direção do som (direita/esquerda), própria tosse fora da cabeça, aviso a cada 5 min, crítico (1 h, 20%, 50% a 10 m), morte pausando o relógio, logout, poção certa/errada, perda de status sem matar ferido, seed do privado e reload do gamemode.
+São 56 testes automáticos, mais `node tools/verificar-doencas.cjs` (72 verificações das 3 doenças com a config real). Os testes cobrem: primeiro contato a 10 m, jogador lobisomem/vampiro/bruxa contaminando jogador comum, as 3 doenças por fonte (vampiro/lobisomem/bruxa), regeneração lenta e cura, risos com alucinação, coceira, 50%/30%, distância, incubação, tosse a cada 3 min, direção do som (direita/esquerda), própria tosse fora da cabeça, aviso a cada 5 min, crítico (1 h, 20%, 50% a 10 m), morte pausando o relógio, logout, poção certa/errada, perda de status sem matar ferido, seed do privado e reload do gamemode.
 
 ### No jogo (privado)
 
 Com `config/teste-privado.json` ativo, ao entrar o **perfil 1**:
 
-1. já começa **Infectado** com a **Peste do Sangue** (aviso nativo no canto superior esquerdo, repetido a cada 5 min);
+1. já começa **Infectado** com a doença de `infect.diseaseId` (aviso nativo no canto superior esquerdo, repetido a cada 5 min);
 2. recebe as **poções de cura** no inventário;
-3. ganha um **boneco vítima** na frente (cópia do NPC base do jogador). Fique a até 3 m dele por 15 s: a cada tentativa há 30% de chance de ele pegar a doença. No privado os cooldowns caem para 60 s/30 s para testar mais rápido;
-4. em até 3 min você e quem estiver perto ouvem a **tosse**, vindo da direção do personagem que tossiu;
-5. beba a poção: aparece o aviso de cura e o status volta.
+3. ganha **bonecos de teste** em volta (cópia do NPC base do jogador), cada um com uma doença, e um saudável. Chegar a até 10 m de um doente sorteia 30% uma vez por contato. No privado os cooldowns caem para 60 s/30 s para testar mais rápido;
+4. em até 3 min você e quem estiver perto veem e ouvem o **sintoma** (tosse, braços cruzados com insetos, risada), vindo da direção do personagem;
+5. beba a **cura certa** da sua doença: aparece o aviso de cura e o status volta. A cura das outras doenças não faz nada.
 
-O seed roda uma vez por personagem (`version`). Para repetir, aumente `version`. Para testar outra doença, troque `infect.diseaseId` para `agonia_pestilenta` ou `praga_louca` (e aumente `version`).
+O seed roda uma vez por personagem (`version`). Para repetir, aumente `version`. O seed atual (v3) cria 4 bonecos: um com cada doença e um saudável.
+
+#### Comando ao vivo (só com o seed ligado)
+
+Grave `config/comando-teste.json` com o servidor ligado. Em ~2 s o módulo aplica e renomeia para `comando-teste.aplicado.json` com o resultado:
+
+```jsonc
+{ "profileId": 1, "infect": "praga_louca" }                 // troca a doença do jogador
+{ "profileId": 1, "cure": true }                            // cura
+{ "profileId": 1, "spawn": { "distanceUnits": 150, "angleDeg": 90 } }   // boneco saudável ao lado
+{ "near": "ff000131", "spawn": [{ "distanceUnits": 140 }] } // boneco perto de outro boneco, sem jogador online
+{ "profileId": 1, "anim": "IdleWipeBrow", "art": { "id": "0x09AA42", "file": "Skyrim.esm" }, "seconds": 6 }  // testar animação/efeito
+{ "profileId": 1, "symptomNow": true }                      // sintoma agora
+```
+
+Um objeto por arquivo. **No servidor oficial o seed fica desligado e esse comando não existe.**
 
 ## 7. Limites conhecidos
 
+* **Coceira de NPC não serve para jogador**: `idle_A_scratch_back` e `idle_A_swat_flies` ficam sob `NPCIdleRoot` (14 condições de IA) e não tocam em jogador, nem pelo evento. Por isso a Agonia usa `IdleWarmArms` + insetos.
+* **Risada do Cicero**: é áudio da Bethesda, então não vai no zip nem no Acervo. Cada servidor gera a sua com `tools/extrair-cicero.cjs` (precisa do ffmpeg). Sem ela, toca a reserva livre `riso-coringa-*`.
 * **Som**: os masters do Skyrim **não têm som de tosse humano** (conferido com `tools/extract-ids.cjs`), por isso usamos gravações livres tocadas no navegador do SkyMP. A direção usa o ângulo do personagem de quem ouve; em 3ª pessoa com a câmera girada sem andar, o lado pode ficar levemente diferente do que se vê. Para trocar uma tosse, ponha outro `.ogg` em `assets/sons/` e liste em `cough.files`.
 * **Créditos dos sons**: ver `assets/sons/CREDITOS.md` (domínio público e CC0, crédito não obrigatório).
 * **Animação feminina diferente**: o idle vanilla é o mesmo evento para os dois sexos. Para uma animação própria, instale um `.hkx` por OAR com condição *IsFemale* ou aponte `cough.female.idle` para outro IDLE.
-* **Linha de visão**: o SkyMP não dá LOS no servidor; a proximidade usa mesma célula/mundo + 3 m.
+* **Linha de visão**: o SkyMP não dá LOS no servidor; a proximidade usa mesma célula/mundo + 10 m.
 * **Poção criada por alquimia** (FormID dinâmico `FF…`): o servidor não consegue ler o efeito. Use a poção pronta ou cadastre a sua em `cureItems`.
