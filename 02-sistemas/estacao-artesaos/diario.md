@@ -10,6 +10,26 @@ relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-12 — Respostas do dev e uma DLL por profissão
+
+- O dev respondeu às 18 perguntas abertas:
+  - a mão queimada sai;
+  - ação errada é só recusada;
+  - a falha final consome os materiais e mostra a dica;
+  - cancelar depois de começar perde os materiais;
+  - os tempos mínimos dobram;
+  - as receitas de Pedra da Alma entram;
+  - sai o contorno dourado das ferramentas.
+- **Catálogo:**
+  - os mods de acessórios estão dentro do pacote de armas e armaduras e serão remapeados;
+  - um tecido novo, feito no Curtidor a partir de Algodão da Tundra, vira o principal insumo das
+    receitas com tecido;
+  - todas as variantes de skooma entram com receita própria;
+  - as receitas travadas precisam ficar ativas.
+- **[ADR-0071](../../03-decisoes/ADR-0071-uma-dll-por-profissao.md):** uma DLL por profissão.
+- **Em andamento:** regras v5 e Animarium; HUD de passos e salas do Curtidor e do Alfaiate; salas
+  do Artífice e do Cozinheiro; levantamento do catálogo. A separação das DLLs vem depois das cenas.
+
 ## 2026-12-12 — HUD com passo a passo e salas conforme os desenhos
 
 - **Decisão do dev ([ADR-0070](../../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md)):**

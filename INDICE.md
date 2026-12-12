@@ -1,5 +1,6 @@
 # Índice do Acervo
 
+- [ADR-0071](03-decisoes/ADR-0071-uma-dll-por-profissao.md) — Bancadas V3 com uma DLL SKSE por profissão e biblioteca comum estática.
 - [ADR-0070](03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md) — HUD com receita e passo a passo, falha que não encerra e sala fixa conforme os desenhos das bancadas.
 - [ADR-0069](03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md) — Regras de design das bancadas V3 após a entrega reprovada: etapas mínimas, cena por receita, sem punição por clique inválido.
 
