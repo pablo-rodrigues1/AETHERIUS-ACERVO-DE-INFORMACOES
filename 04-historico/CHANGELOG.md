@@ -3,12 +3,17 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-10
+atualizado: 2026-12-11
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-11 — Foco dos depósitos bancários
+
+[Conta e tesouro](../02-sistemas/governos/correcao-digitacao-banco-2026-12-11.md) preservam rascunho/foco após atualização; consulta Northstar não bloqueia o formulário. 14 testes e dois cenários em navegador aprovados, instalado no privado fechado; teste no Skyrim pelo dev.
+
 
 ## 2026-12-10 — Doenças: máscaras, imunidade de 2 dias e morte sem cura
 

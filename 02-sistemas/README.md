@@ -134,3 +134,5 @@ flowchart LR
 **03/12 — correção visual e Guildas H1 privadas:** [Norden monocromático e base reaproveitada](guildas/privado-h1-norden-2026-12-03.md); 164 testes e ensaios nativos aprovados. Primeiro cliente sofreu crash nativo, reteste pendente; não é homologação pública.
 
 **R36 privada — 05/12:** [Propriedades unificado e oferta Addvar](expansao-dos-paineis/propriedades-unificadas-r36.md), uma residência e um comércio independentes, apresentação e compra preservadas; 204 testes e fluxo de produção com bots nativos/SQL aprovados. Público não homologado.
+
+Atualização de Governos em 11/12: [digitação dos depósitos bancários](governos/correcao-digitacao-banco-2026-12-11.md) corrigida no privado; conferência no Skyrim após reabrir pelo dev.

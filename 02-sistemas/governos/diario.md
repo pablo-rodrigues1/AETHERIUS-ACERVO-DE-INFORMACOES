@@ -10,6 +10,11 @@ relacionados: []
 
 # Diário de Governos, Jarl e castelos
 
+## 2026-12-11 — Digitação no Banco corrigida e instalada
+
+[Relato e evidências](correcao-digitacao-banco-2026-12-11.md). Restaurado foco/rascunho dos campos de conta e tesouro; consulta periódica Northstar deixa o formulário editável e mutações continuam protegidas. Três regressões reproduzidas, 14 testes aprovados e dois casos de digitação real em navegador com snapshots novos. Seis arquivos privados de apresentação aplicados com backup, jogo/servidor fechados, sem reinício ou alteração de saldos/contratos. Cadastro de Lorde solicitado preparado separadamente, preservando capital/tesouro anteriores. Validação da digitação no Skyrim fica com o dev após reabrir.
+
+
 ## 2026-12-11 — Correção da digitação no Banco iniciada
 
 Pedido explícito de corrigir os campos de depósito pessoal e de tesouro no laboratório privado. Melekyy continua responsável por Governos, fase em teste; continuidade autorizada pelo pedido atual. A inspeção encontrou retorno antecipado da tela bancária sem restaurar foco e o módulo Northstar tornando o formulário inert durante consultas periódicas. Preparar correção de apresentação/foco, testes de atualização com campo ativo e atualização suportada com o Skyrim aberto, sem alterar regras/saldos. Testes em jogo permanecem com o dev.

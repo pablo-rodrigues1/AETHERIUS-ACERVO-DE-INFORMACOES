@@ -3,7 +3,7 @@ titulo: Governos, Reis, Lords e castelos
 tipo: sistema
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-02
+atualizado: 2026-12-11
 tags: [governos, casas, bancos, northstar]
 relacionados: [iptu-privado-r24.md, diario.md, validacao-paineis-2026-12-01.md, entrega-casas-r23.md, ../../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md, ../../03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md]
 fase: em-teste
@@ -15,6 +15,10 @@ depende_de: [../residencias/README.md, ../northstar/README.md]
 
 <!-- R41-2026-12-05 -->
 **Atualização 05/12 — laboratório R41:** [regras atuais](../expansao-dos-paineis/regras-e-integracao-r41.md) e [passo a passo público](../expansao-dos-paineis/replicacao-publica-r41.md). Esta revisão é posterior à remoção/reconstrução relatada abaixo. Aplicação privada preservou cadastros/saldos/inventários; física de estandartes e mapa local continuam pendentes.
+
+## Atualização de 11/12 — digitação no banco
+
+[Correção instalada e evidências](correcao-digitacao-banco-2026-12-11.md): conta pessoal e tesouro preservam foco/rascunho durante snapshots; consultas do Northstar mantêm o formulário editável. 14 testes e dois cenários de digitação em navegador aprovados. Aplicado com Skyrim/servidor fechados; conferência no jogo após reabrir pelo dev.
 
 ## Resumo
 

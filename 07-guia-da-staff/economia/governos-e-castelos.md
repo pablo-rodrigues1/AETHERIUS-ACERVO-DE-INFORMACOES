@@ -3,7 +3,7 @@ titulo: Casas, reinos e bancos
 tipo: guia-staff
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-01
+atualizado: 2026-12-11
 tags: [staff, economia, governos]
 relacionados: [../../02-sistemas/governos/README.md]
 fonte_tecnica: [../../02-sistemas/governos/README.md]
@@ -66,3 +66,7 @@ A Staff reconhece Casas/titulares pela ponte administrativa oficial e confere o 
 ## Quer o detalhe técnico?
 
 [Regras](../../02-sistemas/governos/README.md), [testes e pendências](../../02-sistemas/governos/validacao-paineis-2026-12-01.md), [entrega](../../02-sistemas/governos/entrega-casas-r23.md). Castelos/portas continuam com [levantamento próprio](../../02-sistemas/governos/levantamento-dos-castelos.md), sem nova homologação nesta revisão.
+
+## Digitar valores no Banco — correção privada de 11/12
+
+Os campos de depósito da conta e do tesouro agora conservam o valor digitado e o foco durante as atualizações da tela. A consulta automática deixa o formulário editável; a confirmação de uma operação continua bloqueada enquanto aguarda resposta para evitar envio duplo. A correção foi instalada com o jogo fechado e passou nos testes em navegador; o dev confere a digitação no Skyrim ao reabrir. As permissões do tesouro e os saldos não foram alterados. [Detalhes](../../02-sistemas/governos/correcao-digitacao-banco-2026-12-11.md).

@@ -413,3 +413,5 @@ Documentos regularizados que ainda não tinham entrada no índice:
 - `03-decisoes/ADR-0051-comercios-privado-derivado-de-residencias.md` — Decisão privada comercial, cinco funcionários; atualização 0.3.0 autoriza paridade fiscal e revenda residencial no laboratório.
 
 - `02-sistemas/guildas/privado-h1-norden-2026-12-03.md` — Conferência H1 privada, paleta Norden, livros e limites do reteste após crash.
+
+- `02-sistemas/governos/correcao-digitacao-banco-2026-12-11.md` — Correção de digitação/foco dos depósitos de conta e tesouro, testes e limites.
