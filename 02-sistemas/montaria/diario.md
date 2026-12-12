@@ -13,6 +13,30 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-12, correção (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Feito:** a montaria foi portada para a v0.52.9 como camada local do `Servidor_Local` (`camadas/montaria`). A camada continua desligada até os mods estarem instalados.
+- **Correções:**
+  - **alforje:** guardado no personagem dono, por UUID da compra, e não no NPC. Sobrevive a morte, respawn e restart;
+  - **host:** reservado no servidor, com prazo, sessão, sequência e cavalo exato. A rotina genérica não toma mais o cavalo;
+  - **movimento:** orçamento de deslocamento pelo relógio do servidor e vínculo entre cavaleiro e cavalo. Valores provisórios: 1200/300/1800 u/s;
+  - **compra:** uma única transação no banco (pedido, débito e ledger). Não há estorno separado, e repetir o mesmo pedido não cobra de novo;
+  - **limite:** 3 por ficha, contando os cavalos mortos;
+  - **cliente:** prazo relativo (TTL), imune ao relógio do PC. A trava `Variable10` foi removida;
+  - **eventos:** limite de taxa e entrada tipada.
+- **Comandos:** `/cavalo comprar <id> [1-3]`, alforje e chamar continuam como antes.
+- **Testes:**
+  - JS e PostgreSQL 22/22;
+  - C++ 7/7 (38 asserções);
+  - regressões de SkyDeath, SkySocial e loot 122/122;
+  - addon compilado.
+- **Revisão de segurança:** sem achados críticos, altos ou médios em aberto.
+- **Pendências:**
+  - teste em jogo com 2 jogadores e os mods reais;
+  - seguir, aguardar e nome individual;
+  - combate montado, HorsePower e IED;
+  - decidir se cavalo morto libera vaga (hoje não libera).
+- **Instalação dos mods:** pablo-rodrigues1 está instalando os mods no MO2.
+
 ## 2026-12-12 (auditoria / Claude Opus 5.5 + GPT-6.3 Astra)
 - **O que foi feito:** auditoria do pacote "AETHERIUS - CAVALOS 01-12", lido como entrega de dev. Não houve integração.
 - **Testes (numa cópia):**
