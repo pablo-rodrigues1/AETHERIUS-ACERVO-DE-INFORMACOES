@@ -3,7 +3,7 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-10
+atualizado: 2026-12-12
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
@@ -63,9 +63,9 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 
 | Sistema | Fase | Responsável | Repositório | Última atualização |
 |---|---|---|---|---|
-| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | mercurius17, kdu, Melekyy (conjuração) | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) | 2026-11-18 |
+| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | mercurius17, kdu, Melekyy (conjuração) | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) com Bancadas V3 na `main`, sem ativação no host | 2026-12-12 |
 | [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); ajustes da Northstar no servidor local (ADR-0039 a ADR-0041) | 2026-12-01 |
-| [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | Bancadas V3 no servidor local e catálogos detalhados publicados; aceite em jogo pendente | 2026-12-12 |
+| [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | Bancadas V3 na `main` do GameplayCore, com integração no host e aceite em jogo pendentes | 2026-12-12 |
 | [Conjuração](gameplay-core/conjuracao.md) | em-teste | Melekyy | Documentação no acervo; código/pacote locais; oficial pendente | 2026-11-15 |
 | [UI Core](ui-core/README.md) | em-teste | mercurius17, pablo-rodrigues1 | [pablo-rodrigues1/AetheriusUI_Core](https://github.com/pablo-rodrigues1/AetheriusUI_Core) — CEF do Skyrim Platform, sem Meridian/Prisma (ADR-0037) | 2026-11-26 |
 | [AetheriusUI Northstar](northstar/README.md) | em-teste | pablo-rodrigues1 | [pablo-rodrigues1/AetheriusUI_Northstar](https://github.com/pablo-rodrigues1/AetheriusUI_Northstar) (ainda não publicado) — Norden UI, nativo-primeiro, mod único; só no ambiente local de teste | 2026-11-29 |

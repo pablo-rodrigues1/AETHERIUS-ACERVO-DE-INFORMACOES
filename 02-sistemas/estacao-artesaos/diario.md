@@ -16,9 +16,9 @@ relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v
 - As estações agora reagem com animação, efeito e som: fole, cadinho, panela, grelha, alambique, banho de tinta, têmpera e outras.
 - Os modelos de comida (Skyrim Food Expansion, versão Replacer) foram incorporados ao mod do Cozinheiro.
 - Repositório privado: https://github.com/pablo-rodrigues1/Aetherius_Workstation_System. Os mods estão na pré-release `v3.0.0-local-12-12`.
-- O GameplayCore recebeu o executor V3 em `modules/crafting-system`, com a migration 0015, pelo [PR #2](https://github.com/pablo-rodrigues1/AetheriusGameplayCore/pull/2). O PR está aberto, sem merge, e chega desligado no host.
+- O GameplayCore recebeu o executor V3 em `modules/crafting-system`, com a migration 0015, pelo [PR #2](https://github.com/pablo-rodrigues1/AetheriusGameplayCore/pull/2). O merge na `main` foi confirmado em [`c2e0b0b`](https://github.com/pablo-rodrigues1/AetheriusGameplayCore/commit/c2e0b0bbbb5145b9f3626eb9dd40ad025d491ae7). O executor continua desligado no host.
 - Permissões de redistribuição confirmadas pelo dev: Nirn Necessities (Everglaid), Xtudo e Skyrim Food Expansion (alaxouche).
-- Pendente: o aceite em jogo, a validação da migration 0015 no PostgreSQL, a integração no host e a decisão de merge.
+- Pendente: o aceite em jogo, a validação da migration 0015 no PostgreSQL e a integração no host.
 
 ## 2026-12-12 — Catálogos detalhados publicados
 

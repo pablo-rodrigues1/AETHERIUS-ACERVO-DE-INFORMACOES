@@ -3,7 +3,7 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-11
+atualizado: 2026-12-12
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
@@ -63,7 +63,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 3 · 🟢 5 · 🟡 23 · 📝 4 · ⚪ 1 · ⛔ 1
+**Visão geral:** ✅ 3 · 🟢 5 · 🟡 24 · 📝 4 · ⚪ 1 · ⛔ 1
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
@@ -88,7 +88,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir a base do F7 e homologar o registro de compras | 14/11/2026 |
 | 2 | Classes, Leveling, Inimigos e Dungeons | 🟡 | Alinhar feitiços, XP por abate e conjuração; testar no oficial | 14/11/2026 |
 | 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Interface nova no servidor de teste: bancadas com o menu do Skyrim, Artífice com ferramentas, ataduras do Alfaiate e 107 plantas no Herbalista. Ferreiro e Minerador testados em jogo; falta testar o resto | 29/11/2026 |
-| 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | As quatro bancadas estão no servidor de teste e os catálogos estão publicados. Falta o teste em jogo | 12/12/2026 |
+| 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | Testar as quatro bancadas no jogo antes da liberação no servidor oficial. | 12/12/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |
 | 5 | Durabilidade de equipamentos | 🟡 | Funciona via `/manutencao`; falta aba na interface e teste em jogo | 14/11/2026 |
 | 6 | Trade | 📝 | Estacionado: só o convite existe; falta a troca de itens/ouro | 14/11/2026 |
@@ -128,7 +128,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
-- **12/12/2026:** Bancadas dos artesãos: o pacote completo (mods, bancadas com animações e sons das estações, e modelos novos de comida) foi publicado para teste. Falta o teste em jogo. [Sistema](../02-sistemas/estacao-artesaos/README.md).
+- **12/12/2026:** O código das bancadas dos artesãos entrou na versão principal do projeto. Os seis mods estão disponíveis para teste. As bancadas continuam desligadas no servidor oficial. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 - **12/12/2026:** Bancadas dos artesãos: os catálogos de todas as receitas (Artífice, Cozinheiro, Alfaiate, Curtidor e Ferreiro) estão publicados, com o que cada uma pede e rende. [Catálogos](../02-sistemas/estacao-artesaos/catalogos/README.md).
 - **12/12/2026:** Bancadas dos artesãos: cada profissão vai ter o próprio arquivo de bancada, para poder atualizar uma sem mexer nas outras. As receitas de Pedra da Alma e todas as variantes de skooma entram. [Decisão](../03-decisoes/ADR-0071-uma-dll-por-profissao.md).
 - **12/12/2026:** Bancadas dos artesãos: a tela vai mostrar a receita e o passo a passo, e errar não encerra mais a fabricação. Cada bancada vai ficar igual ao desenho do dev. [Decisão](../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md).

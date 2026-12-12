@@ -10,12 +10,12 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
-## 2026-12-12 — PR #2: executor das Bancadas V3 (aberto, sem merge)
+## 2026-12-12 — Executor das Bancadas V3 na `main`
 
-- O [PR #2](https://github.com/pablo-rodrigues1/AetheriusGameplayCore/pull/2) leva o executor autoritativo das Bancadas V3 para `modules/crafting-system/v3`: handlers do servidor, validação, replay WASM com SHA-256, 25 catálogos com 3.874 de 4.278 receitas habilitadas, testes e documentação. Inclui também a migration `0015_gc_artificer_pending_failures`.
+- O [PR #2](https://github.com/pablo-rodrigues1/AetheriusGameplayCore/pull/2) foi incorporado à `main` em [`c2e0b0b`](https://github.com/pablo-rodrigues1/AetheriusGameplayCore/commit/c2e0b0bbbb5145b9f3626eb9dd40ad025d491ae7) por autorização do responsável pelas bancadas. O commit leva o executor autoritativo das Bancadas V3 para `modules/crafting-system/v3`: handlers do servidor, validação, replay WASM com SHA-256, 25 catálogos com 3.874 de 4.278 receitas habilitadas, testes e documentação. Inclui também a migration `0015_gc_artificer_pending_failures`.
 - O pacote é separado e chega desligado no host. A progressão continua com o governador de profissões.
 - Build, typecheck, 21 testes V3 e 17 cenários de paridade passaram. O `npm test` geral para na ausência dos exports B2, o que já acontecia na `main`.
-- Pendente: validar a migration no PostgreSQL, integrar no host e fazer o aceite em jogo antes do merge. Sistema documentado em [estacao-artesaos](../estacao-artesaos/README.md).
+- Pendente: validar a migration no PostgreSQL, integrar no host e fazer o aceite em jogo antes da ativação em produção. Sistema documentado em [estacao-artesaos](../estacao-artesaos/README.md).
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.

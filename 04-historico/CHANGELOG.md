@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-11
+atualizado: 2026-12-12
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-12 — Bancadas V3 na versão principal do GameplayCore
+
+O [PR #2](https://github.com/pablo-rodrigues1/AetheriusGameplayCore/pull/2) incorporou o executor das [bancadas](../02-sistemas/estacao-artesaos/README.md), os 25 catálogos e a migration 0015. A aplicação no banco e a ativação no host continuam pendentes.
 
 ## 2026-12-11 — Foco dos depósitos bancários
 
