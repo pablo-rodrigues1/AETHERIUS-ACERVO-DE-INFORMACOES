@@ -128,6 +128,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **12/12/2026:** Bancadas dos artesãos: a tela vai mostrar a receita e o passo a passo, e errar não encerra mais a fabricação. Cada bancada vai ficar igual ao desenho do dev. [Decisão](../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md).
 - **12/12/2026:** Bancadas dos artesãos: a receita agora só fica pronta depois das etapas obrigatórias, o servidor decide e um clique cedo demais não pune. O catálogo foi revisado. Falta deixar a sala do Artífice igual ao desenho de referência e testar em jogo. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 - **11/12/2026:** Bancadas dos artesãos: o teste da entrega foi reprovado. Duas revisões acharam a causa (ferramentas demais na mesa, peças sumindo, costura travada, comida pronta sem cozinhar). Novas regras e correção em andamento. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 - **08/12/2026:** Equipamentos visíveis entre jogadores (IED): investigação encontrou bibliotecas ausentes para recompilar; integração e testes continuam pendentes. [Estado](../02-sistemas/sincronizacao-ied/README.md).

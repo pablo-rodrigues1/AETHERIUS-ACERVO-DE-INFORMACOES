@@ -3,7 +3,7 @@ titulo: Bancada do Artífice
 tipo: sistema
 status: rascunho
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-11-30
+atualizado: 2026-12-12
 tags: [profissoes, artifice, bancada, minigame, animarium]
 relacionados: [README.md, diario.md]
 ---
@@ -19,7 +19,7 @@ Cópia da documentação local (`ESTACAO_DE_TRABALHO_ARTESAOS/artifice/BANCADA.m
 2. Abre um **menu nativo** (sem CEF) com os itens do **catálogo da profissão** (`artifice/catalogo/`).
 3. O jogador escolhe e **confirma** o item.
 4. Abre a **bancada de trabalho** em cena 3D, **exatamente** com o layout do desenho.
-5. **Sem hand holding:** nada diz ao jogador qual é a sequência. Ele descobre por conta própria, passo a passo. Lista de etapas, medidores e dicas na tela (como no exemplo 1) **não** entram.
+5. *(Substituído em 12/12/2026 pelo [ADR-0070](../../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md): o HUD mostra a receita e o passo a passo, e falhas não encerram o processo.)* **Sem hand holding:** nada diz ao jogador qual é a sequência. Ele descobre por conta própria, passo a passo. Lista de etapas, medidores e dicas na tela (como no exemplo 1) **não** entram.
 6. Fluxos **diferentes por tipo de item**, para criar complexidade e curva de aprendizado.
 
 ## 2. Objetos da bancada (layout do desenho)
@@ -42,6 +42,8 @@ Cópia da documentação local (`ESTACAO_DE_TRABALHO_ARTESAOS/artifice/BANCADA.m
 Regra: tudo com objeto existente do Skyrim, pelo mesmo princípio do Hearthcooking (puxa o mesh que o load order tiver → herda retexturas). Records/meshes exatos serão levantados no houseCARL antes da implementação.
 
 ## 3. Como "sem hand holding" funciona sem frustrar
+
+> **Substituído em 12/12/2026** pelo [ADR-0070](../../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md). Seção mantida como histórico.
 - O jogador **lê o mundo**, não barras: cor do metal (vermelho escuro → laranja → amarelo → branco = queimou), faíscas, som do martelo (agudo = frio demais), vapor e chiado no balde, brilho das brasas com o fole, metal fundido que forma película quando esfria.
 - **Regra de falha (dev, 30/11/2026):** nada é bloqueado. Se a ordem estiver errada para o tipo de item, a fabricação **falha no final** e o jogador **perde os materiais**. Recebe então uma **dica misteriosa** sobre o que errou (ex.: "O ferro lembra do frio que o feriu." para martelar frio; "Água não é amiga do que é delicado." para temperar joia). As dicas são escritas por erro, ficam no servidor e nunca revelam a sequência inteira.
 - **Autoridade e anti-cola:** a sequência correta de cada tipo fica **só no servidor**. O cliente nunca recebe o "gabarito"; envia o registro de ações (o que, onde, quando, temperatura observada) e o servidor avalia. Isso também impede extrair o fluxo do cliente.

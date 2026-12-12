@@ -11,6 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Decisões (ADRs)
 
+- [ADR-0070](ADR-0070-hud-passo-a-passo-e-sala-fixa.md) — HUD com passo a passo e sala fixa, aceito em 12/12/2026; revisa as regras 2 e 3 do ADR-0069.
 - [ADR-0069](ADR-0069-regras-de-design-bancadas-v3.md) — Regras de design das bancadas V3, aceito em 11/12/2026.
 - [ADR-0068](ADR-0068-build-fiel-e-politica-visual-ied.md) — Build fiel e política visual remota do IED, aceito em 08/12/2026; implementação bloqueada por dependências ausentes.
 

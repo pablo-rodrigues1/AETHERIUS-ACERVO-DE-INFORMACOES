@@ -10,6 +10,28 @@ relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-12 — HUD com passo a passo e salas conforme os desenhos
+
+- **Decisão do dev ([ADR-0070](../../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md)):**
+  - o canto superior esquerdo mostra a receita e o passo a passo;
+  - falhas não encerram o processo;
+  - cada sala segue o desenho do dev, com todos os objetos sempre presentes.
+
+  Isso revisa as regras 2 e 3 do ADR-0069 e substitui a regra "sem hand holding" de 30/11.
+- **Desenhos recebidos:** Artífice, Cozinheiro, Curtidor e Ferreiro. O Alfaiate não tem desenho e
+  será completado a partir das imagens da profissão.
+- **Perguntas abertas ao dev** (18 itens, entre fluxo, cenas e catálogo):
+  - o custo de um erro e as falhas terminais do ADR-0060;
+  - cancelamento e tempos mínimos;
+  - a grelha do Cozinheiro, que não está no desenho;
+  - os moldes do Curtidor;
+  - as receitas do Animarium, que estão fora do catálogo V3;
+  - os plugins ausentes (Nirn Necessities e True Northern Crowns);
+  - o substituto do tecido inexistente;
+  - as receitas sem família;
+  - as variantes de skooma e as rotas da cozinha.
+- **Próximo:** respostas do dev e depois refazer as quatro salas conforme os desenhos.
+
 ## 2026-12-12 — Regras do jogo no servidor local, realces e pausa
 
 - **Etapas 1 e 2 do plano concluídas no servidor local de testes.** As quatro bancadas sobem com SIM_VERSION 4 e protocolo de rede v2. O resultado só sai depois das etapas mínimas de cada receita: tempo de panela, forno, grelha, fermentação e destilação, cobertura e secagem no curtume, e costura das quatro bordas. Quando o pedido de finalizar chega cedo demais, o servidor o recusa sem punir (`FINISH_REFUSED`). Paridade de 4.912 pontos e 103 testes passaram.

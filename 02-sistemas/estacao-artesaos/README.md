@@ -6,15 +6,15 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1]
 repositorio: "local: C:\\Code\\Aetherius - Projects\\Professions_Workstation (sem repositório; integração pelo servidor local)"
 depende_de: [../profissoes/README.md, ../northstar/README.md]
-atualizado: 2026-12-11
+atualizado: 2026-12-12
 tags: [profissoes, artesanato, artifice, cozinheiro, alfaiate, skse, minigame, catalogo]
-relacionados: [../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md, entrega-v3-seguranca-e-teste.md, ../../03-decisoes/ADR-0066-defesa-bancadas.md, ../../03-decisoes/ADR-0065-meta-xp-profissoes.md,../../03-decisoes/ADR-0059-rebase-ferreiro-gpl.md, ../../03-decisoes/ADR-0060-politica-falha-artesaos.md, ../../03-decisoes/ADR-0061-replay-sim-registro-profissoes.md, ../../03-decisoes/ADR-0062-plugin-esl-profissoes.md, ../../03-decisoes/ADR-0063-materiais-jogo-bancadas.md, ../../03-decisoes/ADR-0064-medidores-faixa-ideal.md, diario.md, bancada-artifice.md, catalogo-artifice.md, ../../03-decisoes/ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md, ../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md]
+relacionados: [../../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md, entrega-v3-seguranca-e-teste.md, ../../03-decisoes/ADR-0066-defesa-bancadas.md, ../../03-decisoes/ADR-0065-meta-xp-profissoes.md,../../03-decisoes/ADR-0059-rebase-ferreiro-gpl.md, ../../03-decisoes/ADR-0060-politica-falha-artesaos.md, ../../03-decisoes/ADR-0061-replay-sim-registro-profissoes.md, ../../03-decisoes/ADR-0062-plugin-esl-profissoes.md, ../../03-decisoes/ADR-0063-materiais-jogo-bancadas.md, ../../03-decisoes/ADR-0064-medidores-faixa-ideal.md, diario.md, bancada-artifice.md, catalogo-artifice.md, ../../03-decisoes/ADR-0044-estacoes-de-trabalho-nativas-skse-para-artesaos.md, ../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md]
 ---
 
 # Estação de Trabalho dos Artesãos
 
 ## Resumo
-> **11/12/2026:** a entrega V3 de 07/12 foi reprovada em teste (peças fora do lugar e fluxos confusos). A redistribuição está suspensa até corrigir os achados altos de duas auditorias. Regras e plano estão no [ADR-0069](../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md) e no [diário](diario.md).
+> **11/12/2026:** a entrega V3 de 07/12 foi reprovada em teste (peças fora do lugar e fluxos confusos). A redistribuição está suspensa até corrigir os achados altos de duas auditorias. Regras e plano estão no [ADR-0069](../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md) e no [diário](diario.md). Em 12/12 o [ADR-0070](../../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md) definiu o HUD com passo a passo e as salas fixas conforme os desenhos do dev.
 
 Quatro bancadas 3D nativas V3 atendem Artífice, Cozinheiro, Alfaiate e Curtidor com DLL e sim compartilhados. O menu nativo escolhe a receita e o servidor valida e reproduz ações antes de liquidar insumos, resultado e XP. O pacote passou por testes offline; aceite em Skyrim conectado permanece pendente.
 

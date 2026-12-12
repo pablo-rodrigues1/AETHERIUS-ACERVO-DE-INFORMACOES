@@ -1,5 +1,6 @@
 # Índice do Acervo
 
+- [ADR-0070](03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md) — HUD com receita e passo a passo, falha que não encerra e sala fixa conforme os desenhos das bancadas.
 - [ADR-0069](03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md) — Regras de design das bancadas V3 após a entrega reprovada: etapas mínimas, cena por receita, sem punição por clique inválido.
 
 - [Sincronização IED](02-sistemas/sincronizacao-ied/README.md) — Investigação local; build bloqueado por dependências nativas ausentes, sem DLL adaptada.
