@@ -3,12 +3,21 @@ titulo: Diário da Estação de Trabalho dos Artesãos
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-11
+atualizado: 2026-12-12
 tags: [diario]
 relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md]
 ---
 
 # Diário da Estação de Trabalho dos Artesãos
+
+## 2026-12-12 — Regras do jogo no servidor local, realces e pausa
+
+- **Etapas 1 e 2 do plano concluídas no servidor local de testes.** As quatro bancadas sobem com SIM_VERSION 4 e protocolo de rede v2. O resultado só sai depois das etapas mínimas de cada receita: tempo de panela, forno, grelha, fermentação e destilação, cobertura e secagem no curtume, e costura das quatro bordas. Quando o pedido de finalizar chega cedo demais, o servidor o recusa sem punir (`FINISH_REFUSED`). Paridade de 4.912 pontos e 103 testes passaram.
+- **Catálogo corrigido:** 2.654 receitas habilitadas, sem receita sem família, na estação errada ou com insumo inexistente. O tecido inexistente `Update.esm|6CE001` foi trocado pela Atadura de Linho vanilla. O levantamento de fontes encontrou origem para 166 dos 168 insumos.
+- **Cenas:** realce de borda e marcador de destino no Alfaiate e no Curtidor; luz, limpeza da forja e câmera do Cozinheiro ajustadas. As DLLs isoladas compilam e os testes passam. Também foram geradas vistas gerais de cada bancada para avaliação.
+- **Pendências levantadas pelo dev:** a sala do Artífice precisa seguir o desenho obrigatório (`bancada-artifice.md`). Faltam fole, fundição, Animarium, estante com 4 moldes e aparato de costura, e há objetos que não estão no desenho. Também há um conflito a decidir: a regra "sem hand holding" de 30/11 contra o realce da próxima ferramenta da ADR-0069.
+- **Próximo:** decisão do dev sobre o conflito, refazer a sala do Artífice, build integrado da DLL, teste em jogo e revisão de segurança.
+- **Bloqueios:** a decisão sobre hand holding e os desenhos das outras bancadas dependem do dev.
 
 ## 2026-12-11 — Entrega reprovada, duas auditorias e plano de correção
 
