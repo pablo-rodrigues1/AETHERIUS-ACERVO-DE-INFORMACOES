@@ -1,5 +1,7 @@
 # Índice do Acervo
 
+- [ADR-0069](03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md) — Regras de design das bancadas V3 após a entrega reprovada: etapas mínimas, cena por receita, sem punição por clique inválido.
+
 - [Sincronização IED](02-sistemas/sincronizacao-ied/README.md) — Investigação local; build bloqueado por dependências nativas ausentes, sem DLL adaptada.
 - [Diário IED](02-sistemas/sincronizacao-ied/diario.md) — Investigação inicial, orientação do usuário e bloqueios de 08/12.
 - [Investigação IED de 08/12](02-sistemas/sincronizacao-ied/investigacao-2026-12-08.md) — Versões, preset, fontes, logs e bloqueios.

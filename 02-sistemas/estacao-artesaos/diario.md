@@ -3,12 +3,33 @@ titulo: Diário da Estação de Trabalho dos Artesãos
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-07
+atualizado: 2026-12-11
 tags: [diario]
-relacionados: [README.md]
+relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md]
 ---
 
 # Diário da Estação de Trabalho dos Artesãos
+
+## 2026-12-11 — Entrega reprovada, duas auditorias e plano de correção
+
+- O dev que testou a entrega V3 de 07/12 reprovou o resultado: peças fora do lugar e fluxos irreconhecíveis. A pasta da entrega não existe mais, então as auditorias partiram do código. O desenvolvimento local mudou para `C:\Code\Aetherius - Projects\Professions_Workstation`.
+- A auditoria do GPT-6.2 Astra registrou 0 críticos, 5 altos, 10 médios e 2 baixos. A do GPT-6.3 Astra registrou 0 críticos, 16 altos, 17 médios e 2 baixos. Ela confirmou 15 achados da primeira, elevou 2 e não refutou nenhum.
+- Principais causas:
+  - as cenas mostram ferramentas de todas as famílias, e os moldes antigos e novos se cruzam;
+  - o Curtidor descarta peças ainda em medição;
+  - a costura do Alfaiate trava depois de estender o tecido;
+  - a cozinha aprova o produto no tick zero, e o Curtidor aprova tiras com um corte de 1 cm;
+  - o traçado normal do Curtidor é punido como excesso de ações;
+  - os testes visuais montam a cena fora da DLL.
+- Duas capturas do dev (Bolsa de Alquimista e Aketon comum) viraram casos de aceite obrigatórios.
+- O servidor local compilado dos repositórios oficiais ainda não executa a V3. A integração entra por uma camada local, sem alterar os clones. O servidor de teste antigo deixou de ser usado.
+- Regras de design aprovadas no [ADR-0069](../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md). O plano tem cinco etapas, com 1, 3 e 4 em paralelo:
+  1. base no servidor local;
+  2. regras do jogo;
+  3. cena e fluxo;
+  4. catálogo;
+  5. aceite em jogo e revisão de segurança.
+- Bloqueio: redistribuição suspensa até zerar os achados altos.
 
 ## 2026-12-07 — Entrega autossuficiente e travas
 

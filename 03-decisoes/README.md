@@ -3,7 +3,7 @@ titulo: "Decisões (ADRs)"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-08
+atualizado: 2026-12-11
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
@@ -11,6 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Decisões (ADRs)
 
+- [ADR-0069](ADR-0069-regras-de-design-bancadas-v3.md) — Regras de design das bancadas V3, aceito em 11/12/2026.
 - [ADR-0068](ADR-0068-build-fiel-e-politica-visual-ied.md) — Build fiel e política visual remota do IED, aceito em 08/12/2026; implementação bloqueada por dependências ausentes.
 
 - [ADR-0035](ADR-0035-jorrvaskr-e-skyforge-por-filiacao.md) — Jorrvaskr, baús e Skyforge por filiação, aceito em 24/11/2026.

@@ -3,7 +3,7 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-10
+atualizado: 2026-12-11
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
@@ -63,11 +63,12 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 3 · 🟢 5 · 🟡 22 · 📝 4 · ⚪ 1 · ⛔ 1
+**Visão geral:** ✅ 3 · 🟢 5 · 🟡 23 · 📝 4 · ⚪ 1 · ⛔ 1
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
 - **Profissões:** nova interface; depois, testes dentro do jogo.
+- **Bancadas dos artesãos:** arrumar as quatro bancadas (Artífice, Cozinheiro, Alfaiate, Curtidor) depois do teste reprovado.
 
 ## Infraestrutura
 
@@ -87,6 +88,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir a base do F7 e homologar o registro de compras | 14/11/2026 |
 | 2 | Classes, Leveling, Inimigos e Dungeons | 🟡 | Alinhar feitiços, XP por abate e conjuração; testar no oficial | 14/11/2026 |
 | 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Interface nova no servidor de teste: bancadas com o menu do Skyrim, Artífice com ferramentas, ataduras do Alfaiate e 107 plantas no Herbalista. Ferreiro e Minerador testados em jogo; falta testar o resto | 29/11/2026 |
+| 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | O teste reprovou: peças fora do lugar e passos confusos. Estamos arrumando as quatro bancadas e o catálogo; depois, teste no servidor local | 11/12/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |
 | 5 | Durabilidade de equipamentos | 🟡 | Funciona via `/manutencao`; falta aba na interface e teste em jogo | 14/11/2026 |
 | 6 | Trade | 📝 | Estacionado: só o convite existe; falta a troca de itens/ouro | 14/11/2026 |
@@ -126,6 +128,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **11/12/2026:** Bancadas dos artesãos: o teste da entrega foi reprovado. Duas revisões acharam a causa (ferramentas demais na mesa, peças sumindo, costura travada, comida pronta sem cozinhar). Novas regras e correção em andamento. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 - **08/12/2026:** Equipamentos visíveis entre jogadores (IED): investigação encontrou bibliotecas ausentes para recompilar; integração e testes continuam pendentes. [Estado](../02-sistemas/sincronizacao-ied/README.md).
 - **07/12/2026:** Edição Integral do Regulamento de Guerras publicada com orientações para a Staff e para quem for desenvolver o sistema. [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md).
 - **07/12/2026:** A tela exibida depois de clicar em Jogar usa o visual do launcher e mantém a música pausada durante a abertura. [Launcher](../02-sistemas/launcher/README.md).
@@ -135,7 +138,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **02/12/2026:** Laboratório privado anterior removido para liberar espaço; fontes preservados e guia de Reis/Lordes entregue. Novo laboratório e Comércios derivado de Residências solicitados.
 - **01/12/2026:** Pelagens dos lobisomens especificadas: escolha permanente na tela Sobrenatural; Branca da Primeira Besta e Preta de líderes Alfa só pela staff. Ainda não estão implementadas. [Demanda](../02-sistemas/sobrenatural/demanda-pelagens-lobisomem.md).
 - **01/12/2026 (noite):** Cavalos: **alforje** (tecla Y, os itens ficam salvos) e **chamar o cavalo** (segurar Y). Tudo no servidor de teste, com roteiro pronto para o Mercurius testar.
-- **01/12/2026 (tarde):** Cavalos: compra com ouro (`/cavalo lista` e `/cavalo comprar`), com 30 cavalos, entre eles unicórnios, zebra e cavalos míticos do mod Witcher Horse Expansion. Tudo no servidor de teste; os preços ainda vão ser definidos.
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento
