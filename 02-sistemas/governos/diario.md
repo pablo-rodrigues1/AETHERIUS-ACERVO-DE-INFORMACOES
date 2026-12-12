@@ -3,12 +3,17 @@ titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-05
+atualizado: 2026-12-11
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Governos, Jarl e castelos
+
+## 2026-12-11 — Correção da digitação no Banco iniciada
+
+Pedido explícito de corrigir os campos de depósito pessoal e de tesouro no laboratório privado. Melekyy continua responsável por Governos, fase em teste; continuidade autorizada pelo pedido atual. A inspeção encontrou retorno antecipado da tela bancária sem restaurar foco e o módulo Northstar tornando o formulário inert durante consultas periódicas. Preparar correção de apresentação/foco, testes de atualização com campo ativo e atualização suportada com o Skyrim aberto, sem alterar regras/saldos. Testes em jogo permanecem com o dev.
+
 
 <!-- R41-2026-12-05 -->
 ## 2026-12-05 — Casas R41 no laboratório reconstruído
