@@ -3,7 +3,7 @@ titulo: "Decisões (ADRs)"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-11
+atualizado: 2026-12-12
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
@@ -11,6 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Decisões (ADRs)
 
+- [ADR-0072](ADR-0072-contagio-passivo-um-vinculo-por-alvo.md) — Contágio passivo das doenças com um vínculo por alvo e templos como única zona segura, aceito em 12/12/2026.
 - [ADR-0071](ADR-0071-uma-dll-por-profissao.md) — Uma DLL por profissão nas bancadas V3, aceito em 12/12/2026.
 - [ADR-0070](ADR-0070-hud-passo-a-passo-e-sala-fixa.md) — HUD com passo a passo e sala fixa, aceito em 12/12/2026; revisa as regras 2 e 3 do ADR-0069.
 - [ADR-0069](ADR-0069-regras-de-design-bancadas-v3.md) — Regras de design das bancadas V3, aceito em 11/12/2026.

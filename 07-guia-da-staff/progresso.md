@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**12/12 — [Doenças](doencas.md):** a revisão achou problemas. O jogador podia burlar a perda de status, a cura podia funcionar sem gastar a poção e o contágio por proximidade pesaria no servidor. O contágio continua, mas cada pessoa só tem uma chance por encontro, com limite de vítimas por doente. Dentro dos templos dos deuses ninguém pega doença. As correções começaram, e as doenças ainda não vão para o oficial.
+
 **12/12 — [Cavalos](perguntas-frequentes/cavalos.md):** a revisão da entrega achou problemas. Os itens do alforje somem quando o cavalo morre, outro jogador pode tomar o controle do cavalo e a compra pode perder ouro. Ainda faltam os comandos seguir e aguardar, o nome do cavalo e a sela visível para todos. A correção começou, e os cavalos ainda não vão para o oficial.
 
 **10/12 — [Doenças](doencas.md):** vampiros, lobisomens e bruxas passam doença (50%), doentes passam para quem fica perto (30%). Vida, Magia e Vigor caem para 80%, 60%, 40% e 20% com o tempo, e cada doença tem a sua cura (Poção de Curar Doença, Goodberry ou Medicina de Sathare), que dá 2 dias de imunidade. Máscara baixa o contágio para 10% e morrer não cura. Testado no servidor privado; pacote pronto para o dev.
@@ -76,7 +78,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
-| [Doenças](doencas.md) | 🟡 Em andamento | Testado no privado; instalar no oficial e testar com dois jogadores. | 10/12/2026 |
+| [Doenças](doencas.md) | 🟡 Em andamento | Corrigindo os problemas da revisão antes de ir para o oficial. | 12/12/2026 |
 | [Equipamentos visíveis entre jogadores (IED)](../02-sistemas/sincronizacao-ied/README.md) | ⛔ Travado | Obter as bibliotecas necessárias para recompilar o mod. | 08/12/2026 |
 | Launcher do servidor | 🟢 | Testar o login e a instalação com o ambiente oficial. | 07/12/2026 |
 | Integração Launcher + Mod Organizer 2 | ✅ | — | 11/09/2026 |

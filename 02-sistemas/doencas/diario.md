@@ -2,8 +2,8 @@
 titulo: Diário do Sistema de Doenças
 tipo: historico
 status: ativo
-responsaveis: [Melekyy]
-atualizado: 2026-12-09
+responsaveis: [Melekyy, pablo-rodrigues1]
+atualizado: 2026-12-12
 tags: [diario, doencas]
 relacionados: [README.md]
 ---
@@ -12,6 +12,20 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-12 (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Responsável:** pablo-rodrigues1 passou a atuar no sistema e assumiu a responsabilidade pelas correções, a pedido do dono. Objetivo: corrigir os problemas da auditoria e integrar no servidor local de testes.
+- **Feito:** auditoria da entrega 1.0.0. Os 61 testes e as 87 verificações passam, mas a entrega foi **reprovada para o oficial** por 6 problemas altos:
+  - teto de status aplicado só no cliente;
+  - cura sem consumo confirmado e possível em fantasma;
+  - golpe recusado que infecta;
+  - erro de leitura que apaga a doença;
+  - doença sem cura quando falta um plugin.
+
+  Benchmark sintético da varredura: até 110 ms com 500 jogadores numa sala.
+- **Decisões:** [ADR-0072](../../03-decisoes/ADR-0072-contagio-passivo-um-vinculo-por-alvo.md) — contágio passivo com um vínculo por alvo, sorteio único, cota de 3 vítimas por fonte a cada 10 min, até a 2ª geração, e templos de divindades como única zona segura. Também aprovadas a cura confirmada pelo servidor, o status no servidor, a persistência com três estados e a memória com prazo de expiração. Vampiros imunes a doença, conforme o Codex das Pragas (IV.8), como opção ligada por padrão, ainda aguardando confirmação do dono.
+- **Próximo:** implementar as correções como camada do servidor local de testes, levantar a lista de templos no load order e testar em jogo.
+- **Bloqueios:** nenhum. Não instalar no oficial até a nova revisão.
 
 ## 2026-12-10 (noite) (Melekyy / Claude)
 - **Feito:** imunidade após a cura passa de 30 min para 2 dias (48 h, tempo real); depois disso o contato volta a sortear. Morte (caído, fantasma, renascer) não tira a doença nem a perda de status: o cliente reaplica a perda se o jogo zerar os modificadores. Qualquer máscara (no saudável ou no doente) baixa o contágio para 10%; ferramenta `tools/scan-mascaras.cjs` lista as máscaras do load order. 61 testes e 87 verificações aprovados.

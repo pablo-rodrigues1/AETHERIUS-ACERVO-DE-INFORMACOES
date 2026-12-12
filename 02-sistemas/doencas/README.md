@@ -2,11 +2,11 @@
 titulo: Sistema de Doenças
 tipo: sistema
 status: ativo
-fase: em-teste
-responsaveis: [Melekyy]
+fase: em-desenvolvimento
+responsaveis: [Melekyy, pablo-rodrigues1]
 repositorio: "pacote: Aetherius-Doencas-SkyMP.zip → server/systems/aetherius-doencas"
 depende_de: [../sobrenatural/README.md]
-atualizado: 2026-12-10
+atualizado: 2026-12-12
 tags: [doencas, skymp, contagio, pocoes, sobrenatural]
 relacionados: [instalacao.md, guia-dev.md, diario.md, ../../07-guia-da-staff/doencas.md, ../sobrenatural/decisoes.md]
 ---
@@ -14,6 +14,8 @@ relacionados: [instalacao.md, guia-dev.md, diario.md, ../../07-guia-da-staff/doe
 # Sistema de Doenças
 
 ## Resumo
+> **12/12/2026:** auditoria reprovou a entrega 1.0.0 para o oficial; correções em andamento conforme o [ADR-0072](../../03-decisoes/ADR-0072-contagio-passivo-um-vinculo-por-alvo.md). O contágio descrito abaixo vai mudar para "um vínculo por alvo" com templos como única zona segura.
+
 Três doenças contagiosas do Aetherius RP para o SkyMP, passadas **de jogador sobrenatural para jogador comum** e depois entre jogadores. Cada uma reduz Vida/Magia/Vigor máximos com o tempo, deixa uma regeneração 50% mais lenta e tem um sintoma visível e audível por quem está perto. Cada doença tem a sua própria cura.
 
 | Doença | Fonte | Sintoma (a cada 3 min) | Efeito próprio | Única cura |
