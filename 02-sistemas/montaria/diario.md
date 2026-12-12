@@ -13,6 +13,20 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-12, mods consolidados (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Feito:** os mods de cavalo foram reunidos num único mod do MO2, `AETHERIUS - CAVALOS`, por enquanto só no perfil Qualidade. Os 6 mods originais continuam guardados e desligados.
+- **Plugins:** `Horsepower.esp`, `Horsepower_Fall_Damage.esp` e `AETHERIUS - CAVALOS.esp`, nesta ordem, iguais no cliente e no servidor.
+  - O `AETHERIUS - CAVALOS.esp` é um ESL que junta Witcher Horses 2.0, Simplest Horses (do patch CTD), o patch Witcher-Simplest, o patch do Stendarr Rising e o Horse Flickering Mane Fix.
+  - O HorsePower ficou separado porque a DLL dele procura o plugin pelo nome.
+- **Configs do Kdu:** aplicadas (tecla do Simplest Horses desligada).
+- **Servidor local:** camada ligada, os 30 cavalos do catálogo resolvem no ESP novo e os testes deram 23/23.
+- **Pandora:** não dá para gerar um output só dos cavalos. O HorsePower também altera `defaultmale`, `defaultfemale` e os arquivos gerais de animação, que os outputs atuais já geram. A proposta é um output completo combinado, isolado no perfil Qualidade, e aguarda decisão.
+- **Pendências:**
+  - Pandora;
+  - CBPC, que não está instalado e é dependência do IED Horse Gear;
+  - Witcher instalado com ENB Light;
+  - teste em jogo (com um jogo novo).
+
 ## 2026-12-12, correção (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Feito:** a montaria foi portada para a v0.52.9 como camada local do `Servidor_Local` (`camadas/montaria`). A camada continua desligada até os mods estarem instalados.
 - **Correções:**
