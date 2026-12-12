@@ -13,6 +13,24 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-12, Pandora e inventário (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Pandora para os testes locais:** foi gerado o output combinado `AETHERIUS - CAVALOS - Pandora QUALIDADE`, com o combate C10 do Hotfix v0.52.8 mais o HorsePower.
+  - Fica só no perfil Qualidade e só 5 arquivos diferem do Hotfix (os de cavalo e de personagem que o HorsePower altera).
+  - O combate foi conferido arquivo por arquivo contra o ZIP oficial.
+- **Incidente:** na primeira geração, o MO2 gravou 66 arquivos dentro do mod do Combat Hotfix. Eles foram restaurados do ZIP oficial, com todos os hashes conferidos.
+- **Lição:** o Pandora precisa ser gerado sem os provedores concorrentes ativos. O passo a passo para o oficial foi escrito para o dev que integrar (`Montaria/PANDORA-OFICIAL.md` no projeto local). O dev do oficial precisa regenerar o Pandora com o `hpmhr` incluído.
+- **Decisões:**
+  - ENB Light mantido;
+  - CBPC não será usado, só itens estáticos do IED, cujos 17 nós de fixação existem nos esqueletos.
+- **Inventário do Witcher Horse:** 61 cavalos novos e 35 vanilla com visual alterado. 26 já estão no catálogo de venda.
+  - HP e Stamina são praticamente iguais em todos (289 e 106).
+  - Só os dois Unicórnios são mais fortes (562 e 148).
+  - A categorização aguarda decisão.
+- **Pendente:**
+  - teste em jogo (ataque montado com personagem masculino e feminino, sem regressão do combate);
+  - categorias;
+  - task de mudança do sistema.
+
 ## 2026-12-12, mods consolidados (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Feito:** os mods de cavalo foram reunidos num único mod do MO2, `AETHERIUS - CAVALOS`, por enquanto só no perfil Qualidade. Os 6 mods originais continuam guardados e desligados.
 - **Plugins:** `Horsepower.esp`, `Horsepower_Fall_Damage.esp` e `AETHERIUS - CAVALOS.esp`, nesta ordem, iguais no cliente e no servidor.
