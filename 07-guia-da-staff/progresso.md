@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**12/12 — [Cavalos](perguntas-frequentes/cavalos.md):** a revisão da entrega achou problemas. Os itens do alforje somem quando o cavalo morre, outro jogador pode tomar o controle do cavalo e a compra pode perder ouro. Ainda faltam os comandos seguir e aguardar, o nome do cavalo e a sela visível para todos. A correção começou, e os cavalos ainda não vão para o oficial.
+
 **10/12 — [Doenças](doencas.md):** vampiros, lobisomens e bruxas passam doença (50%), doentes passam para quem fica perto (30%). Vida, Magia e Vigor caem para 80%, 60%, 40% e 20% com o tempo, e cada doença tem a sua cura (Poção de Curar Doença, Goodberry ou Medicina de Sathare), que dá 2 dias de imunidade. Máscara baixa o contágio para 10% e morrer não cura. Testado no servidor privado; pacote pronto para o dev.
 
 **08/12 — [Guarda](../02-sistemas/profissoes/entrega-guarda.md):** no teste local, dá para montar guarda e fazer patrulhas nas nove capitais. O reino define o salário de cada guarda. A integração com o servidor oficial está pendente.
@@ -107,7 +109,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | Lobisomem sincronizado | 🟢 | Visto em jogo, com grito, coração e tela vermelha; falta teste com 2 jogadores e aplicar no oficial | 14/11/2026 |
 | [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Pelagens individuais foram especificadas; falta desenvolver e testar com dois jogadores | 01/12/2026 |
 | [Olhar dos jogadores (head tracking)](perguntas-frequentes/olhar-dos-jogadores.md) | 🟡 | Feito no servidor de teste: todo mundo vê para onde cada um olha (câmera, pessoas e até o vazio), sem encarar quem chega perto. Corrigido em 17/11: o boneco girava o corpo inteiro em vez de só a cabeça. Corrigido em 01/12: quem estava olhando para algo podia ficar congelado para os outros (em Whiterun, por exemplo); a DLL e o script novos vão juntos. Falta teste com 2 jogadores | 01/12/2026 |
-| [Cavalos (montaria)](perguntas-frequentes/cavalos.md) | 🟡 | Feito no servidor de teste: "E" no cavalo monta, quem monta controla o cavalo e todos veem a pessoa na sela; cavalo com dono só aceita o dono. Agora dá para **comprar cavalos com ouro** (`/cavalo comprar`), com 30 cavalos, incluindo unicórnios e cavalos míticos (preços provisórios). Falta testar em jogo com 2 jogadores | 01/12/2026 |
+| [Cavalos (montaria)](perguntas-frequentes/cavalos.md) | 🟡 | A revisão de 12/12 achou falhas: os itens do alforje somem se o cavalo morrer, outro jogador pode tomar o cavalo e a compra pode perder ouro. As correções estão em andamento; depois vem o teste com 2 jogadores | 12/12/2026 |
 | [Ocarina (só música)](../02-sistemas/ocarina/README.md) | 🟡 | Item novo: tocar notas e músicas da Zelda, sem poderes; falta testar em jogo | 14/11/2026 |
 | [Sons nas telas](../02-sistemas/sons-das-telas/README.md) | 🟡 | Todas as nossas telas fazem barulho, só com sons do próprio Skyrim: clique, fechar, abas, moedas na compra, folhear páginas, pegar e soltar itens no baú e no refino, barras e atalhos de teclado. A criação de personagem precisa da DLL nova; falta ouvir em jogo | 20/11/2026 |
 | [Túnica do Herói](../02-sistemas/tunica-do-heroi/README.md) | 🟡 | Roupas para o alfaiate, gorro mostrando o cabelo; falta testar e colar as receitas | 14/11/2026 |

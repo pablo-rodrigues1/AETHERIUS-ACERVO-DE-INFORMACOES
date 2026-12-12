@@ -3,10 +3,10 @@ titulo: Montaria sincronizada (cavalos)
 tipo: sistema
 status: rascunho
 fase: em-desenvolvimento
-responsaveis: [kdu, mercurius17]
+responsaveis: [kdu, mercurius17, pablo-rodrigues1]
 repositorio: "pacote separado: patch sobre aetherius-server v0.38 (ainda não integrado ao oficial)"
 depende_de: [../sincronizacao-de-npcs/README.md]
-atualizado: 2026-12-01
+atualizado: 2026-12-12
 tags: [multiplayer, cavalos, montaria, host, servidor, cliente]
 relacionados: [diario.md, ../olhar-sincronizado/README.md, ../../07-guia-da-staff/perguntas-frequentes/cavalos.md]
 ---
@@ -99,6 +99,7 @@ sequenceDiagram
 Ver [`diario.md`](diario.md).
 
 ## Pendências conhecidas
+- **Auditoria de 12/12 ([diário](diario.md)): integração bloqueada.** O alforje perde os itens quando o cavalo renasce, há falhas no host, na compra e no limite, e o patch não aplica na v0.52.9. A correção foi assumida em 12/12 pela equipe de pablo-rodrigues1 e entra por uma camada local do `Servidor_Local`.
 - Teste em jogo com 2 jogadores, sobretudo o boneco remoto montando via `cavalo.activate(boneco)`.
 - Mods de cavalo (avaliados em 01/12; instalados só no perfil de teste e no servidor local):
   - **Witcher Horse Expansion:** pronto para teste. O .esp vai no servidor e no cliente.

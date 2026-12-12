@@ -3,7 +3,7 @@ titulo: Diário da Montaria sincronizada
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-12-01
+atualizado: 2026-12-12
 tags: [diario]
 relacionados: [README.md]
 ---
@@ -12,6 +12,35 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-12 (auditoria / Claude Opus 5.5 + GPT-6.3 Astra)
+- **O que foi feito:** auditoria do pacote "AETHERIUS - CAVALOS 01-12", lido como entrega de dev. Não houve integração.
+- **Testes (numa cópia):**
+  - JS 21/21;
+  - C++ `[AetheriusMount]` 3/3.
+- **O patch não aplica no servidor atual (v0.52.9):** falha em `PropertyBindingFactory.cpp` e `MpObjectReference.cpp`. Precisa ser portado.
+- **Achado crítico:** o alforje é o inventário do próprio NPC. Quando o cavalo morre e renasce, `MpActor::RespawnWithDelay` apaga tudo que não tem `SweetCantDrop`, e os itens guardados somem. O alforje precisa de um armazenamento próprio, ligado ao id da montaria.
+- **Achados altos:**
+  - outro jogador toma o host depois de 2 s sem movimento, sem checar dono nem reserva;
+  - a reserva aceita cavalo distante, e o evento "desci" não confere qual cavalo;
+  - não há limite de velocidade por tempo para a montaria;
+  - a permissão do alforje (`aetheriusAlforje`) nunca é revogada, e um erro ao ler o dono deixa o cavalo livre;
+  - a compra cobra antes de criar o cavalo, e o estorno anuncia sucesso mesmo quando falha;
+  - o limite de 3 é burlável com um cavalo morto;
+  - o serviço vende mesmo sem o C++.
+- **Achados médios:**
+  - a trava `Variable10` pode ficar presa;
+  - os eventos não têm limite de taxa;
+  - "comprar" sem nome cobra 1000.
+- **Ainda não entregue em relação ao pedido:**
+  - seguir e aguardar;
+  - nome individual;
+  - combate montado validado no servidor;
+  - sela e alforje visíveis via IED;
+  - HorsePower com o Pandora.
+- **Olhar:** o JS de correção do pacote envia `Variable07 = 1`, mas o código atual já usa `Variable05` e espera o sinal `4243`. Não aplicar esse JS.
+- **Decisão:** a integração fica bloqueada até os achados crítico e altos serem corrigidos. Depois vêm nova auditoria e o teste com 2 jogadores.
+- **Quem corrige:** pablo-rodrigues1 passou a atuar no sistema em 12/12. O objetivo é corrigir os achados e portar a montaria para a v0.52.9 por uma camada local do `Servidor_Local` (orquestração do Claude, execução do GPT-6.3 Astra). Os mods de cavalo vão ser instalados no MO2 pelo próprio pablo-rodrigues1. Recomenda-se combinar a divisão do trabalho com o kdu e o mercurius17.
 
 ## 2026-12-01, noite (kdu / Claude Opus 5.5)
 - **Pedido do kdu:** resolver o inventário do cavalo e deixar tudo pronto para o Mercurius.

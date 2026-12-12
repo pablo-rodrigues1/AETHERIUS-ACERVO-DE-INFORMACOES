@@ -72,7 +72,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Sobrenatural (Maldições)](sobrenatural/README.md) | em-teste | pablo-rodrigues1, kdu | Entrega_Sobrenatural_21_11 e correções de 25/11 pendem de integração/testes oficiais; [pelagens individuais](sobrenatural/demanda-pelagens-lobisomem.md) especificadas em 01/12, ainda sem código | 2026-12-01 |
 | [Lobisomem sincronizado](lobisomem/README.md) | em-teste | kdu | pacote separado (patches sobre aetherius-server v0.38) | 2026-11-14 |
 | [Olhar sincronizado](olhar-sincronizado/README.md) | em-teste | kdu | kit de teste local (gamemode/olhar-service.js) | 2026-12-01 |
-| [Montaria sincronizada (cavalos)](montaria/README.md) | em-desenvolvimento | kdu, mercurius17 | pacote separado (patch C++ + gamemode sobre aetherius-server v0.38) | 2026-12-01 |
+| [Montaria sincronizada (cavalos)](montaria/README.md) | em-desenvolvimento | kdu, mercurius17, pablo-rodrigues1 | pacote separado (patch C++ + gamemode sobre aetherius-server v0.38); auditoria 12/12 bloqueou a integração, correção em andamento | 2026-12-12 |
 | [Ocarina (só música)](ocarina/README.md) | em-teste | kdu | pacote separado (mod + patch sobre aetherius-server v0.38) | 2026-11-14 |
 | [Sons nas telas](sons-das-telas/README.md) | em-teste | kdu | pacote separado (patch sobre aetherius-client v0.38) | 2026-11-20 |
 | [Túnica do Herói](tunica-do-heroi/README.md) | em-teste | kdu | pacote separado (mod com plugin próprio) | 2026-11-14 |

@@ -3,13 +3,15 @@ titulo: Cavalos no servidor
 tipo: guia-staff
 status: rascunho
 responsaveis: [kdu]
-atualizado: 2026-12-01
+atualizado: 2026-12-12
 tags: [staff, cavalos, montaria]
 fonte_tecnica: [../../02-sistemas/montaria/README.md]
 relacionados: [../progresso.md]
 ---
 
 # Cavalos no servidor
+
+> **Aviso (12/12):** a revisão achou problemas, e os cavalos ainda não vão para o servidor oficial. Os itens guardados no alforje sumiriam se o cavalo morresse, e outro jogador poderia tomar o controle do cavalo. A correção está em andamento.
 
 ## O que mudou
 Antes, apertar "E" num cavalo não fazia nada. Quando alguém conseguia montar, o cavalo era puxado de volta, e os outros jogadores não viam a pessoa montada.
