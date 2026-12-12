@@ -23,7 +23,7 @@ Cada artesão só abre e vê as receitas da própria profissão. Se um **Ferreir
 - **Criar o item comum (Artesanato):** é pensado para ser acessível. Subir de rank libera materiais melhores, **não** deixa o minigame mais difícil.
   - **Ferreiro:** 4 etapas (*Aquecer Forja → Derreter Metal → Moldar Metal → Resfriar*).
   - **Curtidor:** transformar pele em couro (`3 peles → 1 couro`) não tem minigame; fazer armadura tem 4 etapas (*Preparar Mesa → Construir Molde → Costura → Retoques*).
-  - **Cozinheiro:** agora inclui também tudo que era do antigo **Cervejeiro** (vinhos, hidroméis, bebidas fortes e, no Mestre, Skooma ilegal — esta última sem bônus de economia ou duplicação).
+  - **Cozinheiro:** agora inclui também tudo que era do antigo **Cervejeiro** (vinhos, hidroméis, bebidas fortes e, no Mestre, Skooma, ilegal só no RP — esta última sem bônus de economia ou duplicação).
 - **Melhorar o item pronto (Refino — planejamento):** exclusivo de **Ferreiro** e **Curtidor**. É aqui que ficam a dificuldade e o risco.
 
 ### 3. Como funciona o Refino (Tier I, II e III)
@@ -68,6 +68,14 @@ Cada artesão só abre e vê as receitas da própria profissão. Se um **Ferreir
 ## O que a Staff pode e não pode fazer
 - **Pode:** orientar sobre receitas, bancadas separadas e lembrar que Encantador está fora do Alpha.
 - **Não pode:** liberar itens culturais de Mestre se estiverem bloqueados globalmente, nem devolver materiais perdidos em falha normal de refino.
+
+## Catálogos de receitas
+
+A lista completa do que cada profissão fabrica, por grau, com o que cada receita pede e rende, está nos [catálogos detalhados](../../02-sistemas/estacao-artesaos/catalogos/README.md).
+
+- O **Tecido de Algodão da Tundra** é feito no **Alfaiate**: 3 Algodões da Tundra viram 1 tecido. As peças de couro continuam pedindo pele e couro.
+- A **Skooma** é ilegal só no RP. O jogo não bloqueia a receita, mas ela exige Cozinheiro Mestre e o alambique.
+- O teste em jogo ainda está pendente, então valores podem mudar.
 
 ## Quer o detalhe técnico?
 Veja [Sistema de Artesanato](../../02-sistemas/profissoes/artesanato.md) e [Refino e Encantamento](../../02-sistemas/profissoes/refino-e-encantamento.md).

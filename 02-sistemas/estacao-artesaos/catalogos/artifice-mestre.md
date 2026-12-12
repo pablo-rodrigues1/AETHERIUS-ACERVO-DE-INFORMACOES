@@ -1,0 +1,58 @@
+---
+titulo: Catálogo do Artífice — Mestre
+tipo: referencia
+status: ativo
+responsaveis: [pablo-rodrigues1]
+atualizado: 2026-12-12
+tags: [profissoes, artesanato, catalogo, artifice, mestre]
+relacionados: [../README.md, ../../../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md]
+---
+
+# Catálogo do Artífice — Mestre
+
+## Resumo
+
+Este arquivo contém 36 de 36 receitas do Artífice no grau Mestre; o catálogo completo do grau tem 33 habilitadas e 3 bloqueadas. Os nomes dos produtos vêm do campo localizado dos registros da load order, com o nome da proposta como fallback.
+
+<!-- Gerado por docs/catalogo/acervo/gerar_acervo.py; não editar manualmente. -->
+
+## Receitas
+
+| Receita (nome localizado) | Produto (plugin\|FormID · EditorID) | Insumos | Alternativas | Rende | Família/fluxo da bancada | Situação | ID da receita |
+|---|---|---|---|---:|---|---|---|
+| Amber Arrow | ccBGSSSE025-AdvDSGS.esm\|000BEC · ccBGSSSE025_AmberArrow | 1 × Refined Amber; 1 × Lenha | — | 24 × Amber Arrow | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.cc-amber.cc-bgssse025-amber-arrow |
+| Amuleto Nórdico Antigo | Skyrim.esm\|0CC842 · AncientNordAmulet | — | — | 1 × Amuleto Nórdico Antigo | joalheria; estação Skyrim.esm\|088105 · CraftingSmithingForge | Bloqueada: insumos ainda não definidos | artificer.nordic.ancient-nord-amulet |
+| Crown Of The First Men | AETHERIUS - Armor and Weapons Pack.esp\|00153F · COTNYsgramor | 2 × Lingote de Prata; 1 × Lingote de Coríndon | — | 1 × Crown Of The First Men | joalheria; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.jewelry.cotnysgramor |
+| Crown of the Night King | AETHERIUS - Armor and Weapons Pack.esp\|001550 · COTNHarkon | 2 × Lingote de Prata; 1 × Lingote de Coríndon | — | 1 × Crown of the Night King | joalheria; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.jewelry.cotnharkon |
+| Crown of the Wolf Queen | AETHERIUS - Armor and Weapons Pack.esp\|00154C · COTNWolfQueen | 2 × Lingote de Prata; 1 × Lingote de Coríndon | — | 1 × Crown of the Wolf Queen | joalheria; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.jewelry.cotnwolfqueen |
+| Diadem of Eternal Night | AETHERIUS - Armor and Weapons Pack.esp\|001551 · COTNSerana | 2 × Lingote de Prata; 1 × Lingote de Coríndon | — | 1 × Diadem of Eternal Night | joalheria; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.jewelry.cotnserana |
+| Dwarven Sphere Centurion Arrow | Skyrim.esm\|07B932 · DwarvenSphereArrow | 1 × Lenha; 1 × Lingote de Metal Enânico | — | 1 × Dwarven Sphere Centurion Arrow | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dwarven-sphere-arrow |
+| Dwemer Bolt | Skyrim.esm\|07B935 · DwarvenSphereBolt01 | 1 × Lenha; 1 × Lingote de Metal Enânico | — | 1 × Dwemer Bolt | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dwarven-sphere-bolt01 |
+| Dwemer Bolt | Skyrim.esm\|10EC8C · DwarvenSphereBolt02 | 1 × Lenha; 1 × Lingote de Metal Enânico | — | 1 × Dwemer Bolt | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dwarven-sphere-bolt02 |
+| Flecha de Stalhrim | Dragonborn.esm\|026239 · DLC2StalhrimArrow | 1 × Lenha; 1 × Stalhrim | — | 24 × Flecha de Stalhrim | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.stalhrim.dlc2-stalhrim-arrow |
+| Flecha do Herói Nórdico | Skyrim.esm\|0EAFDF · NordHeroArrow | 24 × Flecha Nórdica Antiga; 1 × Lingote de Aço | — | 24 × Flecha do Herói Nórdico | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.draugr.nord-hero-arrow |
+| Flecha Enânica | Skyrim.esm\|0139BC · DwarvenArrow | 1 × Lenha; 1 × Lingote de Metal Enânico | — | 24 × Flecha Enânica | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dwarven-arrow |
+| Flecha Nórdica | Dragonborn.esm\|02623B · DLC2NordicArrow | 1 × Lingote de Aço; 1 × Lingote de Mercúrio; 1 × Lenha | — | 24 × Flecha Nórdica | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.nordic.dlc2-nordic-arrow |
+| Flecha Nórdica Antiga | Skyrim.esm\|034182 · DraugrArrow | 1 × Lingote de Aço; 1 × Lenha; 1 × Osso de Dragão | — | 24 × Flecha Nórdica Antiga | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.draugr.draugr-arrow |
+| Flecha Nórdica Antiga | Skyrim Revamped - Complete Enemy Overhaul.esp\|149CEA · SSODraugrArrowSleetStorm | 1 × Lingote de Aço; 1 × Lingote de Mercúrio; 1 × Lenha | — | 1 × Flecha Nórdica Antiga | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.nordic.ssodraugr-arrow-sleet-storm |
+| Flecha Órquica | Skyrim.esm\|0139BB · OrcishArrow | 1 × Lenha; 1 × Lingote de Oricalco | — | 24 × Flecha Órquica | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.orcish.orcish-arrow |
+| High-Kings Crown | AETHERIUS - Armor and Weapons Pack.esp\|001542 · COTNHighking | 2 × Lingote de Prata; 1 × Lingote de Coríndon | — | 1 × High-Kings Crown | joalheria; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.jewelry.cotnhighking |
+| Madness Arrow | ccBGSSSE025-AdvDSGS.esm\|000BED · ccBGSSSE025_MadnessArrow | 1 × Madness Ingot; 1 × Lenha | — | 24 × Madness Arrow | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.cc-madness.cc-bgssse025-madness-arrow |
+| Pedra de Alma Grande | Skyrim.esm\|02E4FF · SoulGemGrandFilled | 5 × Sais de Fogo; 5 × Sais de Gelo; 5 × Sais Nulos | 1 × Garrafa (Hidromel Nord ou Vinho): Nord Mead / Garrafa Vazia / Vinho Tinto da Vila / Vinho Branco da Aldeia / Garrafa de Vinho Vazia / Garrafa de Vinho Vazia / Garrafa de Vinho Vazia / Garrafa de Vinho Vazia | 1 × Pedra de Alma Grande | Animarium; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.soulgem.grand |
+| Picareta Nórdica Antiga | Dragonborn.esm\|0398E6 · DLC2AncientNordPickaxe | 2 × Lingote de Ferro; 1 × Lenha; 3 × Lingote de Ébano | — | 1 × Picareta Nórdica Antiga | forja de picaretas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Bloqueada: reservada ao Ferreiro Mestre (ADR-0040) | artificer.tool.dlc2-ancient-nord-pickaxe |
+| Picareta Nórdica Antiga | Dragonborn.esm\|0206F2 · DLC2RR03NordPickaxe | 2 × Lingote de Ferro; 1 × Lenha; 3 × Lingote de Ébano | — | 1 × Picareta Nórdica Antiga | forja de picaretas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Bloqueada: reservada ao Ferreiro Mestre (ADR-0040) | artificer.tool.dlc2-rr03-nord-pickaxe |
+| The Red Diamond Crown | AETHERIUS - Armor and Weapons Pack.esp\|001547 · COTNEmperor | 2 × Lingote de Prata; 1 × Lingote de Coríndon | — | 1 × The Red Diamond Crown | joalheria; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.jewelry.cotnemperor |
+| Trader's Resource | AETHERIUS - PROFISSOES.esp\|000953 · evgsmptraderpackarmor | 4 × Couro; 4 × Tiras de Couro; 2 × Tecido de Algodão da Tundra; 2 × Lingote de Ébano; 2 × Lenha | — | 1 × Trader's Resource | costura; estação Skyrim.esm\|07866A · CraftingTanningRack | Habilitada | artificer.backpack.evgsmptraderpackarmor |
+| Trader's Resource | AETHERIUS - PROFISSOES.esp\|00099D · evgsmptraderpackGRAYarmor | 4 × Couro; 4 × Tiras de Couro; 2 × Tecido de Algodão da Tundra; 2 × Lingote de Ébano; 2 × Lenha | — | 1 × Trader's Resource | costura; estação Skyrim.esm\|07866A · CraftingTanningRack | Habilitada | artificer.backpack.evgsmptraderpackgrayarmor |
+| Trader's Resource | AETHERIUS - PROFISSOES.esp\|00099F · evgsmptraderpackREDarmor | 4 × Couro; 4 × Tiras de Couro; 2 × Tecido de Algodão da Tundra; 2 × Lingote de Ébano; 2 × Lenha | — | 1 × Trader's Resource | costura; estação Skyrim.esm\|07866A · CraftingTanningRack | Habilitada | artificer.backpack.evgsmptraderpackredarmor |
+| Trader's Resource & Lantern | AETHERIUS - PROFISSOES.esp\|000995 · evgsmptraderpacklanternarmor | 4 × Couro; 4 × Tiras de Couro; 2 × Tecido de Algodão da Tundra; 2 × Lingote de Ébano; 1 × Lingote de Ouro; 3 × Lenha; 1 × Sais de Fogo | — | 1 × Trader's Resource & Lantern | costura; estação Skyrim.esm\|07866A · CraftingTanningRack | Habilitada | artificer.backpack.evgsmptraderpacklanternarmor |
+| Trader's Resource & Lantern | AETHERIUS - PROFISSOES.esp\|00099E · evgsmptraderpacklanternGRAYarmor | 4 × Couro; 4 × Tiras de Couro; 2 × Tecido de Algodão da Tundra; 2 × Lingote de Ébano; 1 × Lingote de Ouro; 3 × Lenha; 1 × Sais de Fogo | — | 1 × Trader's Resource & Lantern | costura; estação Skyrim.esm\|07866A · CraftingTanningRack | Habilitada | artificer.backpack.evgsmptraderpacklanterngrayarmor |
+| Trader's Resource & Lantern | AETHERIUS - PROFISSOES.esp\|0009A0 · evgsmptraderpacklanternREDarmor | 4 × Couro; 4 × Tiras de Couro; 2 × Tecido de Algodão da Tundra; 2 × Lingote de Ébano; 1 × Lingote de Ouro; 3 × Lenha; 1 × Sais de Fogo | — | 1 × Trader's Resource & Lantern | costura; estação Skyrim.esm\|07866A · CraftingTanningRack | Habilitada | artificer.backpack.evgsmptraderpacklanternredarmor |
+| Virote Enânico | Dawnguard.esm\|00D099 · DLC1BoltDwarven | 1 × Lenha; 1 × Lingote de Metal Enânico | — | 10 × Virote Enânico | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dlc1-bolt-dwarven |
+| Virote Enânico | Better Vampire NPCs.esp\|02F991 · DLC1StoutBoltDwarven | 1 × Lenha; 1 × Lingote de Metal Enânico | — | 1 × Virote Enânico | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dlc1-stout-bolt-dwarven |
+| Virote Enânico Aprimorado | Better Vampire NPCs.esp\|02F98F · DLC1EnhancedBoltDwarven | 1 × Lenha; 1 × Lingote de Metal Enânico | — | 1 × Virote Enânico Aprimorado | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dlc1-enhanced-bolt-dwarven |
+| Virote Enânico de Choque | Dawnguard.esm\|00F1B9 · DLC1BoltDwarvenExplodingShock | 10 × Virote Enânico; 1 × Sais Nulos | — | 10 × Virote Enânico de Choque | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dlc1-bolt-dwarven-exploding-shock |
+| Virote Enânico de Fogo | Dawnguard.esm\|00F1B1 · DLC1BoltDwarvenExplodingFire | 10 × Virote Enânico; 1 × Sais de Fogo | — | 10 × Virote Enânico de Fogo | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dlc1-bolt-dwarven-exploding-fire |
+| Virote Enânico de Gelo | Dawnguard.esm\|00F1B7 · DLC1BoltDwarvenExplodingIce | 10 × Virote Enânico; 1 × Sais de Gelo | — | 10 × Virote Enânico de Gelo | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dlc1-bolt-dwarven-exploding-ice |
+| Virote Enânico Endurecido | Better Vampire NPCs.esp\|02F990 · DLC1HardenedBoltDwarven | 1 × Lenha; 1 × Lingote de Metal Enânico | — | 1 × Virote Enânico Endurecido | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.dwemer.dlc1-hardened-bolt-dwarven |
+| Virote Órquico | ccBGSSSE037-Curios.esl\|000841 · ccBGSSSE037_OrcishBolt | 1 × Lingote de Oricalco; 1 × Lenha | — | 10 × Virote Órquico | fabricação de flechas; estação Skyrim.esm\|088105 · CraftingSmithingForge | Habilitada | artificer.orcish.cc-bgssse037-orcish-bolt |

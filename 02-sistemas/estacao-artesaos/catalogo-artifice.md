@@ -1,14 +1,16 @@
 ---
-titulo: Catálogo do Artífice v2
-tipo: sistema
-status: rascunho
+titulo: Catálogo do Artífice v2 (obsoleto)
+tipo: referencia
+status: obsoleto
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-11-30
+atualizado: 2026-12-12
 tags: [profissoes, artifice, catalogo]
-relacionados: [README.md, diario.md]
+relacionados: [README.md, diario.md, catalogos/README.md]
 ---
 
-# Catálogo do Artífice v2
+# Catálogo do Artífice v2 (obsoleto)
+
+> **Obsoleto desde 12/12/2026.** Substituído pelos [catálogos detalhados por profissão e grau](catalogos/README.md). O conteúdo abaixo fica como histórico.
 
 Cópia da documentação local (`artifice/catalogo/NOVATO.md` e `APRENDIZ.md`, 30/11/2026). Substitui partes do [ADR-0040](../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md) — ver [ADR-0045](../../03-decisoes/ADR-0045-catalogo-do-artifice-v2-novato-e-aprendiz.md).
 

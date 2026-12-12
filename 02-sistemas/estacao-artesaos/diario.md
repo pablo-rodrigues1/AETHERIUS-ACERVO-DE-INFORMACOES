@@ -10,6 +10,14 @@ relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-12 — Catálogos detalhados publicados
+
+- Os [catálogos detalhados](catalogos/README.md) foram publicados: 33 arquivos com as 4.278 receitas de Artífice, Cozinheiro, Alfaiate, Curtidor e Ferreiro, por grau, mais a lista de [insumos](catalogos/insumos.md). Foram gerados a partir de 20 JSONs das quatro bancadas, 5 do Ferreiro e da tabela de decisões por receita. Os nomes vêm da load order.
+- As dez receitas do Ferreiro sem custo aparecem bloqueadas (B1). O catálogo v2 do Artífice foi marcado como obsoleto.
+- Correção da entrada anterior: o Tecido de Algodão da Tundra é feito no **Alfaiate**, não no Curtidor. São 3 Algodões da Tundra para 1 tecido, num fluxo de fiar, tecer e dobrar.
+- Skooma: a ilegalidade é só de RP. A receita exige Cozinheiro Mestre e alambique, sem trava de legalidade no código.
+- Ainda pendente: o aceite conectado em jogo.
+
 ## 2026-12-12 — Respostas do dev e uma DLL por profissão
 
 - O dev respondeu às 18 perguntas abertas:

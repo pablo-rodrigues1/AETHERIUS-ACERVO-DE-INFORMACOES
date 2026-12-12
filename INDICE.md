@@ -101,7 +101,39 @@
 - `02-sistemas/estacao-artesaos/README.md` — Estação de Trabalho dos Artesãos: bancadas 3D nativas (SKSE) para Artífice, Cozinheiro, Alfaiate e Curtidor, com servidor autoritativo.
 - `02-sistemas/estacao-artesaos/diario.md` — Diário da Estação dos Artesãos.
 - `02-sistemas/estacao-artesaos/bancada-artifice.md` — Bancada do Artífice: objetos, regras de falha, fluxos por tipo de item e Animarium.
-- `02-sistemas/estacao-artesaos/catalogo-artifice.md` — Catálogo do Artífice v2 (Novato fechado, Aprendiz).
+- `02-sistemas/estacao-artesaos/catalogo-artifice.md` — Catálogo do Artífice v2 (obsoleto; ver catálogos detalhados).
+- `02-sistemas/estacao-artesaos/catalogos/README.md` — Índice dos catálogos detalhados das cinco profissões artesanais.
+- `02-sistemas/estacao-artesaos/catalogos/alfaiate-adepto.md` — Catálogo detalhado: alfaiate adepto.
+- `02-sistemas/estacao-artesaos/catalogos/alfaiate-aprendiz-1.md` — Catálogo detalhado: alfaiate aprendiz 1.
+- `02-sistemas/estacao-artesaos/catalogos/alfaiate-aprendiz-2.md` — Catálogo detalhado: alfaiate aprendiz 2.
+- `02-sistemas/estacao-artesaos/catalogos/alfaiate-especialista.md` — Catálogo detalhado: alfaiate especialista.
+- `02-sistemas/estacao-artesaos/catalogos/alfaiate-mestre.md` — Catálogo detalhado: alfaiate mestre.
+- `02-sistemas/estacao-artesaos/catalogos/alfaiate-novato-1.md` — Catálogo detalhado: alfaiate novato 1.
+- `02-sistemas/estacao-artesaos/catalogos/alfaiate-novato-2.md` — Catálogo detalhado: alfaiate novato 2.
+- `02-sistemas/estacao-artesaos/catalogos/artifice-adepto.md` — Catálogo detalhado: artifice adepto.
+- `02-sistemas/estacao-artesaos/catalogos/artifice-aprendiz.md` — Catálogo detalhado: artifice aprendiz.
+- `02-sistemas/estacao-artesaos/catalogos/artifice-especialista.md` — Catálogo detalhado: artifice especialista.
+- `02-sistemas/estacao-artesaos/catalogos/artifice-mestre.md` — Catálogo detalhado: artifice mestre.
+- `02-sistemas/estacao-artesaos/catalogos/artifice-novato.md` — Catálogo detalhado: artifice novato.
+- `02-sistemas/estacao-artesaos/catalogos/cozinheiro-adepto.md` — Catálogo detalhado: cozinheiro adepto.
+- `02-sistemas/estacao-artesaos/catalogos/cozinheiro-aprendiz.md` — Catálogo detalhado: cozinheiro aprendiz.
+- `02-sistemas/estacao-artesaos/catalogos/cozinheiro-especialista.md` — Catálogo detalhado: cozinheiro especialista.
+- `02-sistemas/estacao-artesaos/catalogos/cozinheiro-mestre.md` — Catálogo detalhado: cozinheiro mestre.
+- `02-sistemas/estacao-artesaos/catalogos/cozinheiro-novato.md` — Catálogo detalhado: cozinheiro novato.
+- `02-sistemas/estacao-artesaos/catalogos/curtidor-adepto-1.md` — Catálogo detalhado: curtidor adepto 1.
+- `02-sistemas/estacao-artesaos/catalogos/curtidor-adepto-2.md` — Catálogo detalhado: curtidor adepto 2.
+- `02-sistemas/estacao-artesaos/catalogos/curtidor-aprendiz.md` — Catálogo detalhado: curtidor aprendiz.
+- `02-sistemas/estacao-artesaos/catalogos/curtidor-especialista-1.md` — Catálogo detalhado: curtidor especialista 1.
+- `02-sistemas/estacao-artesaos/catalogos/curtidor-especialista-2.md` — Catálogo detalhado: curtidor especialista 2.
+- `02-sistemas/estacao-artesaos/catalogos/curtidor-mestre.md` — Catálogo detalhado: curtidor mestre.
+- `02-sistemas/estacao-artesaos/catalogos/curtidor-novato.md` — Catálogo detalhado: curtidor novato.
+- `02-sistemas/estacao-artesaos/catalogos/ferreiro-adepto-1.md` — Catálogo detalhado: ferreiro adepto 1.
+- `02-sistemas/estacao-artesaos/catalogos/ferreiro-adepto-2.md` — Catálogo detalhado: ferreiro adepto 2.
+- `02-sistemas/estacao-artesaos/catalogos/ferreiro-aprendiz.md` — Catálogo detalhado: ferreiro aprendiz.
+- `02-sistemas/estacao-artesaos/catalogos/ferreiro-especialista.md` — Catálogo detalhado: ferreiro especialista.
+- `02-sistemas/estacao-artesaos/catalogos/ferreiro-mestre.md` — Catálogo detalhado: ferreiro mestre.
+- `02-sistemas/estacao-artesaos/catalogos/ferreiro-novato.md` — Catálogo detalhado: ferreiro novato.
+- `02-sistemas/estacao-artesaos/catalogos/insumos.md` — Insumos dos catálogos, com FormIDs e quem os produz.
 - `02-sistemas/ui-core/README.md` — Aetherius UI Core: interface Meridian/CEF, bridge SKSE, mapeamento de pastas cliente↔repo.
 - `02-sistemas/ui-core/diario.md` — Diário do UI Core (sincronização SYNC-1114; migração para o CEF do SP em 26/11).
 - `02-sistemas/ui-core/migracao-cef-skyrim-platform.md` — UI no CEF do Skyrim Platform (iframes + IPC), arquivos alterados e servidor local.
