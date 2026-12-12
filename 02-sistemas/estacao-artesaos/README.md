@@ -4,7 +4,7 @@ tipo: sistema
 status: rascunho
 fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1]
-repositorio: "local: C:\\Code\\Aetherius - Projects\\Professions_Workstation (sem repositório; integração pelo servidor local)"
+repositorio: "https://github.com/pablo-rodrigues1/Aetherius_Workstation_System (privado; mods na Release v3.0.0-local-12-12)"
 depende_de: [../profissoes/README.md, ../northstar/README.md]
 atualizado: 2026-12-12
 tags: [profissoes, artesanato, artifice, cozinheiro, alfaiate, skse, minigame, catalogo]

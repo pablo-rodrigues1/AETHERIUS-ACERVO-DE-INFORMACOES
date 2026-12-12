@@ -10,6 +10,16 @@ relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-12 — Publicação no GitHub e entrega fechada
+
+- Pasta de entrega fechada: servidor, patches, seis mods, catálogos, documentação, guia de integração e testes. Os testes passaram, e a montagem isolada subiu com 20 módulos e nenhuma falha.
+- As estações agora reagem com animação, efeito e som: fole, cadinho, panela, grelha, alambique, banho de tinta, têmpera e outras.
+- Os modelos de comida (Skyrim Food Expansion, versão Replacer) foram incorporados ao mod do Cozinheiro.
+- Repositório privado: https://github.com/pablo-rodrigues1/Aetherius_Workstation_System. Os mods estão na pré-release `v3.0.0-local-12-12`.
+- O GameplayCore recebeu o executor V3 em `modules/crafting-system`, com a migration 0015, pelo [PR #2](https://github.com/pablo-rodrigues1/AetheriusGameplayCore/pull/2). O PR está aberto, sem merge, e chega desligado no host.
+- Permissões de redistribuição confirmadas pelo dev: Nirn Necessities (Everglaid), Xtudo e Skyrim Food Expansion (alaxouche).
+- Pendente: o aceite em jogo, a validação da migration 0015 no PostgreSQL, a integração no host e a decisão de merge.
+
 ## 2026-12-12 — Catálogos detalhados publicados
 
 - Os [catálogos detalhados](catalogos/README.md) foram publicados: 33 arquivos com as 4.278 receitas de Artífice, Cozinheiro, Alfaiate, Curtidor e Ferreiro, por grau, mais a lista de [insumos](catalogos/insumos.md). Foram gerados a partir de 20 JSONs das quatro bancadas, 5 do Ferreiro e da tabela de decisões por receita. Os nomes vêm da load order.

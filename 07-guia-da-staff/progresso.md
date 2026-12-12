@@ -128,6 +128,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **12/12/2026:** Bancadas dos artesãos: o pacote completo (mods, bancadas com animações e sons das estações, e modelos novos de comida) foi publicado para teste. Falta o teste em jogo. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 - **12/12/2026:** Bancadas dos artesãos: os catálogos de todas as receitas (Artífice, Cozinheiro, Alfaiate, Curtidor e Ferreiro) estão publicados, com o que cada uma pede e rende. [Catálogos](../02-sistemas/estacao-artesaos/catalogos/README.md).
 - **12/12/2026:** Bancadas dos artesãos: cada profissão vai ter o próprio arquivo de bancada, para poder atualizar uma sem mexer nas outras. As receitas de Pedra da Alma e todas as variantes de skooma entram. [Decisão](../03-decisoes/ADR-0071-uma-dll-por-profissao.md).
 - **12/12/2026:** Bancadas dos artesãos: a tela vai mostrar a receita e o passo a passo, e errar não encerra mais a fabricação. Cada bancada vai ficar igual ao desenho do dev. [Decisão](../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md).
@@ -137,7 +138,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **07/12/2026:** Edição Integral do Regulamento de Guerras publicada com orientações para a Staff e para quem for desenvolver o sistema. [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md).
 - **07/12/2026:** A tela exibida depois de clicar em Jogar usa o visual do launcher e mantém a música pausada durante a abertura. [Launcher](../02-sistemas/launcher/README.md).
 - **07/12/2026:** O launcher reserva uma linha vazia para o status até a integração pelo responsável pelo servidor. [Launcher](../02-sistemas/launcher/README.md).
-- **07/12/2026:** Configurações ganhou o mesmo visual do launcher, com fundo mais escuro para leitura. As opções continuam disponíveis. [Launcher](../02-sistemas/launcher/README.md).
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento
