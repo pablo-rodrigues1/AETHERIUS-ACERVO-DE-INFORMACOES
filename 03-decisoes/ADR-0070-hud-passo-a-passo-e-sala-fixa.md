@@ -38,6 +38,8 @@ pedia o contrário: nenhuma indicação da sequência e falha no fim. Ao avaliar
 3. Cada sala segue o desenho do dev, com todos os objetos sempre presentes. A receita muda só o
    que fica sobre a mesa e o que é usado. Os desenhos existem para Artífice, Cozinheiro, Curtidor e
    Ferreiro. O Alfaiate será completado a partir das imagens da profissão.
+4. As estantes dos desenhos (moldes, utensílios e garrafas) são prateleiras de parede em tamanho
+   real, não móveis grandes de chão.
 
 Os detalhes ainda em aberto (custo de um erro, falhas terminais do ADR-0060, cancelamento e tempos
 mínimos) estão no [diário](../02-sistemas/estacao-artesaos/diario.md) e aguardam o dev.
