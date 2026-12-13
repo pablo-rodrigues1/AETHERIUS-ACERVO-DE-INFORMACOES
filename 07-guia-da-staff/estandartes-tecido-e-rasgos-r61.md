@@ -50,3 +50,7 @@ Esta revisão é do servidor privado. A equipe ainda precisa confirmar dentro do
 ## Quer o detalhe técnico?
 
 Veja [a documentação da revisão R61](../02-sistemas/expansao-dos-paineis/tecido-e-mastro-r61.md).
+
+## Resultado do teste privado de 13/12
+
+O jogo foi aberto e o vento precisou de uma correção adicional. No reteste, o centro do pano ficou preso e as laterais continuaram balançando. A revisão continua restrita ao privado. Ainda falta concluir os cliques da aba Rasgos no Skyrim e testar com dois jogadores.

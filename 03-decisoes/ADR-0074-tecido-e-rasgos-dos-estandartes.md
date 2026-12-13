@@ -36,6 +36,7 @@ O solicitante autorizou continuar o último trabalho privado de Casas/Guildas: r
 4. Colisor FSMP fechado com triângulos de área positiva, preso ao osso fixo já existente, em substituição à malha degenerada. Tecido por vértice contra mastro por triângulo, com tags privadas ao mesmo sistema. Não reativar a colisão Havok antiga.
 5. Desenho e posicionamento continuam autoritativos; física local por cliente. Não sincronizar vértices ou vento pela rede.
 6. Instalação somente com Skyrim fechado e reinício completo do servidor privado, com confirmação do solicitante, backup e conferência de hashes. Publicação no Acervo contém apenas Markdown.
+7. O reteste identificou uma segunda via de movimento: `AetheriusStandardWind` escreve diretamente nos ossos, fora da resolução de colisões do FSMP. A R61.1 mantém os ossos da coluna central imóveis e limita os demais a y ≤ 7 unidades no espaço do mastro, à frente da madeira. Saturação suave evita parada brusca ao vento empurrar o pano para trás. A alteração só da DLL do cliente exige reiniciar Skyrim, sem reiniciar o servidor.
 
 ## Consequências
 

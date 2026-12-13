@@ -268,3 +268,7 @@ Sete painéis adicionais de gestão e cofre dos Ladrões integrados ao sandbox, 
 ## 2026-12-13 — Estandartes R61 privados
 
 Trama/relevo, rasgos opcionais validados e colisor fechado preparados e instalados no privado com autorização, backup e hashes. 47 testes de Casas e 20 da UI de Guildas aprovados. Física com vento, custo e dois clientes pendentes. Documentação apenas no Acervo, sem implantação pública.
+
+### 2026-12-13 — Correção nativa R61.1
+
+DLL procedural passou a respeitar a costura central e o limite dianteiro da madeira. Instalado e retestado no Skyrim privado, com 25 verificações nativas e amostras reais. Clique no editor e aceite com dois clientes continuam pendentes.
