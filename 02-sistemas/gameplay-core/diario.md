@@ -3,12 +3,26 @@ titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
 responsaveis: [mercurius17, kdu, Melekyy]
-atualizado: 2026-12-12
+atualizado: 2026-12-13
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
 
 # Diário do AetheriusGameplayCore
+
+## 2026-12-13 — Auditoria e correção das perks e feitiços de classe (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+
+- **Motivo:** os testes de 14/11 (Criomante, Trapaceiro e Cavaleiro Negro) e de 11 e 12/12 (Paladino) mostraram perks e feitiços de classe sem efeito.
+- **Auditoria das 18 classes**, somente leitura, nos commits 149c377 (servidor) e 1bab047 (cliente). A causa principal está no compilador físico do combate. As referências das condições de perk usam `plugin|FormID` no catálogo, mas o leitor espera `FormID:plugin`. Por isso só 3 das 151 perks contribuem hoje para o dano. Um ensaio que só normaliza esse formato sobe a conta para 19, incluindo as maestrias, Força Furiosa e Conjunto Pesado.
+- **Outras lacunas, todas comuns a todas as classes:**
+  - os efeitos temporários (armadura, resistência, Golpe Deformante) não são consultados pelo cálculo de dano;
+  - não existe executor no servidor para mantos e auras, áreas e nuvens, efeitos de grupo, efeitos ao acertar e ao matar, teletransporte, Bestow, Desintegrar Arma e velocidade de ataque;
+  - a cura não depende do HP do alvo (Misericórdia);
+  - a barreira não reduz o custo (Barreira Vigilante).
+- **Revisão de segurança:** 6 achados altos de autoridade. O servidor ainda aceita do cliente a razão de dano, a força da barreira, a armadura informada e a flag de dupla conjuração.
+- **Decisão:** o dono do projeto autorizou a correção em 13/12. Ela vai numa camada local desligável do servidor de testes, sem alterar os repositórios oficiais. O que for para o oficial seguirá como patch. `weaponPoison` continua desligado. Divergências de design entre fichas, catálogo e grimório (Dual Flurry, variantes de feitiço) aguardam decisão.
+- **Recomendação:** combinar com mercurius17, kdu e Melekyy antes de levar os patches ao oficial.
+- **Próximo passo:** levantar os registros reais pelo houseCARL, corrigir o compilador e, em seguida, a autoridade, o serviço de efeitos e os executores de mantos e áreas.
 
 ## 2026-12-12 — Executor das Bancadas V3 na `main`
 
