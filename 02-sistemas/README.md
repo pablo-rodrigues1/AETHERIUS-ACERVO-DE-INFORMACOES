@@ -11,7 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
-**12/12 — [Sistema de Doenças](doencas/README.md) corrigido no servidor local, falta teste em jogo:** reprovado na auditoria por teto de status só no cliente, cura sem consumo confirmado, golpe recusado que infecta e varredura de proximidade cara. Correções implementadas como camada local, com 63 testes e boot sem falhas. Decidido o contágio passivo com um vínculo por alvo e os templos de divindades como única zona segura ([ADR-0072](../03-decisoes/ADR-0072-contagio-passivo-um-vinculo-por-alvo.md)). As correções entram primeiro no servidor local de testes.
+**12/12 — [Sistema de Doenças](doencas/README.md) 2.0.0 pronto para integrar no oficial:** reprovado na auditoria por teto de status só no cliente, cura sem consumo confirmado, golpe recusado que infecta e varredura de proximidade cara. Correções implementadas como camada local, com 63 testes e boot sem falhas. Decidido o contágio passivo com um vínculo por alvo e os templos de divindades como única zona segura ([ADR-0072](../03-decisoes/ADR-0072-contagio-passivo-um-vinculo-por-alvo.md)). As correções entram primeiro no servidor local de testes.
 
 **10/12 — [Sistema de Doenças](doencas/README.md) testado no privado:** três pragas (Peste do Sangue, Agonia Pestilenta, Praga Louca) com contágio jogador → jogador a 10 m, perda de status em degraus 80/60/40/20%, regeneração −50%, uma cura própria por doença (2 dias de imunidade) e máscara reduzindo o contágio para 10%. 61 testes e 87 verificações aprovados; pacote e [instalação passo a passo](doencas/instalacao.md) entregues. Falta instalar no oficial e testar com dois jogadores.
 

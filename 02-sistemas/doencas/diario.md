@@ -13,6 +13,18 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-12 (entrega 2.0.0) (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Feito:** entrega final 2.0.0 montada, com:
+  - o módulo de produção;
+  - quatro patches contra o commit `149c377` do servidor: nativo, gamemode, recibo da UI de inventário e migration;
+  - o plugin de áudio com 12 sons CC0;
+  - os testes;
+  - seis documentos (README, arquitetura, integração oficial, configuração, segurança e changelog).
+
+  Os patches passaram no `git apply --check` em cópia limpa, individualmente e em conjunto. O addon e o TypeScript compilaram. Os 76 testes da entrega passaram. A suíte do gamemode deu 776 de 780 aprovações, com as mesmas 4 falhas preexistentes da base limpa.
+- **Próximo:** aplicar no oficial, seguindo o guia de integração da entrega. Requer autorização do dono para mexer nos repositórios.
+- **Bloqueios:** nenhum.
+
 ## 2026-12-12 (madrugada) (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Decisões do dono:**
   - Vampiros, lobisomens e bruxas não pegam nenhuma doença. Continuam transmitindo a da própria maldição, e quem já estava doente segue doente até a cura.

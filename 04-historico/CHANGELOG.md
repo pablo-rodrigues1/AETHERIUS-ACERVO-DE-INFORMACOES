@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-12 — Doenças 2.0.0
+
+Entrega final do [Sistema de Doenças](../02-sistemas/doencas/README.md), com as correções da auditoria. O contágio passivo passa a usar um vínculo por alvo, e os templos dos Divinos são a única zona segura ([ADR-0072](../03-decisoes/ADR-0072-contagio-passivo-um-vinculo-por-alvo.md)). Cura, status e persistência agora são decididos pelo servidor. Os patches para o servidor oficial estão prontos; a aplicação depende do responsável.
+
 ## 2026-12-12 — Bancadas V3 na versão principal do GameplayCore
 
 O [PR #2](https://github.com/pablo-rodrigues1/AetheriusGameplayCore/pull/2) incorporou o executor das [bancadas](../02-sistemas/estacao-artesaos/README.md), os 25 catálogos e a migration 0015. A aplicação no banco e a ativação no host continuam pendentes.
