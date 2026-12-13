@@ -13,6 +13,28 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-12 (noite) (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra + GPT-6 Luna)
+- **Feito:** correções implementadas como camada do servidor local de testes, ligada e desligada por `camadas.doencas`, sem alterar os repositórios oficiais. Inclui:
+  - contágio passivo com um vínculo por alvo, sorteio único, cota de 3 vítimas e até a 2ª geração;
+  - golpe só pelo evento aceito pelo servidor;
+  - cura por consumo confirmado pelo servidor, idempotente e só com o jogador vivo;
+  - teto de status e regeneração aplicados no servidor, por um patch nativo;
+  - persistência no PostgreSQL com três estados e gravação em lotes;
+  - sintomas aos vizinhos sem revelar doença ou estágio, e áudio no pacote do cliente;
+  - laboratório retirado da produção.
+
+  Resultados: 63 testes do módulo e 5 da camada passaram. No boot local, 22 módulos ativos e 0 falhas, com o log "7 templos, 3 curas ALCH, transmissão ativa".
+- **Decisões:**
+  - Zonas seguras (lista levantada pelo GPT-6 Luna via houseCARL): só os templos de Kynareth (Whiterun), Mara (Riften), Dibella e o Santuário Interno (Markarth), Talos (Windhelm), dos Divinos (Solitude) e o Santuário de Talos (Markarth). Salões dos Mortos, templos de DLC e santuários daedricos ficaram de fora.
+  - Vampiros imunes a doença, conforme o Codex das Pragas IV.8, confirmado pelo dono.
+- **Revisão de segurança:** nenhum achado crítico ou alto. Pendências médias:
+  - uma queda entre o débito da poção e a gravação pode perder a dose;
+  - os 15 s são observados por amostragem;
+  - máscara reconhecida por nome;
+  - HUD e áudio dependem de validação em jogo.
+- **Próximo:** teste em jogo com duas fichas no servidor local. Depois disso, preparar o patch para o oficial.
+- **Bloqueios:** nenhum.
+
 ## 2026-12-12 (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Responsável:** pablo-rodrigues1 passou a atuar no sistema e assumiu a responsabilidade pelas correções, a pedido do dono. Objetivo: corrigir os problemas da auditoria e integrar no servidor local de testes.
 - **Feito:** auditoria da entrega 1.0.0. Os 61 testes e as 87 verificações passam, mas a entrega foi **reprovada para o oficial** por 6 problemas altos:

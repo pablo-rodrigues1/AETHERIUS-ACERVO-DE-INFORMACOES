@@ -11,7 +11,7 @@ relacionados: [sobrenatural/maldicoes.md]
 
 # Como funcionam as doenças
 
-> **Mudança a caminho (12/12/2026):** as doenças ainda não estão no servidor oficial e as regras vão mudar. O contágio continua, mas cada pessoa só terá uma chance por encontro (depois de 15 segundos perto). Cada doente vai poder passar a doença para no máximo 3 pessoas a cada 10 minutos. **Dentro dos templos dos deuses ninguém pega doença.** Este guia será atualizado quando a nova versão estiver pronta.
+> **Mudança a caminho (12/12/2026):** as doenças ainda não estão no servidor oficial e as regras vão mudar. O contágio continua, mas cada pessoa só terá uma chance por encontro (depois de 15 segundos perto). Cada doente vai poder passar a doença para no máximo 3 pessoas a cada 10 minutos. **Dentro dos templos dos Divinos (Kynareth em Whiterun, Mara em Riften, Dibella e o Santuário de Talos em Markarth, Talos em Windhelm e os Divinos em Solitude) ninguém pega doença.** Vampiros não pegam doença. Este guia será atualizado quando a nova versão estiver pronta.
 
 ## Em uma frase
 Jogadores vampiros, lobisomens e bruxas passam doenças para quem chega perto; o doente fica mais fraco com o tempo, mostra um sintoma de vez em quando e pode passar a doença adiante, até tomar a cura certa da sua doença.
