@@ -111,7 +111,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
 | Lobisomem sincronizado | 🟢 | Visto em jogo, com grito, coração e tela vermelha; falta teste com 2 jogadores e aplicar no oficial | 14/11/2026 |
-| [Corrupção Sobrenatural](sobrenatural/essencia-e-corrupcao.md) | 🟡 | Essência da Vida e Terras Corrompidas prontas no servidor de teste; falta aprovar o ícone e testar com dois jogadores | 12/12/2026 |
+| [Corrupção Sobrenatural](sobrenatural/essencia-e-corrupcao.md) | 🟡 | Entrega Final 1.0.0 pronta (junto com Doenças 2.0.0); falta testar com dois jogadores e instalar no oficial | 13/12/2026 |
 | [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Pelagens individuais foram especificadas; falta desenvolver e testar com dois jogadores | 01/12/2026 |
 | [Olhar dos jogadores (head tracking)](perguntas-frequentes/olhar-dos-jogadores.md) | 🟡 | Feito no servidor de teste: todo mundo vê para onde cada um olha (câmera, pessoas e até o vazio), sem encarar quem chega perto. Corrigido em 17/11: o boneco girava o corpo inteiro em vez de só a cabeça. Corrigido em 01/12: quem estava olhando para algo podia ficar congelado para os outros (em Whiterun, por exemplo); a DLL e o script novos vão juntos. Falta teste com 2 jogadores | 01/12/2026 |
 | [Cavalos (montaria)](perguntas-frequentes/cavalos.md) | 🟡 | A revisão de 12/12 achou falhas: os itens do alforje somem se o cavalo morrer, outro jogador pode tomar o cavalo e a compra pode perder ouro. Corrigido no servidor de teste em 12/12 (alforje seguro, cavalo travado com quem monta, compra sem perder ouro); falta instalar os mods e testar com 2 jogadores | 12/12/2026 |

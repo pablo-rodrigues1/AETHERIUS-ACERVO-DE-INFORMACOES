@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-13 — Entrega Final da Corrupção Sobrenatural 1.0.0
+
+Entrega única da [Corrupção Sobrenatural](../02-sistemas/corrupcao-sobrenatural/README.md) com as Doenças 2.0.0 dentro: patches sobre o oficial limpo, mod MO2, guias de integração e 192 testes aprovados. Nenhum ESP foi alterado.
+
 ## 2026-12-12 — Corrupção Sobrenatural
 
 Novo sistema [Corrupção Sobrenatural](../02-sistemas/corrupcao-sobrenatural/README.md), com Essência da Vida, rastreio de mortes entre jogadores, PD ao zerar e efeitos de corrupção máxima por hold ([ADR-0073](../03-decisoes/ADR-0073-essencia-da-vida-e-corrupcao-maxima.md)). Ele roda como camada no servidor local de testes. O Codex das Pragas ganhou os capítulos VIII e IX.

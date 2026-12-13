@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1]
 repositorio: monorepo:Servidor_Local/camadas/corrupcao-sobrenatural
 depende_de: [../sobrenatural/README.md, ../doencas/README.md, ../northstar/README.md, ../painel-adm/README.md, ../guildas/README.md, ../profissoes/README.md]
-atualizado: 2026-12-12
+atualizado: 2026-12-13
 tags: [sobrenatural, essencia-da-vida, corrupcao, permadeath, clima, servidor]
 relacionados: [diario.md, ../../03-decisoes/ADR-0073-essencia-da-vida-e-corrupcao-maxima.md, ../../07-guia-da-staff/sobrenatural/essencia-e-corrupcao.md, ../doencas/README.md]
 ---
@@ -19,7 +19,10 @@ Sistema que reúne as [Doenças](../doencas/README.md), a **Essência da Vida** 
 ## Onde está o código
 - Camada local do servidor de testes: `Servidor_Local/camadas/corrupcao-sobrenatural` (patches do gamemode, addon nativo, clima e ficha).
 - Fontes: `codigo/` da pasta do sistema; relatório técnico em `IMPLEMENTACAO.md`.
-- Ainda não está nos repositórios oficiais; vai como patch quando houver autorização.
+- **Entrega Final 1.0.0 (13/12/2026):** pasta `ENTREGA_CorrupcaoSobrenatural_2026-12-13`, que inclui as Doenças 2.0.0.
+  - Traz 8 patches sobre aetherius-server `149c377` e aetherius-client `1bab047`, o mod MO2 `AETHERIUS - CORRUPCAO SOBRENATURAL`, guias para o servidor oficial e para o local, testes e SHA256SUMS.
+  - Nenhum ESP alterado.
+  - A aplicação no oficial depende de autorização.
 
 ## Escopo
 - **Inclui:**

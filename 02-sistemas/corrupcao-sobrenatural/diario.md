@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-13 — Entrega Final 1.0.0 (com Doenças 2.0.0)
+- **Pasta:** `ENTREGA_CorrupcaoSobrenatural_2026-12-13`, no padrão de Entrega Final: 8 patches sobre o oficial limpo e o mod MO2 `AETHERIUS - CORRUPCAO SOBRENATURAL`.
+- **Mod MO2:** substitui a ponte da interface, a ficha, o cliente e o painel; nenhum ESP alterado.
+- **Prova limpa:** 192 testes, 0 falhas; boot só com a entrega, sem falhas.
+- **Pendências:** teste em jogo, provedor de facções e confirmação dos direitos do áudio do uivo.
+
 ## 2026-12-12 — Revisão aprovada e segunda rodada (T2)
 - **Correções da revisão:**
   - a condição de "desperto" passou a ser avaliada no golpe letal, e não ao virar fantasma, até 180 s depois;
