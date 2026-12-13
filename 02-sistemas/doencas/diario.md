@@ -13,6 +13,14 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-12 (madrugada) (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Decisões do dono:**
+  - Vampiros, lobisomens e bruxas não pegam nenhuma doença. Continuam transmitindo a da própria maldição, e quem já estava doente segue doente até a cura.
+  - A cadeia de contágio passa a ser sem limite de geração. Seguem valendo a cota de 3 vítimas por fonte a cada 10 min, a trava por alvo, os 15 s de exposição e os templos.
+- **Codex das Pragas:** já dizia que vampiro (IV.8) e licantropo (V.9) não adoecem. A imunidade da bruxa foi acrescentada em VI.3, com o PDF regenerado.
+- **Feito:** 74 testes do módulo e 5 da camada passaram. Boot local com 7 templos, 3 curas, transmissão ativa e 0 falhas. Com fontes de 2ª geração já contagiosas, o benchmark sintético de 10 min com 500 jogadores gerou 14 casos com o grupo disperso, 125 na cidade e 135 na sala; antes, essas fontes geravam 0 casos.
+- **Próximo:** teste em jogo, incluindo a propagação por várias gerações.
+
 ## 2026-12-12 (noite) (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra + GPT-6 Luna)
 - **Feito:** correções implementadas como camada do servidor local de testes, ligada e desligada por `camadas.doencas`, sem alterar os repositórios oficiais. Inclui:
   - contágio passivo com um vínculo por alvo, sorteio único, cota de 3 vítimas e até a 2ª geração;

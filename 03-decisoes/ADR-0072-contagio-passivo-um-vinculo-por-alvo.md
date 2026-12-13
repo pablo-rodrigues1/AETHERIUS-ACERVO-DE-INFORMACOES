@@ -47,6 +47,10 @@ Aprovado pelo dono em 12/12/2026:
 - **Status:** o teto de Vida, Magia e Vigor e a regeneração são aplicados pelo servidor.
 - **Persistência:** leitura com três estados (não existe, sucesso, erro), gravação em lotes e memória com prazo de expiração.
 
+## Revisão de 12/12/2026
+- O limite de 2ª geração foi retirado a pedido do dono: todo doente contagioso transmite. A contenção fica com a cota por fonte, a trava por alvo, a exposição mínima e os templos.
+- Vampiros, lobisomens e bruxas são imunes a novas doenças, conforme o Codex das Pragas.
+
 ## Consequências
 - (+) O custo fica limitado mesmo com todos aglomerados, sem estado guardado por par.
 - (+) O griefing por caminhada e o contágio em cadeia ficam contidos pela cota, pelas gerações e pela trava por alvo.
