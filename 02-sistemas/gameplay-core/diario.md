@@ -10,6 +10,23 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-13 (noite) — Perks e feitiços de classe: camada local aprovada para teste em jogo (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+
+- **Feito:** criamos a camada local desligável `classes-perks` no servidor de testes. Os repositórios oficiais não foram alterados. Ela cobre as 18 classes: 351 perks e 181 feitiços e poderes que o jogador aprende em RP com o Colégio. A classe não concede nenhum feitiço.
+  - O servidor passou a decidir: perks de dano e defesa, efeitos temporários de armadura e resistência, mantos, auras, áreas, cura em grupo, teletransporte, Bestow, Desintegrar Arma, velocidade de ataque, invocações, armas vinculadas e poderes com recarga.
+  - Os 6 achados altos de autoridade da auditoria foram fechados.
+  - O movimento continua validado pelo caminho original. A camada só imobiliza por efeito próprio e não veta velocidade, para não conflitar com os poderes sobrenaturais nem com o anti-deslize.
+- **Decisões do dono do projeto:**
+  - Feitiços e poderes só por RP com o Colégio.
+  - Shadow Clone e Trickster são poderes diferentes, ambos do Anti-Mago, nos tiers Adepto e Mestre. O tomo do Shadow Clone entra na lista do Colégio.
+  - Shadow Clone dura 60 s, com recarga de 120 s.
+  - As cópias herdam os máximos, todas as perícias, os níveis e as perks do dono.
+  - Nenhuma invocação ataca o dono, exceto o Unbound Atronach.
+  - As armas vinculadas funcionam nas duas mãos, inclusive no clone.
+  - `weaponPoison` continua desligado.
+- **Provas:** 532 de 532 itens em testes unitários e com bots. Comparações de movimento com a camada ligada e desligada sem correção extra. Carga com 40 bots: p99 de 4,5 ms por tick. **Ainda não há teste em jogo.**
+- **Próximo passo:** teste em jogo com 2 a 3 jogadores, decisões editoriais (grimório e divergências entre fichas e registros) e conversa com mercurius17, kdu e Melekyy antes do patch para o oficial.
+
 ## 2026-12-13 — Auditoria e correção das perks e feitiços de classe (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 
 - **Motivo:** os testes de 14/11 (Criomante, Trapaceiro e Cavaleiro Negro) e de 11 e 12/12 (Paladino) mostraram perks e feitiços de classe sem efeito.
