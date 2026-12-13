@@ -13,6 +13,19 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-12, selas e entrega final (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Selas:** grátis para todos e escolhidas por cavalo no estábulo: Nórdica (padrão), Imperial, Sombria ou Sem sela. A sela Vigilante não entra. Quem aplica a sela é o servidor, e ela não vira item.
+- **Testes de garantia com o servidor real:**
+  - compra decidida pelo servidor;
+  - o cavalo aparece com a pelagem, a sela e os status certos, também para quem observa;
+  - o cavalo continua existindo depois de logout, reinício do servidor e troca de pelagem ou sela, sem duplicar;
+  - o cavalo só some no vigor zero, ao recolher, quando fica retido ou quando morre.
+- **Entrega final:** pacote montado no projeto local (`Montaria/ENTREGA-FINAL`), com o patch do servidor, o mod do MO2, o guia do Pandora, os testes, as imagens e o resumo de segurança.
+- **Revisão de segurança:** nenhum achado crítico ou alto.
+- **Falta:**
+  - teste em jogo com 2 jogadores, seguindo o roteiro;
+  - integração no servidor oficial pelo dev.
+
 ## 2026-12-12, Cavalos v2: ajustes de regra e visual (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Pelagens:**
   - Comum, Cinza e Preto são grátis para todos;
