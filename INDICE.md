@@ -1,5 +1,9 @@
 # Índice do Acervo
 
+- [Estandartes R61](02-sistemas/expansao-dos-paineis/tecido-e-mastro-r61.md) — Implementação privada, instalação, 67 testes e limites do aceite físico.
+- [ADR-0074](03-decisoes/ADR-0074-tecido-e-rasgos-dos-estandartes.md) — Trama e rasgos restritos aos mastros de chão.
+- [Guia da Staff: tecido e rasgos](07-guia-da-staff/estandartes-tecido-e-rasgos-r61.md).
+
 - [ADR-0073](03-decisoes/ADR-0073-essencia-da-vida-e-corrupcao-maxima.md) — Essência da Vida e efeitos de corrupção máxima.
 - [ADR-0072](03-decisoes/ADR-0072-contagio-passivo-um-vinculo-por-alvo.md) — Doenças: contágio passivo com um vínculo por alvo, sorteio único, cota por fonte e templos como única zona segura.
 - [ADR-0071](03-decisoes/ADR-0071-uma-dll-por-profissao.md) — Bancadas V3 com uma DLL SKSE por profissão e biblioteca comum estática.

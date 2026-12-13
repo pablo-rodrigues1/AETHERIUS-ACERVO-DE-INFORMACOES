@@ -3,7 +3,7 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-07
+atualizado: 2026-12-13
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
@@ -621,3 +621,9 @@ Pedido do dev ampliado e refinado ao longo dos testes: ritual pessoal com assina
 ## 2026-12-13 — Tecido dos estandartes
 
 Retomada autorizada da apresentação dos brasões/tecido em conjunto com Casas. Manter bandeiras das guildas sem rasgos, cores e controles. Sem alterações de cargos, sedes ou inventários. Trabalho fora do cliente em uso; implantação e homologação ainda pendentes.
+
+## 2026-12-13 — R61 privada: tecido e mastro
+
+**13/12 — R61 instalada no privado:** tecido tramado, relevo nas bandeiras de chão/cidade e cinco escolhas de rasgos só para mastros. Guildas inteiras e costas preservadas. 47 testes de Casas, 20 de UI de Guildas e conferência estrutural do NIF aprovados; 20 arquivos instalados com backup e hashes, servidor reiniciado com autorização. Vento no Skyrim, desempenho e dois clientes reais ainda pendentes. [Detalhes](../expansao-dos-paineis/tecido-e-mastro-r61.md).
+
+Preservadas as correções recentes de portas, filtro de mundo/célula e ordem dos plugins. Nenhuma alteração fiscal, de inventário, cargos ou sedes. O colisor e os mapas de relevo foram verificados fora do jogo; instalação não equivale a aceite visual. [Decisão](../../03-decisoes/ADR-0074-tecido-e-rasgos-dos-estandartes.md).

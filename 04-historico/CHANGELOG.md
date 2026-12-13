@@ -264,3 +264,7 @@ Sete painéis adicionais de gestão e cofre dos Ladrões integrados ao sandbox, 
 ## 2026-12-05 — Painéis R36 privados
 
 [Guildas](../02-sistemas/guildas/sedes-e-visual-r36.md): sedes e armazenamento, entrada por filiação, E nativo e visual por facção, preservando sistemas. [Propriedades](../02-sistemas/expansao-dos-paineis/propriedades-unificadas-r36.md): residência/comércio juntos, oferta Addvar a 3.000 e temas próprios de Rei/Lorde/Banco/compra. Testes/bots aprovados, aceites humano/público pendentes.
+
+## 2026-12-13 — Estandartes R61 privados
+
+Trama/relevo, rasgos opcionais validados e colisor fechado preparados e instalados no privado com autorização, backup e hashes. 47 testes de Casas e 20 da UI de Guildas aprovados. Física com vento, custo e dois clientes pendentes. Documentação apenas no Acervo, sem implantação pública.

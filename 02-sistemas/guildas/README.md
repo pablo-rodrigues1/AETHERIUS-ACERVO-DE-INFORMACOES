@@ -6,12 +6,18 @@ fase: em-desenvolvimento
 responsaveis: [Melekyy, kdu]
 repositorio: null
 depende_de: [../gameplay-core/README.md]
-atualizado: 2026-12-07
+atualizado: 2026-12-13
 tags: [guildas, skyguilds, magos, alquimistas, companions]
 relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ../ui-core/README.md, ../painel-adm/README.md, ../../03-decisoes/ADR-0021-bau-coletivo-do-colegio.md, ../../03-decisoes/ADR-0022-preparacao-skymp-das-guildas.md, ../../07-guia-da-staff/regras-de-roleplay/guildas.md]
 ---
 
 # Guildas (SkyGuilds)
+
+## 2026-12-13 — R61 privada: tecido e mastro
+
+**13/12 — R61 instalada no privado:** tecido tramado, relevo nas bandeiras de chão/cidade e cinco escolhas de rasgos só para mastros. Guildas inteiras e costas preservadas. 47 testes de Casas, 20 de UI de Guildas e conferência estrutural do NIF aprovados; 20 arquivos instalados com backup e hashes, servidor reiniciado com autorização. Vento no Skyrim, desempenho e dois clientes reais ainda pendentes. [Detalhes](../expansao-dos-paineis/tecido-e-mastro-r61.md).
+
+Preservadas as correções recentes de portas, filtro de mundo/célula e ordem dos plugins. Nenhuma alteração fiscal, de inventário, cargos ou sedes. O colisor e os mapas de relevo foram verificados fora do jogo; instalação não equivale a aceite visual. [Decisão](../../03-decisoes/ADR-0074-tecido-e-rasgos-dos-estandartes.md).
 
 <!-- GUILDAS-R43-3-2026-12-07 -->
 **07/12 — R43.3 privada (Irmandade):** [portas, Mãe Noite, Sacramento, Tributos, execução furtiva e Manto das Sombras](irmandade-r43-3-2026-12-07.md). Execução furtiva com adaga, agachado e pelas costas, com animação para todos e recarga de 1 hora. Manto das Sombras: invisível por até 5 min, pegadas da Mão Negra que somem em ~5 s, e visão turva e sussurros só para o assassino. 263 testes e confirmação no jogo por um jogador humano; dois humanos e público pendentes. ZIP R43.3 entregue ao dev; aqui só documentação.

@@ -3,7 +3,7 @@ titulo: Expansão dos painéis
 tipo: sistema
 status: ativo
 responsaveis: [koy]
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 tags: [expansao-dos-paineis]
 relacionados: [comercio-empresas-e-profissoes.md, ../../03-decisoes/ADR-0005-comercio-empresas-e-profissoes.md]
 fase: em-desenvolvimento
@@ -12,6 +12,12 @@ depende_de: [../residencias/README.md, ../governos/README.md, ../painel-adm/READ
 ---
 
 # Expansão dos painéis
+
+## 2026-12-13 — R61 privada: tecido e mastro
+
+**13/12 — R61 instalada no privado:** tecido tramado, relevo nas bandeiras de chão/cidade e cinco escolhas de rasgos só para mastros. Guildas inteiras e costas preservadas. 47 testes de Casas, 20 de UI de Guildas e conferência estrutural do NIF aprovados; 20 arquivos instalados com backup e hashes, servidor reiniciado com autorização. Vento no Skyrim, desempenho e dois clientes reais ainda pendentes. [Detalhes](tecido-e-mastro-r61.md).
+
+Preservadas as correções recentes de portas, filtro de mundo/célula e ordem dos plugins. Nenhuma alteração fiscal, de inventário, cargos ou sedes. O colisor e os mapas de relevo foram verificados fora do jogo; instalação não equivale a aceite visual. [Decisão](../../03-decisoes/ADR-0074-tecido-e-rasgos-dos-estandartes.md).
 
 <!-- R41-2026-12-05 -->
 **Estado atual R41:** [regras do laboratório](regras-e-integracao-r41.md) e [replicação pública](replicacao-publica-r41.md). Permissões/território/UI aplicados no privado; parte física e mapa nativo ainda não concluídos. Planejamento comercial de koy permanece separado das regras de teste do laboratório.

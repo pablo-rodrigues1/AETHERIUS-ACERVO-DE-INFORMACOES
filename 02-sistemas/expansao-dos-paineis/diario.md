@@ -3,7 +3,7 @@ titulo: Diário de Expansão dos painéis
 tipo: historico
 status: ativo
 responsaveis: [koy]
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 tags: [aetherius]
 relacionados: []
 ---
@@ -147,3 +147,9 @@ Paleta verde retirada em favor de Norden branco/preto/cinza, modelo mantido. Boo
 **13/12 — estandartes R61 em preparação:** retomada autorizada do trabalho privado de Casas/Guildas: tecido tramado, correção da interseção com o mastro e rasgos opcionais apenas no mastro de chão. Base instalada tem correções posteriores às fontes; serão preservadas. Skyrim aberto, sem instalação/reinício nesta etapa; aceite em jogo e dois clientes pendentes.
 
 Responsabilidades mantidas: koy no planejamento da expansão; Melekyy e kdu no laboratório. Solicitante confirmou a continuação após recuperação do contexto. Guildas mantém bandeiras inteiras; costas sem envelhecimento. Sem mudanças fiscais, de inventário ou permissões.
+
+## 2026-12-13 — R61 privada: tecido e mastro
+
+**13/12 — R61 instalada no privado:** tecido tramado, relevo nas bandeiras de chão/cidade e cinco escolhas de rasgos só para mastros. Guildas inteiras e costas preservadas. 47 testes de Casas, 20 de UI de Guildas e conferência estrutural do NIF aprovados; 20 arquivos instalados com backup e hashes, servidor reiniciado com autorização. Vento no Skyrim, desempenho e dois clientes reais ainda pendentes. [Detalhes](tecido-e-mastro-r61.md).
+
+Preservadas as correções recentes de portas, filtro de mundo/célula e ordem dos plugins. Nenhuma alteração fiscal, de inventário, cargos ou sedes. O colisor e os mapas de relevo foram verificados fora do jogo; instalação não equivale a aceite visual. [Decisão](../../03-decisoes/ADR-0074-tecido-e-rasgos-dos-estandartes.md).

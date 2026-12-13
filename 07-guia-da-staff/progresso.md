@@ -124,7 +124,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 | Revisar e testar em jogo os poderes e sons da forma de Lorde Vampiro | 20/11/2026 |
 | [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | Digitação de conta/tesouro corrigida no privado; 14 testes + 2 casos em navegador; conferir Skyrim após reabrir | 11/12/2026 |
-| [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 🟡 | R40: editor/tema no privado; concluir bandeiras 3D e homologar | 05/12/2026 |
+| [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 🟡 | R61 instalada no privado: tecido/mastro; aceite com vento e dois clientes pendente | 13/12/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
 | [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R43.3: Irmandade com execução furtiva e Manto das Sombras no privado; 263 testes; faltam dois humanos e público | 07/12/2026 |
 | [Combate sincronizado](combate-sincronizado.md) | 🟡 | Pronto para teste: ligar no servidor aos poucos, começando pela primeira entrega | 06/12/2026 |
@@ -158,3 +158,5 @@ Existe agora um piloto privado baseado no Residências de Mirak: o titular da Ba
 **05/12 — Propriedades no privado:** uma residência + um comércio, ambos no TAB/Propriedades; Addvar a 3.000 para teste. Compra, cancelamento e repetição validados em bots/SQL. [Detalhes](../02-sistemas/expansao-dos-paineis/propriedades-unificadas-r36.md).
 
 **13/12 — estandartes R61 em preparação:** retomada autorizada do trabalho privado de Casas/Guildas: tecido tramado, correção da interseção com o mastro e rasgos opcionais apenas no mastro de chão. Base instalada tem correções posteriores às fontes; serão preservadas. Skyrim aberto, sem instalação/reinício nesta etapa; aceite em jogo e dois clientes pendentes.
+
+**13/12 — R61 instalada no privado:** tecido tramado, relevo nas bandeiras de chão/cidade e cinco escolhas de rasgos só para mastros. Guildas inteiras e costas preservadas. 47 testes de Casas, 20 de UI de Guildas e conferência estrutural do NIF aprovados; 20 arquivos instalados com backup e hashes, servidor reiniciado com autorização. Vento no Skyrim, desempenho e dois clientes reais ainda pendentes. [Detalhes](../02-sistemas/expansao-dos-paineis/tecido-e-mastro-r61.md).

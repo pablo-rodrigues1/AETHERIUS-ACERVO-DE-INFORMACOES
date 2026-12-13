@@ -3,13 +3,15 @@ titulo: Estandartes das Casas
 tipo: guia-staff
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-05
+atualizado: 2026-12-13
 tags: [staff, casas, estandartes]
 fonte_tecnica: [../02-sistemas/expansao-dos-paineis/estandartes-e-tema-r40.md]
 relacionados: []
 ---
 
 # Estandartes das Casas
+
+**13/12 — R61 privada:** [tecido e rasgos opcionais](estandartes-tecido-e-rasgos-r61.md). Instalação com backup concluída; comportamento com vento e dois jogadores ainda em validação. As descrições antigas abaixo registram as fases anteriores.
 
 <!-- R41-2026-12-05 -->
 **Atualização R41:** nome do cabeçalho pode mudar uma vez pelo líder. Costas têm duração de 30 minutos reais; mastro no chão não expira e exige E por dez segundos para remoção próxima por aliado/inimigo. Zona local usa cor do tecido. As regras foram testadas no servidor, mas os componentes gráficos continuam pendentes. [Guia atualizado](casas-territorio-e-iptu-r41.md).

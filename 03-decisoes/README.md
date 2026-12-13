@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Decisões (ADRs)
 
+- [ADR-0074](ADR-0074-tecido-e-rasgos-dos-estandartes.md) — Trama, rasgos opcionais só nos mastros de chão e colisor FSMP fechado, aceito em 13/12/2026.
+
 - [ADR-0073](ADR-0073-essencia-da-vida-e-corrupcao-maxima.md) — Essência da Vida (estado capturado no golpe letal, PD com conclusão humana) e efeitos de corrupção máxima com uma dona por hold, aceito em 12/12/2026.
 - [ADR-0072](ADR-0072-contagio-passivo-um-vinculo-por-alvo.md) — Contágio passivo das doenças com um vínculo por alvo e templos como única zona segura, aceito em 12/12/2026.
 - [ADR-0071](ADR-0071-uma-dll-por-profissao.md) — Uma DLL por profissão nas bancadas V3, aceito em 12/12/2026.
