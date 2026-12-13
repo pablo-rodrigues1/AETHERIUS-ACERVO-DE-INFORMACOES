@@ -13,6 +13,8 @@ depende_de: [../residencias/README.md, ../governos/README.md, ../painel-adm/READ
 
 # Expansão dos painéis
 
+**13/12 — R62 instalada no privado:** textura das costas recebe trama, desgaste e relevo dos mastros; corrigidas faces invertidas e pontas abertas dos varões. 36 testes e verificações dos NIF aprovados. Cinco arquivos instalados com backup e hashes; seis arquivos protegidos preservados, incluindo vento R61.1 e física. Servidor reiniciado com autorização; aparência no Skyrim após reabrir e dois clientes ainda pendentes. [Detalhes R62](costas-e-varoes-r62.md).
+
 ## 2026-12-13 — R61 privada: tecido e mastro
 
 **13/12 — R61 instalada no privado:** tecido tramado, relevo nas bandeiras de chão/cidade e cinco escolhas de rasgos só para mastros. Guildas inteiras e costas preservadas. 47 testes de Casas, 20 de UI de Guildas e conferência estrutural do NIF aprovados; 20 arquivos instalados com backup e hashes, servidor reiniciado com autorização. Vento no Skyrim, desempenho e dois clientes reais ainda pendentes. [Detalhes](tecido-e-mastro-r61.md).

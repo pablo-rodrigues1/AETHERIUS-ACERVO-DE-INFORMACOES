@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Decisões (ADRs)
 
+- [ADR-0075](ADR-0075-acabamento-das-costas-e-varoes-fechados.md) — Acabamento das costas igual ao mastro e orientação/fechamento dos varões, aceito em 13/12/2026.
+
 - [ADR-0074](ADR-0074-tecido-e-rasgos-dos-estandartes.md) — Trama, rasgos opcionais só nos mastros de chão e colisor FSMP fechado, aceito em 13/12/2026.
 
 - [ADR-0073](ADR-0073-essencia-da-vida-e-corrupcao-maxima.md) — Essência da Vida (estado capturado no golpe letal, PD com conclusão humana) e efeitos de corrupção máxima com uma dona por hold, aceito em 12/12/2026.

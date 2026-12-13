@@ -1,5 +1,8 @@
 # Índice do Acervo
 
+- [Estandartes R62](02-sistemas/expansao-dos-paineis/costas-e-varoes-r62.md) — Textura das costas e correção das faces/tampas dos varões.
+- [ADR-0075](03-decisoes/ADR-0075-acabamento-das-costas-e-varoes-fechados.md) — Atualiza o acabamento das costas, preservando física e correção de vento.
+
 - [Estandartes R61](02-sistemas/expansao-dos-paineis/tecido-e-mastro-r61.md) — Implementação privada, instalação, 67 testes e limites do aceite físico.
 - [ADR-0074](03-decisoes/ADR-0074-tecido-e-rasgos-dos-estandartes.md) — Trama e rasgos restritos aos mastros de chão.
 - [Guia da Staff: tecido e rasgos](07-guia-da-staff/estandartes-tecido-e-rasgos-r61.md).

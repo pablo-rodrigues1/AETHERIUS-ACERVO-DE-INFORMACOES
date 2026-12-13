@@ -10,6 +10,8 @@ relacionados: [estandartes-e-tema-r40.md, ../../03-decisoes/ADR-0074-tecido-e-ra
 
 # Tecido, rasgos e mastro R61
 
+**Revisão posterior R62:** [textura das costas e varões](costas-e-varoes-r62.md). O pedido atual aplica acabamento também nas costas e corrige a orientação das superfícies. As regras anteriores de costas sem envelhecimento abaixo registram a R61, sendo substituídas nesse ponto pelo ADR-0075.
+
 ## Escopo e estado
 
 Revisão privada de aparência e colisão dos estandartes, retomada e autorizada pelo solicitante. Não substitui o planejamento comercial de koy nem significa implantação pública. A instalação foi autorizada com o Skyrim fechado; arquivos têm backup e verificação de hashes. O aceite visual com vento no jogo e a homologação com dois jogadores continuam pendentes.

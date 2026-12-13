@@ -11,6 +11,8 @@ relacionados: [estandartes-das-casas.md]
 
 # Tecido e rasgos dos estandartes
 
+**Atualização R62:** as costas agora recebem a mesma trama, desgaste e relevo do tecido dos mastros, conforme o novo pedido. Os varões foram fechados e suas faces corrigidas. Rasgos continuam somente nos mastros de chão. Instalado no privado; aparência após reabrir ainda deve ser conferida. [Detalhes técnicos](../02-sistemas/expansao-dos-paineis/costas-e-varoes-r62.md). As descrições anteriores abaixo pertencem à R61.
+
 ## Em uma frase
 
 O tecido ganha uma trama mais visível, e o líder ou a Mão pode escolher rasgos para o estandarte fincado no chão.

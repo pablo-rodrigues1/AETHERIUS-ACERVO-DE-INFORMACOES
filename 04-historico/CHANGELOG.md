@@ -272,3 +272,7 @@ Trama/relevo, rasgos opcionais validados e colisor fechado preparados e instalad
 ### 2026-12-13 — Correção nativa R61.1
 
 DLL procedural passou a respeitar a costura central e o limite dianteiro da madeira. Instalado e retestado no Skyrim privado, com 25 verificações nativas e amostras reais. Clique no editor e aceite com dois clientes continuam pendentes.
+
+### 2026-12-13 — Estandartes R62 privados
+
+Acabamento do tecido replicado nas costas; orientação de faces e fechamento dos varões corrigidos em NIF. 36 testes, comparação da física e estrutura aprovados. Cinco arquivos instalados com autorização, backup e hashes; aceite visual e público pendentes.
