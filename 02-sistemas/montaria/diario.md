@@ -13,6 +13,15 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-13, entrega pronta para integração (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Pacote:** ZIP da entrega gerado (255 MB). A conferência de completude teve 13.965 referências e nenhuma faltando. Não foi duplicado o que o cliente oficial já distribui.
+- **Patch do servidor:** aplica limpo na versão atual do servidor oficial.
+- **Decisão:** a equipe não fará teste em jogo. O dev que integrar segue o roteiro de 2 jogadores e faz as etapas do LEIA-ME:
+  - Pandora com o HorsePower;
+  - conexão de diademas e apoiador;
+  - migração do banco.
+- **Status:** pronto para integração.
+
 ## 2026-12-12, selas e entrega final (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Selas:** grátis para todos e escolhidas por cavalo no estábulo: Nórdica (padrão), Imperial, Sombria ou Sem sela. A sela Vigilante não entra. Quem aplica a sela é o servidor, e ela não vira item.
 - **Testes de garantia com o servidor real:**
