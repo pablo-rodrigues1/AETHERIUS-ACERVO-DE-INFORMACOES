@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Decisões (ADRs)
 
+- [ADR-0076](ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md) — Alquimia: servidor decide os resultados, Hearthbrew opcional sem vantagem, Lua independente e vigor por movimento desligado, aceito em 13/12/2026.
+
 - [ADR-0075](ADR-0075-acabamento-das-costas-e-varoes-fechados.md) — Acabamento das costas igual ao mastro e orientação/fechamento dos varões, aceito em 13/12/2026.
 
 - [ADR-0074](ADR-0074-tecido-e-rasgos-dos-estandartes.md) — Trama, rasgos opcionais só nos mastros de chão e colisor FSMP fechado, aceito em 13/12/2026.

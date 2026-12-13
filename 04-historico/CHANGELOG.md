@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-12
+atualizado: 2026-12-13
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-13 — Entrega Final da Alquimia
+
+Novo sistema [Alquimia](../02-sistemas/alquimia/README.md), a partir da entrega do dev NaoTemJuju, auditada e corrigida: débito de ingredientes no fechamento, nota do Hearthbrew sem vantagem, venenos com cargas decididas no servidor e `GuildAlchemy.dll` recompilada ([ADR-0076](../03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md)). O pacote `ENTREGA_Alquimia_2026-12-13` foi ensaiado em clones limpos; o teste em jogo está pendente. O `GuildAlchemy.esp` (ESL, 14 masters) foi incluído sem alteração.
 
 ## 2026-12-13 — Entrega Final da Corrupção Sobrenatural 1.0.0
 

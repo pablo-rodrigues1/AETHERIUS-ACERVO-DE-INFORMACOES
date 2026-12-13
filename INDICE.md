@@ -1,5 +1,8 @@
 # Índice do Acervo
 
+- [Alquimia](02-sistemas/alquimia/README.md) — Entrega Final 13/12: preparo, refino, pesquisa, toxicidade e venenos com autoridade do servidor.
+- [ADR-0076](03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md) — Hearthbrew opcional sem vantagem, Lua independente dos Caçadores, vigor por movimento desligado.
+
 - [Estandartes R62](02-sistemas/expansao-dos-paineis/costas-e-varoes-r62.md) — Textura das costas e correção das faces/tampas dos varões.
 - [ADR-0075](03-decisoes/ADR-0075-acabamento-das-costas-e-varoes-fechados.md) — Atualiza o acabamento das costas, preservando física e correção de vento.
 
@@ -83,6 +86,8 @@
 - [ADR-0066](03-decisoes/ADR-0067-tema-e-janela-do-launcher.md) — Tema externo e janela compacta do launcher.
 
 ## 02 — Sistemas
+- [Alquimia (Guilda Alquimista, toxicidade e venenos)](02-sistemas/alquimia/README.md) — Bancada, kit, refinos, receitas seladas, pesquisa, toxicidade, venenos e Hearthbrew; resultado decidido no servidor.
+- [Diário da Alquimia](02-sistemas/alquimia/diario.md) — Auditoria, correções e Entrega Final.
 - [Corrupção Sobrenatural](02-sistemas/corrupcao-sobrenatural/README.md) — Essência da Vida, rastreio de mortes, PD e efeitos de corrupção máxima por hold.
 - [Diário da Corrupção Sobrenatural](02-sistemas/corrupcao-sobrenatural/diario.md) — Desenvolvimento e validação.
 - [Sistema de Doenças](02-sistemas/doencas/README.md) — Peste do Sangue, Agonia Pestilenta e Praga Louca: contágio jogador → jogador, sintomas, perda de status e cura para SkyMP.
@@ -304,6 +309,7 @@
 - `07-guia-da-staff/economia/comercio-empresas-e-profissoes.md` — Guia da Staff sobre o planejamento comercial e os limites do que já foi decidido.
 - `07-guia-da-staff/profissoes/README.md` — Índice do tema de profissões no Guia da Staff.
 - `07-guia-da-staff/profissoes/como-funcionam-as-profissoes.md` — Escolha única, 5 ranks, Vigor Profissional e regras gerais para a Staff.
+- `07-guia-da-staff/profissoes/alquimia.md` — Poções, kit, toxicidade, venenos e o que a Staff pode fazer na Alquimia.
 - `07-guia-da-staff/profissoes/coletores.md` — Guia simples para a Staff sobre Fazendeiro, Minerador, Caçador e Herbalista.
 - `07-guia-da-staff/profissoes/artesaos-e-refino.md` — Guia simples para a Staff sobre Artesãos (Ferreiro, Curtidor, Cozinheiro, Artífice, Alfaiate) e Refino.
 

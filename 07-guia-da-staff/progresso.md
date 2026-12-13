@@ -3,12 +3,14 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-12
+atualizado: 2026-12-13
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**13/12 — [Alquimia](profissoes/alquimia.md):** a revisão da entrega do dev achou problemas, o mais grave deles na Lua Cristalizada, que podia sair pronta sem gastar todos os ingredientes. Tudo foi corrigido: agora os ingredientes só saem quando a poção fica pronta, e o minigame de preparo à mão é só visual. Os venenos na arma gastam uma carga por golpe que acerta. O pacote final está pronto para o dev, mas ainda falta testar dentro do jogo.
 
 **12/12 — [Essência da Vida e Terras Corrompidas](sobrenatural/essencia-e-corrupcao.md):** cada personagem passa a ter "vidas": 20 se for comum, 10 se for caçador e 5 se for vampiro, lobisomem ou bruxa. Elas se perdem em mortes entre jogadores quando há um sobrenatural desperto ou um caçador envolvido. Quem zera e morre de novo sofre PD. A Staff pode devolver essências e cancelar uma PD indevida. Reinos com corrupção máxima ganham clima próprio e regras especiais. Pronto no servidor de teste; falta testar em jogo.
 
@@ -69,7 +71,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 3 · 🟢 6 · 🟡 24 · 📝 4 · ⚪ 1 · ⛔ 1
+**Visão geral:** ✅ 3 · 🟢 6 · 🟡 25 · 📝 4 · ⚪ 1 · ⛔ 1
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
@@ -111,6 +113,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
 | Lobisomem sincronizado | 🟢 | Visto em jogo, com grito, coração e tela vermelha; falta teste com 2 jogadores e aplicar no oficial | 14/11/2026 |
+| [Alquimia](profissoes/alquimia.md) | 🟡 | Pacote final pronto e revisado; falta testar dentro do jogo e instalar no oficial | 13/12/2026 |
 | [Corrupção Sobrenatural](sobrenatural/essencia-e-corrupcao.md) | 🟡 | Entrega Final 1.0.0 pronta (junto com Doenças 2.0.0); falta testar com dois jogadores e instalar no oficial | 13/12/2026 |
 | [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Pelagens individuais foram especificadas; falta desenvolver e testar com dois jogadores | 01/12/2026 |
 | [Olhar dos jogadores (head tracking)](perguntas-frequentes/olhar-dos-jogadores.md) | 🟡 | Feito no servidor de teste: todo mundo vê para onde cada um olha (câmera, pessoas e até o vazio), sem encarar quem chega perto. Corrigido em 17/11: o boneco girava o corpo inteiro em vez de só a cabeça. Corrigido em 01/12: quem estava olhando para algo podia ficar congelado para os outros (em Whiterun, por exemplo); a DLL e o script novos vão juntos. Falta teste com 2 jogadores | 01/12/2026 |
@@ -135,6 +138,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **13/12/2026:** Alquimia: pacote final pronto, com as falhas da entrega corrigidas. Os ingredientes só saem quando a poção fica pronta, e o minigame não muda a poção. Falta testar em jogo. [Sistema](../02-sistemas/alquimia/README.md).
 - **12/12/2026:** O código das bancadas dos artesãos entrou na versão principal do projeto. Os seis mods estão disponíveis para teste. As bancadas continuam desligadas no servidor oficial. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 - **12/12/2026:** Bancadas dos artesãos: os catálogos de todas as receitas (Artífice, Cozinheiro, Alfaiate, Curtidor e Ferreiro) estão publicados, com o que cada uma pede e rende. [Catálogos](../02-sistemas/estacao-artesaos/catalogos/README.md).
 - **12/12/2026:** Bancadas dos artesãos: cada profissão vai ter o próprio arquivo de bancada, para poder atualizar uma sem mexer nas outras. As receitas de Pedra da Alma e todas as variantes de skooma entram. [Decisão](../03-decisoes/ADR-0071-uma-dll-por-profissao.md).
@@ -144,7 +148,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **08/12/2026:** Equipamentos visíveis entre jogadores (IED): investigação encontrou bibliotecas ausentes para recompilar; integração e testes continuam pendentes. [Estado](../02-sistemas/sincronizacao-ied/README.md).
 - **07/12/2026:** Edição Integral do Regulamento de Guerras publicada com orientações para a Staff e para quem for desenvolver o sistema. [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md).
 - **07/12/2026:** A tela exibida depois de clicar em Jogar usa o visual do launcher e mantém a música pausada durante a abertura. [Launcher](../02-sistemas/launcher/README.md).
-- **07/12/2026:** O launcher reserva uma linha vazia para o status até a integração pelo responsável pelo servidor. [Launcher](../02-sistemas/launcher/README.md).
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento

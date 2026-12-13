@@ -14,6 +14,11 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
 
+## 2026-12-13 — Alquimia documentada à parte
+
+- A carreira Alquimista ganhou sistema próprio em [Alquimia](../alquimia/README.md), por decisão do usuário. A alquimia continua exclusiva do Alquimista ([ADR-0029](../../03-decisoes/ADR-0029-estacoes-por-profissao-e-bancadas-compartilhadas.md)) e usa patente, vigor e XP de Profissões.
+- **Impacto:** a liquidação de vigor e XP da alquimia passa pelo host de Profissões (`003_host.patch` da Entrega Final). Mudanças na liquidação de Profissões devem considerar a Alquimia.
+
 ## 2026-12-08 — Entrega da Guarda
 
 - Guarda por pontos ou postura, patrulhas em nove reinos e salário pelo tesouro testados no ambiente local.

@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-12
+atualizado: 2026-12-13
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**13/12 — [Alquimia](alquimia/README.md) com Entrega Final:** auditoria da entrega do dev (18 achados, 1 crítico) com tudo corrigido ou mitigado, venenos integrados, `GuildAlchemy.dll` recompilada, pacote `ENTREGA_Alquimia_2026-12-13` ensaiado em clones limpos (69 testes de servidor, CEF 10/10) e revisão de segurança aprovada. O servidor decide todos os resultados, e o Hearthbrew é só visual ([ADR-0076](../03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md)). Falta o teste em jogo.
 
 **12/12 — [Corrupção Sobrenatural](corrupcao-sobrenatural/README.md) implementado no servidor local:** Essência da Vida (comum 20, caçador 10, sobrenatural 5), perdida em mortes entre jogadores com sobrenatural desperto ou caçador, PD ao zerar, avisos na tela, linha na ficha e ações da staff. Efeitos de corrupção máxima por hold: clima preso, Terror, Eclipse, uivos e coleta pela metade ([ADR-0073](../03-decisoes/ADR-0073-essencia-da-vida-e-corrupcao-maxima.md)). 114 testes passaram e o boot não teve falhas; falta testar em jogo.
 
@@ -69,6 +71,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 |---|---|---|---|---|
 | [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | mercurius17, kdu, Melekyy (conjuração) | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) com Bancadas V3 na `main`, sem ativação no host | 2026-12-12 |
 | [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); ajustes da Northstar no servidor local (ADR-0039 a ADR-0041) | 2026-12-01 |
+| [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista); versão corrigida na Entrega Final `ENTREGA_Alquimia_2026-12-13` (patches sobre o oficial) | 2026-12-13 |
 | [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | Bancadas V3 na `main` do GameplayCore, com integração no host e aceite em jogo pendentes | 2026-12-12 |
 | [Conjuração](gameplay-core/conjuracao.md) | em-teste | Melekyy | Documentação no acervo; código/pacote locais; oficial pendente | 2026-11-15 |
 | [UI Core](ui-core/README.md) | em-teste | mercurius17, pablo-rodrigues1 | [pablo-rodrigues1/AetheriusUI_Core](https://github.com/pablo-rodrigues1/AetheriusUI_Core) — CEF do Skyrim Platform, sem Meridian/Prisma (ADR-0037) | 2026-11-26 |
