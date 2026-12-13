@@ -53,7 +53,7 @@ Aprovado pelo dono em 12/12/2026:
 
 ## Consequências
 - (+) O custo fica limitado mesmo com todos aglomerados, sem estado guardado por par.
-- (+) O griefing por caminhada e o contágio em cadeia ficam contidos pela cota, pelas gerações e pela trava por alvo.
+- (+) O griefing por caminhada e o contágio em cadeia ficam contidos pela cota por fonte, pela trava por alvo e pela exposição mínima.
 - (−) Menos casos que o desenho original: na simulação da sala de 500 jogadores, cerca de 75 em vez de 243 em 10 min.
 - (−) Os 15 s não provam contato contínuo sem uma extensão nativa.
 - (−) A lista de templos precisa ser mantida no load order.
