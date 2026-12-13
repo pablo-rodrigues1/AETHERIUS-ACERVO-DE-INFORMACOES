@@ -13,6 +13,35 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-12, Sistema de Cavalos v2 (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Regras novas (decisão do usuário):**
+  - o cavalo custa 5.000 septims;
+  - as cores são pagas em diademas: real 300, exótica 3.000, fantasia 5.000, Ember Heart/Deathcharger/Wraith 10.000 (liberadas para todos);
+  - a cor fica desbloqueada no personagem para sempre.
+- **Vigor (tempo invocado):** 30 min (45 min no Apoiador III e IV). A recarga completa leva 2 h, fica 50% mais rápida do Apoiador I ao III e 75% mais rápida no IV.
+- **Espaços para cavalo:** 1 sem apoiador, 2 no Apoiador II e III e 3 no Apoiador IV. Sem apoiador, o cavalo extra fica retido, nunca é apagado, e o alforje dele volta ao inventário.
+- **Cores por tier:**
+
+  | Tier | Cores disponíveis |
+  |---|---|
+  | Sem apoiador | 3 reais |
+  | I | 10 reais |
+  | II | 18 reais |
+  | III | 18 reais e 3 exóticas |
+  | IV | 18 reais, 3 exóticas e 3 de fantasia |
+
+- **Status padronizados:** todos os cavalos com HP 500, Fôlego (Stamina) 500 e SpeedMult 120. O bônus de alimentado foi desligado.
+- **Morte permanente:** o espaço é liberado, os itens do alforje voltam ao inventário e é preciso comprar outro cavalo.
+- **Estábulos:** 5 vanilla ativos (Whiterun, Solitude, Windhelm, Riften e Markarth). Para Falkreath, Morthal, Dawnstar e Winterhold há pontos propostos, que aguardam aprovação.
+- **Interface:** UI Northstar no estábulo, com a imagem renderizada de cada cor (27 imagens).
+- **Adaptadores:** os de diademas e apoiador ficam para o dev do oficial conectar.
+- **Estado:** integrado no servidor local, com 29 testes passando. A revisão de segurança não teve achado crítico nem alto.
+- **Pendente:**
+  - decidir se os cavalos do mundo sem dono podem ser montados (hoje contornam a compra);
+  - revisar as 18 cores;
+  - aprovar os 4 estábulos;
+  - teste em jogo com 2 jogadores.
+
 ## 2026-12-12, Pandora e inventário (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Pandora para os testes locais:** foi gerado o output combinado `AETHERIUS - CAVALOS - Pandora QUALIDADE`, com o combate C10 do Hotfix v0.52.8 mais o HorsePower.
   - Fica só no perfil Qualidade e só 5 arquivos diferem do Hotfix (os de cavalo e de personagem que o HorsePower altera).
