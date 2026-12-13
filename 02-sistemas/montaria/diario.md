@@ -13,6 +13,20 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-12, Cavalos v2: ajustes de regra e visual (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
+- **Pelagens:**
+  - Comum, Cinza e Preto são grátis para todos;
+  - qualquer jogador compra qualquer pelagem com diademas, e ela fica para sempre;
+  - o apoiador só EMPRESTA o acesso: I = 10 reais, II = 18 reais, III = 18 reais + exóticas, IV = 18 reais + exóticas + fantasia. Lendárias só se compram;
+  - quando o apoiador acaba, a pelagem emprestada volta para Cavalo comum.
+- **Cavalos do mundo sem dono:** bloqueados para todos. Só valem os comprados no estábulo.
+- **Estábulos:** os 9 estão ativos (os 4 novos foram aprovados).
+- **Nomes em português:** inclui Pégaso, Pesadelo, Gelo Eterno, Zebralo e Appaloosa Respingado.
+- **Pesadelo:** todo preto. As asas do Pesadelo e do Pégaso ficaram na cor do corpo.
+- **Tela do estábulo:** layout "Vitrine", com ícones estilizados e fundo preto translúcido no padrão Northstar.
+- **Imagens:** em 3/4, com expressão neutra. As lendárias mostram as chamas e o brilho.
+- **Pendente:** teste em jogo com 2 jogadores, para confirmar principalmente os efeitos das lendárias, que dependem de script do jogo.
+
 ## 2026-12-12, Sistema de Cavalos v2 (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Regras novas (decisão do usuário):**
   - o cavalo custa 5.000 septims;
