@@ -70,3 +70,9 @@ O pacote privado contém 20 destinos: cinco arquivos do servidor, seis recursos 
 - **NIF real reaberto:** todas as faces do colisor têm área positiva; superfície fechada; pesos normalizados; ponteiras, textura invisível, referências de normal map e XML conferidos.
 - **Navegador sem jogo:** cinco escolhas, seleção, payload de gravação, duas larguras e nenhum erro de página. Prévias identificadas como técnicas.
 - **Pendente:** vento e iluminação no Skyrim, posicionar/remover/recarregar, atravessar portas, reconectar, custo com várias bandeiras e confirmação com dois clientes reais. Nenhum teste acima equivale a esses aceites.
+
+## Achado do reteste real
+
+**13/12 — reteste real R61:** Skyrim abriu e conectou o personagem principal. O cliente aplicou as texturas R5 ao mastro e às bandeiras urbanas. A leitura dos ossos em movimento identificou que a DLL procedural `AetheriusStandardWind` desloca também a coluna central, embora o XML a marque como fixa. O código nativo confirma escrita direta das posições, fora da resolução de colisão FSMP. A R61 não fica homologada para interseção: preparar correção na DLL para fixar a costura central e limitar o pano ao semiplano dianteiro do mastro. Instalação da DLL exige jogo fechado; não substituir arquivo em uso. Teste da aba Rasgos no CEF real ainda em andamento.
+
+A candidata R61.1 manterá os pontos fixos superiores e centrais e limitará o deslocamento local do pano a y ≤ 7 unidades. A face dianteira da madeira começa em y ≈ 9,6. Pesos de skin não negativos e normalizados conservam o limite por interpolação. Isso é um limite geométrico do movimento procedural, não uma alegação de simulação física entre máquinas. Requer testes nativos, novo build, instalação fria e novo reteste.
