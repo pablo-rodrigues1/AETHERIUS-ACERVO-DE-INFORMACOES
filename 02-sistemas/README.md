@@ -87,7 +87,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Painel administrativo](painel-adm/README.md) | em-teste | A confirmar | [painel-oficial](https://github.com/eksmurf/painel-oficial) | 2026-11-14 |
 | [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-11 |
 | [Guerras de Reinos e Lordes](guerras/README.md) | planejado | Mercurius (Hermaeus Mora), autoria do regulamento | Regulamento de RP e especificação no Acervo. Declaração e mapa por Hold identificados em `sky-houses`. | 2026-12-07 |
-| [Expansão dos painéis](expansao-dos-paineis/README.md) | em-desenvolvimento | koy (planejamento), Melekyy e kdu (laboratório) | R40 privada: tema/editor; integração física e público pendentes | 2026-12-05 |
+| [Expansão dos painéis](expansao-dos-paineis/README.md) | em-desenvolvimento | koy (planejamento), Melekyy e kdu (laboratório) | R61 em preparação: tecido, mastro e rasgos opcionais; instalação/aceite pendentes | 2026-12-13 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
 | [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | R40 privada: brasões e tema, ritual R39 preservado; 210 testes; 3D/homologação pendentes | 2026-12-05 |
 | [Sincronização de Combate NG](combate-sync-ng/README.md) | em-desenvolvimento | pablo-rodrigues1 | Local (sem repositório); entrega em pasta autossuficiente com duas entregas (C1–C8; C9/C10 cumulativa), patches sobre os oficiais (ADR-0058) | 2026-12-06 |
@@ -140,3 +140,5 @@ flowchart LR
 **R36 privada — 05/12:** [Propriedades unificado e oferta Addvar](expansao-dos-paineis/propriedades-unificadas-r36.md), uma residência e um comércio independentes, apresentação e compra preservadas; 204 testes e fluxo de produção com bots nativos/SQL aprovados. Público não homologado.
 
 Atualização de Governos em 11/12: [digitação dos depósitos bancários](governos/correcao-digitacao-banco-2026-12-11.md) corrigida no privado; conferência no Skyrim após reabrir pelo dev.
+
+**13/12 — estandartes R61 em preparação:** retomada autorizada do trabalho privado de Casas/Guildas: tecido tramado, correção da interseção com o mastro e rasgos opcionais apenas no mastro de chão. Base instalada tem correções posteriores às fontes; serão preservadas. Skyrim aberto, sem instalação/reinício nesta etapa; aceite em jogo e dois clientes pendentes.

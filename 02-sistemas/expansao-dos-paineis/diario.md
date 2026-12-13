@@ -141,3 +141,9 @@ Paleta verde retirada em favor de Norden branco/preto/cinza, modelo mantido. Boo
 ### R40 — catálogo final, borda e Thalmors
 
 73 símbolos de referência substituem os 33 autorais; 20 cores, ornamento nórdico comum e os quatro brasões de facções enviados. Bruxas usa a última runa. Thalmors é o 12º painel, com gestão genérica e permissões de liderança. Casas: 215 testes; Guildas: 213. Cliente privado confirmou Casas/controles e Thalmors. 100 imagens de prévia; parte física 3D e público permanecem pendentes. [Regras e evidências](../expansao-dos-paineis/estandartes-e-tema-r40.md).
+
+## 2026-12-13 — Retomada dos estandartes privados
+
+**13/12 — estandartes R61 em preparação:** retomada autorizada do trabalho privado de Casas/Guildas: tecido tramado, correção da interseção com o mastro e rasgos opcionais apenas no mastro de chão. Base instalada tem correções posteriores às fontes; serão preservadas. Skyrim aberto, sem instalação/reinício nesta etapa; aceite em jogo e dois clientes pendentes.
+
+Responsabilidades mantidas: koy no planejamento da expansão; Melekyy e kdu no laboratório. Solicitante confirmou a continuação após recuperação do contexto. Guildas mantém bandeiras inteiras; costas sem envelhecimento. Sem mudanças fiscais, de inventário ou permissões.
