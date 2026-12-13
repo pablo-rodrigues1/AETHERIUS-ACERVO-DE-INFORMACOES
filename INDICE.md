@@ -1,5 +1,6 @@
 # Índice do Acervo
 
+- [ADR-0073](03-decisoes/ADR-0073-essencia-da-vida-e-corrupcao-maxima.md) — Essência da Vida e efeitos de corrupção máxima.
 - [ADR-0072](03-decisoes/ADR-0072-contagio-passivo-um-vinculo-por-alvo.md) — Doenças: contágio passivo com um vínculo por alvo, sorteio único, cota por fonte e templos como única zona segura.
 - [ADR-0071](03-decisoes/ADR-0071-uma-dll-por-profissao.md) — Bancadas V3 com uma DLL SKSE por profissão e biblioteca comum estática.
 - [ADR-0070](03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md) — HUD com receita e passo a passo, falha que não encerra e sala fixa conforme os desenhos das bancadas.
@@ -75,6 +76,8 @@
 - [ADR-0066](03-decisoes/ADR-0067-tema-e-janela-do-launcher.md) — Tema externo e janela compacta do launcher.
 
 ## 02 — Sistemas
+- [Corrupção Sobrenatural](02-sistemas/corrupcao-sobrenatural/README.md) — Essência da Vida, rastreio de mortes, PD e efeitos de corrupção máxima por hold.
+- [Diário da Corrupção Sobrenatural](02-sistemas/corrupcao-sobrenatural/diario.md) — Desenvolvimento e validação.
 - [Sistema de Doenças](02-sistemas/doencas/README.md) — Peste do Sangue, Agonia Pestilenta e Praga Louca: contágio jogador → jogador, sintomas, perda de status e cura para SkyMP.
 - [Instalação — Doenças](02-sistemas/doencas/instalacao.md) — Passo a passo para o dev instalar o pacote no servidor SkyMP.
 - [Guia do dev — Doenças](02-sistemas/doencas/guia-dev.md) — Onde colocar cada arquivo, linha do gamemode, configuração e testes.
@@ -264,6 +267,7 @@
 - `06-referencias/inventario-aetherius.md` — Mapa das entregas preparadas para integração ao servidor oficial e dos estudos e planejamentos que as acompanham.
 
 ## 07 — Guia da Staff
+- [Essência da Vida e Terras Corrompidas](07-guia-da-staff/sobrenatural/essencia-e-corrupcao.md) — Vidas por personagem, PD, ações da Staff e efeitos dos reinos corrompidos.
 - [Como funcionam as doenças](07-guia-da-staff/doencas.md) — As três pragas, contágio, sintomas, perda de status e a cura de cada uma em linguagem simples.
 - [Guerras de Reinos e Lordes](07-guia-da-staff/regras-de-roleplay/guerras.md) — Guia de aplicação e fiscalização no RP.
 - `07-guia-da-staff/README.md` — Explicações simples de mecânicas do jogo para toda a Staff.

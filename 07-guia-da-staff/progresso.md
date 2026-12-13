@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**12/12 — [Essência da Vida e Terras Corrompidas](sobrenatural/essencia-e-corrupcao.md):** cada personagem passa a ter "vidas": 20 se for comum, 10 se for caçador e 5 se for vampiro, lobisomem ou bruxa. Elas se perdem em mortes entre jogadores quando há um sobrenatural desperto ou um caçador envolvido. Quem zera e morre de novo sofre PD. A Staff pode devolver essências e cancelar uma PD indevida. Reinos com corrupção máxima ganham clima próprio e regras especiais. Pronto no servidor de teste; falta testar em jogo.
+
 **12/12 — [Doenças](doencas.md):** a revisão achou problemas. O jogador podia burlar a perda de status, a cura podia funcionar sem gastar a poção e o contágio por proximidade pesaria no servidor. O contágio continua, mas cada pessoa só tem uma chance por encontro, com limite de vítimas por doente. Dentro dos templos dos deuses ninguém pega doença. A versão 2.0.0, com as correções, está pronta para ser instalada no servidor oficial.
 
 **12/12 — [Cavalos](perguntas-frequentes/cavalos.md):** a revisão da entrega achou problemas. Os itens do alforje somem quando o cavalo morre, outro jogador pode tomar o controle do cavalo e a compra pode perder ouro. Ainda faltam os comandos seguir e aguardar, o nome do cavalo e a sela visível para todos. A correção começou, e os cavalos ainda não vão para o oficial.
@@ -67,7 +69,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 3 · 🟢 6 · 🟡 23 · 📝 4 · ⚪ 1 · ⛔ 1
+**Visão geral:** ✅ 3 · 🟢 6 · 🟡 24 · 📝 4 · ⚪ 1 · ⛔ 1
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
@@ -109,6 +111,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
 | Lobisomem sincronizado | 🟢 | Visto em jogo, com grito, coração e tela vermelha; falta teste com 2 jogadores e aplicar no oficial | 14/11/2026 |
+| [Corrupção Sobrenatural](sobrenatural/essencia-e-corrupcao.md) | 🟡 | Essência da Vida e Terras Corrompidas prontas no servidor de teste; falta aprovar o ícone e testar com dois jogadores | 12/12/2026 |
 | [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Pelagens individuais foram especificadas; falta desenvolver e testar com dois jogadores | 01/12/2026 |
 | [Olhar dos jogadores (head tracking)](perguntas-frequentes/olhar-dos-jogadores.md) | 🟡 | Feito no servidor de teste: todo mundo vê para onde cada um olha (câmera, pessoas e até o vazio), sem encarar quem chega perto. Corrigido em 17/11: o boneco girava o corpo inteiro em vez de só a cabeça. Corrigido em 01/12: quem estava olhando para algo podia ficar congelado para os outros (em Whiterun, por exemplo); a DLL e o script novos vão juntos. Falta teste com 2 jogadores | 01/12/2026 |
 | [Cavalos (montaria)](perguntas-frequentes/cavalos.md) | 🟡 | A revisão de 12/12 achou falhas: os itens do alforje somem se o cavalo morrer, outro jogador pode tomar o cavalo e a compra pode perder ouro. Corrigido no servidor de teste em 12/12 (alforje seguro, cavalo travado com quem monta, compra sem perder ouro); falta instalar os mods e testar com 2 jogadores | 12/12/2026 |

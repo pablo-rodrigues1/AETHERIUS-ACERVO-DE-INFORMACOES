@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-12 — Corrupção Sobrenatural
+
+Novo sistema [Corrupção Sobrenatural](../02-sistemas/corrupcao-sobrenatural/README.md), com Essência da Vida, rastreio de mortes entre jogadores, PD ao zerar e efeitos de corrupção máxima por hold ([ADR-0073](../03-decisoes/ADR-0073-essencia-da-vida-e-corrupcao-maxima.md)). Ele roda como camada no servidor local de testes. O Codex das Pragas ganhou os capítulos VIII e IX.
+
 ## 2026-12-12 — Doenças 2.0.0
 
 Entrega final do [Sistema de Doenças](../02-sistemas/doencas/README.md), com as correções da auditoria. O contágio passivo passa a usar um vínculo por alvo, e os templos dos Divinos são a única zona segura ([ADR-0072](../03-decisoes/ADR-0072-contagio-passivo-um-vinculo-por-alvo.md)). Cura, status e persistência agora são decididos pelo servidor. Os patches para o servidor oficial estão prontos; a aplicação depende do responsável.
