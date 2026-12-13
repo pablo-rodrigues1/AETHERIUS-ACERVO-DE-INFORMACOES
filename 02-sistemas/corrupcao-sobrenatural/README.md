@@ -111,7 +111,6 @@ Sistema que reúne as [Doenças](../doencas/README.md), a **Essência da Vida** 
 Ver [`diario.md`](diario.md).
 
 ## Pendências conhecidas
-- Aprovar o ícone da Essência na ficha.
-- Testar em jogo com duas sessões: PvP, ficha, avisos, clima, uivo e Terror.
+- A homologação em jogo fica com o dev que integra no oficial, pelo roteiro da entrega.
 - Integrar o provedor de keywords do painel de guildas. Sem ele, só Vigilantes e Dawnguard são reconhecidos como caçadores.
 - Gerar os patches para o servidor oficial quando houver autorização.

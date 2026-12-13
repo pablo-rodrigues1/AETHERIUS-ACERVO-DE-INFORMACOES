@@ -13,6 +13,10 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-13 — Entrega liberada para integração
+- O projeto confirmou a permissão do áudio do uivo, e o ícone foi aprovado.
+- A homologação em jogo fica com o dev que integra no oficial, pelo roteiro da entrega.
+
 ## 2026-12-13 — Entrega Final 1.0.0 (com Doenças 2.0.0)
 - **Pasta:** `ENTREGA_CorrupcaoSobrenatural_2026-12-13`, no padrão de Entrega Final: 8 patches sobre o oficial limpo e o mod MO2 `AETHERIUS - CORRUPCAO SOBRENATURAL`.
 - **Mod MO2:** substitui a ponte da interface, a ficha, o cliente e o painel; nenhum ESP alterado.
