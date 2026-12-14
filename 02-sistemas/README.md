@@ -19,6 +19,8 @@ metadados_atualizados: 2026-12-01
 
 **13/12 — [Alquimia](alquimia/README.md) com Entrega Final:** auditoria da entrega do dev (18 achados, 1 crítico) com tudo corrigido ou mitigado, venenos integrados, `GuildAlchemy.dll` recompilada, pacote `ENTREGA_Alquimia_2026-12-13` ensaiado em clones limpos (69 testes de servidor, CEF 10/10) e revisão de segurança aprovada. O servidor decide todos os resultados, e o Hearthbrew é só visual ([ADR-0076](../03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md)). Falta o teste em jogo.
 
+**14/12 — [Inimigos 2.1](gameplay-core/progressao-inimigos.md):** dungeons pela família predominante (46/59/63/42/24), exterior criado só pelo servidor, sedes, portos, cidades e estradas sem spawn, invocações preservadas.
+
 **14/12 — [Poder V2 dos inimigos](gameplay-core/progressao-inimigos.md):** força cresce com o nível do NPC dentro da categoria; Médio para party de 5, Difícil e Muito Difícil para 10+. Entrega Final `ENTREGA_ProgressaoInimigos_2026-12-14` pronta; validação em jogo no oficial.
 
 **13/12 — [Progressão de inimigos no GameplayCore](gameplay-core/progressao-inimigos.md):** mundo unleveled com cinco faixas; Muito Difícil fica apenas nas dungeons com Sacerdote Dragão (7,95% aceito). O boss vai para a sala do baú final. Testes automatizados e boot local passaram; falta teste em jogo com dois jogadores, conferir 12 âncoras e aguardar as equipes de combate e loot antes de ligar as propostas opcionais ([ADR-0077](../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md), [ADR-0078](../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md), [ADR-0079](../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md)).

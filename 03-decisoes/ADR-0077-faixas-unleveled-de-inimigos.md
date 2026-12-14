@@ -5,7 +5,7 @@ status: ativo
 decisao: aceito
 substitui: null
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 tags: [gameplay, inimigos, dungeons, progressao]
 relacionados: [../02-sistemas/gameplay-core/progressao-inimigos.md, ../02-sistemas/gameplay-core/README.md]
 ---
@@ -41,6 +41,14 @@ O contrato V2 de referência definia quatro faixas com sobreposições. A curado
 - Reservar Muito Difícil exclusivamente às dungeons com Sacerdote Dragão colocado.
 - Aceitar 7,95% como resultado final. Não criar Sacerdotes Dragão para completar a meta de 10%.
 - O balanceamento de personagens nos níveis 1–4 pertence ao sistema de classes; esta decisão não propõe valores para skills, perks ou armas.
+
+## Revisão de 14/12/2026 (v2.1)
+- A categoria de cada dungeon passa a seguir a **família predominante** (contagem por ponto elegível). Mantém-se a categoria atual se a família permitir; senão, vai para a permitida mais próxima. Empates e locais sem família clara mantêm a faixa.
+- Famílias: Bandido, Esqueleto e Riekling de Muito Fácil a Médio; Draugr de Fácil a Muito Difícil; Vampiro de Difícil a Muito Difícil; Dwemer de Médio a Muito Difícil, com Centurião só em Difícil e Muito Difícil; Falmer e Chaurus de Médio a Difícil e só em dungeons; Bruxos e Renegados de Muito Fácil a Difícil; Dremora em Difícil; Atronachs, gigantes e bruxas-corvo de Médio a Difícil; fantasmas e trolls de Fácil a Difícil; espectros de gelo e fogos-fátuos em Fácil ou Médio.
+- Dragões e Thalmor nunca aparecem como inimigos. Cão da morte continua excluído.
+- **Muito Difícil** deixa de ser exclusivo de Sacerdote Dragão: entram também Dreadmere Crypt, Redwater Den, Haemar's Shame, Bloodlet Throne e Movarth's Lair (vampiros).
+- Sedes de facções de jogadores não são dungeons e não recebem spawn: Castelo Volkihar (só o castelo), Gallows Rock, Driftshade Sanctuary, Salão dos Vigilantes, Santuário Interior do Vale Esquecido, além da proteção de Companheiros, Colégio, Dawnguard, Irmandade Sombria, Guilda dos Ladrões, Thalmor e Orphan Rock.
+- Resultado em 234 perfis: 46 / 59 / 63 / 42 / 24 (19,7 / 25,2 / 26,9 / 17,9 / 10,3%). O Médio caiu porque 15 locais subiram para Difícil pelo piso de Centurião.
 
 ## Consequências
 - (+) Um inimigo mantém sua progressão independentemente de quem olha, ataca ou o derrota.

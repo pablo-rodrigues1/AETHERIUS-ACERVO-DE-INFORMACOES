@@ -70,6 +70,13 @@ O perfil de poder passou a seguir uma curva por nível do NPC, interpolada entre
 
 Papéis pelo kit real: guardião ×1,32 HP, +55 armadura, ×0,78 DPS; atirador ×0,87 HP, −15 armadura, ×1,08 DPS; conjurador ×0,83 HP, −30 armadura, +6 resistência, ×1,15 DPS. Elite ×1,42 HP, +20 armadura, +3 resistência, ×1,15 DPS. Boss ×2,5 HP, +35 armadura, +5 resistência, ×1,18 DPS. Afinidades de família mantidas (por exemplo, draugr −30% contra fogo). O perfil fica congelado por geração e não pode ser alterado pelo cliente. Pulso, selo e limite de cura passiva estão implementados, mas desligados até haver validação no servidor.
 
+### Versão 2.1 (14/12/2026)
+- Categoria da dungeon pela família predominante; 234 perfis em 46/59/63/42/24. Sedes de facções de jogadores sem spawn. Dragões e Thalmor nunca aparecem.
+- Exterior criado só pelo servidor: fauna com curva própria até 50 (nível 50: 1.100 HP, 135 de armadura), raros a 0,25% cada, troll a 2%, bandidos em grupos de até 4. Ativação até 6.144 unidades dos jogadores, limite de 384 atores no exterior.
+- Exclusões: portos (raio 8.192 nos três de chegada, 6.144/4.096 nos demais), cidades e vilas (6.144 nas capitais e em Raven Rock, 4.608 nas demais) e estradas (768).
+- Cliente bloqueia NPCs e fauna colocados e preserva invocações e atores comandados.
+- Reaparecimento no exterior volta a respeitar 1 hora.
+
 ### Loot por categoria
 | Categoria | Ouro × |
 |---|---:|
@@ -110,9 +117,7 @@ Os 25 Sacerdotes Dragão são bosses e dão 10 itens cada, inclusive em dungeons
 Ver [`diario.md`](diario.md).
 
 ## Estado e pendências
-- Entrega Final `ENTREGA_ProgressaoInimigos_2026-12-14` (versão 2.0, base `149c377`) pronta para integração; patch aplicado em cópia limpa e testes automatizados aprovados.
-- Validação em jogo no servidor oficial com 1, 5 e 10 jogadores, pelo roteiro da entrega (`08_TESTES/ROTEIRO_EM_JOGO.md`).
-- 43 das 56 dungeons altas usam uma frente só; 12 dungeons sem baú final usam o ponto normal.
-- Pulso, selo e limite de cura passiva desligados até validação autoritativa.
-- `002_pve_amplo.patch` segue opcional e desligado. Riscos herdados com as equipes de loot (queda entre entrega e gravação) e combate (bônus do cliente contra alvos comuns).
-- Balanceamento do início (níveis 1–4) é responsabilidade do sistema de classes.
+- v2.1 implementada no servidor local, com a entrega de classes aplicada antes. Revisão §4 sem achados abertos. A Entrega Final 2.1 ainda vai ser montada; a 2.0 (`ENTREGA_ProgressaoInimigos_2026-12-14`) não aplica depois das classes e foi substituída pelo patch 002.
+- Validação em jogo no oficial com 1, 5 e 10 jogadores: combate, caça, densidade da fauna, invocações nativas (reanimação, bruxo, necromante) e o sumiço de inimigos em combate.
+- Pulso, selo e limite de cura continuam desligados. Rastreamento de origem de temporários por SKSE fica para o futuro.
+- Riscos herdados: loot (queda entre entrega e gravação) e combate (bônus do cliente contra alvos comuns).

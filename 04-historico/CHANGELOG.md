@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-14 — Progressão de inimigos 2.1
+
+Dungeons classificadas pela família predominante (46/59/63/42/24), vampiros no Muito Difícil, sedes de facções sem spawn, Dragões e Thalmor removidos. No exterior, só o servidor cria fauna, bandidos e encontros raros, longe de portos, cidades e estradas. Invocações preservadas, reaparecimento de 1 hora corrigido. Revisão de segurança sem achados abertos.
+
 ## 2026-12-14 — Governos R67
 
 - Fixação do banco uma vez por mandato, correção de salvamento do brasão e [entrega conjunta de Governos, Bancos, Murais e Estandartes](../02-sistemas/governos/validacao-r67.md).

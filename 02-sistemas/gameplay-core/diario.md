@@ -20,6 +20,16 @@ relacionados: [README.md, ../profissoes/README.md]
 - **Provas:** 517/517 itens, negativas e replay no Core com PostgreSQL temporário, regressões e aplicação em cópia limpa dos dois repositórios.
 - **Próximo passo:** integração no oficial e validação com 2 a 3 jogadores (`08_TESTES/ROTEIRO_EM_JOGO.md`), acompanhando o tempo de tick.
 
+## 2026-12-14 (v2.1) — Dungeons por família, mundo exterior, invocações e reaparecimento (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
+
+- **Dungeons:** categoria pela família predominante ([revisão do ADR-0077](../../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md)). 234 perfis em 46/59/63/42/24. Cinco dungeons de vampiros entraram no Muito Difícil. Sedes de facções de jogadores saíram. Dragões e Thalmor nunca aparecem. Krosis fica no pico original.
+- **Exterior:** só o servidor cria inimigos e fauna. Fauna com curva própria até o nível 50; esqueleto, Renegado, draugr, spriggan, lobisomem e gigante com 0,25% cada; troll 2%; bandidos em grupos de 1–2, 2–3 e 3–4. Nada nasce perto de portos (37 áreas), cidades e vilas (53 núcleos) e a menos de 768 unidades das estradas. Restam 1.455 pontos.
+- **Cliente:** bloqueia NPCs e fauna colocados pelo jogo e preserva invocações (jogador, NPC, Shadow Clone, Trickster, Unbound Atronach), atores comandados e cópias do servidor. Corrigida a limpeza que apagava invocações. Rastrear a origem por SKSE fica como etapa futura.
+- **Reaparecimento:** corrigido o erro em que o servidor tratava NPC como jogador (65535) e fazia inimigos voltarem em 25–30 s em vez de 1 hora. O sumiço em combate não tem causa única comprovada; há registro de diagnóstico para o oficial.
+- **Classes:** o patch de inimigos foi refeito para aplicar depois da entrega de classes (mesmo update oficial).
+- **Revisão §4:** um achado alto (reidratação derrubava o módulo com linhas antigas incompatíveis) corrigido e testado; um baixo no exterior corrigido. Sem achados abertos.
+- **Próximo:** Entrega Final 2.1 quando pedida; validação em jogo no oficial pelo roteiro.
+
 ## 2026-12-14 — Poder V2 e Entrega Final 2.0 da progressão de inimigos (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
 
 - **Feito:** Poder V2 implementado. A força cresce com o nível do NPC também dentro de cada categoria (curva de HP, armadura até ~400 no topo do Muito Difícil, resistência mágica e dano). Papéis atacante, guardião, atirador e conjurador saem do kit real do NPC, com elite e boss por cima. Fraquezas de família mantidas (mortos-vivos fracos a fogo, por exemplo). O perfil fica congelado em cada geração da dungeon.

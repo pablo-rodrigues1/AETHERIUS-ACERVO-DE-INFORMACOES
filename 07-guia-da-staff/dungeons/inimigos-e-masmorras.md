@@ -3,7 +3,7 @@ titulo: Inimigos e masmorras
 tipo: guia-staff
 status: ativo
 responsaveis: [mercurius17, pablo-rodrigues1]
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 tags: [staff, dungeons, inimigos, respawn, progressao]
 fonte_tecnica: [../../02-sistemas/gameplay-core/README.md, ../../02-sistemas/gameplay-core/progressao-inimigos.md]
 relacionados: [../progressao/nivel-xp-e-atributos.md, ../progresso.md, ../../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md, ../../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md, ../../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md]
@@ -37,7 +37,7 @@ Os inimigos têm níveis fixos para cada tipo de dungeon, compartilhados por tod
 | Fácil | 11–25 | Categoria fixa da dungeon. |
 | Médio | 26–50 | Categoria fixa da dungeon. |
 | Difícil | 51–60 | Categoria fixa da dungeon. |
-| Muito Difícil | 61–100 | Só em dungeons com Sacerdote Dragão confirmado. |
+| Muito Difícil | 61–100 | Dungeons com Sacerdote Dragão e cinco covis de vampiros. |
 
 | Situação | Tempo padrão até voltar |
 |---|---|
@@ -48,6 +48,15 @@ Os inimigos têm níveis fixos para cada tipo de dungeon, compartilhados por tod
 | Sacerdote Dragão mítico | Nível 100; vida máxima 100.000; armadura 500; resistência mágica 75% |
 
 Os tempos podem variar conforme as opções do servidor. Dos 239 perfis técnicos revistos, há âncora para 227; 12 continuam em conferência. A posição e o caminho do boss ainda precisam de validação em jogo.
+
+## Mundo aberto e lugares protegidos (desde 14/12/2026)
+- A dificuldade da masmorra depende do tipo de inimigo que mais aparece nela. Exemplo: masmorra de bandidos nunca passa do Médio; de vampiros, só Difícil ou Muito Difícil.
+- Sedes de guildas e facções (Companheiros, Colégio, Silver Hand, Dawnguard, Castelo Volkihar, Vigilantes, Irmandade Sombria, Guilda dos Ladrões, Thalmor, Orphan Rock, Santuário Interior do Vale Esquecido) não recebem inimigos.
+- Portos, cidades e vilas são zonas sem inimigos. Bandidos e animais ficam longe das estradas.
+- No mundo aberto aparecem animais e bandidos até o nível 50. Esqueletos, Renegados, draugr, spriggans, lobisomens e gigantes são raríssimos; trolls, raros.
+- Dragões e Thalmor não aparecem como inimigos.
+- Invocações de jogadores e de NPCs não somem mais ao aparecer.
+- Se um inimigo sumir em combate, registre horário aproximado, local e tipo de criatura, sem nomes ou dados de contas.
 
 ## Perguntas comuns de jogadores
 - **Se eu subir de nível, os inimigos da masmorra sobem comigo?** Não. O nível deles depende do tipo de encontro, não do nível do jogador.
