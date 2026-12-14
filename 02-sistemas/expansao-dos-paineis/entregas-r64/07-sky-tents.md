@@ -50,4 +50,4 @@ Acervo: https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES - so
 
 ## Integridade da entrega local
 
-Arquivo: `07-Construcao-Acampamentos-R64.zip`. SHA-256: `c679ec40af1efb76a2da7d7875a9ab1a3434a9b6d0c0ad3ebf83e1ebc8eb3176`. 55 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
+Arquivo: `07-Construcao-Acampamentos-R64.zip`. SHA-256: `f3671ddd3c2c667d0e9091cee52ff7b445cbf68b11939ed699ba44a68eac5926`. 56 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.

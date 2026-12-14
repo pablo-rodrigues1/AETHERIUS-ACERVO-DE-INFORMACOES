@@ -70,3 +70,5 @@ Usar cada LEIA-PRIMEIRO/VALIDACAO/SHA256 do ZIP correspondente. Fontes de adapta
 ### Fechamento da preparacao
 
 Suite final de Casas repetida apos a regressao da Retomada: 315/315. Contagem total final 1275. Teste adicional de navegador selecionou Textura/Sujeira e confirmou o pedido de salvamento com revisao, campos novos e brasao original; CSS de Vampiros confirmado preto (RGB 3/3/3). Renderers de origem e da distribuicao sincronizados. Dezoito arquivos preparados, nenhum instalado nesta revisao enquanto o Skyrim permanece aberto.
+
+Entradas de modulo adicionadas aos onze pacotes executaveis, com main apontando para o arquivo real; todos os onze carregaram via require em processo isolado, sem instalar nem criar mundo. Northstar permanece referencia de adaptadores, depende do host oficial. Exemplo de configuracao completa de Guildas inclui lista administrativa vazia. ZIPs finais refeitos e CRC/hashes reconferidos.

@@ -50,4 +50,4 @@ Acervo: https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES - so
 
 ## Integridade da entrega local
 
-Arquivo: `01-Morte-R64.zip`. SHA-256: `3e87430947e373efb0d5354375448796d48bd8db18f5a8e2c65770c1d5afb8dd`. 18 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
+Arquivo: `01-Morte-R64.zip`. SHA-256: `695abe888da0651e58cb1ae478dbeb609d07dac9859b99c6e4ed471444e43eb2`. 19 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.

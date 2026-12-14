@@ -50,4 +50,4 @@ Acervo: https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES - so
 
 ## Integridade da entrega local
 
-Arquivo: `03-Roubo-R64.zip`. SHA-256: `17a04b37208d832ff59d587ef64bfc4498d530ac1cae8d0ea96d9db5dfc22060`. 11 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
+Arquivo: `03-Roubo-R64.zip`. SHA-256: `cf11d2ce0a5ee7f50505d9872c0d0112525a52250923252df6e940d7cc5e05c9`. 12 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.

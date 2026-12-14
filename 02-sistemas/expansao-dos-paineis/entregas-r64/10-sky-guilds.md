@@ -50,4 +50,4 @@ Acervo: https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES - so
 
 ## Integridade da entrega local
 
-Arquivo: `10-Guildas-R64.zip`. SHA-256: `935b56ae608b93898a6d0721935659e00d196529e207be998d1fce2b4eddfa4e`. 177 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
+Arquivo: `10-Guildas-R64.zip`. SHA-256: `fc725b9e9953a1a03a6b5af77e4c7b60ee42d325f84a7a9d0bca16267ee309d2`. 179 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.

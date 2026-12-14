@@ -50,4 +50,4 @@ Acervo: https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES - so
 
 ## Integridade da entrega local
 
-Arquivo: `09-Sincronizacao-R64.zip`. SHA-256: `d07d79614cecd93a9a8f22d0bdc84c8034fb0c7cd91d71a522d745050865b688`. 276 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
+Arquivo: `09-Sincronizacao-R64.zip`. SHA-256: `427eb752a817322d18226b63de618de9507bb9e9178f463a11195dcc6788a5c4`. 277 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.

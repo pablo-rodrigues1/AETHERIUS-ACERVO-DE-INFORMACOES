@@ -50,4 +50,4 @@ Acervo: https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES - so
 
 ## Integridade da entrega local
 
-Arquivo: `05-Bolsa-Inventario-R64.zip`. SHA-256: `202e7a5cf31a36dcc5eb5b9edfc5b80f6bf8daf511854f2e6b23f2972620bbee`. 5 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
+Arquivo: `05-Bolsa-Inventario-R64.zip`. SHA-256: `ba371f99ab42f4da15fef15c10fbb3564fe6a0a78f9eb15344aef38f7a541455`. 6 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.

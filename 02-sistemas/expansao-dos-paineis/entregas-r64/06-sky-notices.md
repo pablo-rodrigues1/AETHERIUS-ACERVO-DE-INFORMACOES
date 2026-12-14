@@ -50,4 +50,4 @@ Acervo: https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES - so
 
 ## Integridade da entrega local
 
-Arquivo: `06-Murais-R64.zip`. SHA-256: `027b12afc24c7080e4774eb57747a073efbdf3d652195fe406e9c160c7c6909a`. 27 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
+Arquivo: `06-Murais-R64.zip`. SHA-256: `1ee5b2ceb2d63a98afe813c8a6e92a697324176409a4e94b39ad8919410c6041`. 28 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.

@@ -50,4 +50,4 @@ Acervo: https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES - so
 
 ## Integridade da entrega local
 
-Arquivo: `02-Grupo-Trocas-Apresentacao-R64.zip`. SHA-256: `30f4e32b62919a13b4115137c17a7829b45dbd91deadf666e9149efa50330cdf`. 261 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
+Arquivo: `02-Grupo-Trocas-Apresentacao-R64.zip`. SHA-256: `ea97c3fd525af5a31a901ee682ddebe4d01d3175e1a79bf3a7a78202d5868596`. 262 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.

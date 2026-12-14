@@ -50,4 +50,4 @@ Acervo: https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES - so
 
 ## Integridade da entrega local
 
-Arquivo: `04-Casas-Bancos-Estandartes-R64.zip`. SHA-256: `73619894a28206f3f23e70f5ed8ef57040510331aa68c9c5785f68c49b22686a`. 140 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
+Arquivo: `04-Casas-Bancos-Estandartes-R64.zip`. SHA-256: `87d6b741ba00846b70f5b7ce0cc020f8c2a12c71cc863bd3f80f6cbc9e46e405`. 141 arquivos; CRC e todos os hashes internos conferidos. O ZIP nao foi enviado ao Acervo.
