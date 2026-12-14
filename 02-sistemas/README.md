@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+**14/12 — R67:** [Governos, bancos, murais e estandartes](governos/validacao-r67.md) em teste. R67 instalada no privado, guia SkyMP e pacote integrado concluídos.
+
 **14/12 — [Update de Classes no GameplayCore](gameplay-core/README.md):** H1 define as perícias próprias em 10 no marco 1 e todas em 20 no marco 5; a nova aba Classes usa a Opção 16 ajustada na 17, com retratos aprovados e zoom por Ctrl +/−. A Entrega Final `ENTREGA_UpdateClasses_2026-12-13` (1.0.1) foi aprovada na revisão §4; a validação final com vários jogadores está prevista no servidor oficial.
 
 **14/12 — [Alquimia](alquimia/README.md), Lua unificada:** a Lua Cristalizada agora aplica os efeitos negativos dos Caçadores, além da toxicidade ([ADR-0082](../03-decisoes/ADR-0082-lua-psicodelica-unificada.md)). A Entrega Final foi refeita (revisão 2). Falta o teste em jogo.
@@ -96,7 +98,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Loja e apoiadores](loja/README.md) | em-desenvolvimento | A confirmar | [aetherius-loja](https://github.com/eksmurf/aetherius-loja) | 2026-11-14 |
 | [Residências e IPTU](residencias/README.md) | em-desenvolvimento | A confirmar | [aetherius-residencias](https://github.com/eksmurf/aetherius-residencias) | 2026-11-14 |
 | [Painel administrativo](painel-adm/README.md) | em-teste | A confirmar | [painel-oficial](https://github.com/eksmurf/painel-oficial) | 2026-11-14 |
-| [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-11 |
+| [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-14 |
 | [Guerras de Reinos e Lordes](guerras/README.md) | planejado | Mercurius (Hermaeus Mora), autoria do regulamento | Regulamento de RP e especificação no Acervo. Declaração e mapa por Hold identificados em `sky-houses`. | 2026-12-07 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | em-desenvolvimento | koy (planejamento), Melekyy e kdu (laboratório) | R62 privada: costas e varões corrigidos; visual em jogo e dois clientes pendentes | 2026-12-13 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |

@@ -139,3 +139,7 @@ A textura das opções Envelhecido e Campanha deixou de produzir pontos brancos 
 ## 2026-12-14 — Auditoria de governos e serviços SkyMP R67
 
 Melekyy segue como responsável pelo sistema em teste. A rodada cobre as nove capitais, as cidades e vilas cadastradas, bancos, murais conectados e estandartes de chão e de costas. A nova regra permitirá ao Rei fixar o ponto bancário uma vez por mandato. A sucessão libera uma nova escolha e conserva o ponto ativo até a confirmação. Alterações passarão por validação isolada antes da implantação.
+
+## 2026-12-14 — Instalação e entrega integrada R67
+
+Bancos passaram a permitir uma fixação por mandato do Rei. Corrigida a corrida de salvamento do brasão. Foram validados 9 capitais, 34 cidades menores, nove agências e nove murais. 388 testes de origem e 54 portáteis aprovados. A revisão está ativa no privado. Pacote integrado com estandartes, manifesto e guia entregue separadamente, ainda em homologação para o público. [Resultados](validacao-r67.md) · [Integração](integracao-skymp-r67.md).

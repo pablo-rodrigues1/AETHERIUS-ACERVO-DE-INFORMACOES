@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**14/12 — [Governos R67](economia/governos-r67.md):** o Rei fixa o banco uma vez por mandato. A troca de Rei libera outra escolha e preserva cofre e saldos. Os nove bancos e murais passaram nos testes isolados. Falta conferir a apresentação em dois clientes reais no público.
+
 **14/12 — [Classes e Leveling](../02-sistemas/gameplay-core/README.md):** as perícias próprias começam em 10 no marco 1 e todas chegam a 20 no marco 5. A nova aba Classes usa a Opção 16 ajustada na 17, retratos aprovados e zoom por Ctrl +/−. A Entrega Final `ENTREGA_UpdateClasses_2026-12-13` (1.0.1) está pronta para integração; a validação final com vários jogadores está prevista no servidor oficial.
 
 **14/12 — [Alquimia](profissoes/alquimia.md):** a Lua Psicodélica feita pela Alquimia agora tem os mesmos custos da Lua dos Caçadores: ressaca, chance de ficar debilitado por um dia, olhos azuis com o uso repetido e uma pequena chance de virar lobisomem. Além disso, ela soma bastante toxicidade. Os usos das duas Luas são contados juntos. O pacote final foi refeito, e falta testar dentro do jogo.
@@ -130,7 +132,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | NPCs travando (IA quebrada) | 🟡 | Investigando: falta reproduzir com o kit de teste que registra a causa | 14/11/2026 |
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 | Revisar e testar em jogo os poderes e sons da forma de Lorde Vampiro | 20/11/2026 |
-| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | Digitação de conta/tesouro corrigida no privado; 14 testes + 2 casos em navegador; conferir Skyrim após reabrir | 11/12/2026 |
+| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | R67 ativa no privado. Nove capitais e 34 localidades conferidas. Homologação em jogo no público pendente. | 14/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 🟡 | R62 privada: costas e varões corrigidos; visual em jogo e dois clientes pendentes | 13/12/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
 | [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R43.3: Irmandade com execução furtiva e Manto das Sombras no privado; 263 testes; faltam dois humanos e público | 07/12/2026 |

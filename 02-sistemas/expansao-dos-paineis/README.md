@@ -3,7 +3,7 @@ titulo: Expansão dos painéis
 tipo: sistema
 status: ativo
 responsaveis: [koy]
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 tags: [expansao-dos-paineis]
 relacionados: [comercio-empresas-e-profissoes.md, ../../03-decisoes/ADR-0005-comercio-empresas-e-profissoes.md]
 fase: em-desenvolvimento
@@ -12,6 +12,8 @@ depende_de: [../residencias/README.md, ../governos/README.md, ../painel-adm/READ
 ---
 
 # Expansão dos painéis
+
+**14/12 — R67:** veja a [integração de bancos, murais e estandartes em Governos](../governos/integracao-skymp-r67.md) e a [regra de banco por mandato](../../03-decisoes/ADR-0083-banco-por-mandato-r67.md). A remoção do mastro mantém cinco minutos.
 
 **13/12 — R62 instalada no privado:** textura das costas recebe trama, desgaste e relevo dos mastros; corrigidas faces invertidas e pontas abertas dos varões. 36 testes e verificações dos NIF aprovados. Cinco arquivos instalados com backup e hashes; seis arquivos protegidos preservados, incluindo vento R61.1 e física. Servidor reiniciado com autorização; aparência no Skyrim após reabrir e dois clientes ainda pendentes. [Detalhes R62](costas-e-varoes-r62.md).
 

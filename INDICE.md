@@ -1,5 +1,9 @@
 # Índice do Acervo
 
+- [Governos R67](02-sistemas/governos/integracao-skymp-r67.md) — Guia de integração de Reis, Lordes, bancos, murais e estandartes.
+- [Validação de Governos R67](02-sistemas/governos/validacao-r67.md) — Matriz das nove Holds, evidências e SHA-256 da entrega.
+- [Banco por mandato](03-decisoes/ADR-0083-banco-por-mandato-r67.md) — Regra de fixação, sucessão e replicação.
+
 - [Progressão de inimigos no GameplayCore](02-sistemas/gameplay-core/progressao-inimigos.md) — Mundo unleveled, cinco categorias, Sacerdotes Dragão míticos e boss na sala do baú final; teste em jogo pendente.
 - [ADR-0080](03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md) — Força dos inimigos por tabela no servidor, sem perks em ESP.
 - [ADR-0079](03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md) — Somente o boss fica na sala do baú final.
