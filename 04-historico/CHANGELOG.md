@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-14 — Progressão de inimigos: Poder V2 e Entrega Final 2.0
+
+Força dos inimigos cresce com o nível do NPC dentro de cada categoria, com papéis pelo kit real, elites, bosses e fraquezas de família. Médio pensado para party de 5; Difícil e Muito Difícil para 10 ou mais. Entrega Final `ENTREGA_ProgressaoInimigos_2026-12-14` aprovada na revisão de segurança, sem achado crítico ou alto introduzido. Validação em jogo no servidor oficial.
+
 ## 2026-12-14 — Alquimia: Lua Psicodélica unificada
 
 A Lua Cristalizada agora reúne os bônus da Alquimia, os efeitos negativos dos Caçadores e +95 de toxicidade, com o contador de usos compartilhado ([ADR-0082](../03-decisoes/ADR-0082-lua-psicodelica-unificada.md)). Também foi corrigida a ponte nativa, que bloqueava a Lua dos Caçadores. A Entrega Final `ENTREGA_Alquimia_2026-12-13` foi refeita (revisão 2) e passou na revisão de segurança. O teste em jogo continua pendente.

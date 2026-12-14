@@ -53,6 +53,23 @@ Somente o boss do perfil é colocado na sala do baú final; os demais inimigos c
 ### Poder além do nível
 Perks e skills de NPC não entram no cálculo de dano do servidor. Por isso, os inimigos genéricos de dungeon recebem um perfil numérico do servidor por família ou papel e por categoria: armadura (limitada a 80–120% do centro da faixa), dano físico e mágico (aplicados uma vez), resistência mágica e afinidades elementais. O custo de magia fica neutro. A tabela está em `poder.json`, na camada `inimigos`. Ver [ADR-0080](../../03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md).
 
+### Poder V2 (14/12/2026)
+O perfil de poder passou a seguir uma curva por nível do NPC, interpolada entre pontos fixos. Dentro da mesma categoria, um NPC de nível mais alto é mais forte.
+
+| Nível | HP | Armadura | Resist. mágica % | DPS |
+|---:|---:|---:|---:|---:|
+| 1 | 46 | 12 | 1 | 3 |
+| 10 | 145 | 48 | 4 | 9 |
+| 25 | 535 | 104 | 9,5 | 20 |
+| 26 | 720 | 110 | 10 | 21 |
+| 50 | 1.950 | 210 | 20 | 39 |
+| 51 | 2.000 | 215 | 20,5 | 40 |
+| 60 | 2.680 | 260 | 25 | 49 |
+| 61 | 2.720 | 264 | 25,5 | 50 |
+| 100 | 6.100 | 400 | 44 | 97 |
+
+Papéis pelo kit real: guardião ×1,32 HP, +55 armadura, ×0,78 DPS; atirador ×0,87 HP, −15 armadura, ×1,08 DPS; conjurador ×0,83 HP, −30 armadura, +6 resistência, ×1,15 DPS. Elite ×1,42 HP, +20 armadura, +3 resistência, ×1,15 DPS. Boss ×2,5 HP, +35 armadura, +5 resistência, ×1,18 DPS. Afinidades de família mantidas (por exemplo, draugr −30% contra fogo). O perfil fica congelado por geração e não pode ser alterado pelo cliente. Pulso, selo e limite de cura passiva estão implementados, mas desligados até haver validação no servidor.
+
 ### Loot por categoria
 | Categoria | Ouro × |
 |---|---:|
@@ -93,9 +110,9 @@ Os 25 Sacerdotes Dragão são bosses e dão 10 itens cada, inclusive em dungeons
 Ver [`diario.md`](diario.md).
 
 ## Estado e pendências
-- Configuração local: `camadas.inimigos=true`, `camadas.inimigos-pve=false` e `camadas.inimigos-loot=false`. A camada principal está habilitada no servidor local; os patches não estão integrados nos repositórios oficiais.
-- Testes automatizados da rodada 2: regressão 37/37 e combat-sync 8/8. O boot local registrou 239 bosses, 227 âncoras e nenhum módulo com falha.
-- Falta testar em jogo com dois jogadores, incluindo níveis, HUD, HP, dano físico/mágico, troca de host, morte, saque e XP.
-- Doze dungeons seguem sem âncora de baú final identificada; validar as posições, geometria, navegação e gatilhos de quest.
-- `pve-149c377.patch` e `loot-149c377.patch` permanecem desligados, aguardando revisão das equipes de combate e loot. Não ativar sem essa revisão.
+- Entrega Final `ENTREGA_ProgressaoInimigos_2026-12-14` (versão 2.0, base `149c377`) pronta para integração; patch aplicado em cópia limpa e testes automatizados aprovados.
+- Validação em jogo no servidor oficial com 1, 5 e 10 jogadores, pelo roteiro da entrega (`08_TESTES/ROTEIRO_EM_JOGO.md`).
+- 43 das 56 dungeons altas usam uma frente só; 12 dungeons sem baú final usam o ponto normal.
+- Pulso, selo e limite de cura passiva desligados até validação autoritativa.
+- `002_pve_amplo.patch` segue opcional e desligado. Riscos herdados com as equipes de loot (queda entre entrega e gravação) e combate (bônus do cliente contra alvos comuns).
 - Balanceamento do início (níveis 1–4) é responsabilidade do sistema de classes.

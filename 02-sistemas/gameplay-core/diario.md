@@ -3,12 +3,22 @@ titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
 responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
 
 # Diário do AetheriusGameplayCore
+
+## 2026-12-14 — Poder V2 e Entrega Final 2.0 da progressão de inimigos (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
+
+- **Feito:** Poder V2 implementado. A força cresce com o nível do NPC também dentro de cada categoria (curva de HP, armadura até ~400 no topo do Muito Difícil, resistência mágica e dano). Papéis atacante, guardião, atirador e conjurador saem do kit real do NPC, com elite e boss por cima. Fraquezas de família mantidas (mortos-vivos fracos a fogo, por exemplo). O perfil fica congelado em cada geração da dungeon.
+- **Alvo de grupo:** Médio pensado para party de 5. Difícil e Muito Difícil, para 10 jogadores ou mais. Sacerdotes Dragão continuam nível 100, 100.000 HP, armadura 500 e 75% de resistência mágica.
+- **Salas:** montadas a partir dos pontos de spawn reais. Das 56 dungeons altas, 13 têm ao menos uma sala com duas frentes e 43 usam uma frente.
+- **Desligado por segurança:** pulso, selo contra dano concentrado e limite de cura passiva ficam desligados até o servidor validar esses eventos sozinho.
+- **Entrega:** `Progressao_Inimigos/ENTREGA_ProgressaoInimigos_2026-12-14` (versão 2.0, base `149c377`). Patch aplicado em cópia limpa; testes automatizados (regressão, banco, loot por faixa, sacerdotes, curva V2) e boot sem falhas.
+- **Revisão de segurança:** nenhum achado crítico ou alto introduzido pela entrega. Contra NPCs V2 e sacerdotes, o servidor ignora o bônus de dano informado pelo cliente. Dois riscos altos já existentes continuam com as equipes responsáveis: queda do servidor entre a entrega do item e a gravação do saque (loot) e bônus de dano do cliente contra alvos comuns (combate).
+- **Próximo:** validação em jogo no servidor oficial com 1, 5 e 10 jogadores, seguindo o roteiro da entrega.
 
 ## 2026-12-13 (rodadas 4 e 5) — Poder dos inimigos, loot por faixa e sacerdotes boss (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
 

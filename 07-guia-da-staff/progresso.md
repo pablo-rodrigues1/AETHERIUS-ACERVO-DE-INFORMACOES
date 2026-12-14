@@ -96,7 +96,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | # | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|---|
 | 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir a base do F7 e homologar o registro de compras | 14/11/2026 |
-| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Testar inimigos com dois jogadores; alinhar feitiços, XP por abate e conjuração | 13/12/2026 |
+| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Validar inimigos V2 no oficial com 1, 5 e 10 jogadores; alinhar feitiços, XP por abate e conjuração | 14/12/2026 |
 | 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Interface nova no servidor de teste: bancadas com o menu do Skyrim, Artífice com ferramentas, ataduras do Alfaiate e 107 plantas no Herbalista. Ferreiro e Minerador testados em jogo; falta testar o resto | 29/11/2026 |
 | 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | Testar as quatro bancadas no jogo antes da liberação no servidor oficial. | 12/12/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |
@@ -140,6 +140,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **14/12/2026:** GameplayCore: inimigos das dungeons ficaram bem mais fortes do Médio em diante, e um inimigo de nível maior é mais forte mesmo dentro da mesma categoria. O Médio é pensado para grupos de 5 e o Difícil e o Muito Difícil para 10 ou mais. O pacote final está pronto; o teste em jogo será no servidor oficial. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **13/12/2026:** GameplayCore: progressão de inimigos independente do nível do jogador, cinco categorias de dungeon e Sacerdotes Dragão míticos. Falta testar com dois jogadores, conferir 12 dungeons sem âncora de baú e manter os patches opcionais de PvE e loot desligados até as equipes responsáveis revisarem. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **13/12/2026:** Alquimia: pacote final pronto, com as falhas da entrega corrigidas. Os ingredientes só saem quando a poção fica pronta, e o minigame não muda a poção. Falta testar em jogo. [Sistema](../02-sistemas/alquimia/README.md).
 - **12/12/2026:** O código das bancadas dos artesãos entrou na versão principal do projeto. Os seis mods estão disponíveis para teste. As bancadas continuam desligadas no servidor oficial. [Sistema](../02-sistemas/estacao-artesaos/README.md).
