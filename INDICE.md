@@ -484,3 +484,4 @@ Documentos regularizados que ainda não tinham entrada no índice:
 - [ADR-0082](03-decisoes/ADR-0082-lua-psicodelica-unificada.md) — Lua Psicodélica unificada entre a Alquimia e os Caçadores.
 - [ADR-0081](03-decisoes/ADR-0081-acessos-dominio-tecido-e-construcao-r64.md) - Regras da revisao R64.
 - [Correção R65 no privado](02-sistemas/expansao-dos-paineis/correcao-interacoes-r65.md) — Tecla E, trancas, brasões, bandeira dos Vampiros e Construção pelo Tab ou L.
+- [Estandartes R66](02-sistemas/expansao-dos-paineis/sujeira-e-retirada-r66.md) — Correção de Envelhecido e Campanha e cinco minutos para retirar o mastro.

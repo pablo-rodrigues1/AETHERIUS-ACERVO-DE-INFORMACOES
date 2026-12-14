@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/expansao-dos-paineis/auditoria-r64.md, ADR-0057-ju
 
 # ADR-0081 - Revisao R64
 
+Atualização de 14/12/2026. A [R66](../02-sistemas/expansao-dos-paineis/sujeira-e-retirada-r66.md) corrige os dois níveis mais fortes de sujeira e define cinco minutos para retirar o mastro.
+
 ## Decisao solicitada e precedencia
 
 Governante realmente nomeado e cadastro territorial definem dominio permanente; lealdade nao transfere propriedade. Bandeira em pe sobre o local define ocupacao temporaria. Em sobreposicao vale a ultima colocada, seguindo a precedencia espacial ja usada nas zonas; retirada revela outra bandeira ainda em pe ou o dono permanente. Atualiza a regra de contestacao por duas Casas sobre o mesmo ponto; nao muda a administracao fiscal/civil nem o rito permanente da guerra. O cadastro inicial das Holds permanece: uma Casa Maior com Rei realmente nomeado governa seus locais cadastrados, uma Menor com Lorde nomeado governa sua cidade. Casas vagas nao colorem o mapa.

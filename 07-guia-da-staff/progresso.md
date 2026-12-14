@@ -185,3 +185,5 @@ Existe agora um piloto privado baseado no Residências de Mirak: o titular da Ba
 **13/12 — R64.** Instalação privada conferida e servidor disponível. Faltam os testes de interação no Skyrim. [Auditoria, 1.275 testes e 12 entregas separadas](../02-sistemas/expansao-dos-paineis/auditoria-r64.md).
 
 **14/12 — R65.** O servidor privado recebeu as correções de tecla E, portas, brasões e bandeira dos Vampiros. Abra Construção pelo Tab ou L. [Verificação da instalação](../02-sistemas/expansao-dos-paineis/correcao-interacoes-r65.md).
+
+**14/12 — Estandartes R66.** No privado, fique perto do mastro por cinco minutos para desmontá-lo após apertar E. [Guia da correção](../02-sistemas/expansao-dos-paineis/sujeira-e-retirada-r66.md).

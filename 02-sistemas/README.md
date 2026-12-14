@@ -171,3 +171,5 @@ Atualização de Governos em 11/12: [digitação dos depósitos bancários](gove
 **13/12 — R64.** Instalação privada concluída e servidor reiniciado. A validação das interações no Skyrim continua pendente. [Auditoria, 1.275 testes e 12 entregas separadas](expansao-dos-paineis/auditoria-r64.md).
 
 **14/12 — R65.** Correções de interação e interface instaladas no privado. [Evidências e testes em jogo pendentes](expansao-dos-paineis/correcao-interacoes-r65.md).
+
+**14/12 — Estandartes R66.** Correção da sujeira forte e retirada de mastro em cinco minutos, instaladas no privado. [Validação](expansao-dos-paineis/sujeira-e-retirada-r66.md).

@@ -131,3 +131,7 @@ Instalação solicitada pelo usuário e concluída com o cliente fechado e rein�
 ## 2026-12-14 — Correção R65 no privado
 
 A R65 corrigiu o retorno da tecla E ao sair da Construção, a ativação perto de bancos e baús, a atualização das trancas e as cópias antigas da interface. O servidor reiniciou com os dez arquivos conferidos. [Diagnóstico, testes e limites](../expansao-dos-paineis/correcao-interacoes-r65.md).
+
+## 2026-12-14 — Estandartes R66 no privado
+
+A textura das opções Envelhecido e Campanha deixou de produzir pontos brancos em tecido escuro. A retirada do mastro de chão passou para cinco minutos. Foram aprovados 32 testes e conferidos os arquivos instalados após o reinício privado. [Escopo e evidências](../expansao-dos-paineis/sujeira-e-retirada-r66.md).
