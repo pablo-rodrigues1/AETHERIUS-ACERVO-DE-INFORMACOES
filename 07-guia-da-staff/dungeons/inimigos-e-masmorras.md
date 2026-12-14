@@ -18,7 +18,9 @@ Os inimigos têm níveis fixos para cada tipo de dungeon, compartilhados por tod
 1. **Nível dos inimigos:** cada inimigo recebe seu nível de combate pela categoria da dungeon. O nível de classe do jogador não muda esse valor.
 2. **Categorias:** as dungeons usam cinco faixas de dificuldade, de Muito Fácil a Muito Difícil. Muito Difícil fica apenas para as dungeons com Sacerdote Dragão confirmado.
 3. **Sacerdotes Dragão míticos:** o servidor define nível 100, vida máxima de 100.000, armadura 500 e resistência mágica de 75%. Contra eles, o servidor ignora o bônus de dano informado pelo cliente. O dano que o sacerdote causa aos jogadores permanece como antes.
-4. **Boss:** só o boss da dungeon fica na sala do baú final. Os outros inimigos continuam espalhados conforme a categoria. Se houver um Sacerdote Dragão, ele é o boss.
+4. **Boss:** só o boss da dungeon fica na sala do baú final. Os outros inimigos continuam espalhados conforme a categoria. Todo Sacerdote Dragão é boss, e algumas masmorras têm mais de um. Cada Sacerdote derrotado dá 10 itens.
+5. **Força:** quanto mais difícil a categoria, mais armadura, dano e resistência os inimigos comuns têm. Cada tipo (draugr, vampiro, bandido...) tem o seu jeito. Por exemplo, vampiros são fracos contra fogo.
+6. **Ouro:** o ouro do loot cresce com a categoria: 1x no Muito Fácil, 1,5x no Fácil, 2x no Médio, 3x no Difícil e 4x no Muito Difícil.
 5. **Mundo aberto:** animais e bandidos voltam ao mesmo lugar depois do tempo padrão de 60 minutos. Cidades e vilas não recebem esses spawns.
 6. **Geração da masmorra:** cada masmorra tem uma leva de inimigos compartilhada. O primeiro jogador que entra ativa uma masmorra adormecida. Sair, reconectar ou reiniciar o servidor não sorteia outra leva.
 7. Inimigos mortos numa masmorra não voltam sozinhos. Quando ela está vazia, a geração é trocada após o tempo de reset: 12 horas se foi limpa e 3 horas se ainda restavam inimigos.
@@ -52,7 +54,7 @@ Os tempos podem variar conforme as opções do servidor. Dos 239 perfis técnico
 - **Todos os inimigos ficam no baú final?** Não. Só o boss fica na sala do baú; os demais continuam distribuídos pela masmorra.
 - **Por que não encontrei inimigos?** Outro jogador pode ter limpado a geração e iniciado o período de espera para ela voltar.
 - **Saí e voltei; os inimigos são os mesmos?** Sim, enquanto a geração não tiver sido trocada pelo período de reset.
-- **Os 12 posicionamentos pendentes já estão certos?** Ainda não. Eles precisam de conferência antes de confirmar a sala do baú.
+- **E as masmorras sem baú final?** São 12. Nelas, o boss fica no ponto normal da masmorra, e isso é esperado.
 
 ## O que a Staff pode e não pode fazer
 - **Pode:** explicar que os níveis dos inimigos não acompanham o jogador; registrar relatos sobre a localização do boss, acesso ao baú ou uma masmorra sem âncora confirmada.

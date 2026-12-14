@@ -48,7 +48,21 @@ Muito Difícil fica restrita às dungeons com Sacerdote Dragão colocado. O usu�
 O servidor reconhece os Sacerdotes Dragão míticos como nível 100, HP máximo 100.000, armadura 500 e resistência mágica 75%. O dano que eles causam permanece inalterado. Como regra anti-trapaça, o servidor não usa o bônus de dano informado pelo cliente contra esses alvos; os resultados de dano ainda precisam ser conferidos em jogo.
 
 ### Boss e baú final
-Somente o boss do perfil é colocado na sala do baú final; os demais inimigos continuam seguindo a distribuição normal da dungeon. Quando há um Sacerdote Dragão na dungeon, ele é o boss. A sonda local encontrou âncora para 227 dos 239 perfis; 12 continuam sem âncora identificada e precisam ser conferidos.
+Somente o boss do perfil é colocado na sala do baú final; os demais inimigos continuam seguindo a distribuição normal da dungeon. Quando há um Sacerdote Dragão na dungeon, ele é o boss. A sonda local encontrou âncora para 227 dos 239 perfis. As 12 restantes usam o ponto normal da categoria, por decisão do usuário.
+
+### Poder além do nível
+Perks e skills de NPC não entram no cálculo de dano do servidor. Por isso, os inimigos genéricos de dungeon recebem um perfil numérico do servidor por família ou papel e por categoria: armadura (limitada a 80–120% do centro da faixa), dano físico e mágico (aplicados uma vez), resistência mágica e afinidades elementais. O custo de magia fica neutro. A tabela está em `poder.json`, na camada `inimigos`. Ver [ADR-0080](../../03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md).
+
+### Loot por categoria
+| Categoria | Ouro × |
+|---|---:|
+| Muito Fácil | 1 |
+| Fácil | 1,5 |
+| Médio | 2 |
+| Difícil | 3 |
+| Muito Difícil | 4 |
+
+Os 25 Sacerdotes Dragão são bosses e dão 10 itens cada, inclusive em dungeons com mais de um sacerdote. Há 245 bosses em 239 dungeons, nenhum das famílias de Coleta ou Caçador.
 
 ## Parâmetros e fórmulas
 | Parâmetro | Valor | Descrição |
@@ -72,6 +86,7 @@ Somente o boss do perfil é colocado na sala do baú final; os demais inimigos c
 ## Decisões relacionadas
 - [ADR-0077 — Faixas unleveled de inimigos](../../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md)
 - [ADR-0078 — Sacerdotes Dragão míticos](../../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md)
+- [ADR-0080 — Perfil de poder dos inimigos no servidor](../../03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md)
 - [ADR-0079 — Boss na sala do baú final](../../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md)
 
 ## Diário

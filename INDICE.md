@@ -1,6 +1,7 @@
 # Índice do Acervo
 
 - [Progressão de inimigos no GameplayCore](02-sistemas/gameplay-core/progressao-inimigos.md) — Mundo unleveled, cinco categorias, Sacerdotes Dragão míticos e boss na sala do baú final; teste em jogo pendente.
+- [ADR-0080](03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md) — Força dos inimigos por tabela no servidor, sem perks em ESP.
 - [ADR-0079](03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md) — Somente o boss fica na sala do baú final.
 - [ADR-0078](03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md) — Stats míticos autoritativos e neutralização do bônus de dano informado pelo cliente contra esses alvos.
 - [ADR-0077](03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md) — Cinco faixas fixas e independentes do nível do jogador; 7,95% de Muito Difícil aceito.
@@ -228,6 +229,7 @@
 - `03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md` — Cinco faixas fixas de inimigos, independentes do nível do jogador, com Muito Difícil restrita aos sacerdotes existentes.
 - `03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md` — Atributos dos sacerdotes míticos e autoridade do servidor sobre dano recebido.
 - `03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md` — Só o boss fica na sala do baú final.
+- `03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md` — Perfil de poder dos inimigos decidido no servidor.
 - `03-decisoes/ADR-0003-codigo-prevalece-sobre-planilhas-de-design.md` — Quando planilha de design e código divergem, vale o código.
 - `03-decisoes/ADR-0004-adaptacao-isolada-da-conjuracao.md` — Complemento restrito à conjuração, preservação da versão anterior e separação entre privado aprovado e oficial pendente.
 

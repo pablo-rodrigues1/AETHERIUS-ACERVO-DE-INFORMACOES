@@ -12,6 +12,8 @@ relacionados: []
 
 ## 2026-12-13 — Progressão de inimigos no GameplayCore
 
+Perfil de poder dos inimigos no servidor por família e categoria ([ADR-0080](../03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md)), loot com ouro 1/1,5/2/3/4 por categoria, 25 Sacerdotes Dragão como bosses com 10 itens cada e 12 dungeons sem baú no ponto normal. Testes automatizados e boot local aprovados; teste em jogo pendente.
+
 Documentada a frente `enemy-system` com mundo unleveled, cinco categorias de dificuldade, Sacerdotes Dragão míticos e boss na sala do baú final ([detalhes técnicos](../02-sistemas/gameplay-core/progressao-inimigos.md), [ADR-0077](../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md), [ADR-0078](../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md), [ADR-0079](../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md)). A camada local passou pelos testes automatizados e boot da rodada 2; teste em jogo com dois jogadores e 12 âncoras de baú continuam pendentes. Os patches opcionais de PvE e loot permanecem desligados, aguardando as equipes responsáveis.
 
 ## 2026-12-13 — Entrega Final da Alquimia

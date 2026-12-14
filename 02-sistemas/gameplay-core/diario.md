@@ -10,6 +10,16 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-13 (rodadas 4 e 5) — Poder dos inimigos, loot por faixa e sacerdotes boss (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
+
+- **Achado:** perks e nível de habilidade de NPC não alteram o dano no servidor (15 de 15 NPCs da sonda). O serviço de perfis DS-5 não é criado quando as origens classes, raças e pedras estão em `off`. Isso também tira as skills de classe do jogador do dano calculado pelo servidor. O estado no oficial ainda não foi confirmado.
+- **Decisão:** perfil de poder numérico no servidor por família/papel × categoria, sem ESP ([ADR-0080](../../03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md)). Ensaio só com genéricos de dungeon, custo de magia neutro.
+- **Loot:** Muito Fácil ganhou curva própria. Multiplicador de ouro de 1 / 1,5 / 2 / 3 / 4 de Muito Fácil a Muito Difícil. A reserva opcional de loot foi removida porque duplicava o sistema existente.
+- **Bosses:** 245 bosses em 239 dungeons. Os 6 sacerdotes que não eram boss (Darkmire Crypt, Twin Sonaak, Forelhost e Valthume) viraram bosses, e os 25 sacerdotes dão 10 itens cada. Nenhum boss sai das famílias de Coleta ou Caçador. As 12 dungeons sem baú final usam o ponto normal.
+- **Testes:** build, boot, 37 regressões, 8 de combat-sync, 48 controles nativos, 137 pares controlados e 132 pares com bases reais aprovados.
+- **Próximo:** teste em jogo com dois jogadores. Confirmar com a equipe de classes os modos das origens no oficial e a interação com a camada `classes-perks`.
+- **Bloqueios:** nenhum técnico. Riscos preexistentes ficam com as equipes de combate (razão de dano do cliente contra alvos comuns) e de loot (queda entre a entrega e a gravação).
+
 ## 2026-12-13 — Progressão de inimigos no `enemy-system` (Pablo / orquestração IA)
 
 - **Feito:** Pablo passou a atuar no `enemy-system` para tornar a progressão dos inimigos independente do nível dos jogadores (mundo unleveled). As regras e o estado técnico estão em [Progressão de inimigos e dungeons](progressao-inimigos.md).
