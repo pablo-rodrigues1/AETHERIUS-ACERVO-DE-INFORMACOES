@@ -286,3 +286,7 @@ DLL procedural passou a respeitar a costura central e o limite dianteiro da made
 ### 2026-12-13 — Estandartes R62 privados
 
 Acabamento do tecido replicado nas costas; orientação de faces e fechamento dos varões corrigidos em NIF. 36 testes, comparação da física e estrutura aprovados. Cinco arquivos instalados com autorização, backup e hashes; aceite visual e público pendentes.
+
+## 2026-12-13 - R64
+
+Auditoria de portas/ponte, dominio de guerra, tecido/sujeira e Construcao; 1275 testes aprovados e 12 entregas documentadas separadamente. ZIPs locais com hashes; Acervo somente Markdown. Cliente aberto preservado; instalacao/homologacao humana pendentes.

@@ -84,3 +84,5 @@ Registros imutáveis de decisões. Para alterar uma decisão, crie um novo ADR q
 - [ADR-0049](ADR-0049-pelagens-reservadas-dos-lobisomens.md) — Pelagens Branca/Meia-Noite reservadas por RP e estágios sem cargos de matilha (01/12/2026).
 
 - [ADR-0051](ADR-0051-comercios-privado-derivado-de-residencias.md) — Candidato comercial privado derivado do Residências de Mirak: cinco funcionários e estoque individual, 02/12/2026.
+
+- [ADR-0081](ADR-0081-acessos-dominio-tecido-e-construcao-r64.md) - Acessos, dominio temporario/permanente, tecido e Construcao R64; decisao aceita, instalacao/homologacao pendentes.

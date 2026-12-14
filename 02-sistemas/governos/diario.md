@@ -119,3 +119,7 @@ Próximo passo: Validar no jogo as 28 passagens e a troca de autoridade do Rei.
 ## 2026-12-13 - Inicio da auditoria R64
 
 R64 em desenvolvimento: recuperar abertura apos destrancar portas, revisar cor de dominio/ocupacao e acabamento de estandartes. [Escopo](../expansao-dos-paineis/auditoria-r64.md). Nao homologado em jogo.
+
+## 2026-12-13 - Auditoria R64, resultados e bloqueio de instalacao
+
+1275 testes aprovados; 12 ZIPs locais com CRC/hashes e guias separados. [Resultados e limites](../expansao-dos-paineis/auditoria-r64.md). Alteracoes prontas, nao instaladas com cliente aberto; fechamento solicitado, homologacao no jogo/dois humanos pendente. Doencas/ACS fora desta entrega. Nao anunciar todos os sistemas como prontos para producao.

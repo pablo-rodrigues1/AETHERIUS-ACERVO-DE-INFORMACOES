@@ -479,3 +479,6 @@ Documentos regularizados que ainda não tinham entrada no índice:
 - `02-sistemas/guildas/privado-h1-norden-2026-12-03.md` — Conferência H1 privada, paleta Norden, livros e limites do reteste após crash.
 
 - `02-sistemas/governos/correcao-digitacao-banco-2026-12-11.md` — Correção de digitação/foco dos depósitos de conta e tesouro, testes e limites.
+
+- [Auditoria R64 e 12 entregas separadas](02-sistemas/expansao-dos-paineis/auditoria-r64.md) - 1275 testes, ZIPs locais com hashes, Doencas/ACS excluidos; instalacao privada e homologacao humana pendentes.
+- [ADR-0081](03-decisoes/ADR-0081-acessos-dominio-tecido-e-construcao-r64.md) - Regras da revisao R64.

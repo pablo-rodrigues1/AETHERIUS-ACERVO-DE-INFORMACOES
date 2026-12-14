@@ -1,7 +1,7 @@
 ---
 titulo: Auditoria R64 - portas, dominio, tecido e Construcao
 tipo: entrega
-status: em-desenvolvimento
+status: em-teste
 responsaveis: [Melekyy]
 atualizado: 2026-12-13
 tags: [guildas, casas, construcao, auditoria]
@@ -29,3 +29,44 @@ Servidor consultado em funcionamento, personagem principal conectado, sem bloque
 ## Entrega e aceite
 
 Em desenvolvimento e testes. Preparar ZIP separado por modulo, sem saves, jogadores, credenciais ou assets comerciais. O Acervo recebe somente Markdown. Testes automatizados, inicializacao, teste visual com um cliente e homologacao com duas pessoas devem ser informados separadamente. Nao anunciar todo o servidor como homologado por mera presenca dos modulos. A publicacao final de cada entrega depende do resultado da auditoria.
+
+## Resultado da auditoria e entregas separadas
+
+1275 testes aprovados, zero falhas nas suites executadas. Bolsa passou por smoke de registro, autorizacao e serializacao. Adaptadores Northstar e renderers compilam; a suite completa do host publico nao foi executada. Todos os 12 ZIPs passaram em CRC, SHA-256 de cada arquivo e varredura de caminhos privados/chaves privadas. Nenhum ZIP, codigo, credencial, save ou perfil de jogador foi enviado ao Acervo.
+
+| Pacote | Verificacao automatizada | Aceite restante |
+|---|---|---|
+| [01 - Morte](entregas-r64/01-skymp-aetheriu-death.md) | 95/95 | Jogo e dois humanos pendentes |
+| [02 - Grupo-Trocas-Apresentacao](entregas-r64/02-skymp-party-trade.md) | 98/98 | Jogo e dois humanos pendentes |
+| [03 - Roubo](entregas-r64/03-skymp-robbery.md) | 20/20 | Jogo e dois humanos pendentes |
+| [04 - Casas-Bancos-Estandartes](entregas-r64/04-sky-houses.md) | 315/315 | Jogo e dois humanos pendentes |
+| [05 - Bolsa-Inventario](entregas-r64/05-sky-inventory.md) | Estrutural/smoke | Jogo e dois humanos pendentes |
+| [06 - Murais](entregas-r64/06-sky-notices.md) | 72/72 | Jogo e dois humanos pendentes |
+| [07 - Construcao-Acampamentos](entregas-r64/07-sky-tents.md) | 145/145 | Jogo e dois humanos pendentes |
+| [08 - Transformacoes](entregas-r64/08-sky-transform.md) | 95/95 | Jogo e dois humanos pendentes |
+| [09 - Sincronizacao](entregas-r64/09-sky-sync.md) | 135/135 | Jogo e dois humanos pendentes |
+| [10 - Guildas](entregas-r64/10-sky-guilds.md) | 289/289 | Jogo e dois humanos pendentes |
+| [11 - Comercios](entregas-r64/11-aetherius-commerces.md) | 11/11 | Jogo e dois humanos pendentes |
+| [12 - Interface-Northstar-Adaptadores](entregas-r64/12-northstar-private.md) | Estrutural/smoke | Jogo e dois humanos pendentes |
+
+### Correcoes testadas e limites
+
+- Guildas: 289 testes, incluindo envio de intencao para ponte/portas de carregamento, duplicidade de clique e primeiro clique valido apos destrancar. Membro sem vinculo recebe bloqueio de ativacao no cliente e o servidor revalida o acesso.
+- Casas: 315 testes. Novos testes verificam trancar/destrancar nativo, streaming, escolhas fechadas de textura/sujeira, desenho antigo e Casa sem governante. Oito testes focados adicionais passaram apos a ultima guarda de zonas de mastros.
+- Construcao: 145 testes. Navegador em 1280x720/1920x1080 e smoke novo: revisao nao publica sozinha, clique final funciona, inventario insuficiente bloqueia confirmacao, menu do objeto recebe clique, Esc volta a editar e previa esconde catalogo. O cartao de materiais foi colocado no fluxo do catalogo para evitar sobreposicao.
+- Grupo: 98 testes. Uma assercao antiga exigia controles de acampamento retirados do Grupo pela integracao atual. Atualizado somente o teste para o contrato vigente; codigo de Grupo preservado.
+- Comercios: 11 testes PostgreSQL em schema temporario isolado, removido no final. Nao criados atores/perfis de teste no mundo vivo.
+- Demais: Morte 95, Roubo 20, Transformacoes 95, Murais 72, Sincronizacao 135.
+- Limites de callbacks de 100 KiB, nomes globais reais dos renderers, 16 combinacoes de textura/sujeira e hash dos brasoes inalterado aprovados. A ordem de plugins foi comparada sem alteracoes, sem lacunas reportadas.
+
+### Instalacao privada pendente
+
+18 arquivos preparados com hashes anteriores e backup/rollback automatico; seis arquivos protegidos (bundle SkyMP, configuracoes e modelos/vento existentes). O cliente permaneceu conectado e foi preservado. Solicitado fechamento do Skyrim, exigido pela regra compartilhada; sem resposta de fechamento, nao instalar nem reiniciar. Isso nao e homologacao completa e nao autoriza publicar estes sistemas como prontos para producao.
+
+### Proximo desenvolvedor
+
+Usar cada LEIA-PRIMEIRO/VALIDACAO/SHA256 do ZIP correspondente. Fontes de adaptadores nativos proprios e patches vao junto quando disponiveis; dependencias licenciadas, terreno gerado e configuracoes reais devem vir do ambiente do publico. Testes mantem fixtures/imports do workspace fonte: adaptar layout de testes antes de executa-los a partir do ZIP. Fazer janela fria no privado, conferir portas nos dois sentidos e colisao da ponte, depois homologacao entre dois humanos antes da comunidade.
+
+### Fechamento da preparacao
+
+Suite final de Casas repetida apos a regressao da Retomada: 315/315. Contagem total final 1275. Teste adicional de navegador selecionou Textura/Sujeira e confirmou o pedido de salvamento com revisao, campos novos e brasao original; CSS de Vampiros confirmado preto (RGB 3/3/3). Renderers de origem e da distribuicao sincronizados. Dezoito arquivos preparados, nenhum instalado nesta revisao enquanto o Skyrim permanece aberto.
