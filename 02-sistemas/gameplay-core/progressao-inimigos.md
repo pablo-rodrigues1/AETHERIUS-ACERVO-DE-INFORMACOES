@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17, kdu, Melekyy]
 repositorio: "camada local: Servidor_Local/camadas/inimigos; patches para aetherius-server sobre 149c377"
 depende_de: [README.md, ../combate-sync-ng/README.md]
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 tags: [gameplay, inimigos, dungeons, progressao, seguranca]
 relacionados: [diario.md, ../../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md, ../../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md, ../../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md, ../../07-guia-da-staff/dungeons/inimigos-e-masmorras.md]
 ---
@@ -117,7 +117,8 @@ Os 25 Sacerdotes Dragão são bosses e dão 10 itens cada, inclusive em dungeons
 Ver [`diario.md`](diario.md).
 
 ## Estado e pendências
-- v2.1 implementada no servidor local, com a entrega de classes aplicada antes. Revisão §4 sem achados abertos. A Entrega Final 2.1 ainda vai ser montada; a 2.0 (`ENTREGA_ProgressaoInimigos_2026-12-14`) não aplica depois das classes e foi substituída pelo patch 002.
+- Entrega Final 2.1 pronta (`ENTREGA_ProgressaoInimigos21_2026-12-14`), aplicada depois da entrega de Classes. T1 a T12 passaram, e a revisão §4 não tem achados abertos. A 2.0 foi substituída. Falta o aceite em jogo no oficial.
+- Sacerdotes nomeados com título nas suas dungeons, e mais cinco chefes com título (ver o diário de 14/12). Distribuição: 46/59/62/42/25.
 - Validação em jogo no oficial com 1, 5 e 10 jogadores: combate, caça, densidade da fauna, invocações nativas (reanimação, bruxo, necromante) e o sumiço de inimigos em combate.
 - Pulso, selo e limite de cura continuam desligados. Rastreamento de origem de temporários por SKSE fica para o futuro.
 - Riscos herdados: loot (queda entre entrega e gravação) e combate (bônus do cliente contra alvos comuns).

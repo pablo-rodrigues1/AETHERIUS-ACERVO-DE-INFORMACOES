@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-14 — Progressão de inimigos 2.1: Entrega Final
+
+Os 13 Sacerdotes Dragão nomeados ficam nas suas dungeons, com título (por exemplo, "Krosis, o Arauto da Tristeza"). Mais cinco chefes receberam título. O Templo de Miraak passou para Muito Difícil, e a distribuição fica 46/59/62/42/25. A Entrega Final 2.1 corrige os guardas invisíveis, a duplicação de saque e o multiplicador de dano do cliente. Os testes T1 a T12 passaram, e a revisão de segurança não tem achados abertos.
+
 ## 2026-12-14 — Progressão de inimigos 2.1
 
 Dungeons classificadas pela família predominante (46/59/63/42/24), vampiros no Muito Difícil, sedes de facções sem spawn, Dragões e Thalmor removidos. No exterior, só o servidor cria fauna, bandidos e encontros raros, longe de portos, cidades e estradas. Invocações preservadas, reaparecimento de 1 hora corrigido. Revisão de segurança sem achados abertos.

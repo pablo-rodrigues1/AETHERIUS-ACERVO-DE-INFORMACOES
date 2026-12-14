@@ -10,6 +10,22 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-14 (v2.1, entrega) — Sacerdotes nomeados com títulos e Entrega Final 2.1 (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
+
+- **Sacerdotes nomeados:** os 13 Sacerdotes Dragão nomeados agora ficam nas suas dungeons, com título. Exemplos: "Hevnoraak, o Senhor da Crueldade" em Valthume, "Ahzidal, o Imperador do Fogo" em Kolbjorn Barrow e "Miraak, o Primeiro Dragonborn" na sala final do Templo de Miraak.
+  - Apocrypha fica fora dos perfis e só se alcança por missão.
+  - Zahkriisos fica na câmara de Bloodskal, dentro do perfil Raven Rock Mine.
+  - O servidor cria cada sacerdote na posição original. Hevnoraak, Otar e Nahkriin vêm desligados no jogo base, e Nahkriin e Rahgot dependem de um "pai" de ativação. O cliente continua bloqueando a cópia colocada.
+- **Outros chefes com título:** General Falx Carius, Orchendor, Mikrul Gauldurson, Jyrik Gauldurson e Lu'ah Al-Skaven. Sigdis e Karstaag ficaram de fora porque o ponto do chefe não foi validado.
+- **Exibição:** com o inimigo vivo, o nome mostra título e nível; no corpo, só o título. O título vem do servidor por propriedade replicada, e o cliente não consegue defini-lo.
+- **Saque:** 10 itens por sacerdote. Nenhuma máscara entra no saque atual.
+- **Distribuição:** o Templo de Miraak passou para Muito Difícil, e o total fica 46/59/62/42/25 em 234 perfis.
+- **Entrega Final 2.1:** `Progressao_Inimigos/ENTREGA_ProgressaoInimigos21_2026-12-14`, com 203 arquivos. A entrega de Classes é pré-requisito. Leva o mod `AETHERIUS - GUARDA DE NPCS`, que corrige os guardas invisíveis e atacáveis, e as migrations de saque.
+- **Testes:** T1 a T12 passaram, incluindo a duplicação de saque corrigida (T11) e o dano que não aceita multiplicador do cliente (T12).
+- **Revisão §4:** sem achados abertos.
+- **Repositórios:** a entrega completa está no repositório privado `pablo-rodrigues1/aetherius-progressao-inimigos`. O guia interativo está em https://pablo-rodrigues1.github.io/aetherius-progressao-inimigos-site/.
+- **Próximo passo:** integração no oficial e aceite pelo roteiro em jogo da entrega.
+
 ## 2026-12-14 — Update de Classes: Entrega Final 1.0.1 aprovada (Pablo / orquestração)
 
 - **Entrega:** `Classes_Perks/ENTREGA_UpdateClasses_2026-12-13`, versão 1.0.1, com 452 arquivos e `SHA256SUMS.txt`. Contém 4 patches sobre `aetherius-server@149c377` (nativo, gameplay, gamemode e consulta da aba) e 1 patch sobre `aetherius-client@1bab047` (aba Classes no CEF). Mod `AETHERIUS - CLASSES` só com recursos de UI. Sem ESP e sem SQL novo.

@@ -18,6 +18,7 @@ Os inimigos têm níveis fixos para cada tipo de dungeon, compartilhados por tod
 1. **Nível dos inimigos:** cada inimigo recebe seu nível de combate pela categoria da dungeon. O nível de classe do jogador não muda esse valor.
 2. **Categorias:** as dungeons usam cinco faixas de dificuldade, de Muito Fácil a Muito Difícil. Muito Difícil fica apenas para as dungeons com Sacerdote Dragão confirmado.
 3. **Sacerdotes Dragão míticos:** o servidor define nível 100, vida máxima de 100.000, armadura 500 e resistência mágica de 75%. Contra eles, o servidor ignora o bônus de dano informado pelo cliente. O dano que o sacerdote causa aos jogadores permanece como antes.
+3a. **Sacerdotes nomeados:** os 13 Sacerdotes Dragão famosos ficam nas suas masmorras e aparecem com título, como "Hevnoraak, o Senhor da Crueldade" (Valthume) e "Miraak, o Primeiro Dragonborn" (sala final do Templo de Miraak). Com o inimigo vivo, aparece o nível ao lado do nome.
 4. **Boss:** só o boss da dungeon fica na sala do baú final. Os outros inimigos continuam espalhados conforme a categoria. Todo Sacerdote Dragão é boss, e algumas masmorras têm mais de um. Cada Sacerdote derrotado dá 10 itens.
 5. **Força:** quanto mais difícil a categoria, mais armadura, dano e resistência os inimigos comuns têm. Cada tipo (draugr, vampiro, bandido...) tem o seu jeito. Por exemplo, vampiros são fracos contra fogo.
 6. **Ouro:** o ouro do loot cresce com a categoria: 1x no Muito Fácil, 1,5x no Fácil, 2x no Médio, 3x no Difícil e 4x no Muito Difícil.
