@@ -3,7 +3,7 @@ titulo: Ficha das classes — Guerreiros
 tipo: guia-staff
 status: ativo
 responsaveis: [mercurius17]
-atualizado: 2026-11-14
+atualizado: 2026-12-14
 tags: [staff, classes, perks, skills, feiticos]
 fonte_tecnica: [../../02-sistemas/gameplay-core/README.md]
 relacionados: [como-funcionam-as-classes.md, ../../06-referencias/planilha-classes-efeitos-encantamentos.md]
@@ -12,14 +12,13 @@ relacionados: [como-funcionam-as-classes.md, ../../06-referencias/planilha-class
 # Ficha das classes — Guerreiros
 
 ## Em uma frase
-O que cada classe do grupo Guerreiros (Guardião, Berserker, Cavaleiro Negro, Paladino, Mestre Espadachim, Druída) recebe em cada marco: skills, perks e feitiços que pode aprender.
+O que cada classe do grupo Guerreiros (Guardião, Berserker, Cavaleiro Negro, Paladino, Mestre Espadachim, Druída) recebe em cada marco: skills, perks e feitiços e poderes que pode aprender.
 
 ## Como funciona
-- **Skills e perks:** os valores abaixo vêm do código do servidor (GameplayCore, `modules/class-system/config/classes-config.json`), com as descrições em português do próprio código.
-- **Feitiços:** referência documental da aba Classes, sincronizada com Classes - Progressão em 14/11/2026. A lista foi completada, mas o código ainda tem diferenças; consultar o [catálogo técnico](../../02-sistemas/gameplay-core/feiticos-por-classe.md). Os nomes originais aparecem entre parênteses quando há tradução. Os tiers são independentes dos marcos de classe; esta revisão não altera o que o servidor autoriza ou entrega.
-- **Skills:** "Todas 20" vale para as skills principais da classe. Quando um marco não cita uma skill, ela fica no valor do marco anterior.
+- **Perks e progressão:** os marcos e efeitos se baseiam no GameplayCore.
+- **Feitiços e poderes:** a lista da aba Classes mostra o que pode ser aprendido no Colégio, mas não concede nada automaticamente. O personagem aprende por roleplay com professores e livros. Os tiers são independentes dos marcos da classe; consulte o [catálogo técnico](../../02-sistemas/gameplay-core/feiticos-por-classe.md) para as diferenças ainda existentes no código.
+- **Perícias:** no marco 1, as perícias próprias da classe começam em 10 e as demais ficam em 0. No marco 5, todas ficam em 20; os marcos seguintes seguem os valores indicados na tabela.
 - **Perks:** chegam sozinhos ao atingir o marco. Um número entre parênteses é o grau do perk (ex.: Armadura Mágica 2).
-- **Feitiços:** a classe só diz quais são permitidos. O jogador aprende por roleplay no Colégio de Winterhold.
 - Todo nível dá 15 pontos de atributo, inclusive os marcos (ver [Nível, XP e pontos de atributo](../progressao/nivel-xp-e-atributos.md)).
 
 ## Exemplo prático
@@ -31,9 +30,11 @@ O que cada classe do grupo Guerreiros (Guardião, Berserker, Cavaleiro Negro, Pa
 
 O Guardião é a fortaleza inabalável na linha de frente, o baluarte que separa os aliados da aniquilação. Revestido com armadura pesada e ostentando um escudo imponente, ele intercepta projéteis, absorve impactos devastadores e reprime qualquer avanço inimigo com golpes de escudo esmagadores. Onde o Guardião permanece de pé, a linha de defesa jamais cai.
 
+**Descrição imersiva:** Quando chovem flechas, o Guardião toma a dianteira da coluna. Sob a armadura pesada, avança de espada em punho e mantém o escudo erguido para aparar os disparos e resistir ao fogo, ao gelo e aos raios. Se a fileira inimiga vacila, investe com o escudo e derruba quem lhe barra o passo.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Bloqueio 10, Armadura Pesada 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Bloqueio 30, Armadura Pesada 30 |
 | 15 | Uma-mão 30, Armadura Pesada 40, Bloqueio 40 |
@@ -55,7 +56,7 @@ O Guardião é a fortaleza inabalável na linha de frente, o baluarte que separa
 - **Nível 35:** Coração de Pedra (Você não pode ser desestabilizado por ataques de poder e pancadas enquanto bloqueia.); Golpes de Raspão (Imune a vantagens específicas de armas, como Golpes Deformantes e Ferimentos Mortais, se estiver vestindo apenas Armadura Pesada.)
 - **Nível 40:** Face da Montanha (Receber um ataque de poder ou pancada vestindo apenas Armadura Pesada sempre desestabiliza o atacante, com 25% de chance de derrubá-lo.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - Nenhum listado na aba Classes.
 
@@ -63,9 +64,11 @@ O Guardião é a fortaleza inabalável na linha de frente, o baluarte que separa
 
 O Berserker é uma força da natureza movida a sangue, adrenalina e fúria incontrolável. Com sua mobilidade brutal, ele empunha machados massivos com selvageria. Quanto mais sangra no combate, mais letal se torna, utilizando elixires alquímicos para catalisar sua raiva e mutilar seus oponentes antes que possam reagir.
 
+**Descrição imersiva:** O Berserker veste armadura leve e ganha ímpeto na corrida, com o machado de batalha erguido nas duas mãos. O primeiro talho deixa a presa mais vulnerável aos golpes seguintes. É quando o próprio sangue lhe turva a vista que o machado desce com mais força.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Armadura Leve 10, Duas-Mãos 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Armadura Leve 30, Duas-Mãos 30 |
 | 15 | Armadura Leve 40, Duas-Mãos 40 |
@@ -87,7 +90,7 @@ O Berserker é uma força da natureza movida a sangue, adrenalina e fúria incon
 - **Nível 35:** Dançarino de Guerra (Seus ataques causam 20% a mais de dano e dano crítico ao vestir apenas Armadura Leve. Sofrer um golpe não bloqueado desativa este efeito por 10 segundos.); Lâmina em Gancho (Ataques de poder com machados de guerra quebram bloqueios, desferindo um golpe crítico com 3 vezes o dano crítico e derrubando o alvo.)
 - **Nível 40:** Investida em Rolamento (Acumula velocidade durante um ataque de poder em disparada a longa distância, desferindo um golpe crítico com 4 vezes o dano crítico se acumular velocidade suficiente.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - Nenhum listado na aba Classes.
 
@@ -95,9 +98,11 @@ O Berserker é uma força da natureza movida a sangue, adrenalina e fúria incon
 
 O Cavaleiro Negro é um guerreiro sombrio que carrega o fardo da escuridão e a disciplina do aço. Com o poder avassalador de sua grande espada, ele avança inexoravelmente no campo de batalha. Sua presença exala pavor e sua lâmina traz o abraço sombrio para aqueles que ousam desafiar sua autoridade impiedosa.
 
+**Descrição imersiva:** O Cavaleiro Negro recebe o golpe na armadura pesada e cobra a dívida antes que o inimigo recue. Cada talho de sua espada de duas mãos tira força do braço rival. Nos estudos da Destruição, prefere a magia que dispensa o fogo, o gelo e o raio para ferir a carne.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Armadura Pesada 10, Duas-Mãos 10, Destruição 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Armadura Pesada 30, Duas-Mãos 30, Destruição 30 |
 | 15 | Armadura Pesada 40, Duas-Mãos 40, Destruição 40 |
@@ -119,7 +124,7 @@ O Cavaleiro Negro é um guerreiro sombrio que carrega o fardo da escuridão e a 
 - **Nível 35:** Pele de Urso (Recebe 30% a menos de dano de ataque durante seus ataques de poder de duas mãos.); Resistência Mágica II (Aumenta a Resistência Mágica em 20%.)
 - **Nível 40:** Aclamação da Multidão (Matar um oponente com uma arma de duas mãos aumenta o dano de duas mãos em 20% por 20 segundos.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Especialista:** Dardo Vampírico (Vampiric Bolt)
 - **Mestre:** Abraço do Progenitor (Scion's Embrace)
@@ -128,9 +133,11 @@ O Cavaleiro Negro é um guerreiro sombrio que carrega o fardo da escuridão e a 
 
 O Paladino é o bastião solar da justiça, um campeão sagrado ungido para erradicar o mal e proteger os inocentes. Envolto em armadura reluzente, ele combina o combate de proximidade com o poder purificador da magia divina. Sua luz radiante cura os feridos, fortalece os aliados e expurga os mortos-vivos e profanos com chamas sagradas.
 
+**Descrição imersiva:** De maça e escudo, o Paladino desce à cripta ao som das placas de sua armadura pesada. Seus golpes amassam a armadura dos que lhe fazem frente. Pela Restauração, aprende a repelir os mortos-vivos e a devolver aos feridos o fôlego de que precisam para seguir lutando.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Armadura Pesada 10, Uma-Mão 10, Restauração 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Armadura Pesada 30, Uma-Mão 30, Restauração 30 |
 | 15 | Armadura Pesada 40, Uma-Mão 40, Restauração 40 |
@@ -152,7 +159,7 @@ O Paladino é o bastião solar da justiça, um campeão sagrado ungido para erra
 - **Nível 35:** Conjunto Pesado Combinado (O índice de armadura das peças de Armadura Pesada aumenta em 15% se estiver usando um conjunto combinado de 3 ou mais peças de Armadura Pesada.); Ajuste de Armadura Pesada (O índice de armadura das peças de Armadura Pesada aumenta em 15% se estiver vestindo apenas Armadura Pesada.)
 - **Nível 40:** Inspirar (Aliados vivos a até 15 pés recebem 5 pontos de cura por segundo.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Novato:** Cura Básica (Healing)
 - **Aprendiz:** Expulsar Mortos-Vivos (Turn Undead)
@@ -163,9 +170,11 @@ O Paladino é o bastião solar da justiça, um campeão sagrado ungido para erra
 
 O Mestre Espadachim é a personificação da disciplina letal, um duelista purista que dedicou toda a sua existência à perfeição do caminho da lâmina. Rejeitando armaduras incômodas e artes mágicas, ele confia puramente em sua mobilidade extraordinária, reflexos cirúrgicos e uma sequência fluida e devastadora de estocadas e cortes impecáveis.
 
+**Descrição imersiva:** O Mestre Espadachim luta de armadura leve, com uma espada em cada mão. Avança numa arrancada, desfere uma sequência de cortes que tira força do braço inimigo e se esquiva da resposta. Se o rival já mal se sustenta, um golpe certeiro pode pôr fim ao duelo.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Armadura Leve 10, Uma-Mão 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Armadura Leve 30, Uma-Mão 30 |
 | 15 | Armadura Leve 40, Uma-Mão 40 |
@@ -187,17 +196,17 @@ O Mestre Espadachim é a personificação da disciplina letal, um duelista puris
 - **Nível 35:** Executar (Ataques de poder com espadas executam alvos com menos de 20% de Vida, desferindo um golpe crítico com 10 vezes o dano crítico.); Dançarino das Lâminas (Recebe 30% a menos de dano de ataque enquanto realiza ataques de poder com duas armas.)
 - **Nível 40:** Ímpeto de Vitória (Matar um oponente com uma arma de uma mão restaura 150 pontos de Vigor.); Intocável (Move-se 15% mais rápido durante o combate vestindo apenas Armadura Leve. Sofrer um golpe não bloqueado desativa este efeito por 10 segundos.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - Nenhum listado na aba Classes.
 
 ### Druída
 
-O Druida vive em harmonia com os espíritos da natureza e seus animais, que lhe conferem poderio suficiente para controlar o campo de batalha.
+**Descrição imersiva:** O Druída reconhece no uivo da mata um chamado para a luta. Pela Conjuração, traz espíritos de feras para o seu lado e os mantém firmes contra aço e magia. Protegido pela Alteração, segue de lâmina em punho e recorre à Restauração quando um companheiro está por um fio.
 
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Conjuração 10, Alteração 10, Restauração 10, Uma-Mão 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Conjuração 30, Alteração 30, Restauração 30, Uma-Mão 30 |
 | 15 | Conjuração 40, Alteração 40, Restauração 40, Uma-Mão 40 |
@@ -219,9 +228,9 @@ O Druida vive em harmonia com os espíritos da natureza e seus animais, que lhe 
 - **Nível 35:** Luz Interior I (Regenera 1% adicional da sua Mágicka total por segundo.); Combatente Disciplinado (Ataques de poder de uma mão custam 25% a menos de Vigor.)
 - **Nível 40:** Almas Gêmeas (Permite invocar ou reanimar um lacaio adicional.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
-- **Novato:** Totem das Águas (Create Water Totem); Trapaceiro Ilusório (Trickster)
+- **Novato:** Totem das Águas (Create Water Totem)
 - **Aprendiz:** Invocar Lobo Espectral (Conjure Spectral Wolf); Pele de Pedra (Stoneflesh); Luz Mágica (Magelight); Cura Rápida (Fast Healing); Barreira Firme (Steadfast Ward)
 - **Adepto:** Invocar Tigre-dentes-de-sabre Espectral (Conjure Spectral Sabre Cat); Detectar Vida (Detect Life); Equilíbrio Vital (Equilibrium); Fardo Gravitacional (Burden); Manto do Turbilhão (Whirlwind Cloak); Círculo da Força (Circle of Strength); Círculo da Sabedoria (Circle of Wisdom)
 - **Especialista:** Invocar Urso Espectral (Conjure Spectral Bear)
@@ -229,7 +238,7 @@ O Druida vive em harmonia com os espíritos da natureza e seus animais, que lhe 
 
 
 ## Perguntas comuns de jogadores
-- **Por que não recebi um feitiço da lista?** Feitiços são aprendidos por roleplay; a lista só mostra o que é permitido.
+- **Por que não recebi um feitiço ou poder da lista?** Feitiços e poderes são aprendidos por roleplay no Colégio; a lista só mostra o que cada classe pode aprender.
 - **Recebi um perk e ele não aparece na árvore do jogo.** O perk é entregue pelo servidor; confira com a Staff se a classe e o nível estão certos.
 
 ## O que a Staff pode e não pode fazer

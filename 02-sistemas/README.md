@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**14/12 — [Update de Classes no GameplayCore](gameplay-core/README.md):** H1 define as perícias próprias em 10 no marco 1 e todas em 20 no marco 5; a nova aba Classes usa a Opção 16 ajustada na 17, com retratos aprovados e zoom por Ctrl +/−. A Entrega Final `ENTREGA_UpdateClasses_2026-12-13` (1.0.1) foi aprovada na revisão §4; a validação final com vários jogadores está prevista no servidor oficial.
 
 **14/12 — [Alquimia](alquimia/README.md), Lua unificada:** a Lua Cristalizada agora aplica os efeitos negativos dos Caçadores, além da toxicidade ([ADR-0082](../03-decisoes/ADR-0082-lua-psicodelica-unificada.md)). A Entrega Final foi refeita (revisão 2). Falta o teste em jogo.
 
@@ -75,7 +77,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 
 | Sistema | Fase | Responsável | Repositório | Última atualização |
 |---|---|---|---|---|
-| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); `enemy-system` na camada local `Servidor_Local/camadas/inimigos`, patches sobre `aetherius-server` base `149c377` | 2026-12-14 |
+| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); `enemy-system` na camada local `Servidor_Local/camadas/inimigos`, patches sobre `aetherius-server` base `149c377`; Update de Classes com Entrega Final 1.0.1 aprovada e validação final com vários jogadores prevista no servidor oficial | 2026-12-14 |
 | [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); ajustes da Northstar no servidor local (ADR-0039 a ADR-0041) | 2026-12-01 |
 | [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista); versão corrigida na Entrega Final `ENTREGA_Alquimia_2026-12-13` (revisão 2, patches sobre o oficial) | 2026-12-14 |
 | [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | Bancadas V3 na `main` do GameplayCore, com integração no host e aceite em jogo pendentes | 2026-12-12 |

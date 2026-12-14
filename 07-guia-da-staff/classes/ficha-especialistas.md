@@ -3,7 +3,7 @@ titulo: Ficha das classes — Especialistas
 tipo: guia-staff
 status: ativo
 responsaveis: [mercurius17]
-atualizado: 2026-11-14
+atualizado: 2026-12-14
 tags: [staff, classes, perks, skills, feiticos]
 fonte_tecnica: [../../02-sistemas/gameplay-core/README.md]
 relacionados: [como-funcionam-as-classes.md, ../../06-referencias/planilha-classes-efeitos-encantamentos.md]
@@ -12,14 +12,13 @@ relacionados: [como-funcionam-as-classes.md, ../../06-referencias/planilha-class
 # Ficha das classes — Especialistas
 
 ## Em uma frase
-O que cada classe do grupo Especialistas (Arqueiro, Ranger, Viper, Assassino, Anti-Mago, Trapaceiro) recebe em cada marco: skills, perks e feitiços que pode aprender.
+O que cada classe do grupo Especialistas (Arqueiro, Ranger, Viper, Assassino, Anti-Mago, Trapaceiro) recebe em cada marco: skills, perks e feitiços e poderes que pode aprender.
 
 ## Como funciona
-- **Skills e perks:** os valores abaixo vêm do código do servidor (GameplayCore, `modules/class-system/config/classes-config.json`), com as descrições em português do próprio código.
-- **Feitiços:** referência documental da aba Classes, sincronizada com Classes - Progressão em 14/11/2026. A lista foi completada, mas o código ainda tem diferenças; consultar o [catálogo técnico](../../02-sistemas/gameplay-core/feiticos-por-classe.md). Os nomes originais aparecem entre parênteses quando há tradução. Os tiers são independentes dos marcos de classe; esta revisão não altera o que o servidor autoriza ou entrega.
-- **Skills:** "Todas 20" vale para as skills principais da classe. Quando um marco não cita uma skill, ela fica no valor do marco anterior.
+- **Perks e progressão:** os marcos e efeitos se baseiam no GameplayCore.
+- **Feitiços e poderes:** a lista da aba Classes mostra o que pode ser aprendido no Colégio, mas não concede nada automaticamente. O personagem aprende por roleplay com professores e livros. Os tiers são independentes dos marcos da classe; consulte o [catálogo técnico](../../02-sistemas/gameplay-core/feiticos-por-classe.md) para as diferenças ainda existentes no código.
+- **Perícias:** no marco 1, as perícias próprias da classe começam em 10 e as demais ficam em 0. No marco 5, todas ficam em 20; os marcos seguintes seguem os valores indicados na tabela.
 - **Perks:** chegam sozinhos ao atingir o marco. Um número entre parênteses é o grau do perk (ex.: Armadura Mágica 2).
-- **Feitiços:** a classe só diz quais são permitidos. O jogador aprende por roleplay no Colégio de Winterhold.
 - Todo nível dá 15 pontos de atributo, inclusive os marcos (ver [Nível, XP e pontos de atributo](../progressao/nivel-xp-e-atributos.md)).
 
 ## Exemplo prático
@@ -31,9 +30,11 @@ O que cada classe do grupo Especialistas (Arqueiro, Ranger, Viper, Assassino, An
 
 O Arqueiro é o fantasma da longa distância, um predador invisível que dita o destino do combate antes mesmo de ser detectado. Paciente e absurdamente preciso, ele calcula o vento e a distância para disparar flechas letais a partir das sombras. Para o Arqueiro, quanto maior a distância do alvo, mais inevitável e fatal é o impacto de seu disparo.
 
+**Descrição imersiva:** O Arqueiro se esgueira entre os pinheiros de armadura leve, arco na mão e espada curta à cinta. Escolhe um posto distante, onde suas flechas ferem mais fundo, e solta a corda antes que a presa dê por ele. Quem correr a campo aberto pode cair em plena passada.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Armadura Leve 10, Arquearia 10, Furtividade 10, Uma-Mão 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Armadura Leve 30, Arquearia 30, Furtividade 30, Uma-Mão 30 |
 | 15 | Armadura Leve 40, Arquearia 40, Furtividade 40, Uma-Mão 40 |
@@ -55,7 +56,7 @@ O Arqueiro é o fantasma da longa distância, um predador invisível que dita o 
 - **Nível 35:** Rolamento de Esquiva (Executar um rolamento silencioso faz com que todos os ataques e feitiços recebidos errem você por um breve momento.); Mira Mortal (Ataques furtivos com arcos causam 50% a mais de dano.)
 - **Nível 40:** Flecha no Joelho (Armas de longo alcance derrubam alvos que estejam em disparada, desferindo um golpe crítico com 2 vezes o dano crítico.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - Nenhum listado na aba Classes.
 
@@ -63,9 +64,11 @@ O Arqueiro é o fantasma da longa distância, um predador invisível que dita o 
 
 O Ranger é um combatente de escaramuça veloz e dinâmico, mestre em manter o controle do combate à meia e curta distância. Combinando arquearia rápida, mobilidade acrobática e o uso estratégico de tônicos e elixires, ele orbita os inimigos desferindo disparos contínuos enquanto se esquiva com graciosidade de qualquer contra-ataque.
 
+**Descrição imersiva:** O Ranger atravessa a mata de armadura leve, com a corda do arco retesada, sem encurtar o passo. De perto, suas flechas ganham força e podem deter o machado que já desce sobre ele. Se a luta aperta, larga o arco e abre espaço com a lâmina que traz à cintura.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Armadura Leve 10, Arquearia 10, Uma-Mão 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Armadura Leve 30, Arquearia 30, Uma-Mão 30 |
 | 15 | Armadura Leve 40, Arquearia 40, Uma-Mão 40 |
@@ -87,7 +90,7 @@ O Ranger é um combatente de escaramuça veloz e dinâmico, mestre em manter o c
 - **Nível 35:** Disparo Imobilizante (Armas de longo alcance reduzem a velocidade do alvo em 15% por acerto durante 15 segundos.); Flecha no Joelho (Armas de longo alcance derrubam alvos que estejam em disparada, desferindo um golpe crítico com 2 vezes o dano crítico.)
 - **Nível 40:** Intocável (Move-se 15% mais rápido durante o combate vestindo apenas Armadura Leve. Sofrer um golpe não bloqueado desativa este efeito por 10 segundos.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - Nenhum listado na aba Classes.
 
@@ -95,9 +98,11 @@ O Ranger é um combatente de escaramuça veloz e dinâmico, mestre em manter o c
 
 O Viper é um mestre da guerra química e do combate insidioso. Especializado na utilização de toxinas letais, ele banha suas lâminas com venenos virulentos que corroem a carne, paralisam os músculos e queimam as entranhas do oponente a cada corte. Para o Viper, a verdadeira vitória ocorre segundos após o primeiro arranhão.
 
+**Descrição imersiva:** O Viper traz um frasco de veneno à cinta e uma adaga em cada mão. De armadura leve, rodeia o adversário e abre cortes que custam a fechar. A peçonha resiste a golpes sucessivos, e, quando corre nas veias da vítima, até a melhor couraça perde parte de seu valor.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Armadura Leve 10, Uma-Mão 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Armadura Leve 30, Uma-Mão 30 |
 | 15 | Armadura Leve 40, Uma-Mão 40 |
@@ -119,7 +124,7 @@ O Viper é um mestre da guerra química e do combate insidioso. Especializado na
 - **Nível 35:** Médico da Peste (Oponentes próximos sofrem 25% de fraqueza a veneno e doenças.); Cobra-Cuspidora (Ataques de poder com adagas causam sangramento em seres vivos por 30 segundos, desferindo um golpe crítico com 3 vezes o dano crítico.)
 - **Nível 40:** Veneno Concentrado III (Venenos aplicados a armas duram por 6 acertos adicionais.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - Nenhum listado na aba Classes.
 
@@ -127,9 +132,11 @@ O Viper é um mestre da guerra química e do combate insidioso. Especializado na
 
 O Assassino é a própria sombra encarnada, um mestre da infiltração que transforma o ocultamento e a ilusão em instrumentos de morte imediata. Movendo-se em silêncio absoluto e tornando-se invisível à vontade, ele surge nas costas de suas vítimas para desfazer suas vidas com um único golpe preciso antes de desaparecer novamente no caos.
 
+**Descrição imersiva:** O Assassino cruza o salão sem que o vigia ouça o couro da armadura leve. Com o estudo da Ilusão, aprende a ocultar a presença e a tecer magia em silêncio. É pelas costas, no instante em que a lâmina da adaga rompe o véu da invisibilidade, que seu golpe é mais temível.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Uma-Mão 10, Armadura Leve 10, Ilusão 10, Furtividade 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Uma-Mão 30, Armadura Leve 30, Ilusão 30, Furtividade 30 |
 | 15 | Uma-Mão 40, Armadura Leve 40, Ilusão 40, Furtividade 40 |
@@ -151,7 +158,7 @@ O Assassino é a própria sombra encarnada, um mestre da infiltração que trans
 - **Nível 35:** Guerreiro das Sombras (Entrar em modo furtivo (recarga de 5 segundos) ou executar um rolamento silencioso em combate torna você invisível brevemente, forçando os oponentes a procurarem por você.); Conjuração Silenciosa (Todos os feitiços e brados de qualquer escola de magia são silenciosos para os outros.)
 - **Nível 40:** Ímpeto de Vitória (Matar um oponente com uma arma de uma mão restaura 150 pontos de Vigor.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Especialista:** Invisibilidade (Invisibility)
 
@@ -159,9 +166,11 @@ O Assassino é a própria sombra encarnada, um mestre da infiltração que trans
 
 O Anti-Mago é o pesadelo supremo de qualquer praticante das artes arcanas. Imbuído com barreiras de absorção mágica, alta resistência e mobilidade vertiginosa, ele anula os feitiços inimigos enquanto encurta a distância rapidamente. Empunhando lâminas vinculadas e manipulando a alteração, ele silencia e corta os conjuradores antes que consigam completar um único encantamento.
 
+**Descrição imersiva:** De armadura leve, o Anti-Mago atravessa o fogo dos feiticeiros e pode até absorver a magia que lançam contra ele. Estuda Ilusão e Alteração para chegar perto. Então usa a Conjuração para lutar com lâminas vinculadas que drenam a força e a Mágicka do inimigo.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Uma-Mão 10, Armadura Leve 10, Conjuração 10, Alteração 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Uma-Mão 30, Armadura Leve 30, Conjuração 30, Alteração 30 |
 | 15 | Uma-Mão 40, Armadura Leve 40, Conjuração 40, Alteração 40 |
@@ -183,20 +192,21 @@ O Anti-Mago é o pesadelo supremo de qualquer praticante das artes arcanas. Imbu
 - **Nível 35:** Dançarino das Lâminas (Recebe 30% a menos de dano de ataque enquanto realiza ataques de poder com duas armas.); O Atronach (30% de chance de absorver feitiços recebidos, restaurando sua Mágicka.)
 - **Nível 40:** Intocável (Move-se 15% mais rápido durante o combate vestindo apenas Armadura Leve. Sofrer um golpe não bloqueado desativa este efeito por 10 segundos.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Novato:** Adaga Vinculada (Bound Dagger)
 - **Aprendiz:** Escudo Vinculado (Bound Shield)
-- **Adepto:** Dança das Sombras (Shadow Dance); Cúpula de Barreira Mágica (Magic Barrier); Lâmina Noturna (Nightblade)
-- **Mestre:** Trapaceiro Ilusório (Trickster)
+- **Adepto:** Dança das Sombras (Shadow Dance); Cúpula de Barreira Mágica (Magic Barrier); Lâmina Noturna (Nightblade); Clone das Sombras (Shadow Clone, poder de voz: 60 s de duração e 120 s de recarga)
 
 ### Trapaceiro
 
 O Trapaceiro é o mestre do caos e da imprevisibilidade, transformando o campo de batalha em seu parquinho pessoal de ilusões e distorções. Manipulando a gravidade, alterando o peso das armas inimigas, desarmando oponentes e teleportando-se no meio da bagunça, ele desestabiliza qualquer formação tática e leva os oponentes à loucura e ao colapso.
 
+**Descrição imersiva:** Se a patrulha lhe fecha a saída, o Trapaceiro conta com a Ilusão para confundir até as mentes mais resistentes. Com a Alteração, embaraça os passos dos perseguidores. De armadura leve, rola em silêncio e some de vista enquanto os guardas ainda o procuram.
+
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Alteração 10, Armadura Leve 10, Ilusão 10, Furtividade 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Alteração 30, Armadura Leve 30, Ilusão 30, Furtividade 30 |
 | 15 | Alteração 40, Armadura Leve 40, Ilusão 40, Furtividade 40 |
@@ -218,17 +228,17 @@ O Trapaceiro é o mestre do caos e da imprevisibilidade, transformando o campo d
 - **Nível 35:** Fuga de Hethoth (Uma vez a cada 10 minutos, paralisa um atacante corpo a corpo que esteja prestes a causar dano letal a você.); Estabilidade (Feitiços e efeitos de Alteração duram 25% a mais.)
 - **Nível 40:** Intocável (Move-se 15% mais rápido durante o combate vestindo apenas Armadura Leve. Sofrer um golpe não bloqueado desativa este efeito por 10 segundos.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Novato:** Atronach Indomável (Unbound Atronach)
 - **Aprendiz:** Conceder Bênção (Bestow Gift); Troca Espacial (Switcheroo); Leveza da Pluma (Featherlight)
 - **Adepto:** Passo do Vento (Windwalker); Teletransporte (Teleportation); Fardo Gravitacional (Burden); Desintegrar Arma (Disintegrate Weapon); Corroer Armadura (Corrode Armor); Manto do Turbilhão (Whirlwind Cloak)
 - **Especialista:** Vulnerabilidade ao Gelo (Weakness to Frost); Vulnerabilidade ao Choque (Weakness to Shock); Vulnerabilidade ao Veneno (Weakness to Poison); Nuvem de Cinzas (Ash Cloud)
-- **Mestre:** Invisibilidade (Invisibility); Desvanecer (Fade); Caos Generalizado (Mayhem); Vulnerabilidade ao Fogo (Weakness to Fire); Devorador de Armaduras (Armoreater); Tempestade de Cinzas (Cinder Storm); Peso do Mundo (Weight of the World)
+- **Mestre:** Invisibilidade (Invisibility); Desvanecer (Fade); Caos Generalizado (Mayhem); Vulnerabilidade ao Fogo (Weakness to Fire); Devorador de Armaduras (Armoreater); Tempestade de Cinzas (Cinder Storm); Peso do Mundo (Weight of the World); Trapaceiro Ilusório (Trickster; grau provisório)
 
 
 ## Perguntas comuns de jogadores
-- **Por que não recebi um feitiço da lista?** Feitiços são aprendidos por roleplay; a lista só mostra o que é permitido.
+- **Por que não recebi um feitiço ou poder da lista?** Feitiços e poderes são aprendidos por roleplay no Colégio; a lista só mostra o que cada classe pode aprender.
 - **Recebi um perk e ele não aparece na árvore do jogo.** O perk é entregue pelo servidor; confira com a Staff se a classe e o nível estão certos.
 
 ## O que a Staff pode e não pode fazer

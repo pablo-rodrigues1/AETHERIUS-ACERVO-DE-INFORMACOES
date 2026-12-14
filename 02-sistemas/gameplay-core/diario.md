@@ -10,6 +10,16 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-14 — Update de Classes: Entrega Final 1.0.1 aprovada (Pablo / orquestração)
+
+- **Entrega:** `Classes_Perks/ENTREGA_UpdateClasses_2026-12-13`, versão 1.0.1, com 452 arquivos e `SHA256SUMS.txt`. Contém 4 patches sobre `aetherius-server@149c377` (nativo, gameplay, gamemode e consulta da aba) e 1 patch sobre `aetherius-client@1bab047` (aba Classes no CEF). Mod `AETHERIUS - CLASSES` só com recursos de UI. Sem ESP e sem SQL novo.
+- **Revisão §4:**
+  - O achado alto da primeira candidata (a aba removia `selectClass`, `allocateAttributes` e campos do snapshot) foi corrigido na 1.0.1.
+  - Achado médio aceito com monitoramento: o p99 do lote de movimento vai de 3,2 ms (camada desligada) para 15,2 ms com 40 bots.
+  - Nenhum achado crítico ou alto em aberto.
+- **Provas:** 517/517 itens, negativas e replay no Core com PostgreSQL temporário, regressões e aplicação em cópia limpa dos dois repositórios.
+- **Próximo passo:** integração no oficial e validação com 2 a 3 jogadores (`08_TESTES/ROTEIRO_EM_JOGO.md`), acompanhando o tempo de tick.
+
 ## 2026-12-14 — Poder V2 e Entrega Final 2.0 da progressão de inimigos (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
 
 - **Feito:** Poder V2 implementado. A força cresce com o nível do NPC também dentro de cada categoria (curva de HP, armadura até ~400 no topo do Muito Difícil, resistência mágica e dano). Papéis atacante, guardião, atirador e conjurador saem do kit real do NPC, com elite e boss por cima. Fraquezas de família mantidas (mortos-vivos fracos a fogo, por exemplo). O perfil fica congelado em cada geração da dungeon.
@@ -19,6 +29,23 @@ relacionados: [README.md, ../profissoes/README.md]
 - **Entrega:** `Progressao_Inimigos/ENTREGA_ProgressaoInimigos_2026-12-14` (versão 2.0, base `149c377`). Patch aplicado em cópia limpa; testes automatizados (regressão, banco, loot por faixa, sacerdotes, curva V2) e boot sem falhas.
 - **Revisão de segurança:** nenhum achado crítico ou alto introduzido pela entrega. Contra NPCs V2 e sacerdotes, o servidor ignora o bônus de dano informado pelo cliente. Dois riscos altos já existentes continuam com as equipes responsáveis: queda do servidor entre a entrega do item e a gravação do saque (loot) e bônus de dano do cliente contra alvos comuns (combate).
 - **Próximo:** validação em jogo no servidor oficial com 1, 5 e 10 jogadores, seguindo o roteiro da entrega.
+
+## 2026-12-14 — Update de Classes: UI escolhida (Pablo / orquestração)
+
+- **UI:** escolhida a Opção 16, ajustada na Opção 17. Os retratos v2 foram aprovados, assim como o Anti-Mago v3. A aba Classes terá zoom pelos atalhos **Ctrl +** e **Ctrl −**, usando o mecanismo já existente no cliente.
+- **Estado:** a implementação da UI e a Entrega Final `ENTREGA_UpdateClasses` estão em andamento. A validação final em jogo, com vários jogadores, está prevista no servidor oficial.
+
+## 2026-12-13 — Decisões A1–H1 de Classes e Leveling (Pablo / orquestração)
+
+- **A1:** mantida a cópia com o equipamento atual do dono; armas vinculadas expiram junto com o tempo restante das armas do dono.
+- **B1–B3:** Embershard, Frostshard e Thundershard substituem Flames, Frostbite e Sparks nas classes afetadas, no grimório e na Biblioteca, com os nomes em português dos registros. **B4:** Fire Bolt/Firebolt fica uma única vez em Aprendiz no Piromante.
+- **C1:** Oakflesh, Stoneflesh, Ironflesh, Steadfast Ward, Greater Ward, Windwalker, Magelight e a Shell do elemento entram para ensino no Colégio nas classes em que aparecem no grimório; Criomante não recebe Stoneflesh, que não consta para ele.
+- **D (geral):** as diferenças de tier entre classes são válidas; se as fontes divergem para a mesma classe, prevalece a política do Colégio, e, sem política, a ficha. **D1–D9:** Windwalker e Magelight em Adepto para Criomante, Eletromante e Piromante; Windwalker em Aprendiz para Trapaceiro; Vampiric Bolt em Adepto para Cavaleiro Negro; Detect Life em Aprendiz para Druída e Curandeiro; Dispel em Aprendiz para Curandeiro; Grand Ward, Circle of Protection e Mutagen em Especialista para Curandeiro; Invisibility, Fade e Weakness to Fire em Especialista para Trapaceiro; Lobo Espectral em Novato para Druída; Bound Shield em Novato para Anti-Mago.
+- **E1:** Bound Shield usa somente o registro de Mysticism; o de LostGrimoire sai do grimório e da Biblioteca. **E2–E3:** Paladino mantém Circle of Life em Adepto e Curandeiro mantém Font of Life em Mestre; não há um segundo SPEL para Circle of Vitality nem Font of Vitality, então esses pares ficam pendentes de registro distinto. **E4:** Dire Wolf é o mesmo Lobo Espectral e não fica separado. **E5:** Ebonyflesh do Druída fica em Especialista.
+- **E6:** Shadow Clone fica no Anti-Mago, em Adepto, como poder de voz, duração de 60 s e recarga de 120 s. Trickster fica só no Trapaceiro, em Mestre provisório. **E7:** Curandeiro mantém Close Greater Wounds e Greater Healing. **E8:** Aura of Thorns fica uma vez, em Especialista para Curandeiro.
+- **F1:** nomes exibidos em português: Scion's Embrace passa a Abraço do Progenitor; Stendarr's Aura passa a Aura de Stendarr.
+- **G1:** Dual Flurry aumenta dano, não velocidade de ataque. **G2–G4:** Ímpeto de Vitória restaura 100 de Vigor; Ferimentos Mortais usa 15% de dano extra com machado de batalha; Totem das Águas dura até 35 s.
+- **H1:** nos níveis 1–4, perícias próprias da classe começam em 10 e as demais em 0; no nível 5, todas ficam em 20. Para o Guardião, as perícias próprias iniciais são Bloqueio e Armadura Pesada.
 
 ## 2026-12-13 (rodadas 4 e 5) — Poder dos inimigos, loot por faixa e sacerdotes boss (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
 

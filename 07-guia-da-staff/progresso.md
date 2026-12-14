@@ -3,12 +3,14 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**14/12 — [Classes e Leveling](../02-sistemas/gameplay-core/README.md):** as perícias próprias começam em 10 no marco 1 e todas chegam a 20 no marco 5. A nova aba Classes usa a Opção 16 ajustada na 17, retratos aprovados e zoom por Ctrl +/−. A Entrega Final `ENTREGA_UpdateClasses_2026-12-13` (1.0.1) está pronta para integração; a validação final com vários jogadores está prevista no servidor oficial.
 
 **14/12 — [Alquimia](profissoes/alquimia.md):** a Lua Psicodélica feita pela Alquimia agora tem os mesmos custos da Lua dos Caçadores: ressaca, chance de ficar debilitado por um dia, olhos azuis com o uso repetido e uma pequena chance de virar lobisomem. Além disso, ela soma bastante toxicidade. Os usos das duas Luas são contados juntos. O pacote final foi refeito, e falta testar dentro do jogo.
 
@@ -76,7 +78,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 **Visão geral:** ✅ 3 · 🟢 6 · 🟡 25 · 📝 4 · ⚪ 1 · ⛔ 1
 
 ## 🎯 Em foco agora
-- **Classes e Leveling:** ligar o XP ganho ao matar inimigos e testar no servidor oficial.
+- **Classes e Leveling:** integrar `ENTREGA_UpdateClasses_2026-12-13` no oficial, validar com vários jogadores no servidor oficial e seguir a ligação do XP por abate.
 - **Profissões:** nova interface; depois, testes dentro do jogo.
 - **Bancadas dos artesãos:** arrumar as quatro bancadas (Artífice, Cozinheiro, Alfaiate, Curtidor) depois do teste reprovado.
 
@@ -96,7 +98,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | # | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|---|
 | 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir a base do F7 e homologar o registro de compras | 14/11/2026 |
-| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Validar inimigos V2 no oficial com 1, 5 e 10 jogadores; alinhar feitiços, XP por abate e conjuração | 14/12/2026 |
+| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Validar inimigos V2 no oficial com 1, 5 e 10 jogadores; integrar `ENTREGA_UpdateClasses_2026-12-13` e validar com 2 a 3 jogadores no oficial; alinhar feitiços, XP por abate e conjuração | 14/12/2026 |
 | 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Interface nova no servidor de teste: bancadas com o menu do Skyrim, Artífice com ferramentas, ataduras do Alfaiate e 107 plantas no Herbalista. Ferreiro e Minerador testados em jogo; falta testar o resto | 29/11/2026 |
 | 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | Testar as quatro bancadas no jogo antes da liberação no servidor oficial. | 12/12/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |

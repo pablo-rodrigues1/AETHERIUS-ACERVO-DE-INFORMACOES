@@ -3,7 +3,7 @@ titulo: Ficha das classes — Conjuradores
 tipo: guia-staff
 status: ativo
 responsaveis: [mercurius17]
-atualizado: 2026-11-14
+atualizado: 2026-12-14
 tags: [staff, classes, perks, skills, feiticos]
 fonte_tecnica: [../../02-sistemas/gameplay-core/README.md]
 relacionados: [como-funcionam-as-classes.md, ../../06-referencias/planilha-classes-efeitos-encantamentos.md]
@@ -12,14 +12,13 @@ relacionados: [como-funcionam-as-classes.md, ../../06-referencias/planilha-class
 # Ficha das classes — Conjuradores
 
 ## Em uma frase
-O que cada classe do grupo Conjuradores (Elementalista, Criomante, Eletromante, Piromante, Invocador, Curandeiro) recebe em cada marco: skills, perks e feitiços que pode aprender.
+O que cada classe do grupo Conjuradores (Elementalista, Criomante, Eletromante, Piromante, Invocador, Curandeiro) recebe em cada marco: skills, perks e feitiços e poderes que pode aprender.
 
 ## Como funciona
-- **Skills e perks:** os valores abaixo vêm do código do servidor (GameplayCore, `modules/class-system/config/classes-config.json`), com as descrições em português do próprio código.
-- **Feitiços:** referência documental da aba Classes, sincronizada com Classes - Progressão em 14/11/2026. A lista foi completada, mas o código ainda tem diferenças; consultar o [catálogo técnico](../../02-sistemas/gameplay-core/feiticos-por-classe.md). Os nomes originais aparecem entre parênteses quando há tradução. Os tiers são independentes dos marcos de classe; esta revisão não altera o que o servidor autoriza ou entrega.
-- **Skills:** "Todas 20" vale para as skills principais da classe. Quando um marco não cita uma skill, ela fica no valor do marco anterior.
+- **Perks e progressão:** os marcos e efeitos se baseiam no GameplayCore.
+- **Feitiços e poderes:** a lista da aba Classes mostra o que pode ser aprendido no Colégio, mas não concede nada automaticamente. O personagem aprende por roleplay com professores e livros. Os tiers são independentes dos marcos da classe; consulte o [catálogo técnico](../../02-sistemas/gameplay-core/feiticos-por-classe.md) para as diferenças ainda existentes no código.
+- **Perícias:** no marco 1, as perícias próprias da classe começam em 10 e as demais ficam em 0. No marco 5, todas ficam em 20; os marcos seguintes seguem os valores indicados na tabela.
 - **Perks:** chegam sozinhos ao atingir o marco. Um número entre parênteses é o grau do perk (ex.: Armadura Mágica 2).
-- **Feitiços:** a classe só diz quais são permitidos. O jogador aprende por roleplay no Colégio de Winterhold.
 - Todo nível dá 15 pontos de atributo, inclusive os marcos (ver [Nível, XP e pontos de atributo](../progressao/nivel-xp-e-atributos.md)).
 
 ## Exemplo prático
@@ -31,11 +30,13 @@ O que cada classe do grupo Conjuradores (Elementalista, Criomante, Eletromante, 
 
 O Elementalista é um tecelão das forças primordiais, capaz de canalizar o Fogo, o Gelo e o Trovão em perfeito equilíbrio. Embora não alcance a maestria absoluta de um especialista dedicado em um único elemento, sua força reside na versatilidade adaptativa: ele molda o campo de batalha adaptando seus feitiços à fraqueza de qualquer adversário, combinando a brutalidade do combate de proximidade com um arsenal elemental devastador.
 
+**Descrição imersiva:** Se a geada mal arranha a pele da fera, o Elementalista troca o gelo pela chama ou pelo raio. Ao lançar magia de Destruição com ambas as mãos, pode fazer o alvo cambalear. Quando o cerco se fecha, alia a proteção da Alteração às barreiras de Restauração e saca a espada.
+
 **Classe do Colégio de Winterhold:** só a Staff define.
 
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Destruição 10, Alteração 10, Restauração 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Destruição 30, Alteração 30, Restauração 30 |
 | 15 | Destruição 40, Alteração 40, Restauração 40 |
@@ -57,7 +58,7 @@ O Elementalista é um tecelão das forças primordiais, capaz de canalizar o Fog
 - **Nível 35:** Preparação de Ocato (Ao entrar em combate, ativa automaticamente o feitiço de armadura mágica mais eficaz que você conhece.); Absorção de Barreira (Quando sua barreira bloqueia um feitiço, você recupera Mágicka equivalente a 30% do custo desse feitiço.)
 - **Nível 40:** Impacto (Feitiços de Destruição baseados em projéteis têm 30% de chance de desestabilizar os alvos quando lançados com ambas as mãos.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Novato:** Chamas (Flames); Mordedura de Gelo (Frostbite); Faíscas (Sparks); Pele de Carvalho (Oakflesh)
 - **Aprendiz:** Estaca de Gelo (Ice Spike); Raio Relampejante (Lightning Bolt); Toque Flamejante (Burning Touch); Pele de Pedra (Stoneflesh); Passo do Vento (Windwalker); Luz Mágica (Magelight); Barreira Firme (Steadfast Ward)
@@ -67,11 +68,13 @@ O Elementalista é um tecelão das forças primordiais, capaz de canalizar o Fog
 
 O Criomante abdica de qualquer outra manifestação mágica para se devotar inteiramente ao abraço gélido da morte. Senhor do zero absoluto, ele molda a geada e a tempestade de neve para desacelerar, congelar e estilhaçar seus inimigos. Envolto em barreiras de gelo e dominando feitiços de congelamento devastadores, ele transforma o campo de batalha em um túmulo congelado.
 
+**Descrição imersiva:** O Criomante guarda a passagem com runas de gelo traçadas de longe. A geada que tece pela arte da Destruição torna lentos os golpes do inimigo e pode congelar quem já está à beira da morte. Sob a proteção da Alteração e das barreiras de Restauração, espera de lâmina em punho.
+
 **Classe do Colégio de Winterhold:** só a Staff define.
 
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Destruição 10, Alteração 10, Restauração 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Destruição 30, Alteração 30, Restauração 30 |
 | 15 | Destruição 40, Alteração 40, Restauração 40 |
@@ -93,7 +96,7 @@ O Criomante abdica de qualquer outra manifestação mágica para se devotar inte
 - **Nível 35:** Preparação de Ocato (Ao entrar em combate, ativa automaticamente o feitiço de armadura mágica mais eficaz que você conhece.); Absorção de Barreira (Quando sua barreira bloqueia um feitiço, você recupera Mágicka equivalente a 30% do custo desse feitiço.)
 - **Nível 40:** Tempestade Infernal (Causa 50% a mais de dano elemental a alvos que estejam em chamas, congelados, silenciados ou levitados por outras vantagens de Destruição.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Novato:** Mordedura de Gelo (Frostbite); Pele de Carvalho (Oakflesh)
 - **Aprendiz:** Estaca de Gelo (Ice Spike); Toque Congelante (Chilling Touch); Runa de Gelo (Frost Rune); Barreira Firme (Steadfast Ward)
@@ -105,11 +108,13 @@ O Criomante abdica de qualquer outra manifestação mágica para se devotar inte
 
 O Eletromante abdica de qualquer outra manifestação mágica para se devotar inteiramente ao poder da tempestade. Senhor dos raios, ele molda a eletricidade para chocar, paralisar e desintegrar seus inimigos. Envolto em barreiras elétricas e dominando feitiços de choque devastadores, ele transforma o campo de batalha em uma tempestade implacável.
 
+**Descrição imersiva:** O Eletromante espreita os dedos do feiticeiro rival, à espera do primeiro gesto. Mestre dos raios da Destruição, pode calar o adversário ou erguê-lo do chão com uma descarga. Reserva a Alteração e as barreiras de Restauração para se defender e leva uma lâmina curta à cintura.
+
 **Classe do Colégio de Winterhold:** só a Staff define.
 
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Destruição 10, Alteração 10, Restauração 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Destruição 30, Alteração 30, Restauração 30 |
 | 15 | Destruição 40, Alteração 40, Restauração 40 |
@@ -131,7 +136,7 @@ O Eletromante abdica de qualquer outra manifestação mágica para se devotar in
 - **Nível 35:** Preparação de Ocato (Ao entrar em combate, ativa automaticamente o feitiço de armadura mágica mais eficaz que você conhece.); Absorção de Barreira (Quando sua barreira bloqueia um feitiço, você recupera Mágicka equivalente a 30% do custo desse feitiço.)
 - **Nível 40:** Tempestade Infernal (Causa 50% a mais de dano elemental a alvos que estejam em chamas, congelados, silenciados ou levitados por outras vantagens de Destruição.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Novato:** Faíscas (Sparks); Pele de Carvalho (Oakflesh)
 - **Aprendiz:** Raio Relampejante (Lightning Bolt); Toque Elétrico (Shocking Touch); Runa de Eletricidade (Lightning Rune); Barreira Firme (Steadfast Ward)
@@ -143,11 +148,13 @@ O Eletromante abdica de qualquer outra manifestação mágica para se devotar in
 
 O Piromante é o avatar da destruição incandescente, um mago que entregou sua alma às chamas eternas. Ignorando todas as outras vertentes da magia elemental, ele domina a arte de reduzir tudo a cinzas. Capaz de conjurar desde ondas de calor sufocantes até tempestades de fogo apocalípticas, o Piromante prospera no caos da combustão e no pavor daqueles que queimam sob seu poder.
 
+**Descrição imersiva:** O Piromante grava runas de fogo na estrada e espera a coluna inimiga passar. Com a arte da Destruição, pode reduzir um soldado a cinzas e incendiar os que vêm atrás. Contra quem escapa às chamas, empunha a espada e se vale da Alteração e das barreiras de Restauração.
+
 **Classe do Colégio de Winterhold:** só a Staff define.
 
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Destruição 10, Alteração 10, Restauração 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Destruição 30, Alteração 30, Restauração 30 |
 | 15 | Destruição 40, Alteração 40, Restauração 40 |
@@ -169,7 +176,7 @@ O Piromante é o avatar da destruição incandescente, um mago que entregou sua 
 - **Nível 35:** Preparação de Ocato (Ao entrar em combate, ativa automaticamente o feitiço de armadura mágica mais eficaz que você conhece.); Absorção de Barreira (Quando sua barreira bloqueia um feitiço, você recupera Mágicka equivalente a 30% do custo desse feitiço.)
 - **Nível 40:** Tempestade Infernal (Causa 50% a mais de dano elemental a alvos que estejam em chamas, congelados, silenciados ou levitados por outras vantagens de Destruição.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Novato:** Chamas (Flames); Pele de Carvalho (Oakflesh)
 - **Aprendiz:** Dardo Ígneo (Firebolt); Toque Flamejante (Burning Touch); Runa de Fogo (Fire Rune); Barreira Firme (Steadfast Ward)
@@ -181,11 +188,13 @@ O Piromante é o avatar da destruição incandescente, um mago que entregou sua 
 
 O Invocador é um arquiteto do plano cósmico, capaz de rasgar o tecido da realidade e subjugar os horrores de Oblivion à sua vontade. Comandando Atronachs como peças em um tabuleiro, ele nunca luta sozinho. Enquanto suas monárquicas criações elementais esmagam a linha de frente inimiga, o Invocador controla o combate à distância, seguro atrás de suas maquinações interdimensionais.
 
+**Descrição imersiva:** Pela Conjuração, o Invocador mantém criaturas a seu serviço por mais tempo e as envia à frente da tropa. Perto de um atronaca aliado, sua adaga vinculada ganha a força do elemento que o anima. A Alteração e as barreiras de Restauração o resguardam no meio da luta.
+
 **Classe do Colégio de Winterhold:** só a Staff define.
 
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Conjuração 10, Alteração 10, Restauração 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Conjuração 30, Alteração 30, Restauração 30 |
 | 15 | Conjuração 40, Alteração 40, Restauração 40 |
@@ -207,7 +216,7 @@ O Invocador é um arquiteto do plano cósmico, capaz de rasgar o tecido da reali
 - **Nível 35:** Confluxo Elemental (Enquanto estiver perto de um atronach aliado, recebe um bônus de 20% em feitiços e efeitos do elemento correspondente e 50 de dano elemental correspondente em armas vinculadas.); Absorção de Barreira (Quando sua barreira bloqueia um feitiço, você recupera Mágicka equivalente a 30% do custo desse feitiço.)
 - **Nível 40:** Almas Gêmeas (Permite invocar ou reanimar um lacaio adicional.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Novato:** Invocar Lobo Espectral (Conjure Spectral Wolf); Adaga Vinculada (Bound Dagger); Chamas (Flames); Mordedura de Gelo (Frostbite); Faíscas (Sparks); Pele de Carvalho (Oakflesh)
 - **Aprendiz:** Invocar Atronach da Chama (Conjure Flame Atronach); Pele de Pedra (Stoneflesh); Barreira Firme (Steadfast Ward)
@@ -219,11 +228,13 @@ O Invocador é um arquiteto do plano cósmico, capaz de rasgar o tecido da reali
 
 O Curandeiro é o pilar de sustentação e a salvação de qualquer grupo no campo de batalha. Mestre incontestável da escola de Restauração, ele canaliza auras purificadoras, sana ferimentos mortais instantaneamente e concede bônus vitais aos seus aliados. Sua presença transforma um esquadrão prestes a rcar em uma força invencível e incansável.
 
+**Descrição imersiva:** O Curandeiro vai aonde os escudos cedem e o sangue mancha a neve. Quanto mais perto da morte estiver um companheiro, mais vale a sua Restauração, capaz de fechar feridas e reforçar a defesa de quem recebe a cura. Leva uma lâmina e alia a proteção da Alteração à força da Destruição.
+
 **Classe do Colégio de Winterhold:** só a Staff define.
 
 | Marco | Skills da classe |
 |---|---|
-| 1 | Todas 0 |
+| 1 | Alteração 10, Restauração 10, Uma-Mão 10; demais em 0 |
 | 5 | Todas 20 |
 | 10 | Alteração 30, Restauração 30, Uma-Mão 30 |
 | 15 | Alteração 40, Restauração 40, Uma-Mão 40 |
@@ -245,7 +256,7 @@ O Curandeiro é o pilar de sustentação e a salvação de qualquer grupo no cam
 - **Nível 35:** Absorção de Barreira (Quando sua barreira bloqueia um feitiço, você recupera Mágicka equivalente a 30% do custo desse feitiço.); Inspirar II (Aliados vivos a até 15 pés recebem 10 pontos de cura por segundo.)
 - **Nível 40:** Chama Perene (Feitiços de cura concedem armadura equivalente a 4 vezes a sua magnitude enquanto você se concentra ou por 5 segundos após a conjuração.)
 
-**Feitiços da planilha por tier (aprendizado por roleplay no Colégio):**
+**Feitiços e poderes do Colégio por tier (aprendizado por roleplay):**
 
 - **Novato:** Cura Básica (Healing); Raio Solar (Sunbeam); Chamas (Flames)
 - **Aprendiz:** Cura Rápida (Fast Healing); Curar Aliado (Heal Other); Barreira Firme (Steadfast Ward); Pele de Pedra (Stoneflesh); Luz Mágica (Magelight)
@@ -255,7 +266,7 @@ O Curandeiro é o pilar de sustentação e a salvação de qualquer grupo no cam
 
 
 ## Perguntas comuns de jogadores
-- **Por que não recebi um feitiço da lista?** Feitiços são aprendidos por roleplay; a lista só mostra o que é permitido.
+- **Por que não recebi um feitiço ou poder da lista?** Feitiços e poderes são aprendidos por roleplay no Colégio; a lista só mostra o que cada classe pode aprender.
 - **Recebi um perk e ele não aparece na árvore do jogo.** O perk é entregue pelo servidor; confira com a Staff se a classe e o nível estão certos.
 
 ## O que a Staff pode e não pode fazer
