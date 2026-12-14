@@ -59,9 +59,9 @@ Em desenvolvimento e testes. Preparar ZIP separado por modulo, sem saves, jogado
 - Demais: Morte 95, Roubo 20, Transformacoes 95, Murais 72, Sincronizacao 135.
 - Limites de callbacks de 100 KiB, nomes globais reais dos renderers, 16 combinacoes de textura/sujeira e hash dos brasoes inalterado aprovados. A ordem de plugins foi comparada sem alteracoes, sem lacunas reportadas.
 
-### Instalacao privada pendente
+### Instalação privada concluída em 13/12/2026
 
-18 arquivos preparados com hashes anteriores e backup/rollback automatico; seis arquivos protegidos (bundle SkyMP, configuracoes e modelos/vento existentes). O cliente permaneceu conectado e foi preservado. Solicitado fechamento do Skyrim, exigido pela regra compartilhada; sem resposta de fechamento, nao instalar nem reiniciar. Isso nao e homologacao completa e nao autoriza publicar estes sistemas como prontos para producao.
+O Skyrim privado encerrou normalmente após o pedido de instalação. A R64 foi aplicada em janela fria e o servidor voltou a ouvir nas portas de jogo e de recursos. Foram conferidos por SHA-256 os 18 arquivos instalados, as 17 cópias dos arquivos anteriores e os seis arquivos protegidos. Um arquivo era novo. O relatório do novo processo registrou o carregamento de Guildas, Casas e Tendas, além das integrações Northstar e PostgreSQL no log de inicialização. As interações no Skyrim e o aceite entre dois jogadores continuam pendentes.
 
 ### Proximo desenvolvedor
 
@@ -69,6 +69,6 @@ Usar cada LEIA-PRIMEIRO/VALIDACAO/SHA256 do ZIP correspondente. Fontes de adapta
 
 ### Fechamento da preparacao
 
-Suite final de Casas repetida apos a regressao da Retomada: 315/315. Contagem total final 1275. Teste adicional de navegador selecionou Textura/Sujeira e confirmou o pedido de salvamento com revisao, campos novos e brasao original; CSS de Vampiros confirmado preto (RGB 3/3/3). Renderers de origem e da distribuicao sincronizados. Dezoito arquivos preparados, nenhum instalado nesta revisao enquanto o Skyrim permanece aberto.
+Suíte final de Casas repetida após a regressão da Retomada, com 315 de 315 testes aprovados. A contagem total foi de 1.275 testes. O teste de navegador confirmou seleção de Textura e Sujeira, salvamento com revisão e preservação do brasão. O tecido dos Vampiros foi conferido em RGB 3/3/3. Os renderizadores do projeto e da distribuição foram sincronizados antes da instalação privada.
 
 Entradas de modulo adicionadas aos onze pacotes executaveis, com main apontando para o arquivo real; todos os onze carregaram via require em processo isolado, sem instalar nem criar mundo. Northstar permanece referencia de adaptadores, depende do host oficial. Exemplo de configuracao completa de Guildas inclui lista administrativa vazia. ZIPs finais refeitos e CRC/hashes reconferidos.

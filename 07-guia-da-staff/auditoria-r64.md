@@ -10,7 +10,7 @@ relacionados: [../02-sistemas/expansao-dos-paineis/auditoria-r64.md]
 
 # Auditoria R64
 
-As correcoes foram preparadas e passaram nos testes automatizados, mas aguardam instalacao com Skyrim fechado e conferencias no jogo. Nao anunciar liberacao publica.
+A R64 foi instalada no servidor privado, que voltou a aceitar conexões. As correções passaram nos testes automatizados. Ainda falta conferir portas, ponte, mapa, estandartes e Construção dentro do Skyrim.
 
 O Rei/Lorde controla suas portas; destrancar deve permitir abrir novamente. O Mestre Alquimista controla a ponte da sua sede. Membro removido perde a permissao.
 

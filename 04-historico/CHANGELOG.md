@@ -290,3 +290,5 @@ Acabamento do tecido replicado nas costas; orientação de faces e fechamento do
 ## 2026-12-13 - R64
 
 Auditoria de portas/ponte, dominio de guerra, tecido/sujeira e Construcao; 1275 testes aprovados e 12 entregas documentadas separadamente. ZIPs locais com hashes; Acervo somente Markdown. Cliente aberto preservado; instalacao/homologacao humana pendentes.
+
+**13/12 — Instalação privada da R64.** Arquivos conferidos e servidor reiniciado. [Evidências e testes pendentes no Skyrim](../02-sistemas/expansao-dos-paineis/auditoria-r64.md).

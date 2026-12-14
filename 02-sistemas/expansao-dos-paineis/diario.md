@@ -171,3 +171,7 @@ Auditoria R64 iniciada a pedido do solicitante: portas, dominio real/ocupacao po
 ## 2026-12-13 - Auditoria R64, resultados e bloqueio de instalacao
 
 1275 testes aprovados; 12 ZIPs locais com CRC/hashes e guias separados. [Resultados e limites](../expansao-dos-paineis/auditoria-r64.md). Alteracoes prontas, nao instaladas com cliente aberto; fechamento solicitado, homologacao no jogo/dois humanos pendente. Doencas/ACS fora desta entrega. Nao anunciar todos os sistemas como prontos para producao.
+
+## 2026-12-13 — Instalação privada da R64
+
+Instalação solicitada pelo usuário e concluída com o cliente fechado e reinício do servidor privado. O servidor voltou a aceitar conexões. Os 18 arquivos instalados, 17 cópias de backup e seis arquivos protegidos passaram na conferência de hashes. Continua pendente a validação das interações dentro do Skyrim. [Evidências e escopo](../expansao-dos-paineis/auditoria-r64.md).

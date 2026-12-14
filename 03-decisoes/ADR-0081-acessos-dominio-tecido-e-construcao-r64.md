@@ -22,4 +22,4 @@ Construcao preserva identidade, catalogo, regras e atalhos existentes, com Escol
 
 ## Evidencia e limites
 
-1275 testes e verificacoes de navegador aprovados; entregas separadas com hashes. Cliente aberto preservado. Instalacao privada das mudancas e homologacao com dois humanos pendentes. Doencas/ACS excluidos; Acervo recebe apenas Markdown. Aceite desta decisao nao equivale a aceite de producao.
+As suítes somaram 1.275 testes aprovados, além das verificações em navegador. A instalação privada conferiu os 18 arquivos e o reinício do servidor. A homologação dentro do Skyrim e com dois jogadores continua pendente. Os 12 pacotes separados foram conferidos por SHA-256, com Doenças e ACS fora da entrega.

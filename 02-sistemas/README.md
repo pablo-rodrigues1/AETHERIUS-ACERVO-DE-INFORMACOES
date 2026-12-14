@@ -162,4 +162,4 @@ Atualização de Governos em 11/12: [digitação dos depósitos bancários](gove
 
 - 13/12: [Auditoria R64 de Guildas/Casas/Construcao](../02-sistemas/expansao-dos-paineis/auditoria-r64.md): em desenvolvimento; correcao de acessos, dominio, tecido e Construcao. Doencas/ACS excluidos; entrega final e jogo ainda pendentes.
 
-**13/12 - R64:** [1275 testes e 12 entregas separadas](../02-sistemas/expansao-dos-paineis/auditoria-r64.md), sem Doencas/ACS. Codigo candidato com ZIPs locais conferidos; cliente preservado. Instalacao privada e testes em Skyrim/dois humanos pendentes, aguardando fechamento solicitado.
+**13/12 — R64.** Instalação privada concluída e servidor reiniciado. A validação das interações no Skyrim continua pendente. [Auditoria, 1.275 testes e 12 entregas separadas](expansao-dos-paineis/auditoria-r64.md).

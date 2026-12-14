@@ -177,4 +177,4 @@ Existe agora um piloto privado baseado no Residências de Mirak: o titular da Ba
 
 - 13/12: [Auditoria R64 de Guildas/Casas/Construcao](../02-sistemas/expansao-dos-paineis/auditoria-r64.md): em desenvolvimento; correcao de acessos, dominio, tecido e Construcao. Doencas/ACS excluidos; entrega final e jogo ainda pendentes.
 
-**13/12 - R64:** [1275 testes e 12 entregas separadas](../02-sistemas/expansao-dos-paineis/auditoria-r64.md), sem Doencas/ACS. Codigo candidato com ZIPs locais conferidos; cliente preservado. Instalacao privada e testes em Skyrim/dois humanos pendentes, aguardando fechamento solicitado.
+**13/12 — R64.** Instalação privada conferida e servidor disponível. Faltam os testes de interação no Skyrim. [Auditoria, 1.275 testes e 12 entregas separadas](../02-sistemas/expansao-dos-paineis/auditoria-r64.md).
