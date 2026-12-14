@@ -135,3 +135,7 @@ A R65 corrigiu o retorno da tecla E ao sair da Construção, a ativação perto 
 ## 2026-12-14 — Estandartes R66 no privado
 
 A textura das opções Envelhecido e Campanha deixou de produzir pontos brancos em tecido escuro. A retirada do mastro de chão passou para cinco minutos. Foram aprovados 32 testes e conferidos os arquivos instalados após o reinício privado. [Escopo e evidências](../expansao-dos-paineis/sujeira-e-retirada-r66.md).
+
+## 2026-12-14 — Auditoria de governos e serviços SkyMP R67
+
+Melekyy segue como responsável pelo sistema em teste. A rodada cobre as nove capitais, as cidades e vilas cadastradas, bancos, murais conectados e estandartes de chão e de costas. A nova regra permitirá ao Rei fixar o ponto bancário uma vez por mandato. A sucessão libera uma nova escolha e conserva o ponto ativo até a confirmação. Alterações passarão por validação isolada antes da implantação.
