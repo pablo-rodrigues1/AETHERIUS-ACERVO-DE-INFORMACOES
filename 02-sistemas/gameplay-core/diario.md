@@ -2,13 +2,24 @@
 titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
-responsaveis: [mercurius17, kdu, Melekyy]
+responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
 atualizado: 2026-12-13
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
 
 # Diário do AetheriusGameplayCore
+
+## 2026-12-13 — Progressão de inimigos no `enemy-system` (Pablo / orquestração IA)
+
+- **Feito:** Pablo passou a atuar no `enemy-system` para tornar a progressão dos inimigos independente do nível dos jogadores (mundo unleveled). As regras e o estado técnico estão em [Progressão de inimigos e dungeons](progressao-inimigos.md).
+- **Causa raiz:** a ponte anterior calculava o nível exibido do inimigo usando o nível de classe do observador e, em alguns casos, o nível do personagem que matou o NPC. Isso fazia os mesmos bandidos mudarem de nível quando o jogador avançava.
+- **Decisões do usuário:** cinco faixas fixas; Muito Difícil restrita às dungeons com Sacerdote Dragão; 7,95% aceito sem criar sacerdotes; Sacerdotes Dragão míticos no nível 100 com HP máximo de 100.000, armadura 500 e resistência mágica de 75%; bônus de dano informado pelo cliente ignorado pelo servidor contra esses míticos; o boss fica na sala do baú final. O balanceamento dos níveis iniciais pertence ao sistema de classes.
+- **Estado:** camada local ativa para o núcleo; testes automatizados e boot local registrados. O teste em jogo com dois jogadores, a revisão de 12 dungeons sem âncora de baú e os patches opcionais de PvE e loot continuam pendentes. PvE e loot estão desligados, aguardando as equipes responsáveis.
+- **Próximo:** combinar a divisão do trabalho com mercurius17, kdu e Melekyy; realizar o teste em jogo com dois jogadores e encaminhar as pendências às equipes de combate e loot.
+- **Bloqueios:** homologação em jogo e âncoras dos 12 baús; integração dos patches opcionais depende das equipes de combate e loot.
+- **Decisões:** [ADR-0077](../../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md), [ADR-0078](../../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md) e [ADR-0079](../../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md).
+- **Divisão do trabalho:** deve ser combinada com mercurius17, kdu e Melekyy.
 
 ## 2026-12-13 (noite) — Perks e feitiços de classe: camada local aprovada para teste em jogo (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 

@@ -3,7 +3,7 @@ titulo: Glossário da Staff
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-07
+atualizado: 2026-12-13
 tags: [glossario, staff]
 relacionados: [../00-guia/glossario.md]
 ---
@@ -19,8 +19,10 @@ Palavras do jogo explicadas de forma simples. Ordem alfabética.
 | Artesão | Profissão de produção (Ferreiro, Curtidor, Cozinheiro, Artífice, Alfaiate, além de Encantador e Alquimista em definição). |
 | Batalha de Retomada | Segundo confronto que pode definir com quem fica um ponto tomado. |
 | Batalha de Tomada | Primeiro confronto por um Ponto de Interesse. |
+| Boss | Inimigo principal de uma masmorra. Nesta regra, é o único colocado na sala do baú final. |
 | Capital | Cidade que sedia uma Hold. |
 | Carga (de manutenção) | "Combustível" que mantém arma ou armadura de um material funcionando 100%. Vem dos kits e gasta lutando. |
+| Categoria de dificuldade | Faixa fixa que define os níveis de combate dos inimigos de uma dungeon, sem seguir o nível do jogador. |
 | Classe | A especialização de combate do personagem (ex.: Paladino). Define skills e perks. |
 | Coletor | Profissão que extrai matérias-primas no mundo (Fazendeiro, Minerador, Caçador e Herbalista). |
 | COMÉRCIO | Sistema planejado de estabelecimentos administrados por jogadores, com contratação de profissionais e tributação própria. |
@@ -35,6 +37,7 @@ Palavras do jogo explicadas de forma simples. Ordem alfabética.
 | Fadiga (de XP) | Limite de XP por dia a partir do nível 15. Recomeça às 06:00. |
 | Geração (de masmorra) | A "leva" de inimigos de uma masmorra, igual para todos até o reset. |
 | Hold | Uma das nove regiões de Skyrim tratadas como Reinos no Aetherius. |
+| Inimigo mítico | Sacerdote Dragão especial cujo nível, vida e defesas são definidos pelo servidor. |
 | Imposto de Comércio | Tributo mensal planejado para estabelecimentos; definido pelo Rei da jurisdição, com cálculo e calendário ainda pendentes. |
 | Instância | Uma versão separada de uma área, usada para manter certos jogadores ou atividades no mesmo ambiente. |
 | IPTU | Imposto periódico da residência, cobrado em Septims. |
@@ -42,8 +45,9 @@ Palavras do jogo explicadas de forma simples. Ordem alfabética.
 | Maldição | Vampirismo, licantropia ou bruxaria: condição recebida por RP, com estágios próprios. Planejada. |
 | Marco | Nível de classe que dá recompensa: 1, 5, 10, 15, 20, 25, 30, 35 e 40. |
 | Metrópole | Capital anexada que conserva seu valor de cinco pontos. |
+| Mundo sem escala por nível (unleveled) | Regra em que o nível dos inimigos não acompanha o nível do jogador. |
 | Northstar | Interface nova do Aetherius (em teste): telas do próprio Skyrim com visual único e em português. |
-| Nível de combate | Força de um inimigo, de 1 a 100. Quanto maior, mais XP. |
+| Nível de combate | Nível próprio do inimigo, de 1 a 100, independente do nível de classe do jogador. |
 | Pedra guardiã | Pedra escolhida pelo jogador que dá um bônus permanente (ex.: Pedra do Guerreiro, +50 de vida). |
 | Pelotão | Grupo de até 20 jogadores cuja quota vem de uma Capital ou de uma Metrópole que continua sede de Hold. |
 | Perk | Talento do Skyrim que melhora o personagem (ex.: mais dano com espada). |
@@ -59,6 +63,7 @@ Palavras do jogo explicadas de forma simples. Ordem alfabética.
 | Skill | Habilidade do Skyrim (ex.: Uma Mão, Destruição). Na classe, o valor é definido pelo servidor. |
 | RP (roleplay) | Interpretar o personagem como se fosse real, dentro da história do servidor. |
 | Tomada | Resultado da vitória do atacante no primeiro confronto territorial. |
+| Unleveled | Mundo sem escala por nível: os inimigos não mudam de nível quando o jogador evolui. |
 | Vertente (bruxaria) | Linha que o bruxo escolhe no design: Mortui, Daemones ou Tenebrae. |
 | Vigor Profissional | Barra própria de trabalho das profissões (não é a Stamina de combate) que limita ações seguidas e regenera com o tempo. |
 | Zona Vermelha | Região delimitada do conflito em que ocorrem operações militares e inspeções. |

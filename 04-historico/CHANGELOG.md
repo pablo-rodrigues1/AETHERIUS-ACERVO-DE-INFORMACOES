@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-13 — Progressão de inimigos no GameplayCore
+
+Documentada a frente `enemy-system` com mundo unleveled, cinco categorias de dificuldade, Sacerdotes Dragão míticos e boss na sala do baú final ([detalhes técnicos](../02-sistemas/gameplay-core/progressao-inimigos.md), [ADR-0077](../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md), [ADR-0078](../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md), [ADR-0079](../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md)). A camada local passou pelos testes automatizados e boot da rodada 2; teste em jogo com dois jogadores e 12 âncoras de baú continuam pendentes. Os patches opcionais de PvE e loot permanecem desligados, aguardando as equipes responsáveis.
+
 ## 2026-12-13 — Entrega Final da Alquimia
 
 Novo sistema [Alquimia](../02-sistemas/alquimia/README.md), a partir da entrega do dev NaoTemJuju, auditada e corrigida: débito de ingredientes no fechamento, nota do Hearthbrew sem vantagem, venenos com cargas decididas no servidor e `GuildAlchemy.dll` recompilada ([ADR-0076](../03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md)). O pacote `ENTREGA_Alquimia_2026-12-13` foi ensaiado em clones limpos; o teste em jogo está pendente. O `GuildAlchemy.esp` (ESL, 14 masters) foi incluído sem alteração.

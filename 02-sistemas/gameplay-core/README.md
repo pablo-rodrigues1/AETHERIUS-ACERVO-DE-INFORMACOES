@@ -3,12 +3,12 @@ titulo: AetheriusGameplayCore
 tipo: sistema
 status: ativo
 fase: em-desenvolvimento
-responsaveis: [mercurius17, kdu, Melekyy]
+responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: []
-atualizado: 2026-11-18
+atualizado: 2026-12-13
 tags: [gameplay, classes, combate, leveling, persistencia, servidor]
-relacionados: [diario.md, feiticos-por-classe.md, correcoes-de-dano.md, conjuracao.md, ../profissoes/README.md, ../ui-core/README.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../05-processos/sincronizacao-dos-cores.md]
+relacionados: [diario.md, feiticos-por-classe.md, correcoes-de-dano.md, conjuracao.md, progressao-inimigos.md, ../profissoes/README.md, ../ui-core/README.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../05-processos/sincronizacao-dos-cores.md]
 ---
 
 # AetheriusGameplayCore
@@ -27,7 +27,7 @@ Monorepo TypeScript com a lógica autoritativa de gameplay do Aetherius (classes
   - `integrations/INSTALL.md`: guia de integração ao servidor oficial (DOC-2)
 
 ## Escopo
-- Inclui: classes e progressão (`class-progression-system`), XP/nível/fadiga (`leveling-system`), combate e dano (`damage-system`), composição de grants por origem (`actor-state-system`), inimigos e dungeons (`enemy-system`), durabilidade (`durability-system`), raças e pedras (`race-system`, `standing-stone-system`), documentação de [profissões/coleta/artesanato/refino](../profissoes/README.md).
+- Inclui: classes e progressão (`class-progression-system`), XP/nível/fadiga (`leveling-system`), combate e dano (`damage-system`), composição de grants por origem (`actor-state-system`), inimigos e dungeons (`enemy-system`), durabilidade (`durability-system`), raças e pedras (`race-system`, `standing-stone-system`), documentação de [profissões/coleta/artesanato/refino](../profissoes/README.md). A frente de progressão unleveled está descrita em [Progressão de inimigos e dungeons](progressao-inimigos.md).
 - Não inclui: código vivo do host e do cliente (fica em `AetheriusRP/aetherius-server` e `aetherius-client`); o módulo de execução de profissões do servidor (`server/gameplay/professions`); a interface (ver [UI Core](../ui-core/README.md)).
 
 ## Funcionamento
@@ -39,7 +39,7 @@ flowchart LR
   Srv --> DB[(PostgreSQL<br/>gc_*)]
 ```
 
-- O servidor é dono das escritas; o cliente só recebe projeções (perks, skills de classe) e devolve ACK.
+- O servidor é dono das escritas; o cliente só recebe projeções (perks, skills de classe) e devolve ACK. Para inimigos, ver também [Progressão de inimigos e dungeons](progressao-inimigos.md): o nível é definido pelo encontro, sem escalar com o jogador.
 - Cada domínio tem modo próprio; em `canary` só personagens da lista de canário recebem a mudança.
 - Comandos duráveis passam por `executeCommand` (idempotente por `requestId`, serializado por personagem com lock).
 

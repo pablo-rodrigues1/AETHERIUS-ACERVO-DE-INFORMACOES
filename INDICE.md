@@ -1,5 +1,9 @@
 # Índice do Acervo
 
+- [Progressão de inimigos no GameplayCore](02-sistemas/gameplay-core/progressao-inimigos.md) — Mundo unleveled, cinco categorias, Sacerdotes Dragão míticos e boss na sala do baú final; teste em jogo pendente.
+- [ADR-0079](03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md) — Somente o boss fica na sala do baú final.
+- [ADR-0078](03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md) — Stats míticos autoritativos e neutralização do bônus de dano informado pelo cliente contra esses alvos.
+- [ADR-0077](03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md) — Cinco faixas fixas e independentes do nível do jogador; 7,95% de Muito Difícil aceito.
 - [Alquimia](02-sistemas/alquimia/README.md) — Entrega Final 13/12: preparo, refino, pesquisa, toxicidade e venenos com autoridade do servidor.
 - [ADR-0076](03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md) — Hearthbrew opcional sem vantagem, Lua independente dos Caçadores, vigor por movimento desligado.
 
@@ -103,6 +107,7 @@
 - `02-sistemas/README.md` — Quadro de status, estrutura de pastas e mapa de dependências dos sistemas.
 - `02-sistemas/gameplay-core/README.md` — AetheriusGameplayCore: lógica autoritativa de gameplay, módulos, parâmetros e pendências.
 - `02-sistemas/gameplay-core/diario.md` — Diário do GameplayCore (sincronizações SYNC-1102 e SYNC-1114).
+- `02-sistemas/gameplay-core/progressao-inimigos.md` — Regras e estado técnico da progressão unleveled de inimigos e dungeons.
 - `02-sistemas/gameplay-core/feiticos-por-classe.md` — 164 registros de feitiços por classe, escola e tier; conciliação da planilha e divergências dos JSONs.
 - `02-sistemas/gameplay-core/correcoes-de-dano.md` — Correções de dano no servidor: chaves por fase, armadura, resistências, pendências.
 - `02-sistemas/gameplay-core/conjuracao.md` — Conjuração separada dos painéis de Guildas, com acompanhamento e duas criaturas confirmada no privado; adaptação v0.38 e homologação oficial pendentes.
@@ -220,6 +225,9 @@
 - `03-decisoes/ADR-0000-adocao-do-acervo.md` — Adoção deste repositório e de suas regras.
 - `03-decisoes/ADR-0001-integracao-continua-por-ia.md` — IAs documentam o desenvolvimento continuamente via commit na main.
 - `03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md` — O que volta do servidor/cliente para os repos dos Cores e o que fica de fora.
+- `03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md` — Cinco faixas fixas de inimigos, independentes do nível do jogador, com Muito Difícil restrita aos sacerdotes existentes.
+- `03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md` — Atributos dos sacerdotes míticos e autoridade do servidor sobre dano recebido.
+- `03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md` — Só o boss fica na sala do baú final.
 - `03-decisoes/ADR-0003-codigo-prevalece-sobre-planilhas-de-design.md` — Quando planilha de design e código divergem, vale o código.
 - `03-decisoes/ADR-0004-adaptacao-isolada-da-conjuracao.md` — Complemento restrito à conjuração, preservação da versão anterior e separação entre privado aprovado e oficial pendente.
 
@@ -288,7 +296,7 @@
 - `07-guia-da-staff/classes/como-funcionam-as-classes.md` — As 18 classes, marcos, troca de classe, Winterhold e ações da Staff.
 - `07-guia-da-staff/classes/conjuracao.md` — Criaturas que acompanham o dono, limite de duas no privado e integração oficial ainda em teste.
 - `07-guia-da-staff/progressao/nivel-xp-e-atributos.md` — XP, XP em grupo, fadiga diária e pontos de atributo.
-- `07-guia-da-staff/dungeons/inimigos-e-masmorras.md` — Respawn no mundo aberto e gerações/reset das masmorras.
+- `07-guia-da-staff/dungeons/inimigos-e-masmorras.md` — Categorias, nível dos inimigos, Sacerdotes Dragão, boss e reset das masmorras.
 - `07-guia-da-staff/itens/manutencao-de-equipamentos.md` — Kits de manutenção, cargas, penalidade e /manutencao.
 - `07-guia-da-staff/perguntas-frequentes/olhar-dos-jogadores.md` — Para onde os jogadores olham (em teste): a cabeça vira para quem o jogador mira.
 - `07-guia-da-staff/perguntas-frequentes/cavalos.md` — Cavalos no servidor (em teste): montar, dono do cavalo e `/cavalo criar`.
