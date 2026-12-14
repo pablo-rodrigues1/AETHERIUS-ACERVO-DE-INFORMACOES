@@ -163,3 +163,7 @@ Preservadas as correções recentes de portas, filtro de mundo/célula e ordem d
 **13/12 — R62 instalada no privado:** textura das costas recebe trama, desgaste e relevo dos mastros; corrigidas faces invertidas e pontas abertas dos varões. 36 testes e verificações dos NIF aprovados. Cinco arquivos instalados com backup e hashes; seis arquivos protegidos preservados, incluindo vento R61.1 e física. Servidor reiniciado com autorização; aparência no Skyrim após reabrir e dois clientes ainda pendentes.
 
 **13/12 — diagnóstico de inicialização privada:** solicitante informou bloqueio no logo após abrir a R62. O processo chegou a conectar ao servidor, sem comprovar cenário ou controles disponíveis. Log do Skyrim Platform registra `Cannot find module skyrimPlatform`; origem localizada no auxiliar antigo `zz-private-guilds-observer-r43.js`. Outro auxiliar, `zy-private-browser-fix.js`, ainda tenta executar plano de instalação antigo e recusa o bundle atual. Preparar retirada reversível desses dois arquivos da carga automática, com cliente fechado e hashes dos sistemas preservados. Não afirmar que esta limpeza resolve o bloqueio sem novo reteste real. Servidor permanece ativo; sem mudanças de inventário ou estado de jogador.
+
+## 2026-12-13 - Inicio da auditoria R64
+
+Auditoria R64 iniciada a pedido do solicitante: portas, dominio real/ocupacao por mastro, textura/sujeira e Construcao inspirada no video. [Escopo e limites](auditoria-r64.md). Em desenvolvimento; sem instalacao com o cliente aberto.

@@ -115,3 +115,7 @@ Próximo passo: Validar no jogo as 28 passagens e a troca de autoridade do Rei.
 ### R40 — catálogo final, borda e Thalmors
 
 73 símbolos de referência substituem os 33 autorais; 20 cores, ornamento nórdico comum e os quatro brasões de facções enviados. Bruxas usa a última runa. Thalmors é o 12º painel, com gestão genérica e permissões de liderança. Casas: 215 testes; Guildas: 213. Cliente privado confirmou Casas/controles e Thalmors. 100 imagens de prévia; parte física 3D e público permanecem pendentes. [Regras e evidências](../expansao-dos-paineis/estandartes-e-tema-r40.md).
+
+## 2026-12-13 - Inicio da auditoria R64
+
+R64 em desenvolvimento: recuperar abertura apos destrancar portas, revisar cor de dominio/ocupacao e acabamento de estandartes. [Escopo](../expansao-dos-paineis/auditoria-r64.md). Nao homologado em jogo.
