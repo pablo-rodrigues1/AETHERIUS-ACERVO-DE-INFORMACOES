@@ -10,6 +10,8 @@ relacionados: [../guildas/README.md, ../governos/README.md, ../../03-decisoes/AD
 
 # Auditoria R64
 
+Em 14/12, a [correção R65](correcao-interacoes-r65.md) tratou as falhas encontradas no primeiro teste em jogo desta instalação privada.
+
 Pedido autorizado pelo solicitante: corrigir portas que deixam de abrir apos trancar/destrancar, entradas e ponte das guildas; permitir textura/sujeira dos estandartes, sem instalar Ennead Banners nem alterar brasoes; tecido dos Vampiros preto; adaptar a Construcao ao video fornecido, preservando a identidade visual e com diferencas de interacao.
 
 Melekyy atua em Guildas/Casas no laboratorio privado. A integracao de paineis de kdu e o planejamento de expansao de koy permanecem identificados em seus documentos. Esta revisao nao modifica Doencas/ACS nem os inclui na entrega.

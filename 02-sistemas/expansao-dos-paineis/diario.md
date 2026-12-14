@@ -175,3 +175,7 @@ Auditoria R64 iniciada a pedido do solicitante: portas, dominio real/ocupacao po
 ## 2026-12-13 — Instalação privada da R64
 
 Instalação solicitada pelo usuário e concluída com o cliente fechado e reinício do servidor privado. O servidor voltou a aceitar conexões. Os 18 arquivos instalados, 17 cópias de backup e seis arquivos protegidos passaram na conferência de hashes. Continua pendente a validação das interações dentro do Skyrim. [Evidências e escopo](../expansao-dos-paineis/auditoria-r64.md).
+
+## 2026-12-14 — Correção R65 no privado
+
+A R65 corrigiu o retorno da tecla E ao sair da Construção, a ativação perto de bancos e baús, a atualização das trancas e as cópias antigas da interface. O servidor reiniciou com os dez arquivos conferidos. [Diagnóstico, testes e limites](../expansao-dos-paineis/correcao-interacoes-r65.md).

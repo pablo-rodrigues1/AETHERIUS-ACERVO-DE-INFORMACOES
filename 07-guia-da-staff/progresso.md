@@ -180,3 +180,5 @@ Existe agora um piloto privado baseado no Residências de Mirak: o titular da Ba
 - 13/12: [Auditoria R64 de Guildas/Casas/Construcao](../02-sistemas/expansao-dos-paineis/auditoria-r64.md): em desenvolvimento; correcao de acessos, dominio, tecido e Construcao. Doencas/ACS excluidos; entrega final e jogo ainda pendentes.
 
 **13/12 — R64.** Instalação privada conferida e servidor disponível. Faltam os testes de interação no Skyrim. [Auditoria, 1.275 testes e 12 entregas separadas](../02-sistemas/expansao-dos-paineis/auditoria-r64.md).
+
+**14/12 — R65.** O servidor privado recebeu as correções de tecla E, portas, brasões e bandeira dos Vampiros. Abra Construção pelo Tab ou L. [Verificação da instalação](../02-sistemas/expansao-dos-paineis/correcao-interacoes-r65.md).

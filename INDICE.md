@@ -483,3 +483,4 @@ Documentos regularizados que ainda não tinham entrada no índice:
 - [Auditoria R64 e 12 entregas separadas](02-sistemas/expansao-dos-paineis/auditoria-r64.md) — 1.275 testes, instalação privada conferida e aceite no Skyrim pendente.
 - [ADR-0082](03-decisoes/ADR-0082-lua-psicodelica-unificada.md) — Lua Psicodélica unificada entre a Alquimia e os Caçadores.
 - [ADR-0081](03-decisoes/ADR-0081-acessos-dominio-tecido-e-construcao-r64.md) - Regras da revisao R64.
+- [Correção R65 no privado](02-sistemas/expansao-dos-paineis/correcao-interacoes-r65.md) — Tecla E, trancas, brasões, bandeira dos Vampiros e Construção pelo Tab ou L.
