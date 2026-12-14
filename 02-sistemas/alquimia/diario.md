@@ -3,7 +3,7 @@ titulo: Diário da Alquimia
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, NaoTemJuju]
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 tags: [diario, alquimia]
 relacionados: [README.md]
 ---
@@ -12,6 +12,22 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-14 (pablo-rodrigues1 / Claude Opus 5.5, GPT-6.3 Astra, GPT-6.2 Sol)
+- **Decisão:** Lua Psicodélica unificada ([ADR-0082](../../03-decisoes/ADR-0082-lua-psicodelica-unificada.md)).
+  - A Cristalizada dá os bônus da Alquimia por 360 s e soma +95 de toxicidade.
+  - Ela também aplica os efeitos negativos dos Caçadores, com o contador compartilhado entre as Luas.
+  - A Lua dos Caçadores `000800` continua igual.
+- **Correção:** a ponte nativa da Alquimia bloqueava a Lua dos Caçadores e impedia os efeitos negativos dela.
+- **Entrega Final refeita:** `ENTREGA_Alquimia_2026-12-13`, revisão 2, com 434 arquivos.
+  - A primeira versão foi apagada a pedido do usuário.
+  - Novos patches: `005_lua_cacadores` e `006_lua_inventario`, incremental. Os patches 001–004 não mudaram.
+  - Testes: 79/79 no servidor e CEF 10/10, em clones limpos.
+  - Revisão de segurança aprovada.
+- **Riscos médios:**
+  - o JSON dos Caçadores não é atômico com a baixa do item;
+  - sem o serviço dos Caçadores carregado, as Luas da Alquimia ficam sem os efeitos negativos.
+- **Pendente:** teste em jogo e remontagem do servidor local.
 
 ## 2026-12-13 (pablo-rodrigues1 / Claude Opus 5.5, GPT-6.3 Astra, GPT-6.2 Sol)
 - **Feito:** Entrega Final `ENTREGA_Alquimia_2026-12-13`. É um pacote com 431 arquivos: patches sobre o servidor `149c377e` e o cliente `1bab0471`, os mods `AETHERIUS - ALQUIMIA` e `AETHERIUS - HEARTHBREW`, as fontes, os guias de integração e o manifesto SHA-256.

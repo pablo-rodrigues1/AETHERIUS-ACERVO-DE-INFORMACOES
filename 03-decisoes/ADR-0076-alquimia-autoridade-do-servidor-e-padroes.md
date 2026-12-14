@@ -5,7 +5,7 @@ status: ativo
 decisao: aceito
 substitui: null
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-13
+atualizado: 2026-12-14
 tags: [alquimia, seguranca, anti-trapaca, hearthbrew, venenos]
 relacionados: [../02-sistemas/alquimia/README.md, ../02-sistemas/profissoes/README.md]
 ---
@@ -30,7 +30,7 @@ A auditoria da entrega do dev encontrou estes problemas:
 
 ## Decisão
 - **Hearthbrew opcional**, com `ALCHEMY_MINIGAME_TRUST_CLIENT_RANK=false`. A nota é tratada como `Unrated`, e a falha da Lua Cristalizada é sorteada no servidor (provisório: 4% Especialista, 2% Mestre).
-- **Luas da Alquimia** com efeitos e toxicidade próprios, sem a progressão dos Caçadores. O Codex das Pragas não muda.
+- ~~**Luas da Alquimia** com efeitos e toxicidade próprios, sem a progressão dos Caçadores.~~ **Substituído em 14/12/2026 pelo [ADR-0082](ADR-0082-lua-psicodelica-unificada.md):** as Luas da Alquimia agora aplicam os efeitos negativos dos Caçadores.
 - **Vigor por natação e corrida desligado**, até existir estado de movimento validado no servidor (`ALCHEMY_VALIDATED_MOVEMENT=false`).
 - **Cargo de Pesquisador** vazio por padrão (`ALCHEMY_RESEARCHER_CHARACTERS`).
 

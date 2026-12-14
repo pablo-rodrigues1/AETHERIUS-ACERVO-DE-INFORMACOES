@@ -34,7 +34,7 @@ O Alquimista mistura ingredientes numa bancada (ou num kit de bolso) para fazer 
 | Toxicidade por poção | 10 a 50 | Depende da força da poção; o máximo acumulado é 100 |
 | Baixa da toxicidade | 1 ponto a cada 15 segundos | Elixir de Purificação zera tudo |
 | Poção de Sangue | Toxicidade zero | Exige o selo da receita no inventário |
-| Lua Cristalizada | Só Especialista e Mestre | Pode falhar: 4% (Especialista) ou 2% (Mestre) |
+| Lua Cristalizada | Só Especialista e Mestre | Pode falhar: 4% (Especialista) ou 2% (Mestre). Quem bebe recebe bônus fortes por 6 minutos, mas sofre os mesmos custos da Lua dos Caçadores (ressaca, debilidade, olhos e chance de lobisomem) e ganha muita toxicidade |
 | Pesquisa de ingrediente | 2 minutos | Revela efeitos do ingrediente |
 
 ## Perguntas comuns de jogadores

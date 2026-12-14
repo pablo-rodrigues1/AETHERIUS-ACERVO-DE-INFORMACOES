@@ -6,7 +6,7 @@
 - [ADR-0078](03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md) — Stats míticos autoritativos e neutralização do bônus de dano informado pelo cliente contra esses alvos.
 - [ADR-0077](03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md) — Cinco faixas fixas e independentes do nível do jogador; 7,95% de Muito Difícil aceito.
 - [Alquimia](02-sistemas/alquimia/README.md) — Entrega Final 13/12: preparo, refino, pesquisa, toxicidade e venenos com autoridade do servidor.
-- [ADR-0076](03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md) — Hearthbrew opcional sem vantagem, Lua independente dos Caçadores, vigor por movimento desligado.
+- [ADR-0076](03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md) — Hearthbrew opcional sem vantagem, Lua independente dos Caçadores (substituído pelo ADR-0082), vigor por movimento desligado.
 
 - [Estandartes R62](02-sistemas/expansao-dos-paineis/costas-e-varoes-r62.md) — Textura das costas e correção das faces/tampas dos varões.
 - [ADR-0075](03-decisoes/ADR-0075-acabamento-das-costas-e-varoes-fechados.md) — Atualiza o acabamento das costas, preservando física e correção de vento.
@@ -481,4 +481,5 @@ Documentos regularizados que ainda não tinham entrada no índice:
 - `02-sistemas/governos/correcao-digitacao-banco-2026-12-11.md` — Correção de digitação/foco dos depósitos de conta e tesouro, testes e limites.
 
 - [Auditoria R64 e 12 entregas separadas](02-sistemas/expansao-dos-paineis/auditoria-r64.md) — 1.275 testes, instalação privada conferida e aceite no Skyrim pendente.
+- [ADR-0082](03-decisoes/ADR-0082-lua-psicodelica-unificada.md) — Lua Psicodélica unificada entre a Alquimia e os Caçadores.
 - [ADR-0081](03-decisoes/ADR-0081-acessos-dominio-tecido-e-construcao-r64.md) - Regras da revisao R64.

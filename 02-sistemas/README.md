@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+**14/12 — [Alquimia](alquimia/README.md), Lua unificada:** a Lua Cristalizada agora aplica os efeitos negativos dos Caçadores, além da toxicidade ([ADR-0082](../03-decisoes/ADR-0082-lua-psicodelica-unificada.md)). A Entrega Final foi refeita (revisão 2). Falta o teste em jogo.
+
 **13/12 — [Alquimia](alquimia/README.md) com Entrega Final:** auditoria da entrega do dev (18 achados, 1 crítico) com tudo corrigido ou mitigado, venenos integrados, `GuildAlchemy.dll` recompilada, pacote `ENTREGA_Alquimia_2026-12-13` ensaiado em clones limpos (69 testes de servidor, CEF 10/10) e revisão de segurança aprovada. O servidor decide todos os resultados, e o Hearthbrew é só visual ([ADR-0076](../03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md)). Falta o teste em jogo.
 
 **13/12 — [Progressão de inimigos no GameplayCore](gameplay-core/progressao-inimigos.md):** mundo unleveled com cinco faixas; Muito Difícil fica apenas nas dungeons com Sacerdote Dragão (7,95% aceito). O boss vai para a sala do baú final. Testes automatizados e boot local passaram; falta teste em jogo com dois jogadores, conferir 12 âncoras e aguardar as equipes de combate e loot antes de ligar as propostas opcionais ([ADR-0077](../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md), [ADR-0078](../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md), [ADR-0079](../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md)).
@@ -73,7 +75,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 |---|---|---|---|---|
 | [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); `enemy-system` na camada local `Servidor_Local/camadas/inimigos`, patches sobre `aetherius-server` base `149c377` | 2026-12-13 |
 | [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); ajustes da Northstar no servidor local (ADR-0039 a ADR-0041) | 2026-12-01 |
-| [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista); versão corrigida na Entrega Final `ENTREGA_Alquimia_2026-12-13` (patches sobre o oficial) | 2026-12-13 |
+| [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista); versão corrigida na Entrega Final `ENTREGA_Alquimia_2026-12-13` (revisão 2, patches sobre o oficial) | 2026-12-14 |
 | [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | Bancadas V3 na `main` do GameplayCore, com integração no host e aceite em jogo pendentes | 2026-12-12 |
 | [Conjuração](gameplay-core/conjuracao.md) | em-teste | Melekyy | Documentação no acervo; código/pacote locais; oficial pendente | 2026-11-15 |
 | [UI Core](ui-core/README.md) | em-teste | mercurius17, pablo-rodrigues1 | [pablo-rodrigues1/AetheriusUI_Core](https://github.com/pablo-rodrigues1/AetheriusUI_Core) — CEF do Skyrim Platform, sem Meridian/Prisma (ADR-0037) | 2026-11-26 |

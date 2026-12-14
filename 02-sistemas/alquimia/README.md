@@ -36,7 +36,7 @@ Esta é a profissão Alquimista completa. O jogador fabrica poções e venenos n
   - venenos em arma;
   - o minigame Hearthbrew, opcional.
 - **Não inclui:**
-  - a progressão da Lua dos Caçadores, que é independente (ver [ADR-0076](../../03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md));
+  - o serviço da Lua dos Caçadores, que as Luas da Alquimia agora também usam: ressaca, debilidade, olhos e lobisomem (ver [ADR-0082](../../03-decisoes/ADR-0082-lua-psicodelica-unificada.md));
   - a simulação 3D autoritativa do Hearthbrew;
   - o bônus de vigor por natação ou corrida, que está desligado.
 
@@ -70,7 +70,8 @@ Esta é a profissão Alquimista completa. O jogador fabrica poções e venenos n
 | SKSE, Address Library AE, SkyUI | DLLs `GuildAlchemy` e `Hearthbrew` e o ItemCard |
 
 ## Decisões relacionadas
-- [ADR-0076](../../03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md): autoridade do servidor e os padrões mantidos (Hearthbrew opcional, Lua independente, vigor desligado).
+- [ADR-0076](../../03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md): autoridade do servidor e os padrões mantidos (Hearthbrew opcional, vigor desligado).
+- [ADR-0082](../../03-decisoes/ADR-0082-lua-psicodelica-unificada.md): Lua Psicodélica unificada. Os bônus vêm da Alquimia, os efeitos negativos vêm dos Caçadores, e a toxicidade +95 também se aplica. Substitui a parte da Lua do ADR-0076.
 - [ADR-0029](../../03-decisoes/ADR-0029-estacoes-por-profissao-e-bancadas-compartilhadas.md): a alquimia é exclusiva do Alquimista.
 
 ## Diário

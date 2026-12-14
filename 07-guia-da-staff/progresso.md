@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**14/12 — [Alquimia](profissoes/alquimia.md):** a Lua Psicodélica feita pela Alquimia agora tem os mesmos custos da Lua dos Caçadores: ressaca, chance de ficar debilitado por um dia, olhos azuis com o uso repetido e uma pequena chance de virar lobisomem. Além disso, ela soma bastante toxicidade. Os usos das duas Luas são contados juntos. O pacote final foi refeito, e falta testar dentro do jogo.
+
 **13/12 — [Alquimia](profissoes/alquimia.md):** a revisão da entrega do dev achou problemas, o mais grave deles na Lua Cristalizada, que podia sair pronta sem gastar todos os ingredientes. Tudo foi corrigido: agora os ingredientes só saem quando a poção fica pronta, e o minigame de preparo à mão é só visual. Os venenos na arma gastam uma carga por golpe que acerta. O pacote final está pronto para o dev, mas ainda falta testar dentro do jogo.
 
 **12/12 — [Essência da Vida e Terras Corrompidas](sobrenatural/essencia-e-corrupcao.md):** cada personagem passa a ter "vidas": 20 se for comum, 10 se for caçador e 5 se for vampiro, lobisomem ou bruxa. Elas se perdem em mortes entre jogadores quando há um sobrenatural desperto ou um caçador envolvido. Quem zera e morre de novo sofre PD. A Staff pode devolver essências e cancelar uma PD indevida. Reinos com corrupção máxima ganham clima próprio e regras especiais. Pronto no servidor de teste; falta testar em jogo.
@@ -113,7 +115,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
 | Lobisomem sincronizado | 🟢 | Visto em jogo, com grito, coração e tela vermelha; falta teste com 2 jogadores e aplicar no oficial | 14/11/2026 |
-| [Alquimia](profissoes/alquimia.md) | 🟡 | Pacote final pronto e revisado; falta testar dentro do jogo e instalar no oficial | 13/12/2026 |
+| [Alquimia](profissoes/alquimia.md) | 🟡 | Pacote final pronto e revisado; falta testar dentro do jogo e instalar no oficial | 14/12/2026 |
 | [Corrupção Sobrenatural](sobrenatural/essencia-e-corrupcao.md) | 🟡 | Entrega Final 1.0.0 pronta (junto com Doenças 2.0.0); falta testar com dois jogadores e instalar no oficial | 13/12/2026 |
 | [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Pelagens individuais foram especificadas; falta desenvolver e testar com dois jogadores | 01/12/2026 |
 | [Olhar dos jogadores (head tracking)](perguntas-frequentes/olhar-dos-jogadores.md) | 🟡 | Feito no servidor de teste: todo mundo vê para onde cada um olha (câmera, pessoas e até o vazio), sem encarar quem chega perto. Corrigido em 17/11: o boneco girava o corpo inteiro em vez de só a cabeça. Corrigido em 01/12: quem estava olhando para algo podia ficar congelado para os outros (em Whiterun, por exemplo); a DLL e o script novos vão juntos. Falta teste com 2 jogadores | 01/12/2026 |
