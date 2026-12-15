@@ -3,7 +3,7 @@ titulo: Inimigos e masmorras
 tipo: guia-staff
 status: ativo
 responsaveis: [mercurius17, pablo-rodrigues1]
-atualizado: 2026-12-14
+atualizado: 2026-12-15
 tags: [staff, dungeons, inimigos, respawn, progressao]
 fonte_tecnica: [../../02-sistemas/gameplay-core/README.md, ../../02-sistemas/gameplay-core/progressao-inimigos.md]
 relacionados: [../progressao/nivel-xp-e-atributos.md, ../progresso.md, ../../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md, ../../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md, ../../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md]
@@ -58,6 +58,14 @@ Os tempos podem variar conforme as opções do servidor. Dos 239 perfis técnico
 - Dragões e Thalmor não aparecem como inimigos.
 - Invocações de jogadores e de NPCs não somem mais ao aparecer.
 - Se um inimigo sumir em combate, registre horário aproximado, local e tipo de criatura, sem nomes ou dados de contas.
+
+## Classes, invocadores, máscaras e o Miraak (desde 15/12/2026)
+- **Classes:** cada inimigo tem um papel, como num MMORPG: Baluarte (tanque de escudo), Algoz (dano corpo a corpo), Batedor (arco), Sombra (assassino), Arauto (cura e apoio), Arcano (mago), Lâmina Arcana (espada e magia), Necromante e Invocador. O servidor decide a classe pelo equipamento do inimigo.
+- **Ajudantes:** o Necromante chama mortos-vivos e o Invocador chama elementais e Dremoras, a cada 6 segundos. Há um limite por masmorra, e esses ajudantes não dão XP nem saque.
+- **Quantidade:** masmorras grandes têm mais inimigos, de 10–20 no Muito Fácil até 55–70 no Muito Difícil. As pequenas têm no máximo 8. Quanto mais fundo, mais difícil, e os inimigos andam em grupos.
+- **Máscaras:** cada Sacerdote Dragão aparece usando a própria máscara. Ela não sai do corpo, mas há 5% de chance de cair uma máscara Mítica extra. Vahlok não tem máscara.
+- **Miraak (Divino):** o tier Divino fica acima do Mítico, e o Miraak é o único por enquanto. Ele tem 1 milhão de vida, é maior que o normal e a luta é feita para demorar. Deixa 30 itens e tem 5% de chance de máscara e 5% de espada.
+- **Volta dos inimigos:** masmorra limpa volta em 12 horas; abandonada no meio, em 3 horas; mundo aberto, em 1 hora.
 
 ## Perguntas comuns de jogadores
 - **Se eu subir de nível, os inimigos da masmorra sobem comigo?** Não. O nível deles depende do tipo de encontro, não do nível do jogador.

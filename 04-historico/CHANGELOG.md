@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-14
+atualizado: 2026-12-15
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-15 — Progressão de inimigos 2.2: Entrega Final
+
+Nove classes de inimigos escolhidas no servidor pelo kit, Necromante e Invocador com ondas limitadas e sem XP ou saque, população pelo tamanho da dungeon (51 pequenas com 0–8 inimigos), raros do exterior com 0,35% e troll com 2,5%, máscaras equipadas com 5% de drop Mítico e efeitos do Artificer, e o novo tier Divino com o Miraak (1.000.000 de HP, 30 itens). Entrega `ENTREGA_ProgressaoInimigos22_2026-12-14` com T1 a T20 aprovados.
 
 ## 2026-12-14 — Progressão de inimigos 2.1: Entrega Final
 

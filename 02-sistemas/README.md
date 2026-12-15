@@ -3,7 +3,7 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-14
+atualizado: 2026-12-15
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
@@ -18,6 +18,8 @@ metadados_atualizados: 2026-12-01
 **14/12 — [Alquimia](alquimia/README.md), Lua unificada:** a Lua Cristalizada agora aplica os efeitos negativos dos Caçadores, além da toxicidade ([ADR-0082](../03-decisoes/ADR-0082-lua-psicodelica-unificada.md)). A Entrega Final foi refeita (revisão 2). Falta o teste em jogo.
 
 **13/12 — [Alquimia](alquimia/README.md) com Entrega Final:** auditoria da entrega do dev (18 achados, 1 crítico) com tudo corrigido ou mitigado, venenos integrados, `GuildAlchemy.dll` recompilada, pacote `ENTREGA_Alquimia_2026-12-13` ensaiado em clones limpos (69 testes de servidor, CEF 10/10) e revisão de segurança aprovada. O servidor decide todos os resultados, e o Hearthbrew é só visual ([ADR-0076](../03-decisoes/ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md)). Falta o teste em jogo.
+
+**15/12 — [Inimigos 2.2: Entrega Final](gameplay-core/progressao-inimigos.md):** nove classes de inimigos, Necromante e Invocador, população pelo tamanho da dungeon, máscaras dos sacerdotes com 5% de drop e o Miraak como primeiro inimigo Divino. `ENTREGA_ProgressaoInimigos22_2026-12-14` pronta, com T1 a T20 aprovados.
 
 **14/12 — [Inimigos 2.1: Entrega Final](gameplay-core/progressao-inimigos.md):** os 13 Sacerdotes Dragão nomeados ficam nas suas dungeons, com título. Distribuição 46/59/62/42/25. `ENTREGA_ProgressaoInimigos21_2026-12-14` pronta, com T1 a T12 aprovados.
 
@@ -83,7 +85,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 
 | Sistema | Fase | Responsável | Repositório | Última atualização |
 |---|---|---|---|---|
-| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); `enemy-system` na camada local `Servidor_Local/camadas/inimigos`, patches sobre `aetherius-server` base `149c377`; Update de Classes com Entrega Final 1.0.1 aprovada e validação final com vários jogadores prevista no servidor oficial | 2026-12-14 |
+| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); `enemy-system` na camada local `Servidor_Local/camadas/inimigos`, patches sobre `aetherius-server` base `149c377`; Update de Classes com Entrega Final 1.0.1 aprovada; Inimigos 2.2 com Entrega Final pronta; validação final com vários jogadores prevista no servidor oficial | 2026-12-15 |
 | [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); ajustes da Northstar no servidor local (ADR-0039 a ADR-0041) | 2026-12-01 |
 | [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista); versão corrigida na Entrega Final `ENTREGA_Alquimia_2026-12-13` (revisão 2, patches sobre o oficial) | 2026-12-14 |
 | [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | Bancadas V3 na `main` do GameplayCore, com integração no host e aceite em jogo pendentes | 2026-12-12 |

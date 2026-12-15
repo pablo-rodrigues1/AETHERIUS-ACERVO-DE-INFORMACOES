@@ -3,12 +3,28 @@ titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
 responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
-atualizado: 2026-12-14
+atualizado: 2026-12-15
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
 
 # Diário do AetheriusGameplayCore
+
+## 2026-12-15 (v2.2, entrega) — Classes de inimigos, invocadores, população por tamanho, máscaras e Miraak Divino (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
+
+- **Classes de inimigos:** nove classes no estilo MMORPG: Baluarte, Algoz, Batedor, Sombra, Arauto, Arcano, Lâmina Arcana, Necromante e Invocador. O servidor lê o equipamento e os feitiços do NPC (físico, à distância, mágico) e escolhe a classe. Kits que variam por lista nivelada são classificados no spawn, a partir do kit resolvido, com até 3 tentativas determinísticas. Foram 3.651 bases elegíveis e 43 em revisão.
+- **Fontes:** jogo base, Update e DLCs, mais os 18 mods do separador Inimigos do MO2, com prioridade Humanoid Dragon Priests, Better Vampire NPCs, Lawless e The Restless Dead. Armaduras só do jogo base, das DLCs, de Steel Plate Armors e de Sentinel. Todas as variantes entram, sem amostragem.
+- **Força de sala:** desvio em relação ao Poder V2 entre −0,63% e −2,55% em todas as faixas, dentro do limite de ±5%.
+- **Invocações:** o Necromante invoca mortos-vivos, e o Invocador invoca elementais e Dremoras. Ondas a cada 6 s, com até 1/2/4/7/10 por invocador conforme a faixa e no máximo 16 por dungeon. Invocações não dão XP nem saque.
+- **População por tamanho:** normais com 10–20 / 15–30 / 25–40 / 35–60 / 55–70 inimigos; pequenas (1 célula e menos de 3,2M unidades² navegáveis) com 0 a 8. São 51 pequenas e 183 normais, com 6.212 posições de referência. A dificuldade cresce com a profundidade, e os grupos são montados como party.
+- **Exterior:** raros com 0,35% cada; troll com 2,5%.
+- **Máscaras:** cada um dos 12 sacerdotes com máscara própria a usa equipada (só visual; não sai do corpo). Sorteio independente de 5% de uma unidade, raridade Mítico, com efeitos sempre do Artificer. Vahlok não tem máscara.
+- **Miraak, tier Divino:** novo tier acima do Mítico, com teto de 3 inimigos; Miraak é o único por enquanto. 1.000.000 de HP, armadura 1000, resistência mágica 90%, Magicka 50.000 com regen normal, dano ×3, nível 100 e escala 1,3. Conjunto completo e espada no lugar do cajado. Três feitiços mestres, três especialistas e três gritos, com dano calculado no servidor; o cliente só mostra o efeito visual. Saque de 30 itens, mais 5% de máscara e 5% de espada.
+- **Reset:** dungeon limpa volta em 720 min, abandonada em 180 min, e o exterior em 60 min.
+- **Testes:** T1 a T20 aprovados. O pico de carga do T7 (1.488 ms) foi corrigido para no máximo 30,6 ms, com P95 de 4,1 ms.
+- **Revisão §4:** sem achados abertos. Propriedades novas só são escritas pelo servidor; invocações bloqueadas de XP e saque no servidor; teto Divino verificado no boot.
+- **Entrega Final 2.2:** `Progressao_Inimigos/ENTREGA_ProgressaoInimigos22_2026-12-14`, com zip. Está no repositório privado `pablo-rodrigues1/aetherius-progressao-inimigos`, e o guia interativo, com crônicas dos sacerdotes e do Miraak, em https://pablo-rodrigues1.github.io/aetherius-progressao-inimigos-site/.
+- **Próximo passo:** integração no oficial e validação com vários jogadores pelo roteiro em jogo da entrega.
 
 ## 2026-12-14 (v2.1, entrega) — Sacerdotes nomeados com títulos e Entrega Final 2.1 (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
 

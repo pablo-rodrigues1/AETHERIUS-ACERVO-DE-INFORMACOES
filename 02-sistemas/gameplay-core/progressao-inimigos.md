@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17, kdu, Melekyy]
 repositorio: "camada local: Servidor_Local/camadas/inimigos; patches para aetherius-server sobre 149c377"
 depende_de: [README.md, ../combate-sync-ng/README.md]
-atualizado: 2026-12-14
+atualizado: 2026-12-15
 tags: [gameplay, inimigos, dungeons, progressao, seguranca]
 relacionados: [diario.md, ../../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md, ../../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md, ../../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md, ../../07-guia-da-staff/dungeons/inimigos-e-masmorras.md]
 ---
@@ -52,6 +52,14 @@ Somente o boss do perfil é colocado na sala do baú final; os demais inimigos c
 
 ### Poder além do nível
 Perks e skills de NPC não entram no cálculo de dano do servidor. Por isso, os inimigos genéricos de dungeon recebem um perfil numérico do servidor por família ou papel e por categoria: armadura (limitada a 80–120% do centro da faixa), dano físico e mágico (aplicados uma vez), resistência mágica e afinidades elementais. O custo de magia fica neutro. A tabela está em `poder.json`, na camada `inimigos`. Ver [ADR-0080](../../03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md).
+
+### Versão 2.2 (15/12/2026)
+- **Classes:** Baluarte, Algoz, Batedor, Sombra, Arauto, Arcano, Lâmina Arcana, Necromante e Invocador, escolhidas no servidor pelo kit do NPC. A força de sala fica dentro de ±5% do Poder V2.
+- **Invocadores:** ondas a cada 6 s, limite 1/2/4/7/10 por faixa e 16 por dungeon, sem XP e sem saque.
+- **População:** 10–20 / 15–30 / 25–40 / 35–60 / 55–70 nas normais; 0–8 nas 51 pequenas. Dificuldade crescente com a profundidade.
+- **Máscaras:** equipadas e visuais nos sacerdotes; 5% de uma unidade Mítica com efeitos do Artificer.
+- **Divino:** tier acima do Mítico, teto de 3. Miraak: 1.000.000 HP, armadura 1000, RM 90%, Magicka 50.000, dano ×3, escala 1,3, 30 itens e 5% de máscara e de espada.
+- Detalhes no [diário](diario.md).
 
 ### Poder V2 (14/12/2026)
 O perfil de poder passou a seguir uma curva por nível do NPC, interpolada entre pontos fixos. Dentro da mesma categoria, um NPC de nível mais alto é mais forte.

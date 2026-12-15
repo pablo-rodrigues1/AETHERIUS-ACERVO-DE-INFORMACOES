@@ -3,7 +3,7 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-14
+atualizado: 2026-12-15
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
@@ -100,7 +100,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | # | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|---|
 | 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir a base do F7 e homologar o registro de compras | 14/11/2026 |
-| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Validar inimigos V2 no oficial com 1, 5 e 10 jogadores; integrar `ENTREGA_UpdateClasses_2026-12-13` e validar com 2 a 3 jogadores no oficial; alinhar feitiços, XP por abate e conjuração | 14/12/2026 |
+| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Validar inimigos 2.2 no oficial com 1, 5 e 10 jogadores; integrar `ENTREGA_UpdateClasses_2026-12-13` e validar com 2 a 3 jogadores no oficial; alinhar feitiços, XP por abate e conjuração | 15/12/2026 |
 | 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Interface nova no servidor de teste: bancadas com o menu do Skyrim, Artífice com ferramentas, ataduras do Alfaiate e 107 plantas no Herbalista. Ferreiro e Minerador testados em jogo; falta testar o resto | 29/11/2026 |
 | 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | Testar as quatro bancadas no jogo antes da liberação no servidor oficial. | 12/12/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |
@@ -144,6 +144,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **15/12/2026:** GameplayCore 2.2 pronto para o oficial. Os inimigos agora têm classes, como num MMORPG: tanques, atacantes, arqueiros, assassinos, curandeiros, magos, guerreiros-magos, necromantes e invocadores. Necromantes e invocadores chamam ajudantes, que não dão XP nem saque. Masmorras grandes têm mais inimigos e as pequenas no máximo 8. Os Sacerdotes Dragão usam suas máscaras e têm 5% de chance de deixá-las cair. O Miraak virou o primeiro inimigo Divino, com 1 milhão de vida. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **14/12/2026:** GameplayCore 2.1 pronto para o oficial. Cada Sacerdote Dragão famoso agora mora na sua masmorra e aparece com título, como "Ahzidal, o Imperador do Fogo". Também foram corrigidos os guardas invisíveis que podiam ser atacados nas cidades e uma falha que podia duplicar o saque. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **14/12/2026:** GameplayCore 2.1: a dificuldade da masmorra agora depende do tipo de inimigo que mais aparece nela. Sedes de guildas e facções, portos, cidades e vilas não recebem inimigos, e bandidos e animais ficam longe das estradas. Dragões e Thalmor não aparecem. Invocações dos jogadores não somem mais, e inimigos mortos no mundo aberto voltam só depois de 1 hora. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **14/12/2026:** GameplayCore: inimigos das dungeons ficaram bem mais fortes do Médio em diante, e um inimigo de nível maior é mais forte mesmo dentro da mesma categoria. O Médio é pensado para grupos de 5 e o Difícil e o Muito Difícil para 10 ou mais. O pacote final está pronto; o teste em jogo será no servidor oficial. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
