@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-15
+atualizado: 2026-12-17
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-17 — Guildas: entrega para o servidor público
+
+Pacote do privado para o dev do Aetherius RP público, com [passo a passo](../02-sistemas/guildas/entrega-publica-2026-12-17/00-passo-a-passo-servidor-publico.md): 14 guildas e facções, portas e baús achados nos plugins, portas destrancadas abertas a todos, interações por E nos objetos, tributos por região com débito visível ao líder, aviso nativo da carroça de tributos aos Ladrões, Manuscritos de Namira e poço de sacrifício. 300 testes no privado; ZIP fora do acervo com SHA-256.
 
 ## 2026-12-15 — Progressão de inimigos 2.2: Entrega Final
 

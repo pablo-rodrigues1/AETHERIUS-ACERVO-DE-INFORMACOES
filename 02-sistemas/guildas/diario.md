@@ -3,12 +3,21 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-13
+atualizado: 2026-12-17
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-17 — Melekyy / Claude — entrega para o servidor público
+
+Pedido do Melekyy: um ZIP com tudo explicado, passo a passo para o dev integrar no Aetherius RP público, e envio ao acervo. [Entrega](entrega-publica-2026-12-17/README.md).
+
+- **Pacote:** `SkyGuilds-Aetherius-2026.12.17-Publico.zip` (391 entradas), SHA-256 `c0a5d771a1b560fd5b6e2cb5f60e3677bd4e65e871d840d4a435a1b064ab0f45`, entregue fora do acervo. Sem as entregas de teste do privado (`grants`).
+- **Mudanças no privado de 14 a 17/12 que entram no pacote:** descoberta automática de portas e baús das sedes pelos plugins carregados; Baú do Líder separado com 300 de peso e coletivos com nomes do lugar; Skyforge só para o Arauto e Mestres Ferreiros (vários), com armaduras raciais; regras de roleplay (uma facção de caça por personagem, só personagem normal, mesa de alquimia só para Alquimistas); sede da Embaixada Thalmor e do Colégio dos Bardos; Orcs e Lobisomens sem sede; portas destrancadas abertas a todos e trancadas fechadas a todos (covil das Bruxas só delas); interações por E nos objetos (livro do Arcanaeum, tesouraria e gazuas dos Ladrões, porta do cofre) sem marcadores flutuantes; Manuscritos de Namira e poço de sacrifício das Bruxas (morte direta pelo SkyDeath); tributos por região definidos pelo líder com "em débito"; aviso nativo da carroça de tributos aos Ladrões (3 min após a partida, 3 vezes a cada 10 min, com a região atual).
+- **Dependências novas:** o aviso da carroça lê o Transporte de Tributos da Guarda (`mp.__aetheriusGuarda`, só leitura) e o mapa de regiões dela; o poço usa `mp.__skyDeathSystem.die`.
+- **Situação:** 300 testes no privado; servidor privado reiniciado com tudo instalado. Falta integrar no público e testar com dois humanos.
 
 <!-- GUILDAS-R44-2026-12-07 -->
 ## 2026-12-07 — kdu / Claude — R44 (Ladrões e Tributos)

@@ -3,12 +3,14 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-15
+atualizado: 2026-12-17
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**17/12 — [Guildas](regras-de-roleplay/guildas.md):** o pacote para o servidor oficial está pronto, com passo a passo para o dev. O líder de Magos, Alquimistas e Companions define quanto cada região paga por semana e vê quem está em débito. Os Ladrões recebem um aviso de onde passa a carroça de tributos. Falta instalar no oficial e testar com dois jogadores.
 
 **14/12 — [Governos R67](economia/governos-r67.md):** o Rei fixa o banco uma vez por mandato. A troca de Rei libera outra escolha e preserva cofre e saldos. Os nove bancos e murais passaram nos testes isolados. Falta conferir a apresentação em dois clientes reais no público.
 
@@ -77,7 +79,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 3 · 🟢 6 · 🟡 25 · 📝 4 · ⚪ 1 · ⛔ 1
+**Visão geral:** ✅ 3 · 🟢 7 · 🟡 24 · 📝 4 · ⚪ 1 · ⛔ 1
 
 ## 🎯 Em foco agora
 - **Classes e Leveling:** integrar `ENTREGA_UpdateClasses_2026-12-13` no oficial, validar com vários jogadores no servidor oficial e seguir a ligação do XP por abate.
@@ -135,7 +137,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | R67 ativa no privado. Nove capitais e 34 localidades conferidas. Homologação em jogo no público pendente. | 14/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 🟡 | R62 privada: costas e varões corrigidos; visual em jogo e dois clientes pendentes | 13/12/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
-| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟡 | R43.3: Irmandade com execução furtiva e Manto das Sombras no privado; 263 testes; faltam dois humanos e público | 07/12/2026 |
+| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟢 | Pacote pronto para o oficial; falta o dev instalar e testar com dois jogadores | 17/12/2026 |
 | [Combate sincronizado](combate-sincronizado.md) | 🟡 | Pronto para teste: ligar no servidor aos poucos, começando pela primeira entrega | 06/12/2026 |
 | [Conjuração — Melekyy](classes/conjuracao.md) | 🟡 | Obter a base completa e testar a integração com dois jogadores no oficial | 15/11/2026 |
 | [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md) | 📝 | Regulamento publicado. Confirmar as decisões em aberto antes de automatizar. | 07/12/2026 |
@@ -144,6 +146,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **17/12/2026:** Guildas: pacote pronto para o servidor oficial, com passo a passo para o dev. Tributos por região (o líder vê quem está em débito), aviso da carroça de tributos para os Ladrões, portas destrancadas abertas a todos e tudo por E nos objetos. [Guildas](regras-de-roleplay/guildas.md)
 - **15/12/2026:** GameplayCore 2.2 pronto para o oficial. Os inimigos agora têm classes, como num MMORPG: tanques, atacantes, arqueiros, assassinos, curandeiros, magos, guerreiros-magos, necromantes e invocadores. Necromantes e invocadores chamam ajudantes, que não dão XP nem saque. Masmorras grandes têm mais inimigos e as pequenas no máximo 8. Os Sacerdotes Dragão usam suas máscaras e têm 5% de chance de deixá-las cair. O Miraak virou o primeiro inimigo Divino, com 1 milhão de vida. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **14/12/2026:** GameplayCore 2.1 pronto para o oficial. Cada Sacerdote Dragão famoso agora mora na sua masmorra e aparece com título, como "Ahzidal, o Imperador do Fogo". Também foram corrigidos os guardas invisíveis que podiam ser atacados nas cidades e uma falha que podia duplicar o saque. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **14/12/2026:** GameplayCore 2.1: a dificuldade da masmorra agora depende do tipo de inimigo que mais aparece nela. Sedes de guildas e facções, portos, cidades e vilas não recebem inimigos, e bandidos e animais ficam longe das estradas. Dragões e Thalmor não aparecem. Invocações dos jogadores não somem mais, e inimigos mortos no mundo aberto voltam só depois de 1 hora. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
@@ -153,12 +156,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **12/12/2026:** O código das bancadas dos artesãos entrou na versão principal do projeto. Os seis mods estão disponíveis para teste. As bancadas continuam desligadas no servidor oficial. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 - **12/12/2026:** Bancadas dos artesãos: os catálogos de todas as receitas (Artífice, Cozinheiro, Alfaiate, Curtidor e Ferreiro) estão publicados, com o que cada uma pede e rende. [Catálogos](../02-sistemas/estacao-artesaos/catalogos/README.md).
 - **12/12/2026:** Bancadas dos artesãos: cada profissão vai ter o próprio arquivo de bancada, para poder atualizar uma sem mexer nas outras. As receitas de Pedra da Alma e todas as variantes de skooma entram. [Decisão](../03-decisoes/ADR-0071-uma-dll-por-profissao.md).
-- **12/12/2026:** Bancadas dos artesãos: a tela vai mostrar a receita e o passo a passo, e errar não encerra mais a fabricação. Cada bancada vai ficar igual ao desenho do dev. [Decisão](../03-decisoes/ADR-0070-hud-passo-a-passo-e-sala-fixa.md).
-- **12/12/2026:** Bancadas dos artesãos: a receita agora só fica pronta depois das etapas obrigatórias, o servidor decide e um clique cedo demais não pune. O catálogo foi revisado. Falta deixar a sala do Artífice igual ao desenho de referência e testar em jogo. [Sistema](../02-sistemas/estacao-artesaos/README.md).
-- **11/12/2026:** Bancadas dos artesãos: o teste da entrega foi reprovado. Duas revisões acharam a causa (ferramentas demais na mesa, peças sumindo, costura travada, comida pronta sem cozinhar). Novas regras e correção em andamento. [Sistema](../02-sistemas/estacao-artesaos/README.md).
-- **08/12/2026:** Equipamentos visíveis entre jogadores (IED): investigação encontrou bibliotecas ausentes para recompilar; integração e testes continuam pendentes. [Estado](../02-sistemas/sincronizacao-ied/README.md).
-- **07/12/2026:** Edição Integral do Regulamento de Guerras publicada com orientações para a Staff e para quem for desenvolver o sistema. [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md).
-- **07/12/2026:** A tela exibida depois de clicar em Jogar usa o visual do launcher e mantém a música pausada durante a abertura. [Launcher](../02-sistemas/launcher/README.md).
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento

@@ -350,6 +350,17 @@
 - `03-decisoes/ADR-0035-jorrvaskr-e-skyforge-por-filiacao.md` — Acesso dos membros aos 12 COBJ especiais da Skyforge.
 - `03-decisoes/ADR-0036-irmandade-sedes-e-mae-noite.md` — Santuários, respostas por filiação e conversa privada do Ouvinte.
 
+## Entrega pública de Guildas — 17/12/2026
+- `02-sistemas/guildas/entrega-publica-2026-12-17/README.md` — Entrega das Guildas para o Aetherius RP público: pacote, SHA-256, novidades e ordem de leitura.
+- `02-sistemas/guildas/entrega-publica-2026-12-17/00-passo-a-passo-servidor-publico.md` — Roteiro em 10 passos para o dev, com conferência em cada um.
+- `02-sistemas/guildas/entrega-publica-2026-12-17/01-instalacao-servidor.md` — Requisitos, dependências, gamemode e arquivos de dados.
+- `02-sistemas/guildas/entrega-publica-2026-12-17/02-instalacao-cliente.md` — Arquivos do jogo, mods das sedes e ordem dos plugins.
+- `02-sistemas/guildas/entrega-publica-2026-12-17/03-sincronizacao-entre-jogadores.md` — Autoridade do servidor, propriedades, eventos e itens pelo diário.
+- `02-sistemas/guildas/entrega-publica-2026-12-17/04-guildas-e-sistemas.md` — Cada guilda e facção, tributos por região, carroça dos Ladrões, Bruxas e Irmandade.
+- `02-sistemas/guildas/entrega-publica-2026-12-17/05-configuracao.md` — Chaves de configuração, arquivos de sede e descoberta automática.
+- `02-sistemas/guildas/entrega-publica-2026-12-17/06-testes-e-diagnostico.md` — Testes, roteiro com dois jogadores, log e problemas conhecidos.
+- `07-guia-da-staff/regras-de-roleplay/guildas.md` — (atualizado 17/12) o que mudou nas guildas em linguagem simples.
+
 ## Entrega de Guildas — 30/11/2026
 - `02-sistemas/guildas/entrega-dev-2026-11-30/00-leia-primeiro.md` — SkyGuilds — entrega para continuidade no Aetherius público.
 - `02-sistemas/guildas/entrega-dev-2026-11-30/01-estado-e-precedencia.md` — Estado auditado e decisões que prevalecem.

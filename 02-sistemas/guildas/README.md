@@ -6,12 +6,16 @@ fase: em-desenvolvimento
 responsaveis: [Melekyy, kdu]
 repositorio: null
 depende_de: [../gameplay-core/README.md]
-atualizado: 2026-12-13
+atualizado: 2026-12-17
 tags: [guildas, skyguilds, magos, alquimistas, companions]
 relacionados: [escopo.md, integracao-skymp.md, validacao-skymp.md, diario.md, ../ui-core/README.md, ../painel-adm/README.md, ../../03-decisoes/ADR-0021-bau-coletivo-do-colegio.md, ../../03-decisoes/ADR-0022-preparacao-skymp-das-guildas.md, ../../07-guia-da-staff/regras-de-roleplay/guildas.md]
 ---
 
 # Guildas (SkyGuilds)
+
+## 2026-12-17 — Entrega para o servidor público
+
+**17/12 — [entrega para o dev do Aetherius RP público](entrega-publica-2026-12-17/README.md)** com [passo a passo em 10 etapas](entrega-publica-2026-12-17/00-passo-a-passo-servidor-publico.md), código do servidor, arquivos do cliente e [como cada jogador recebe o estado](entrega-publica-2026-12-17/03-sincronizacao-entre-jogadores.md). É a versão que roda no privado: 14 guildas e facções, portas e baús das sedes achados nos plugins, portas destrancadas abertas a todos (covil das Bruxas só delas), interações por E nos objetos sem avisos flutuantes, tributos por região com débito visível ao líder, aviso nativo da carroça de tributos aos Ladrões, Manuscritos de Namira e poço de sacrifício. 300 testes no privado; ZIP entregue fora do acervo com SHA-256. Integração no público e dois jogadores humanos continuam pendentes. Este guia prevalece sobre as entregas anteriores.
 
 ## 2026-12-13 — R61 privada: tecido e mastro
 

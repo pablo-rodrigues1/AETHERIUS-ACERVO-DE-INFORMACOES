@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-15
+atualizado: 2026-12-17
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**17/12 — [Guildas: entrega para o servidor público](guildas/entrega-publica-2026-12-17/README.md):** pacote do privado com passo a passo para o dev, código, cliente e sincronização entre jogadores; tributos por região, aviso da carroça aos Ladrões, portas e interações nativas. 300 testes; integração pública e dois humanos pendentes.
 
 **14/12 — R67:** [Governos, bancos, murais e estandartes](governos/validacao-r67.md) em teste. R67 instalada no privado, guia SkyMP e pacote integrado concluídos.
 
@@ -108,7 +110,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Guerras de Reinos e Lordes](guerras/README.md) | planejado | Mercurius (Hermaeus Mora), autoria do regulamento | Regulamento de RP e especificação no Acervo. Declaração e mapa por Hold identificados em `sky-houses`. | 2026-12-07 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | em-desenvolvimento | koy (planejamento), Melekyy e kdu (laboratório) | R62 privada: costas e varões corrigidos; visual em jogo e dois clientes pendentes | 2026-12-13 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
-| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | R40 privada: brasões e tema, ritual R39 preservado; 210 testes; 3D/homologação pendentes | 2026-12-05 |
+| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | Entrega pública 17/12 pronta (14 guildas, tributos por região, carroça dos Ladrões); 300 testes; integração pública e dois humanos pendentes | 2026-12-17 |
 | [Sincronização de Combate NG](combate-sync-ng/README.md) | em-desenvolvimento | pablo-rodrigues1 | Local (sem repositório); entrega em pasta autossuficiente com duas entregas (C1–C8; C9/C10 cumulativa), patches sobre os oficiais (ADR-0058) | 2026-12-06 |
 | [Sincronização IED](sincronizacao-ied/README.md) | em-desenvolvimento (bloqueado) | pablo-rodrigues1 | Investigação local; recursos nativos compatíveis ausentes, sem DLL adaptada | 2026-12-08 |
 

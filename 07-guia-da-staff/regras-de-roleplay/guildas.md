@@ -3,13 +3,55 @@ titulo: Guildas de Magos Alquimistas e Companions
 tipo: guia-staff
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-07
+atualizado: 2026-12-17
 tags: [staff, guildas]
 fonte_tecnica: [../../02-sistemas/guildas/README.md]
 relacionados: [../progresso.md]
 ---
 
 # Guildas de Magos, Alquimistas e Companions
+
+## 17/12 — O que mudou nas guildas (pacote para o servidor oficial)
+
+### Em uma frase
+As guildas ficaram prontas para ir ao servidor oficial: os líderes cobram tributo de cada região, os Ladrões ficam sabendo por onde passa a carroça com o dinheiro, e tudo no jogo funciona apertando E nos objetos.
+
+### Como funciona
+- **Tributos por região:** o líder dos Magos, dos Alquimistas ou dos Companions escolhe quanto cada uma das 9 regiões paga por semana (por exemplo, Whiterun 3.000 e Winterhold 1.000). Só o líder vê essa aba.
+- **Em débito:** se uma região não paga na semana, ela aparece em vermelho para o líder, como "Whiterun em débito".
+- **Quem paga:** quem paga é a Guarda, que leva o baú de tributos de carroça.
+- **Carroça valiosa:** 3 minutos depois que a carroça sai, todos os Ladrões recebem um aviso no canto do jogo dizendo **só a região** onde ela está. O aviso se repete a cada 10 minutos, 3 vezes no total.
+- **Portas das sedes:** destrancada, qualquer pessoa passa; trancada, ninguém passa, nem o líder. O covil das Bruxas é só das Bruxas.
+- **Tudo por E:** livros, baús, bancadas e o cofre dos Ladrões funcionam apertando E no objeto. Não aparecem mais textos flutuando na tela.
+- **Bruxas:**
+  - O livro "Manuscritos de Namira", no fundo do covil, faz livros em branco e leva de volta para cima.
+  - Quem cai no poço de sacrifício morre na hora e volta como fantasma no cemitério mais perto.
+
+### Exemplo prático
+> O líder dos Companions cobra 3.000 de Whiterun. A Guarda de Whiterun sai com a carroça. Três minutos depois, todos os Ladrões leem "Corre um boato: uma carroça valiosa circula pela região de Whiterun." Se a carroça entregar, Whiterun sai do débito.
+
+### Tabela rápida
+| Item | Valor | Observação |
+|---|---|---|
+| Regiões que pagam tributo | 9 | Uma cobrança por semana em cada |
+| Guildas que recebem tributo | Magos, Alquimistas, Companions | Só o líder vê e retira |
+| Primeiro aviso da carroça | 3 minutos após a partida | Depois a cada 10 minutos |
+| Quantas vezes o aviso aparece | 3 | Diz só a região |
+| Peso de cada baú da sede | 300 | Baú do Líder também |
+| Guildas e facções no painel | 14 | Orcs e Lobisomens sem sede |
+
+### Perguntas comuns de jogadores
+- **Por que não consigo entrar na sede?** A porta está trancada pelo líder. Destrancada, qualquer um entra (menos no covil das Bruxas).
+- **O aviso diz quem leva a carroça?** Não. Diz só a região.
+- **Posso entrar em Stendarr e na Dawnguard ao mesmo tempo?** Não. Só uma facção de caça, e só personagem normal (não vampiro, lobisomem ou bruxa).
+
+### O que a Staff pode e não pode fazer
+- Pode nomear e trocar o líder de uma guilda pelo painel da Staff.
+- Não define tributo nem tranca portas: isso é do líder da guilda.
+- Não dá itens fora do sistema: qualquer entrega passa pelo registro de inventário.
+
+### Quer o detalhe técnico?
+Veja a [entrega para o servidor público](../../02-sistemas/guildas/entrega-publica-2026-12-17/README.md).
 
 <!-- GUILDAS-R43-3-2026-12-07 -->
 ## 07/12 — Irmandade: execução furtiva e Manto das Sombras (privado)
