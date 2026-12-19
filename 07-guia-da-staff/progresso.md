@@ -3,12 +3,14 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-17
+atualizado: 2026-12-19
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**19/12 — Painéis no ambiente de teste.** Casas fica no menu Tab. O painel de Guildas tem mais espaço e o quadro de nomeação de líderes saiu dessa tela no ambiente local. Os líderes cadastrados foram preservados. [Casas](../02-sistemas/governos/diario.md) · [Guildas](../02-sistemas/guildas/diario.md)
 
 **17/12 — [Guildas](regras-de-roleplay/guildas.md):** o pacote para o servidor oficial está pronto, com passo a passo para o dev. O líder de Magos, Alquimistas e Companions define quanto cada região paga por semana e vê quem está em débito. Os Ladrões recebem um aviso de onde passa a carroça de tributos. Falta instalar no oficial e testar com dois jogadores.
 

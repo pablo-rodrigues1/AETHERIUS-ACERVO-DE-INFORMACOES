@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-17
+atualizado: 2026-12-19
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**19/12 — Northstar no Servidor Local.** A ponte de [Casas](governos/diario.md) foi ativada. O painel de [Guildas](guildas/diario.md) ganhou altura e exibe os vínculos com navegação lateral. As fases das entregas públicas seguem no quadro abaixo.
 
 **17/12 — [Guildas: entrega para o servidor público](guildas/entrega-publica-2026-12-17/README.md):** pacote do privado com passo a passo para o dev, código, cliente e sincronização entre jogadores; tributos por região, aviso da carroça aos Ladrões, portas e interações nativas. 300 testes; integração pública e dois humanos pendentes.
 

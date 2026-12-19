@@ -3,7 +3,7 @@ titulo: Diário da AetheriusUI Northstar
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-11-29
+atualizado: 2026-12-19
 tags: [diario, northstar, interface]
 relacionados: [README.md, decisoes-de-gameplay.md]
 ---
@@ -12,6 +12,10 @@ relacionados: [README.md, decisoes-de-gameplay.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-19 — Casas e Guildas no Servidor Local
+
+O Tab usa os módulos de [Casas R67](../governos/diario.md) e [Guildas de 17/12](../guildas/diario.md). A rota de Casas foi ligada à instância salva e o painel de Guildas passou a ocupar mais altura. A camada de teste fica no Servidor Local.
 
 ## 2026-11-29 (pablo-rodrigues1 / Claude Opus 5.5)
 - **Feito:** registro da Northstar no Acervo e das decisões de gameplay de 27 a 29/11 ([lista](decisoes-de-gameplay.md)). Picareta nórdica passa a ser só do Ferreiro Mestre, custa 3 lingotes de ébano a mais e vale como ferramenta de mineração. Herbalista governa 107 plantas botânicas.

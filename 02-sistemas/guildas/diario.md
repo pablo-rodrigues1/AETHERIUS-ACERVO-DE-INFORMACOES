@@ -3,12 +3,16 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-17
+atualizado: 2026-12-19
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-19 — Painel maior no Northstar local
+
+O painel de Guildas usa a navegação lateral do modelo de 17/12, com mais espaço vertical. O quadro de nomeação e revogação da Staff saiu desta tela no perfil local. O estado de lideranças e as regras do servidor foram preservados. A lista de 14 guildas e a visão geral dos Alquimistas couberam em 1920 × 1080 no teste isolado. Abas com listas maiores continuam roláveis.
 
 ## 2026-12-17 — Melekyy / Claude — entrega para o servidor público
 

@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-17
+atualizado: 2026-12-19
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-19 — Painéis Northstar no Servidor Local
+
+Ligação da rota de [Casas](../02-sistemas/governos/diario.md) à instância salva. [Guildas](../02-sistemas/guildas/diario.md) ganhou altura e o quadro de Staff saiu da aba local. A mudança foi aplicada ao ambiente de teste.
 
 ## 2026-12-17 — Guildas: entrega para o servidor público
 

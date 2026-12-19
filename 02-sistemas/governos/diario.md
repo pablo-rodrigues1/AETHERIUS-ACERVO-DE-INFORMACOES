@@ -3,12 +3,16 @@ titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-11
+atualizado: 2026-12-19
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Governos, Jarl e castelos
+
+## 2026-12-19 — Rota de Casas no Tab do Servidor Local
+
+A seleção de Casas no Tab chegava ao servidor e retornava indisponibilidade. A camada privada passou a publicar a ponte autenticada da instância salva para a rota já registrada no Northstar. O teste isolado confirmou consulta da Casa de Whiterun e fechamento do painel. O servidor local reiniciou com a ponte ativa. A implantação pública da R67 segue o [guia de integração](integracao-skymp-r67.md).
 
 ## 2026-12-11 — Digitação no Banco corrigida e instalada
 
