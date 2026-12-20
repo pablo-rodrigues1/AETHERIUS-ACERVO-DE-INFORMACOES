@@ -10,6 +10,10 @@ relacionados: []
 
 # Diário de Governos, Jarl e castelos
 
+## 2026-12-20 — Reteste de Casas e Guarda no Servidor Local
+
+Passaram 54 casos de Casas, 42 de Guarda e 10 de integração, bancos e estandartes. A interface instalada foi conferida em Chromium, assim como a ponte de consulta de Casas em isolamento. Dois testes antigos de carroça ainda esperam o contrato anterior de montagem. A suíte atual do transporte passou. A abertura da versão corrente no Skyrim, o turno, a patrulha e o transporte com jogadores permanecem em validação física.
+
 ## 2026-12-20 — Guarda, bancos e estandartes no Servidor Local
 
 A aba Guarda do painel de Casas ganhou os controles de turno, posto, patrulha e transporte da versão salva. Rei e Mão acompanham o serviço. Guarda e Juramentado executam as ações conforme o vínculo que o servidor valida. O modo de teste do transporte ficou desativado na instalação local.

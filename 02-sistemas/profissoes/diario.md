@@ -3,7 +3,7 @@ titulo: Diário de Profissões
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-12-01
+atualizado: 2026-12-20
 tags: [diario, profissoes, coleta, artesanato, refino]
 relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ---
@@ -13,6 +13,11 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ## Resumo
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
+
+## 2026-12-20 — Reteste da base de Profissões no Servidor Local
+
+- O bundle do Gameplay Core compilou em cópia isolada. Passaram 193 testes. Outros 63 ficaram bloqueados pela falta de três executáveis de paridade das bancadas V3. O addon local confirmou transação de inventário atômica, reenvio idempotente e persistência em ensaio isolado.
+- O catálogo local resolveu 1.700 receitas e excluiu 2.225 entradas por indisponibilidade, registros ausentes ou divergência de EditorID. A interface de Profissões está no cliente, mas o backend está desativado. A ativação de teste requer as migrações do Core no banco local, o bundle e as configurações de Profissões. As ações ainda não foram realizadas no Skyrim conectado.
 
 ## 2026-12-13 — Alquimia documentada à parte
 

@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**20/12 — Reteste de Casas, Guarda e Profissões.** O painel de Casas e os controles da Guarda abriram no teste de navegador. As ações de turno, patrulha e transporte ainda precisam de conferência no Skyrim. A tela de Profissões está instalada e a ativação do sistema no servidor de teste está pendente. [Casas](../02-sistemas/governos/diario.md) · [Profissões](../02-sistemas/profissoes/diario.md)
+
 **20/12 — Casas e Propriedades no ambiente de teste.** Em Casas → Guarda, Rei e Mão acompanham o serviço. Guardas e Juramentado iniciam turno, posto e patrulha quando têm o cargo. Residências e Comércios estão no menu Tab → Propriedades. A equipe ainda precisa conferir as ações em jogo. [Casas](../02-sistemas/governos/diario.md) · [Propriedades](../02-sistemas/residencias/diario.md)
 
 **19/12 — Painéis no ambiente de teste.** Casas fica no menu Tab. O painel de Guildas tem mais espaço e o quadro de nomeação de líderes saiu dessa tela no ambiente local. Os líderes cadastrados foram preservados. [Casas](../02-sistemas/governos/diario.md) · [Guildas](../02-sistemas/guildas/diario.md)

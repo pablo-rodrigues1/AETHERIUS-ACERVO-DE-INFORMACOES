@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+**20/12 — Reteste no Servidor Local.** As suítes atuais de [Casas e Guarda](governos/diario.md) passaram em isolamento. [Profissões](profissoes/diario.md) compilou em cópia de teste e aguarda ativação no servidor. As ações físicas seguem em validação no Skyrim.
+
 **20/12 — Painéis no Servidor Local.** A aba Guarda de [Casas](governos/diario.md) ganhou os controles de serviço. Bancos e estandartes usam o catálogo de plugins local. [Propriedades](residencias/diario.md) voltou ao Tab com Residências e Comércios. As funções físicas seguem em validação no Skyrim.
 
 **19/12 — Northstar no Servidor Local.** A ponte de [Casas](governos/diario.md) foi ativada. O painel de [Guildas](guildas/diario.md) ganhou altura e exibe os vínculos com navegação lateral. As fases das entregas públicas seguem no quadro abaixo.
@@ -92,7 +94,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | Sistema | Fase | Responsável | Repositório | Última atualização |
 |---|---|---|---|---|
 | [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); `enemy-system` na camada local `Servidor_Local/camadas/inimigos`, patches sobre `aetherius-server` base `149c377`; Update de Classes com Entrega Final 1.0.1 aprovada; Inimigos 2.2 com Entrega Final pronta; validação final com vários jogadores prevista no servidor oficial | 2026-12-15 |
-| [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); ajustes da Northstar no servidor local (ADR-0039 a ADR-0041) | 2026-12-01 |
+| [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore). Reteste local isolado, ativação pendente | 2026-12-20 |
 | [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista); versão corrigida na Entrega Final `ENTREGA_Alquimia_2026-12-13` (revisão 2, patches sobre o oficial) | 2026-12-14 |
 | [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | Bancadas V3 na `main` do GameplayCore, com integração no host e aceite em jogo pendentes | 2026-12-12 |
 | [Conjuração](gameplay-core/conjuracao.md) | em-teste | Melekyy | Documentação no acervo; código/pacote locais; oficial pendente | 2026-11-15 |
@@ -110,7 +112,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Loja e apoiadores](loja/README.md) | em-desenvolvimento | A confirmar | [aetherius-loja](https://github.com/eksmurf/aetherius-loja) | 2026-11-14 |
 | [Residências e IPTU](residencias/README.md) | em-desenvolvimento | A confirmar | [aetherius-residencias](https://github.com/eksmurf/aetherius-residencias) | 2026-11-14 |
 | [Painel administrativo](painel-adm/README.md) | em-teste | A confirmar | [painel-oficial](https://github.com/eksmurf/painel-oficial) | 2026-11-14 |
-| [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl) | 2026-12-14 |
+| [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl). Reteste de Casas e Guarda no local | 2026-12-20 |
 | [Guerras de Reinos e Lordes](guerras/README.md) | planejado | Mercurius (Hermaeus Mora), autoria do regulamento | Regulamento de RP e especificação no Acervo. Declaração e mapa por Hold identificados em `sky-houses`. | 2026-12-07 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | em-desenvolvimento | koy (planejamento), Melekyy e kdu (laboratório) | R62 privada: costas e varões corrigidos; visual em jogo e dois clientes pendentes | 2026-12-13 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
