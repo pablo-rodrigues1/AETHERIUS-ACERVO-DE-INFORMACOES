@@ -48,3 +48,8 @@ O Alquimista mistura ingredientes numa bancada (ou num kit de bolso) para fazer 
 - **Pode:** pedir à equipe técnica que libere o cargo de Pesquisador para um personagem.
 - **Não pode:** dar nota de minigame, mudar a toxicidade na mão ou criar poções fora do sistema.
 - **Ainda não pode contar como pronto:** o sistema está na versão de teste e ainda não foi testado dentro do jogo.
+
+
+## Lua e purificação na candidata v0.54.0
+
+O Elixir de Purificação devolve a cor anterior dos olhos depois que a dose é consumida. Beber outra Lua pode mudar a cor de novo. Depois de terminar o efeito bom da Lua, abra P e confira **Ressaca da Lua** em **Efeitos Ativos**. Se também houver Debilidade, vale a redução maior. O marcador desaparece quando a ressaca acaba.

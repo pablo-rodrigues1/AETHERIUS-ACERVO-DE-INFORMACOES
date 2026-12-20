@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-20 — Correções de forja, bancadas e Alquimia
+
+Candidata v0.54.0 com graus corrigidos, proteção dos campos de texto, cartões de comida e apresentação dos efeitos da Lua. Aceite em jogo pendente.
+
 ## 2026-12-20 — Guarda, bancos, estandartes e propriedades no Servidor Local
 
 Restaurados os controles de Guarda em Casas, corrigida a referência bancária em células de mods e fixada no servidor a identificação dos recursos de estandarte. O Tab inclui Residências e Comércios em Propriedades. As correções foram aplicadas ao ambiente de teste local. [Casas](../02-sistemas/governos/diario.md) · [Propriedades](../02-sistemas/residencias/diario.md)

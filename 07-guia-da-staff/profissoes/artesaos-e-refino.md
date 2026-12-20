@@ -79,3 +79,10 @@ A lista completa do que cada profissão fabrica, por grau, com o que cada receit
 
 ## Quer o detalhe técnico?
 Veja [Sistema de Artesanato](../../02-sistemas/profissoes/artesanato.md) e [Refino e Encantamento](../../02-sistemas/profissoes/refino-e-encantamento.md).
+
+
+## Forja e comida na candidata v0.54.0
+
+O Novato trabalha com ferro. O Aprendiz passa a trabalhar com ferro reforçado. O Adepto libera aço e prata. O Especialista libera aço em placas e peças culturais, entre elas as Élficas e Falmer. Receitas de facção dependem de vínculo e aguardam liberação. Mestre segue bloqueado.
+
+Ao testar as bancadas, digite `batata` na busca da cozinha e confirme que o personagem não faz a pose de mãos ao alto. No inventário, Carne de Caranguejo mostra 20 pontos de fome e efeito sem bônus temporário. Batatas Assadas mostram 20 pontos de fome e bônus de 24 minutos.

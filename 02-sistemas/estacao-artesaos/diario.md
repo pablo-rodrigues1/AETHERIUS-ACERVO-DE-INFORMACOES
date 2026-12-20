@@ -3,12 +3,18 @@ titulo: Diário da Estação de Trabalho dos Artesãos
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-12
+atualizado: 2026-12-20
 tags: [diario]
 relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md]
 ---
 
 # Diário da Estação de Trabalho dos Artesãos
+
+## 2026-12-20 — Correções da rodada v0.54.0
+- O diretor confirmou os graus do catálogo do Ferreiro. Aço e prata começam no Adepto. Aço em placas e famílias Élficas e Falmer começam no Especialista. O Mestre segue bloqueado.
+- O servidor verifica também o registro do equipamento antes de publicar e autorizar a receita. Peças de facção aguardam vínculo aprovado. Ébano e a manopla isolada de Escamado deixam o catálogo efetivo.
+- A digitação nas bancadas suspende atalhos globais. O cartão do inventário usa o identificador estável do alimento e os valores de sobrevivência do servidor.
+- Correções validadas em cópia local, com aceite em jogo pendente. Ver [decisão da forja](../../03-decisoes/ADR-0084-graus-do-ferreiro-na-v0540.md).
 
 ## 2026-12-12 — Publicação no GitHub e entrega fechada
 

@@ -14,6 +14,12 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
 
+## 2026-12-20 — Correções da rodada v0.54.0
+- O diretor confirmou os graus do catálogo do Ferreiro. Aço e prata começam no Adepto. Aço em placas e famílias Élficas e Falmer começam no Especialista. O Mestre segue bloqueado.
+- O servidor verifica também o registro do equipamento antes de publicar e autorizar a receita. Peças de facção aguardam vínculo aprovado. Ébano e a manopla isolada de Escamado deixam o catálogo efetivo.
+- A digitação nas bancadas suspende atalhos globais. O cartão do inventário usa o identificador estável do alimento e os valores de sobrevivência do servidor.
+- Correções validadas em cópia local, com aceite em jogo pendente. Ver [decisão da forja](../../03-decisoes/ADR-0084-graus-do-ferreiro-na-v0540.md).
+
 ## 2026-12-20 — Reteste da base de Profissões no Servidor Local
 
 - O bundle do Gameplay Core compilou em cópia isolada. Passaram 193 testes. Outros 63 ficaram bloqueados pela falta de três executáveis de paridade das bancadas V3. O addon local confirmou transação de inventário atômica, reenvio idempotente e persistência em ensaio isolado.

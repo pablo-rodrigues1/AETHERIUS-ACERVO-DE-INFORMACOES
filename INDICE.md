@@ -1,5 +1,7 @@
 # Índice do Acervo
 
+- [ADR-0084](03-decisoes/ADR-0084-graus-do-ferreiro-na-v0540.md) — Graus do catálogo confirmado para o Ferreiro.
+
 - [Governos R67](02-sistemas/governos/integracao-skymp-r67.md) — Guia de integração de Reis, Lordes, bancos, murais e estandartes.
 - [Validação de Governos R67](02-sistemas/governos/validacao-r67.md) — Matriz das nove Holds, evidências e SHA-256 da entrega.
 - [Banco por mandato](03-decisoes/ADR-0083-banco-por-mandato-r67.md) — Regra de fixação, sucessão e replicação.

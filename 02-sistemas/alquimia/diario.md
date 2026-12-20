@@ -3,7 +3,7 @@ titulo: Diário da Alquimia
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, NaoTemJuju]
-atualizado: 2026-12-14
+atualizado: 2026-12-20
 tags: [diario, alquimia]
 relacionados: [README.md]
 ---
@@ -12,6 +12,11 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-20 — Elixir e Ressaca da Lua
+- Após confirmar o consumo do Elixir de Purificação, o servidor devolve o olho anterior. A próxima Lua pode alterar os olhos novamente.
+- A Ressaca da Lua aparece em Efeitos Ativos em P durante a janela definida pelo servidor. Se houver Debilidade ao mesmo tempo, a penalidade maior continua prevalecendo. O marcador é visual.
+- A correção usa dois registros do ESP existente dos Caçadores. Aceite em jogo pendente.
 
 ## 2026-12-14 (pablo-rodrigues1 / Claude Opus 5.5, GPT-6.3 Astra, GPT-6.2 Sol)
 - **Decisão:** Lua Psicodélica unificada ([ADR-0082](../../03-decisoes/ADR-0082-lua-psicodelica-unificada.md)).

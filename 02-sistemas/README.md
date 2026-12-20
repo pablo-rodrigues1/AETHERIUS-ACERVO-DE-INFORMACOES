@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+**20/12 — Rodada v0.54.0.** Corrigidos em cópia de teste os graus da forja, a digitação nas bancadas, os cartões de comida e a apresentação dos efeitos da Lua. Aceite em jogo pendente. [Bancadas](estacao-artesaos/diario.md) · [Alquimia](alquimia/diario.md)
+
 **20/12 — Reteste no Servidor Local.** As suítes atuais de [Casas e Guarda](governos/diario.md) passaram em isolamento. [Profissões](profissoes/diario.md) compilou em cópia de teste e aguarda ativação no servidor. As ações físicas seguem em validação no Skyrim.
 
 **20/12 — Painéis no Servidor Local.** A aba Guarda de [Casas](governos/diario.md) ganhou os controles de serviço. Bancos e estandartes usam o catálogo de plugins local. [Propriedades](residencias/diario.md) voltou ao Tab com Residências e Comércios. As funções físicas seguem em validação no Skyrim.

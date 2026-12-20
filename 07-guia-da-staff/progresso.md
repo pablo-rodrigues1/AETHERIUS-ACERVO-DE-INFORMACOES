@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**20/12 — Ajustes em teste.** Na forja, Aço e Prata liberam no Adepto. Os campos das bancadas passam a capturar as teclas durante a digitação. No inventário, o cartão mostra quanto de fome a comida tira e se tem bônus com duração. A Ressaca aparece em P, e o Elixir de Purificação devolve a cor anterior dos olhos. Falta conferir dentro do jogo. [Artesãos](profissoes/artesaos-e-refino.md) · [Alquimia](profissoes/alquimia.md)
+
 **20/12 — Reteste de Casas, Guarda e Profissões.** O painel de Casas e os controles da Guarda abriram no teste de navegador. As ações de turno, patrulha e transporte ainda precisam de conferência no Skyrim. A tela de Profissões está instalada e a ativação do sistema no servidor de teste está pendente. [Casas](../02-sistemas/governos/diario.md) · [Profissões](../02-sistemas/profissoes/diario.md)
 
 **20/12 — Casas e Propriedades no ambiente de teste.** Em Casas → Guarda, Rei e Mão acompanham o serviço. Guardas e Juramentado iniciam turno, posto e patrulha quando têm o cargo. Residências e Comércios estão no menu Tab → Propriedades. A equipe ainda precisa conferir as ações em jogo. [Casas](../02-sistemas/governos/diario.md) · [Propriedades](../02-sistemas/residencias/diario.md)
