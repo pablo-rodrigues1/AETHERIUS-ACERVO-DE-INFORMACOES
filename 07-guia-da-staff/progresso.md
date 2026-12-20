@@ -3,12 +3,14 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-19
+atualizado: 2026-12-20
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**20/12 — Casas e Propriedades no ambiente de teste.** Em Casas → Guarda, Rei e Mão acompanham o serviço. Guardas e Juramentado iniciam turno, posto e patrulha quando têm o cargo. Residências e Comércios estão no menu Tab → Propriedades. A equipe ainda precisa conferir as ações em jogo. [Casas](../02-sistemas/governos/diario.md) · [Propriedades](../02-sistemas/residencias/diario.md)
 
 **19/12 — Painéis no ambiente de teste.** Casas fica no menu Tab. O painel de Guildas tem mais espaço e o quadro de nomeação de líderes saiu dessa tela no ambiente local. Os líderes cadastrados foram preservados. [Casas](../02-sistemas/governos/diario.md) · [Guildas](../02-sistemas/guildas/diario.md)
 

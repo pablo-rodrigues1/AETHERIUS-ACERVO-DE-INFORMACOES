@@ -3,12 +3,16 @@ titulo: Diário de Residências e IPTU
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-05
+atualizado: 2026-12-20
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Residências e IPTU
+
+## 2026-12-20 — Propriedades no Tab do Servidor Local
+
+O Tab voltou a exibir Propriedades com Residências e Comércios. Cada operação segue para o serviço correspondente com autenticação e permissões próprias. A oferta presencial exige proximidade da entrada e uma sessão ainda válida. As atribuições automáticas de propriedade e créditos de teste saíram da inicialização local. Testes isolados cobriram identidade, oferta e permissões de acesso. Compra, revenda e IPTU aguardam conferência dentro do Skyrim.
 
 <!-- R41-2026-12-05 -->
 ## 2026-12-05 — Dependência municipal R41

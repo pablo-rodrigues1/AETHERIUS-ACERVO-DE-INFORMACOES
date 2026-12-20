@@ -3,12 +3,16 @@ titulo: Diário de Expansão dos painéis
 tipo: historico
 status: ativo
 responsaveis: [koy]
-atualizado: 2026-12-13
+atualizado: 2026-12-20
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Expansão dos painéis
+
+## 2026-12-20 — Integração local de Comércios
+
+O painel Propriedades reúne os controles de comércios e residências. A operação de estoque de funcionário foi conferida no navegador com dados de teste. A oferta presencial exige a entrada que abriu o painel e uma sessão autenticada vigente. [Registro de Propriedades](../residencias/diario.md)
 
 <!-- R42-2026-12-05 -->
 ## 2026-12-05 — Correção do caminho real R42

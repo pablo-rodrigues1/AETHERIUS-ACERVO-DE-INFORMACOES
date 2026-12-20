@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-19
+atualizado: 2026-12-20
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-20 — Guarda, bancos, estandartes e propriedades no Servidor Local
+
+Restaurados os controles de Guarda em Casas, corrigida a referência bancária em células de mods e fixada no servidor a identificação dos recursos de estandarte. O Tab inclui Residências e Comércios em Propriedades. As correções foram aplicadas ao ambiente de teste local. [Casas](../02-sistemas/governos/diario.md) · [Propriedades](../02-sistemas/residencias/diario.md)
 
 ## 2026-12-19 — Painéis Northstar no Servidor Local
 

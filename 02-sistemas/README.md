@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-19
+atualizado: 2026-12-20
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**20/12 — Painéis no Servidor Local.** A aba Guarda de [Casas](governos/diario.md) ganhou os controles de serviço. Bancos e estandartes usam o catálogo de plugins local. [Propriedades](residencias/diario.md) voltou ao Tab com Residências e Comércios. As funções físicas seguem em validação no Skyrim.
 
 **19/12 — Northstar no Servidor Local.** A ponte de [Casas](governos/diario.md) foi ativada. O painel de [Guildas](guildas/diario.md) ganhou altura e exibe os vínculos com navegação lateral. As fases das entregas públicas seguem no quadro abaixo.
 

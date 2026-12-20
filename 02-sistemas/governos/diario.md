@@ -3,12 +3,18 @@ titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-19
+atualizado: 2026-12-20
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Governos, Jarl e castelos
+
+## 2026-12-20 — Guarda, bancos e estandartes no Servidor Local
+
+A aba Guarda do painel de Casas ganhou os controles de turno, posto, patrulha e transporte da versão salva. Rei e Mão acompanham o serviço. Guarda e Juramentado executam as ações conforme o vínculo que o servidor valida. O modo de teste do transporte ficou desativado na instalação local.
+
+O cliente local passou a resolver pontos bancários pelo plugin da célula e pela tecla de ativação configurada. O servidor calcula o índice pleno de estandartes pela ordem e pelo cabeçalho dos plugins. Os testes isolados cobriram autenticação, permissões, seleção da agência, continuidade de contas e cofres e encaminhamento do posicionamento do mastro. A homologação física em Skyrim segue pendente. [Integração R67](integracao-skymp-r67.md)
 
 ## 2026-12-19 — Rota de Casas no Tab do Servidor Local
 
