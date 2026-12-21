@@ -135,6 +135,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | [Corrupção Sobrenatural](sobrenatural/essencia-e-corrupcao.md) | 🟡 | Testar a proteção solar durante o Eclipse. | 20/12/2026 |
 | [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Conferir o Lorde em forma humana e a runa do ritual. | 20/12/2026 |
 | [Olhar dos jogadores (head tracking)](perguntas-frequentes/olhar-dos-jogadores.md) | 🟡 | Feito no servidor de teste: todo mundo vê para onde cada um olha (câmera, pessoas e até o vazio), sem encarar quem chega perto. Corrigido em 17/11: o boneco girava o corpo inteiro em vez de só a cabeça. Corrigido em 01/12: quem estava olhando para algo podia ficar congelado para os outros (em Whiterun, por exemplo); a DLL e o script novos vão juntos. Falta teste com 2 jogadores | 01/12/2026 |
+| [Cartas e Mensageiros](../02-sistemas/correio/README.md) | 🟡 | Escolher onde ficam as caixas de correio nas 9 capitais. | 21/12/2026 |
 | [Cavalos (montaria)](perguntas-frequentes/cavalos.md) | 🟡 | Verificar se o movimento volta ao fechar o estábulo. | 20/12/2026 |
 | [Ocarina (só música)](../02-sistemas/ocarina/README.md) | 🟡 | Item novo: tocar notas e músicas da Zelda, sem poderes; falta testar em jogo | 14/11/2026 |
 | [Sons nas telas](../02-sistemas/sons-das-telas/README.md) | 🟡 | Todas as nossas telas fazem barulho, só com sons do próprio Skyrim: clique, fechar, abas, moedas na compra, folhear páginas, pegar e soltar itens no baú e no refino, barras e atalhos de teclado. A criação de personagem precisa da DLL nova; falta ouvir em jogo | 20/11/2026 |
@@ -157,6 +158,7 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 
 ## Últimas mudanças
 - **21/12/2026:** Guarda: pacote e passo a passo prontos para o servidor oficial, com o pagamento de tributos. Falta a carroça definitiva e o teste em jogo.
+- **21/12/2026:** começou o sistema de Cartas e Mensageiros: caixas de correio nas 9 capitais, cartas abertas, seladas ou com Selo Real, entrega por jogadores Mensageiros e arquivo de todas as cartas para a Staff combater assédio. [Sistema](../02-sistemas/correio/README.md)
 - **20/12/2026** · [v0.54.0 implantada](versao-0540.md). O painel e o poder compartilham a recarga das formas. A Purificação restaura os olhos e a Ressaca aparece no menu P.
 - **17/12/2026:** Guildas: pacote pronto para o servidor oficial, com passo a passo para o dev. Tributos por região (o líder vê quem está em débito), aviso da carroça de tributos para os Ladrões, portas destrancadas abertas a todos e tudo por E nos objetos. [Guildas](regras-de-roleplay/guildas.md)
 - **15/12/2026:** GameplayCore 2.2 pronto para o oficial. Os inimigos agora têm classes, como num MMORPG: tanques, atacantes, arqueiros, assassinos, curandeiros, magos, guerreiros-magos, necromantes e invocadores. Necromantes e invocadores chamam ajudantes, que não dão XP nem saque. Masmorras grandes têm mais inimigos e as pequenas no máximo 8. Os Sacerdotes Dragão usam suas máscaras e têm 5% de chance de deixá-las cair. O Miraak virou o primeiro inimigo Divino, com 1 milhão de vida. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
@@ -165,7 +167,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **14/12/2026:** GameplayCore: inimigos das dungeons ficaram bem mais fortes do Médio em diante, e um inimigo de nível maior é mais forte mesmo dentro da mesma categoria. O Médio é pensado para grupos de 5 e o Difícil e o Muito Difícil para 10 ou mais. O pacote final está pronto; o teste em jogo será no servidor oficial. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **13/12/2026:** GameplayCore: progressão de inimigos independente do nível do jogador, cinco categorias de dungeon e Sacerdotes Dragão míticos. Falta testar com dois jogadores, conferir 12 dungeons sem âncora de baú e manter os patches opcionais de PvE e loot desligados até as equipes responsáveis revisarem. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **13/12/2026:** Alquimia: pacote final pronto, com as falhas da entrega corrigidas. Os ingredientes só saem quando a poção fica pronta, e o minigame não muda a poção. Falta testar em jogo. [Sistema](../02-sistemas/alquimia/README.md).
-- **12/12/2026:** O código das bancadas dos artesãos entrou na versão principal do projeto. Os seis mods estão disponíveis para teste. As bancadas continuam desligadas no servidor oficial. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento
