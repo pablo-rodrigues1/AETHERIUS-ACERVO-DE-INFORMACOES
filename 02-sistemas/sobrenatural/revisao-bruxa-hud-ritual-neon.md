@@ -17,8 +17,8 @@ metadados_atualizados: 2026-12-01
   - Cliente (`C:\Code\Aetherius - Servidor Local\client-source`): commit `61d754731b9421fd152a390573b41c6c8460ed42` (`fix(sobrenatural): monta HUD Meridian e restaura a entrega no spawn`)
   - Laboratório (`C:\Code\Aetherius - Servidor Local`): commit `42315d16f657d67dab4e198e3de2435fbc5b42d1` (`fix(sobrenatural): corrige HUD ritual e replica efeitos do Veu`)
   - Documentação (`C:\Code\Aetherius - Servidor Local`): commit `cebb42c5ef928ce024c7fab15f3b748682e9cfb2` (`docs(sobrenatural): registra deploy e validacao do Ritual v2`)
-  - Investigação de referência: [INVESTIGACAO_18-11_excecoes-hud-ritual-pisos.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/investigacoes/INVESTIGACAO_18-11_excecoes-hud-ritual-pisos.md)
-  - Dados houseCARL (Luna MAX, somente leitura, perfil `AETHERIUS - LOCAL`): [DADOS-HOUSECARL_19-11_ritual.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/investigacoes/DADOS-HOUSECARL_19-11_ritual.md)
+  - Investigação de referência: [INVESTIGACAO_18-11_excecoes-hud-ritual-pisos.md](investigacoes/INVESTIGACAO_18-11_excecoes-hud-ritual-pisos.md)
+  - Dados houseCARL (Luna MAX, somente leitura, perfil `AETHERIUS - LOCAL`): [DADOS-HOUSECARL_19-11_ritual.md](investigacoes/DADOS-HOUSECARL_19-11_ritual.md)
 
 ---
 

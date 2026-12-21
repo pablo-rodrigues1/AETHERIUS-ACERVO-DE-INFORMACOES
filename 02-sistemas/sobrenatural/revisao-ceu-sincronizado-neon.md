@@ -114,7 +114,7 @@ O orquestrador aceitou os cinco achados. Candidato Sol High em servidor `79ce921
 | P3.4 — emissor local | `src\main.cpp` filtra o nome, o emissor `0x14` e comprimento. `SkyClock::Parse` valida variante, versão, sessão, sequência, dias, escala e idade. Uma nova sessão válida substitui a anterior. Papyrus local pode forjar o evento sob o jogador. O impacto fica na renderização do próprio processo, pois o canal não escreve no calendário nem alimenta a autoridade do servidor. |
 | P3.5 — runtime e leitura do INI | O manifesto e `SKSEPlugin_Load` fixam Steam AE `1.6.1170.0`. O entry point registra erro e retorna antes de `SKSE::Init` em runtime incompatível, caso o próprio loader já não recuse pelo manifesto. O fork usa CommonLibSSE-NG flatrim, faz verificações nos pontos de patch antes de escrever e lê o INI sem salvá-lo. DLL Release compilada e exports conferidos. Carga, checagens em memória e logs de runtime ainda precisam de ensaio em Skyrim. |
 
-A DLL tem SHA-256 `7BAD2A4CFC59259420CE39DC9A2FEE07F42052C70276F714B8724EB4F6AC2E8B`. Patches, compilação, hashes e teste de dois jogadores estão na entrega. [Etapa 2 — Céu sincronizado](ETAPA-2_ceu-sincronizado.md)
+A DLL tem SHA-256 `7BAD2A4CFC59259420CE39DC9A2FEE07F42052C70276F714B8724EB4F6AC2E8B`. Patches, compilação, hashes e teste de dois jogadores estão na entrega. [Etapa 2 — Céu sincronizado](etapa-2-ceu-sincronizado.md)
 
 ## Revisão da implementação — 21/11/2026
 

@@ -1,0 +1,15 @@
+{
+  "name": "Local workshop",
+  "listenHost": "127.0.0.1",
+  "uiListenHost": "127.0.0.1",
+  "port": 7777,
+  "maxPlayers": 2,
+  "dataDir": "data",
+  "loadOrder": ["Skyrim.esm", "Update.esm", "Dawnguard.esm", "HearthFires.esm", "Dragonborn.esm"],
+  "master": "",
+  "offlineMode": true,
+  "npcEnabled": false,
+  "npcSettings": {},
+  "gamemodePath": "gamemode.js",
+  "enableGamemodeDataUpdatesBroadcast": false
+}

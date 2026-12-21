@@ -295,12 +295,12 @@ Tela segue modelo da Bruxa, fecha após confirmação e permanece aberta em recu
 
 ## 18/11 — Poderes vampíricos após o teste em jogo (Sol High)
 
-Candidato local `415acde` estende o uso por Z aos seis poderes próprios e replica os cinco sons de entrada que têm marcador SOUN. O Enxame exige leitura válida de HP para creditar cura. Node 39/39 no recorte, revisão cruzada pendente. V2 precisa de reteste do movimento real; V7 de Visão/Lorde requer caminho para os descritores de som. Ver [Etapa 3](ETAPA-3_vampirismo-mecanicas.md) e roteiro V2–V5 com dois jogadores.
+Candidato local `415acde` estende o uso por Z aos seis poderes próprios e replica os cinco sons de entrada que têm marcador SOUN. O Enxame exige leitura válida de HP para creditar cura. Node 39/39 no recorte, revisão cruzada pendente. V2 precisa de reteste do movimento real; V7 de Visão/Lorde requer caminho para os descritores de som. Ver [Etapa 3](etapa-3-vampirismo-mecanicas.md) e roteiro V2–V5 com dois jogadores.
 
 
 ## 18/11 — Sincronização de poderes sem teste multiplayer agora (Sol High)
 
-`827afe4` prepara dash autoritativo de 128 unidades, visual público de Morcego/Névoa/Enxame, entrada de áudio apenas para presentes próximos e Visão privada de NPCs e jogadores. Node 46/46 no recorte e 486/486 em cada modo da flag de alimentação. O dash usa teleporte sem consulta de colisão. Os SNDR da Visão e do Lorde ainda precisam de caminho de reprodução. Revisão e roteiro V2–V5/V7 no oficial em [Etapa 3](ETAPA-3_vampirismo-mecanicas.md).
+`827afe4` prepara dash autoritativo de 128 unidades, visual público de Morcego/Névoa/Enxame, entrada de áudio apenas para presentes próximos e Visão privada de NPCs e jogadores. Node 46/46 no recorte e 486/486 em cada modo da flag de alimentação. O dash usa teleporte sem consulta de colisão. Os SNDR da Visão e do Lorde ainda precisam de caminho de reprodução. Revisão e roteiro V2–V5/V7 no oficial em [Etapa 3](etapa-3-vampirismo-mecanicas.md).
 
 ## 18/11/2026 — correções de integração pós-jogo (Sol High)
 
@@ -308,7 +308,7 @@ Laboratório 42315d1 e cliente 61d7547, com patch de cliente 030. HUD Meridian p
 
 ## 19/11 — Revisão Neon dos poderes (Sol High)
 
-Candidato `09c7767` + `01056e2` remove o teleporte do Morcego, usa os dois eventos COTV no dono e limita a posição no host antes de replicar. Alvos e agressor protegidos ficam fora do Enxame. A arte do Morcego encerra sem cortar o áudio. Node 490/490 nos dois modos e teste nativo com 11 asserções. Ver [Etapa 3](ETAPA-3_vampirismo-mecanicas.md). Próximo passo é reconfirmação Neon e verificação em jogo após atualizar addon/gamemode.
+Candidato `09c7767` + `01056e2` remove o teleporte do Morcego, usa os dois eventos COTV no dono e limita a posição no host antes de replicar. Alvos e agressor protegidos ficam fora do Enxame. A arte do Morcego encerra sem cortar o áudio. Node 490/490 nos dois modos e teste nativo com 11 asserções. Ver [Etapa 3](etapa-3-vampirismo-mecanicas.md). Próximo passo é reconfirmação Neon e verificação em jogo após atualizar addon/gamemode.
 
 ## 19/11/2026 — R1 e R2 da revisão Neon da Bruxa (Sol High)
 
@@ -324,11 +324,11 @@ Decisão do dev aplicada em 65edf8c. O Charge toca no início autorizado e na co
 
 ## 19/11/2026 — Diagnóstico da voz Z e do avanço do Morcego (T1/T2/T10)
 
-O teste solo registrou os efeitos de Fera, Lorde e Morcego, sem resolução de comando para esses três usos. `bcb0c02` acrescenta evidência dos callbacks de ação e do permit, além das recusas da guarda e da política do Morcego. Passaram 52 testes focados, 498 por modo de alimentação na cópia isolada e 503 por modo no laboratório integrado até `3e60b7f`. TypeScript e webpack passaram. Revisão Neon e reteste pendentes. [Investigação e roteiro](investigacoes/INVESTIGACAO_19-11_voz-z-e-dash.md).
+O teste solo registrou os efeitos de Fera, Lorde e Morcego, sem resolução de comando para esses três usos. `bcb0c02` acrescenta evidência dos callbacks de ação e do permit, além das recusas da guarda e da política do Morcego. Passaram 52 testes focados, 498 por modo de alimentação na cópia isolada e 503 por modo no laboratório integrado até `3e60b7f`. TypeScript e webpack passaram. Revisão Neon e reteste pendentes. [Investigação e roteiro](investigacoes/investigacao-19-11-voz-z-e-dash.md).
 
 ## 19/11/2026 — T9, Runa de Conjuração
 
-Laboratório `47835dc` restaura o acionamento da malha de Conjuração e limpa a Ability, o efeito e a pose com referências do frame atual. Baterias integradas 503/503 por modo de alimentação. Revisão Neon e validação de T9/B7 em jogo pendentes. [Investigação T9](investigacoes/INVESTIGACAO_19-11_runa-ritual.md)
+Laboratório `47835dc` restaura o acionamento da malha de Conjuração e limpa a Ability, o efeito e a pose com referências do frame atual. Baterias integradas 503/503 por modo de alimentação. Revisão Neon e validação de T9/B7 em jogo pendentes. [Investigação T9](investigacoes/investigacao-19-11-runa-ritual.md)
 
 ## 19/11/2026 (tarde) — Correções do teste solo T1–T10 consolidadas (Opus)
 - **T3** `fx.cleanup` em loop: storage versionado + migração (Terra, `632869b`/`e71771d`). Neon: **aprovado sem achados**.
@@ -341,11 +341,11 @@ Laboratório `47835dc` restaura o acionamento da malha de Conjuração e limpa a
 
 ## 19/11/2026 — Forma da Besta no TAB
 
-Botão no topo da tela do Lobisomem. O servidor reaproveita o gatilho do F7, dá 10 min na raça da fera e persiste 2 h de recarga sem interferir nas 72 h. Candidato `19a6b0f` (laboratório) e `5c1bb42` (cliente). Passaram 513 testes por modo de alimentação, serviço/F7, TypeScript, webpack e prévia. Runtime preparado com 439 plugins e MO2 LOCAL atualizado com backup. Servidor parado. Revisão Neon e teste em jogo pendentes. [Etapa 2, hashes e roteiro](ETAPA-2_transformacao-forcada.md#1911--forma-da-besta-pelo-tab)
+Botão no topo da tela do Lobisomem. O servidor reaproveita o gatilho do F7, dá 10 min na raça da fera e persiste 2 h de recarga sem interferir nas 72 h. Candidato `19a6b0f` (laboratório) e `5c1bb42` (cliente). Passaram 513 testes por modo de alimentação, serviço/F7, TypeScript, webpack e prévia. Runtime preparado com 439 plugins e MO2 LOCAL atualizado com backup. Servidor parado. Revisão Neon e teste em jogo pendentes. [Etapa 2, hashes e roteiro](etapa-2-transformacao-forcada.md#1911--forma-da-besta-pelo-tab)
 
 ## 19/11/2026 — Resposta ao Neon sobre a Forma da Besta
 
-Neon aprovou o candidato original com duas ressalvas. Sol confirmou as duas e corrigiu a restauração da fera na desconexão, a sincronização da raça no relog e a limpeza da recusa antiga na UI. Laboratório `036678d`, cliente `5e8b491`. Passaram 517 testes por modo de alimentação e o LOCAL foi preparado e instalado com o servidor parado. Reconfirmação e jogo pendentes. [Relatório e hashes deste deploy](REVISAO-BOTAO-FERA_neon.md#5-resposta-do-autor--19112026)
+Neon aprovou o candidato original com duas ressalvas. Sol confirmou as duas e corrigiu a restauração da fera na desconexão, a sincronização da raça no relog e a limpeza da recusa antiga na UI. Laboratório `036678d`, cliente `5e8b491`. Passaram 517 testes por modo de alimentação e o LOCAL foi preparado e instalado com o servidor parado. Reconfirmação e jogo pendentes. [Relatório e hashes deste deploy](revisao-botao-fera-neon.md#5-resposta-do-autor--19112026)
 
 ## 19/11/2026 (noite) — Botão Forma da Besta + deploy LOCAL (Opus)
 - Pedido do dev: botão **Forma da Besta** na 1ª tela do Lobisomem (TAB), mesmo gatilho da forçada 72 h (F7) sem mexer no contador; forma de 10 min; recarga 2 h persistente no servidor. Sol: `19a6b0f`, `5c1bb42`, `a7abb03`. Neon: aprovado com ressalvas (desconexão gravando raça de fera — pré-existente; mensagem antiga na UI) → corrigidas em `036678d`/`5e8b491` e **reconfirmadas sem achados**.
@@ -368,22 +368,22 @@ Criado https://github.com/pablo-rodrigues1/Aetherius_Sobrenatural (privado) com 
 
 ## 20/11/2026 — Lorde e poderes vampíricos
 
-Candidato no laboratório desde `58c9db0`, cliente `307d39c`. Duas formas de Morcego com autorização e guarda nativa, novo áudio, Enxame 20 HP/s por 15 s, Força aplicada no host e concessão P10. Ampliação inclui as 15 perks, Q automático temporário, míssil COTV na mão direita e habilidades de estágio. Passaram 523 por modo e 38 asserções nativas. A evidência das lacunas de Grip, Blood Ward e levitação e o roteiro em jogo estão na [investigação](investigacoes/INVESTIGACAO_20-11_lorde-poderes.md). Revisão independente e teste em sessão pendentes.
+Candidato no laboratório desde `58c9db0`, cliente `307d39c`. Duas formas de Morcego com autorização e guarda nativa, novo áudio, Enxame 20 HP/s por 15 s, Força aplicada no host e concessão P10. Ampliação inclui as 15 perks, Q automático temporário, míssil COTV na mão direita e habilidades de estágio. Passaram 523 por modo e 38 asserções nativas. A evidência das lacunas de Grip, Blood Ward e levitação e o roteiro em jogo estão na [investigação](investigacoes/investigacao-20-11-lorde-poderes.md). Revisão independente e teste em sessão pendentes.
 
 
 ## 20/11/2026 — Resposta aos seis achados Neon no lote do Lorde
 
-Corrigidos entrada pelo controle Shout, evidência de bash, equipar da mão esquerda pelo Q, projeção dos atributos base, guarda de aparência no relog/PD e atualização do botão do TAB. O erro no campo do botão pertence ao candidato de 20/11. A causa exata de ActionEvent não chegar ao dispatcher na versão de 19/11 precisa do reteste. [Evidência e arbitragens](REVISAO-LORDE-20-11_neon.md#resposta-do-autor-à-revisão-de-2011).
+Corrigidos entrada pelo controle Shout, evidência de bash, equipar da mão esquerda pelo Q, projeção dos atributos base, guarda de aparência no relog/PD e atualização do botão do TAB. O erro no campo do botão pertence ao candidato de 20/11. A causa exata de ActionEvent não chegar ao dispatcher na versão de 19/11 precisa do reteste. [Evidência e arbitragens](revisao-lorde-20-11-neon.md#resposta-do-autor-à-revisão-de-2011).
 
 
 ## 20/11/2026 — Candidato de mecânicas e áudio do Lorde
 
-Garra de NPC, Ala de Sangue autoritativa, Asas e áudio dos três WAVs na sequência comum. Áudio e estado da forma usam propriedades separadas. ESP candidato só no overlay. [Investigação e roteiro](investigacoes/INVESTIGACAO_20-11_lorde-poderes.md).
+Garra de NPC, Ala de Sangue autoritativa, Asas e áudio dos três WAVs na sequência comum. Áudio e estado da forma usam propriedades separadas. ESP candidato só no overlay. [Investigação e roteiro](investigacoes/investigacao-20-11-lorde-poderes.md).
 
 
 ## 20/11/2026 — Correções da revisão do complemento do Lorde
 
-O teleporte indexado acompanha o movimento do modelo dos observadores. A concentração usa renovação ordenada com margem e sinal de fim para o dono. Cliente `ae7c172`. Passaram 530 testes por modo, 81 asserções nativas, TypeScript, webpack e Build-Native. ESP conserva o hash do candidato. [Resposta ao Neon](REVISAO-LORDE-COMPLEMENTO_neon.md#resposta-do-autor--2011).
+O teleporte indexado acompanha o movimento do modelo dos observadores. A concentração usa renovação ordenada com margem e sinal de fim para o dono. Cliente `ae7c172`. Passaram 530 testes por modo, 81 asserções nativas, TypeScript, webpack e Build-Native. ESP conserva o hash do candidato. [Resposta ao Neon](revisao-lorde-complemento-neon.md#resposta-do-autor--2011).
 
 ## 20/11/2026 — Lote do Lorde Vampiro, HUD Cálice e pacote 20_11 (Opus)
 - **HUD Cálice da Noite** (Terra; aprovada pelo dev com brilho crescente ao esvaziar): cliente `afd96a0`/`9a96871`, laboratório `4c69023`/`e854259`/`8e87732` (patches 034/035). Neon: aprovada após 2 ajustes (movimento reduzido; quantização de 0,5 ponto).

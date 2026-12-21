@@ -1,0 +1,33 @@
+{
+  "name": "@aetherius-labs/skymp-permissions",
+  "version": "0.1.0",
+  "description": "Role inheritance and explicit denials for trusted server actions",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "README.pt-BR.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES.git",
+    "directory": "packages/skymp-permissions"
+  }
+}

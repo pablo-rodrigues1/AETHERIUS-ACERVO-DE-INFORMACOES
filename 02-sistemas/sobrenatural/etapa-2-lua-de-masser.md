@@ -11,7 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Etapa 2 — Lua de Masser no servidor
 
-Entrega de 21/11/2026 por Sol High. Candidato para teste local, com revisão cruzada pelo Gemini 4 Neon e validação em jogo pendentes. As decisões de fase, três noites e Glow estão na [investigação de Masser](investigacoes/INVESTIGACAO_21-11_fases-da-lua.md). O coordenador confirmou em 21/11 a preservação do contador pelo botão e da aparência original para Argonianas. A regra do botão também consta em [DECISOES](DECISOES.md#forma-da-besta-no-tab-decisão-do-dev-1911).
+Entrega de 21/11/2026 por Sol High. Candidato para teste local, com revisão cruzada pelo Gemini 4 Neon e validação em jogo pendentes. As decisões de fase, três noites e Glow estão na [investigação de Masser](investigacoes/INVESTIGACAO_21-11_fases-da-lua.md). O coordenador confirmou em 21/11 a preservação do contador pelo botão e da aparência original para Argonianas. A regra do botão também consta em [DECISOES](decisoes.md#forma-da-besta-no-tab-decisão-do-dev-1911).
 
 ## Código e integração
 
@@ -106,7 +106,7 @@ O cliente da Terra lê a mesma chave em `C:\Code\Aetherius - Servidor Local\clie
 
 - Node 22.14.0. `server\gamemode\supernatural\tests\masser.test.cjs` passou 21/21 tanto em `source` como no espelho. Cobre a autoridade TypeScript com calendário ligado e desligado, época deslocada, os oito limites de fase, as três noites e o ciclo seguinte, retry, dawn, reinício, JSON antigo, stamps por via, concessão nova, HUD privada, limiares de Glow e troca/limpeza de olhos. Usa relógios simulados e arquivos temporários, sem sleeps.
 - Bateria direcionada de regressão 106/106, incluindo compulsão, F7, botão, serviço de lobisomem, mundo do Véu e Masser. O script standalone `teste-servico.cjs` passou. `source\server\node_modules\.bin\tsc.cmd -p tsconfig.json --noEmit` passou a partir de `source\server`.
-- Bateria ampliada com `AETHERIUS_VAMPIRE_FEED_ENABLED` em `true` e `false`, 451/453 em cada modo. Dois testes antigos de CEF precisam do mock da nova função `setMoonHud` exigida pelo cliente da Terra. O arquivo isolado passou 7/7 com o mock injetado em memória. [Investigação e reprodução](investigacoes/INVESTIGACAO_21-11_fixture-hud-lua.md).
+- Bateria ampliada com `AETHERIUS_VAMPIRE_FEED_ENABLED` em `true` e `false`, 451/453 em cada modo. Dois testes antigos de CEF precisam do mock da nova função `setMoonHud` exigida pelo cliente da Terra. O arquivo isolado passou 7/7 com o mock injetado em memória. Investigação e reprodução (referência local, fora do acervo, `investigacoes/INVESTIGACAO_21-11_fixture-hud-lua.md`).
 - Conferidos os hashes do espelho e `git apply --check --whitespace=error` do patch 035 sobre o índice temporário da base `310cb59`, além do reverse-check em `source`.
 
 Da raiz `C:\Code\Aetherius - Servidor Local`, rodar

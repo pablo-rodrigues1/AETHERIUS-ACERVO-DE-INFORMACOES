@@ -11,7 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Etapa 2 — Céu sincronizado pelo relógio visual
 
-Candidato do laboratório em 21/11/2026. O servidor publica o dia de Masser e Secunda no `gameTime` v1. O cliente envia a projeção a um fork do MoonMod por evento local SKSE. O relógio visual usa a época de `masserPhaseAt` e conserva os prazos de Papyrus gravados no calendário do jogo. A implementação responde às cinco ressalvas aceitas da revisão de viabilidade. [Investigação](investigacoes/INVESTIGACAO_21-11_ceu-sincronizado.md) · [Revisão Neon](REVISAO-CEU-SINCRONIZADO_neon.md)
+Candidato do laboratório em 21/11/2026. O servidor publica o dia de Masser e Secunda no `gameTime` v1. O cliente envia a projeção a um fork do MoonMod por evento local SKSE. O relógio visual usa a época de `masserPhaseAt` e conserva os prazos de Papyrus gravados no calendário do jogo. A implementação responde às cinco ressalvas aceitas da revisão de viabilidade. [Investigação](investigacoes/INVESTIGACAO_21-11_ceu-sincronizado.md) · [Revisão Neon](revisao-ceu-sincronizado-neon.md)
 
 ## Fontes, patches e artefatos
 

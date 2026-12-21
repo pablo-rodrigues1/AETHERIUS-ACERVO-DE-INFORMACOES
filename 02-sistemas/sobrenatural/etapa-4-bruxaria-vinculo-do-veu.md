@@ -159,7 +159,7 @@ Sol High: blocos/buffs/limite de criaturas, sacrifício de sobrecarga, olhos/nom
 
 ### 8.6 Elegibilidade da Sobrecarga com drenagem fracionária
 
-Opus autorizou em 18/11 avaliar `99 < vínculo < 300` no início do ritual. O limiar inferior é configurável e resolve a janela instantânea do valor 100 em tempo online. A drenagem segue durante os 300 s e o resultado credita até 50 sobre o saldo projetado ao concluir, com teto 300. Blocos, bônus e apresentação continuam com as fronteiras fracionárias da §8.5. A UI usa `modes.overload.eligible` do [contrato v1](CONTRATO_vinculo-do-veu.md).
+Opus autorizou em 18/11 avaliar `99 < vínculo < 300` no início do ritual. O limiar inferior é configurável e resolve a janela instantânea do valor 100 em tempo online. A drenagem segue durante os 300 s e o resultado credita até 50 sobre o saldo projetado ao concluir, com teto 300. Blocos, bônus e apresentação continuam com as fronteiras fracionárias da §8.5. A UI usa `modes.overload.eligible` do [contrato v1](contrato-vinculo-do-veu.md).
 
 ## 18/11 — Servidor candidato, relógio e agenda de terror
 
@@ -285,7 +285,7 @@ FormIDs de `Miggyluv's Eyes.esp`, na ordem Light / Dark / Glow. A leitura das DD
 
 Decisão do dev repassada por Opus. Somente `ritual.start` com `ok: true` e `ritual.active.id` autoriza a interface a fechar. A apresentação do Terra faz o fechamento. As interrupções e os 300 s seguem no servidor. A interface pode ser reaberta para consultar a execução. Erro ou timeout mantém a tela e consulta o status para recuperar o caso de resposta perdida.
 
-O servidor credita de uma vez depois de confirmar o consumo, preservando D7. O valor confirmado determina olhos, aura, Magicka e limite de criaturas desde o commit. A ligação do Sol continua em `C:\Code\Aetherius - Servidor Local\client-source\client\index.html:1347`. Cada novo alvo, inclusive cada fração da drenagem, usa `setValue(bond)`. A API do selo de Terra sobe em passos de 1 ponto quando o alvo supera o exibido em pelo menos 2 pontos, à velocidade inicial de cerca de 10 pontos/s. Durante os passos, atualizar o alvo mantém a subida enquanto ele superar o exibido. O primeiro snapshot e a restauração usam `setValue(bond, { immediate: true })` para cancelar qualquer animação e aplicar a projeção diretamente. O [contrato v1](CONTRATO_vinculo-do-veu.md) mantém os mesmos campos.
+O servidor credita de uma vez depois de confirmar o consumo, preservando D7. O valor confirmado determina olhos, aura, Magicka e limite de criaturas desde o commit. A ligação do Sol continua em `C:\Code\Aetherius - Servidor Local\client-source\client\index.html:1347`. Cada novo alvo, inclusive cada fração da drenagem, usa `setValue(bond)`. A API do selo de Terra sobe em passos de 1 ponto quando o alvo supera o exibido em pelo menos 2 pontos, à velocidade inicial de cerca de 10 pontos/s. Durante os passos, atualizar o alvo mantém a subida enquanto ele superar o exibido. O primeiro snapshot e a restauração usam `setValue(bond, { immediate: true })` para cancelar qualquer animação e aplicar a projeção diretamente. O [contrato v1](contrato-vinculo-do-veu.md) mantém os mesmos campos.
 
 O teste da ponte CEF passa os valores 260, 249, 299 e 298,997 ao mesmo selo. A sequência confirma que ganho e drenagem continuam pelo caminho comum, com aplicação imediata somente na hidratação inicial e na restauração. Os nove testes de `teste-efeitos-veu-cliente.cjs` e `teste-ritual-servidor.cjs` passaram. A curva e o fechamento são verificados no lote de apresentação de Terra.
 
@@ -436,7 +436,7 @@ Resultados:
 
 ## 18/11 — rodada pós-teste, HUD Meridian e sincronização pública (Sol High)
 
-O resultado do dev está em TESTE-JOGO_18-11.md. Evidências, limitações e causas por item estão em [INVESTIGACAO_18-11_excecoes-hud-ritual-pisos.md](investigacoes/INVESTIGACAO_18-11_excecoes-hud-ritual-pisos.md). O contrato de Ritual passou para a [revisão v2](CONTRATO_vinculo-do-veu.md), com cancelamento autenticado por movimento e motivo final sempre atribuído pelo servidor. Mantém os campos v1 do wire. B2 e B3 usam a propriedade privada do Ritual e o temporizador do HUD após fechar o TAB. O servidor cancela também por deslocamento, célula, morte, combate, perda da maldição ou desconexão.
+O resultado do dev está em TESTE-JOGO_18-11.md. Evidências, limitações e causas por item estão em [INVESTIGACAO_18-11_excecoes-hud-ritual-pisos.md](investigacoes/INVESTIGACAO_18-11_excecoes-hud-ritual-pisos.md). O contrato de Ritual passou para a [revisão v2](contrato-vinculo-do-veu.md), com cancelamento autenticado por movimento e motivo final sempre atribuído pelo servidor. Mantém os campos v1 do wire. B2 e B3 usam a propriedade privada do Ritual e o temporizador do HUD após fechar o TAB. O servidor cancela também por deslocamento, célula, morte, combate, perda da maldição ou desconexão.
 
 ### B4 e B5 — FormIDs, réplicas e deploy
 
@@ -467,7 +467,7 @@ Verificação local sem runtime: overlay Node 335/335 por modo, Core skills e en
 
 ## 19/11 — retorno à revisão Neon da HUD e do Ritual (Sol High)
 
-O Gemini 4 Neon aprovou o lote 61d7547 / 42315d1 com duas correções de cliente em [REVISAO-BRUXA-HUD-RITUAL_neon.md](REVISAO-BRUXA-HUD-RITUAL_neon.md). Aceitei as duas e a observação do UUID do terror. O candidato é o cliente 295f02e e o laboratório 1887fd0. O incremento C:\Code\Aetherius - Servidor Local\overlays\cliente-local\031-ritual-foco-blackout.patch aplica após 030.
+O Gemini 4 Neon aprovou o lote 61d7547 / 42315d1 com duas correções de cliente em [REVISAO-BRUXA-HUD-RITUAL_neon.md](revisao-bruxa-hud-ritual-neon.md). Aceitei as duas e a observação do UUID do terror. O candidato é o cliente 295f02e e o laboratório 1887fd0. O incremento C:\Code\Aetherius - Servidor Local\overlays\cliente-local\031-ritual-foco-blackout.patch aplica após 030.
 
 - **R1, blackout.** C:\Code\Aetherius - Servidor Local\client-source\client\src\sobrenatural\supernaturalHud.ts envia o tempo nominal de 1.000–1.500 ms, mesmo quando o throttle adia o envio. veilEffects.ts publica null no fim natural, e zero na interrupção ou reset. client\ui-core\modules\supernatural\supernatural-hud.js aceita o início nominal e deixa o CEF completar o fade de 1.200 ms quando recebe null. Zero e desconexão limpam a tela. Assim, a fase preta e o fade começam no relógio do CEF mesmo quando o bridge recebe o início atrasado. O áudio do terror conserva o relógio do efeito em jogo.
 - **R2, foco.** O HUD usa o foco de sp.browser, o modo menu nativo, MeridianUI_FocusMenu e Console tanto ao capturar teclado ou analógico quanto antes de enviar ritual.cancel. Se o contexto se tornar ocupado, descarta a intenção pendente. O bloqueio autoritativo por deslocamento no servidor continua em vigor. K conserva o comportamento do lote anterior.

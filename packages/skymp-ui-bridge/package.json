@@ -1,0 +1,33 @@
+{
+  "name": "@aetherius-labs/skymp-ui-bridge",
+  "version": "0.1.0",
+  "description": "Versioned, validated snapshots for Skyrim Platform browser overlays",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.pt-BR.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES.git",
+    "directory": "packages/skymp-ui-bridge"
+  }
+}

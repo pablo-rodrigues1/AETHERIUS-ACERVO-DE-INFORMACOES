@@ -1,0 +1,32 @@
+{
+  "name": "@aetherius-labs/skymp-inventory",
+  "version": "0.1.0",
+  "description": "Immutable exchanges of stackable items with a unit capacity",
+  "license": "MIT",
+  "type": "module",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.pt-BR.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES.git",
+    "directory": "packages/skymp-inventory"
+  },
+  "main": "./index.js"
+}

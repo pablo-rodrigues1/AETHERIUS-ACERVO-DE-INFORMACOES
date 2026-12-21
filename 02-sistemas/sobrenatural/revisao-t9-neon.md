@@ -17,8 +17,8 @@ metadados_atualizados: 2026-12-01
   - Laboratório (`C:\Code\Aetherius - Servidor Local`):
     - Código: `47835dc0a8aa395eb21f4d08906b4f5de9ccb03b` (`fix(sobrenatural): restaura runa e encerra a pose do ritual`)
     - Documentação: `7a22c8ef20942ce054f4aff6e6d545cd5716b628` (`docs(sobrenatural): investiga desaparecimento da runa do ritual`)
-  - Investigação de referência: [INVESTIGACAO_19-11_runa-ritual.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/investigacoes/INVESTIGACAO_19-11_runa-ritual.md)
-  - Contexto: [TESTE-JOGO_19-11.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/TESTE-JOGO_19-11.md), [TESTE-JOGO_18-11.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/TESTE-JOGO_18-11.md), [DADOS-HOUSECARL_19-11_ritual.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/investigacoes/DADOS-HOUSECARL_19-11_ritual.md), [REVISAO-BRUXA-HUD-RITUAL_neon.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/REVISAO-BRUXA-HUD-RITUAL_neon.md)
+  - Investigação de referência: [INVESTIGACAO_19-11_runa-ritual.md](investigacoes/investigacao-19-11-runa-ritual.md)
+  - Contexto: [TESTE-JOGO_19-11.md](teste-jogo-19-11.md), [TESTE-JOGO_18-11.md](teste-jogo-18-11.md), [DADOS-HOUSECARL_19-11_ritual.md](investigacoes/DADOS-HOUSECARL_19-11_ritual.md), [REVISAO-BRUXA-HUD-RITUAL_neon.md](revisao-bruxa-hud-ritual-neon.md)
 
 ---
 

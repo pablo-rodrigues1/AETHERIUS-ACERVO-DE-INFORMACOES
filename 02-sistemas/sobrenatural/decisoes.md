@@ -236,7 +236,7 @@ Beber Sangue preserva HP já alterado, saldo legado e cooldown gravado. A recupe
 ## 20/11/2026 — Lorde pelo painel, efeitos e sons vampíricos
 
 - P10 resolvido. `lordGrant` e `lordRevoke` condicionam a concessão ao vampirismo da ficha e preservam as origens preexistentes. O botão do TAB dura 10 min e tem recarga persistida de 2 h. A voz Z é mantida com admissão própria. Escala do Lorde 1,25×, revertida no encerramento.
-- O Enxame usa 20 HP/s por 15 s, recarga 60 s. A Força preserva os multiplicadores do PERK COTV no dano físico aplicado. [Sons, IDs e detalhes](investigacoes/INVESTIGACAO_20-11_lorde-poderes.md).
+- O Enxame usa 20 HP/s por 15 s, recarga 60 s. A Força preserva os multiplicadores do PERK COTV no dano físico aplicado. [Sons, IDs e detalhes](investigacoes/investigacao-20-11-lorde-poderes.md).
 - O Q recebe automaticamente os poderes do Lorde durante a forma. Favoritos e atalhos persistidos do personagem são preservados.
 - A forma soma 200/250/300/350/400/450 em cada atributo, 100/150/200/250/300/350 de armadura e 20/25/30/35/40/45% de resistência mágica. As três perks sobrenaturais somam mais 50 a cada atributo na forma, acima dos bônus de vampiro existentes.
 
@@ -251,7 +251,7 @@ O dev decidiu revisar agora o candidato `58c9db0` e `d757a8b` (cliente `307d39c`
 
 ### 20/11 — Projeção da Garra, Ala, Asas e som do Lorde
 
-- Garra de NPC usa limites iniciais de laboratório de 600 u para selecionar, 160 u para drenar, 5 HP/s conforme o dreno original do Dawnguard. Nenhum efeito sobre personagem de jogador. [Evidência](investigacoes/INVESTIGACAO_20-11_lorde-poderes.md).
+- Garra de NPC usa limites iniciais de laboratório de 600 u para selecionar, 160 u para drenar, 5 HP/s conforme o dreno original do Dawnguard. Nenhum efeito sobre personagem de jogador. [Evidência](investigacoes/investigacao-20-11-lorde-poderes.md).
 - Ala reduz até 100 de dano mágico calculado por impacto enquanto a concentração é aceita, usando a magnitude do COTV. O record preserva os visuais existentes.
 - Asas alteram a gravidade no sprint. O perk existente calcula imunidade de queda apenas durante levitação. O servidor continua recebendo a vida resultante.
 - A transformação publica os três WAVs solicitados até 3.000 u, pela mesma sessão para TAB e Z. A projeção reaproveita a configuração dos três descritores Dawnguard e silencia seus disparos embutidos. Homologação acústica e física em jogo pendente.

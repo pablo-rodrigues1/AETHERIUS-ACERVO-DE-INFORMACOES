@@ -122,4 +122,4 @@ Para A ou B, auditar vínculos e ausência de QUST/VMAD de execução, de MGEF s
 - **Boca por 180 segundos reais**, configuráveis em `AETHERIUS_VAMPIRE_BLOODY_MOUTH_SECONDS`, depois de alimentação de jogador com crédito confirmado. Nova alimentação renova o prazo. Esse valor substitui a proposta de 31 s da investigação.
 - **Combate (Feral, Força ou Celeridade) > Visão Noturna > Stage.** Argonianos e Khajiit conservam a aparência racial vampírica, sem variante DVA.
 
-O candidato, os commits, o pacote e o roteiro atualizado constam na [Etapa 3 de aparência vampírica](../ETAPA-3_aparencia-vampiro.md).
+O candidato, os commits, o pacote e o roteiro atualizado constam na [Etapa 3 de aparência vampírica](../etapa-3-aparencia-vampiro.md).

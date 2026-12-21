@@ -19,8 +19,8 @@ metadados_atualizados: 2026-12-01
   - `C:\Code\Aetherius - Servidor Local\client-source` — commit `5c1bb42d3d630ec904ccc55943e0e7decaf67a8d` (`5c1bb42`): `feat(sobrenatural): destaca Forma da Besta na tela do lobisomem`
   - `C:\Code\Aetherius - Servidor Local` — commit `a7abb032da18a57431b113c4c59ff659cee0d86` (`a7abb03`): `docs(sobrenatural): registra Forma da Besta e deploy local parado`
 - **Fontes consultadas:**
-  - [ETAPA-2_transformacao-forcada.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/ETAPA-2_transformacao-forcada.md)
-  - [DECISOES.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/DECISOES.md)
+  - [ETAPA-2_transformacao-forcada.md](etapa-2-transformacao-forcada.md)
+  - [DECISOES.md](decisoes.md)
   - Código-fonte do servidor, cliente, patches, testes, runtime preparado e capturas de prévia no laboratório e em `Sobrenatural/ui-core-module/`.
 
 ---

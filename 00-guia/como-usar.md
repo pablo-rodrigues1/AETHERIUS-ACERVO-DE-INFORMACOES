@@ -3,12 +3,14 @@ titulo: Como usar o acervo
 tipo: guia
 status: ativo
 responsaveis: []
-atualizado: 2026-11-14
+atualizado: 2026-12-21
 tags: [guia]
 relacionados: [../REGRAS.md, ../INDICE.md]
 ---
 
 # Como usar o acervo
+
+Para criar seu próprio servidor, siga o [guia de instalação](../08-getting-started/README.pt-BR.md) ou [exporte o kit](../tools/README.pt-BR.md). As orientações abaixo são da documentação do Aetherius.
 
 ## Resumo
 Guia rápido de consulta e contribuição. As regras completas estão em `REGRAS.md`.

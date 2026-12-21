@@ -17,7 +17,7 @@ metadados_atualizados: 2026-12-01
   - Laboratório (`C:\Code\Aetherius - Servidor Local`):
     - Código: `89d4b201f851aaeb1fc681b22316a238202d6d4f` (`fix(sobrenatural): aplica auras Red e Purple do Colored Magic Auras`)
     - Documentação: `7b0a57485914cf0186773c1ab51aaec390e05492` (`docs(sobrenatural): investiga auras Feral e Sobrecarga`) e `2e0e464d010462f871c9e3a7f9a42cfcbf9104e9` (`docs(sobrenatural): registra aura Red na etapa de vampirismo`)
-  - Investigação de referência: [INVESTIGACAO_19-11_auras-feral-sobrecarga.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/investigacoes/INVESTIGACAO_19-11_auras-feral-sobrecarga.md)
+  - Investigação de referência: [INVESTIGACAO_19-11_auras-feral-sobrecarga.md](investigacoes/investigacao-19-11-auras-feral-sobrecarga.md)
 
 ---
 

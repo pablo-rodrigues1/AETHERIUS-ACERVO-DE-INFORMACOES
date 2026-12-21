@@ -10,3 +10,17 @@
 *.7z
 .DS_Store
 Thumbs.db
+
+# Local tooling, packages and disposable lab state
+node_modules/
+coverage/
+*.tgz
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.log
+.env
+.env.*
+*.tmp
+*.tsbuildinfo

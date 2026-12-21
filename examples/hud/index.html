@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Ridgeline • HUD lab</title>
+  <link rel="stylesheet" href="map.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <strong><svg aria-hidden="true" viewBox="0 0 40 30"><path d="M2 26 16 3l8 13 5-8 9 18H2ZM12 26l7-11 7 11Z"/></svg> RIDGELINE</strong>
+    <button id="lang" lang="pt-BR">Português</button>
+  </header>
+  <div class="intro">
+    <span id="label">FIELD EXERCISE &nbsp; / &nbsp; 01</span>
+    <h1 id="heading">Cross the pass</h1>
+    <p id="help">Advance along the trail or simulate a delivery error. Only valid, newer updates move the marker.</p>
+  </div>
+  <section class="board">
+    <div class="map">
+      <svg viewBox="0 0 600 356" role="img" aria-labelledby="map-name">
+        <title id="map-name">Route through five trail markers</title>
+        <defs>
+          <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+            <path d="M50 0H0V50" fill="none" stroke="#ffffff" opacity=".14"/>
+          </pattern>
+        </defs>
+        <rect width="600" height="356" fill="#163b37"/>
+        <g id="contours" stroke="#749d80" opacity=".44" fill="none"></g>
+        <path d="M-20 39Q156 17 174 94T360 264T614 356" fill="none" stroke="#76b9be" opacity=".53" stroke-width="7"/>
+        <rect width="600" height="356" fill="url(#grid)"/>
+        <path id="trail" d="M72 259L132 240 175 152 240 169 282 133 350 156 427 98 488 102 532 60" fill="none" stroke="#f4e8cd" stroke-dasharray="5 5" stroke-width="2"/>
+        <g id="stops" stroke="#f4e8cd" fill="#143430" stroke-width="2"></g>
+        <g id="position" fill="#ffc56b">
+          <circle r="25" opacity=".22"/><circle r="15" fill="none" stroke="#ffc56b"/>
+          <circle r="8"/><path d="M-5 -31L0 -24L5 -31Z"/>
+        </g>
+        <g fill="#efeada" font-family="monospace" font-size="16">
+          <text x="32" y="38">N</text>
+          <path d="M37 46L30 67 37 62 44 67Z"/>
+          <text x="458" y="322">2.5 km</text>
+          <path d="M447 332H540" stroke="#efeada" stroke-width="3"/>
+        </g>
+      </svg>
+      <div class="location"><div><small id="station">CHECKPOINT</small><h2 id="name"></h2></div><output id="progress"></output></div>
+    </div>
+    <aside>
+      <h2 id="console">Bridge monitor</h2>
+      <dl>
+        <div><dt id="seqLabel">Accepted sequence</dt><dd id="seq"></dd></div>
+        <div><dt id="droppedLabel">Dropped</dt><dd id="dropped"></dd></div>
+      </dl>
+      <p id="status" role="status"></p>
+      <button id="next">Next checkpoint →</button>
+      <div class="pair"><button id="duplicate">Replay</button><button id="invalid">Bad data</button></div>
+      <button id="reset">Reset session</button>
+    </aside>
+  </section>
+  <footer><span>skymp-ui-bridge &nbsp; / &nbsp; v1</span><span id="mode">Offline simulation</span></footer>
+  <noscript>This lab requires JavaScript. Este exercício precisa de JavaScript.</noscript>
+</main>
+</body>
+</html>

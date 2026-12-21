@@ -1,5 +1,32 @@
 # Índice do Acervo
 
+## Acesso rápido
+
+- [Guia da staff](07-guia-da-staff/README.md) · [Painel de progresso](07-guia-da-staff/progresso.md) · [Sistemas do servidor](02-sistemas/README.md) · [Histórico do jogo](04-historico/CHANGELOG.md).
+- [ADR-0086](03-decisoes/ADR-0086-acervo-e-kit-publico.md) — escopo da parte comunitária, licença e separação do acervo institucional.
+- [Exportar a base comunitária](tools/README.pt-BR.md) · [Export the kit](tools/README.md) · [Catálogo das bibliotecas](packages/README.pt-BR.md) · [Library catalog](packages/README.md).
+- [Instruções para contribuir](CONTRIBUTING.md) · [Licenças](LICENSING.md) · [Histórico do kit](CHANGELOG.md) · [Plano de evolução](ROADMAP.md).
+
+## Criar um servidor independente
+
+- [Primeiro servidor](08-getting-started/README.pt-BR.md) · [First server](08-getting-started/README.md) — Instalar, verificar e testar uma mensagem privada.
+- [Servidor](09-server-development/README.pt-BR.md) · [Server development](09-server-development/README.md) — GameMode, eventos e propriedades.
+- [Cliente](10-client-development/README.pt-BR.md) · [Client development](10-client-development/README.md) — Skyrim Platform, ciclo do cliente e interface.
+- [Rede](11-networking/README.pt-BR.md) · [Networking](11-networking/README.md) — Perda, ordem e reconciliação de estados.
+- [Sistemas de jogo](12-gameplay-engineering/README.pt-BR.md) · [Gameplay](12-gameplay-engineering/README.md) — Fabricação, progressão, permissões e combate.
+- [Dados](13-database/README.pt-BR.md) · [Storage](13-database/README.md) — Recibos, transações e recuperação de estado.
+- [Interface](14-ui-development/README.pt-BR.md) · [UI development](14-ui-development/README.md) — HUD e mensagens de estado validadas.
+- [Mods](15-modding/README.pt-BR.md) · [Modding](15-modding/README.md) — Compatibilidade, plugins e ordem de carregamento.
+- [Segurança](16-security/README.pt-BR.md) · [Security](16-security/README.md) — Limites de confiança e proteção dos dados.
+- [Desempenho](17-performance/README.pt-BR.md) · [Performance](17-performance/README.md) — Medição e diagnóstico de gargalos.
+- [Operação](18-devops/README.pt-BR.md) · [Operations](18-devops/README.md) — Implantação, recuperação e reversão.
+- [Testes](19-testing/README.pt-BR.md) · [Testing](19-testing/README.md) — Falhas controladas e evidências em jogo.
+- [Arquitetura](20-architecture/README.pt-BR.md) · [Architecture](20-architecture/README.md) — Como integrar os componentes em um novo servidor.
+- [Sistemas do mundo](12-gameplay-engineering/systems.pt-BR.md) · [World systems](12-gameplay-engineering/systems.md) — combate cooperativo, magia, moradias, organizações e montarias.
+- [Controle de entrada](20-architecture/operations.pt-BR.md) · [Admission control](20-architecture/operations.md) — permissões, revisões e falhas de entrega.
+
+## Registros do Aetherius
+
 - [ADR-0085](03-decisoes/ADR-0085-sobrenatural-na-v0540.md) — Poderes, transformações e ritual na v0.54.0.
 - [Guia da v0.54.0](07-guia-da-staff/versao-0540.md) — O que conferir no servidor oficial.
 

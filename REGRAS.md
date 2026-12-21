@@ -2,7 +2,17 @@
 
 Estas regras existem para que o acervo seja **legível por humanos e consultável por IAs com o mínimo de tokens e ambiguidade**. São obrigatórias.
 
-## 1. Formatos permitidos
+## Escopo e precedência
+
+A partir do [ADR-0086](03-decisoes/ADR-0086-acervo-e-kit-publico.md), há dois fluxos de manutenção.
+
+- **Institucional** — 00 a 07 e `_modelos/` seguem as seções 1 a 11. O vínculo com o desenvolvimento de um sistema do Aetherius continua disponível quando solicitado pelo responsável. A simples leitura do repositório não autoriza alterar outro projeto.
+- **Comunitário** — guias 08 a 20, `packages/`, `examples/`, `templates/`, `tools/` e `tests/` seguem [CONTRIBUTING.md](CONTRIBUTING.md). A documentação tem pares em inglês e português brasileiro, sem cabeçalho YAML obrigatório. Os guias usam Markdown. As pastas de software admitem também JavaScript, módulos CommonJS ou ESM, TypeScript, JSON, HTML, CSS e avisos de licença. A raiz admite os manifestos e termos de uso do kit. A pasta `.github/` admite também YAML.
+- **Limites compartilhados** — a seção 7 vale para todo o repositório. Dados de exemplo são sintéticos. Não copie implementações privadas, regras exclusivas de produção ou ativos de jogos para o kit. O escopo das licenças está em [LICENSING.md](LICENSING.md).
+- **Índices** — o índice principal aponta para os guias, o catálogo de módulos e os laboratórios no README. Os catálogos ligam os documentos específicos. O kit usa o [histórico próprio](CHANGELOG.md). Uma alteração exclusiva do kit não atualiza a versão, as mecânicas ou o painel da staff.
+- **Validação** — use `npm run verify` e `npm run pack:check` na raiz. Ao criar uma nova categoria comunitária, atualize também o exportador, seus testes e o escopo de licença.
+
+## 1. Formatos permitidos no acervo institucional
 
 - **Somente arquivos `.md`** (Markdown, UTF-8, quebras de linha LF).
 - **Proibido:** `.pdf`, `.docx`, `.xlsx`, `.pptx`, `.odt`, `.txt`, `.html`, arquivos compactados e binários em geral.
@@ -13,7 +23,7 @@ Estas regras existem para que o acervo seja **legível por humanos e consultáve
 ## 2. Nomes de arquivos e pastas
 
 - `kebab-case`, minúsculas, sem acentos, sem espaços: `sistema-de-armadura.md`.
-- Pastas de topo numeradas (`00-` a `06-`) — não criar novas sem ADR.
+- Pastas de topo numeradas (`00-` a `07-`) — não criar novas sem ADR.
 - Cada pasta de sistema tem um `README.md` como ponto de entrada.
 - ADRs: `ADR-NNNN-titulo-curto.md` (4 dígitos, sequencial, nunca reutilizar número).
 

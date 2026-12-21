@@ -1,25 +1,25 @@
 name: Validar acervo
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
 jobs:
   validar:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22.14.0', '24.x']
     steps:
-      - uses: actions/checkout@v4
-      - name: Bloquear formatos não permitidos
-        run: |
-          proibidos=$(git ls-files | grep -vE '\.md$' \
-            | grep -vE '^\.github/|^\.gitignore$|^\.gitattributes$|^\.editorconfig$' \
-            | grep -vE '/assets/[^/]+\.(png|svg)$' || true)
-          if [ -n "$proibidos" ]; then
-            echo "::error::Arquivos não permitidos (somente .md):"; echo "$proibidos"; exit 1
-          fi
-      - name: Verificar frontmatter
-        run: |
-          falhas=0
-          for f in $(git ls-files '*.md' | grep -vE '^(README|REGRAS|INDICE|AGENTS|CLAUDE)\.md$|/README\.md$|^_modelos/|^\.github/'); do
-            head -1 "$f" | grep -q '^---$' || { echo "::error file=$f::Frontmatter ausente"; falhas=1; continue; }
-            for campo in titulo tipo status atualizado; do
-              sed -n '2,/^---$/p' "$f" | grep -q "^$campo:" || { echo "::error file=$f::Campo '$campo' ausente"; falhas=1; }
-            done
-          done
-          exit $falhas
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+      - run: npm run verify
+      - run: npm run pack:check
+      - name: Check TypeScript declarations and consumers
+        if: matrix.node == '24.x'
+        run: npm exec --yes --ignore-scripts --package=typescript@5.9.3 -- tsc -p tsconfig.json

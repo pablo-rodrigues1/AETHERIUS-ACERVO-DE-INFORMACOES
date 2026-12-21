@@ -15,9 +15,9 @@ metadados_atualizados: 2026-12-01
 
 ## Ambiente
 
-- Projeto `C:\Code\Aetherius - New Systems\Sobrenatural`. Relato em [TESTE-JOGO_19-11.md](../TESTE-JOGO_19-11.md). Laboratório `C:\Code\Aetherius - Servidor Local`, base do teste `5effbd8404c41894a81a89927a8ee6ce5a4ed446`; `client-source` `295f02eed3addda81900ba3589784b11f2bf6fc7`.
+- Projeto `C:\Code\Aetherius - New Systems\Sobrenatural`. Relato em [TESTE-JOGO_19-11.md](../teste-jogo-19-11.md). Laboratório `C:\Code\Aetherius - Servidor Local`, base do teste `5effbd8404c41894a81a89927a8ee6ce5a4ed446`; `client-source` `295f02eed3addda81900ba3589784b11f2bf6fc7`.
 - Logs `C:\Code\Aetherius - Servidor Local\logs\server-20261119-003042.stdout.log` e `.stderr.log`. Overlay, `source` e `runtime` conferiam antes da instrumentação: SHA-256 `1C928667EE84C8D016E1886C9E7A937FE95F62185C58D1C794FE7FDBBC9ABB98` (`power-input.js`) e `72D1A3D4F099DA89CB0DCE1B61E999D5007F2E30F8CD45DF018CEFB4B6969A7C` (`powers.js`). `runtime\server\scam_native.node` e `tools\native\scam_native.node` tinham o mesmo hash `4F622A37CE65D06D46A6053B61EC040E60EE037C3268E8F3DF84626E75CAABCB`, com a guarda 026.
-- Consultados o Acervo na revisão `b6b65985eec081addde9c0bdf0786f3ea546f1da`, [a investigação da Opção A](INVESTIGACAO_18-11_transformacoes.md), [o risco A1 da revisão Neon](../REVISAO-L1-V6_neon.md), [a revisão Opus Medium](../REVISAO-L1-V6_opus-medium.md) e [a reconfirmação da guarda 026](../REVISAO-PODERES-VAMPIRO_neon.md).
+- Consultados o Acervo na revisão `b6b65985eec081addde9c0bdf0786f3ea546f1da`, [a investigação da Opção A](INVESTIGACAO_18-11_transformacoes.md), [o risco A1 da revisão Neon](../revisao-l1-v6-neon.md), [a revisão Opus Medium](../revisao-l1-v6-opus-medium.md) e [a reconfirmação da guarda 026](../revisao-poderes-vampiro-neon.md).
 
 ## O que o teste demonstrou
 

@@ -3,13 +3,15 @@ titulo: "Decisões (ADRs)"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Decisões (ADRs)
+
+- [ADR-0086](ADR-0086-acervo-e-kit-publico.md) — Separação do acervo do servidor e do kit aberto de desenvolvimento.
 
 - [ADR-0085](ADR-0085-sobrenatural-na-v0540.md) — Sobrenatural na v0.54.0.
 

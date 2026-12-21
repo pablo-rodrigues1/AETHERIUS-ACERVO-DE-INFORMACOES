@@ -21,9 +21,9 @@ metadados_atualizados: 2026-12-01
   - `abccba5b7965c5811026a7f3ab38b0ffe08acd6f` — `test(sobrenatural): usa forms reais no caso de combate desarmado`
   - `748be01f18c99a1d72df2129fd7c3aaf8bb65fed` — `docs(sobrenatural): registra decisões e validação de velocidade e mãos da fera`
 - **Fontes consultadas:**
-  - [INVESTIGACAO_19-11_maos-uivo-fera.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/investigacoes/INVESTIGACAO_19-11_maos-uivo-fera.md)
-  - [DECISOES.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/DECISOES.md) e [ETAPA-2_lobisomem.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/ETAPA-2_lobisomem.md)
-  - [TESTE-JOGO_19-11.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/TESTE-JOGO_19-11.md)
+  - [INVESTIGACAO_19-11_maos-uivo-fera.md](investigacoes/investigacao-19-11-maos-uivo-fera.md)
+  - [DECISOES.md](decisoes.md) e [ETAPA-2_lobisomem.md](etapa-2-lobisomem.md)
+  - [TESTE-JOGO_19-11.md](teste-jogo-19-11.md)
   - Código fonte do laboratório (`source/` e `client-source/`) nos pontos nativos, gamemode e cliente.
 
 ---

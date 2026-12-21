@@ -17,7 +17,7 @@ Data: 15/11/2026. Implementação: Sol High, a pedido do dev via Opus 5.5. Revis
 
 As operações do painel de teste foram integradas ao F7 existente, em uma aba **Sobrenatural**, sobre o jogador online selecionado. **Interface confirmada pelo dev em jogo**, após instalar uma cópia completa do mod de compatibilidade com um único provedor ativo da raiz. As tentativas anteriores (aba ausente e 404) estão registradas na seção de implantação. O cliente envia identificadores/valores fechados; o servidor concede/remove maldição e valida progressão pela API `mp.__aetheriusSupernatural`. Nenhuma keyword é enviada ao cliente.
 
-O F8 foi abandonado por decisão do dev, com causa não confirmada. Histórico completo: [investigação](investigacoes/INVESTIGACAO_15-11_f8-painel-teste.md).
+O F8 foi abandonado por decisão do dev, com causa não confirmada. Histórico completo: [investigação](investigacoes/investigacao-15-11-f8-painel-teste.md).
 
 ## Ambiente e base
 
@@ -158,7 +158,7 @@ Reaplicar backend: copiar `overlays\sobrenatural\files\server\` para `source\ser
 | 3 — parâmetros ausentes na auditoria | Aceito | Parâmetros validados na reserva e finalização; XP antes/depois da fila; projeção pública do catálogo e apresentação nos detalhes F7 | `aetherius-store.cjs:42`, `:54`; `audit-details.cjs`; teste de reserva/clamp/regressão |
 | 4 — resíduos do F8 | Aceito | Removidos função `test`, rota UI Core `test`, projeção hotkey, flag privada e listener. Arquivo antigo contém somente comentário inerte para HTMLs antigos | `002-ui-e-login.patch`, cópias finais do serviço e `supernatural-test.js`; teste `UNKNOWN_ACTION` |
 
-Nenhum achado foi rejeitado. O veredito inicial da revisora foi preservado no documento [REVISAO-2_painel-f7_terra.md](REVISAO-2_painel-f7_terra.md); a confirmação posterior de Terra também consta nesse documento. O status final é: quatro correções confirmadas para teste local com ressalvas e interface aceita pelo dev em jogo; demais limites permanecem explícitos.
+Nenhum achado foi rejeitado. O veredito inicial da revisora foi preservado no documento [REVISAO-2_painel-f7_terra.md](revisao-etapa-2-painel-f7.md); a confirmação posterior de Terra também consta nesse documento. O status final é: quatro correções confirmadas para teste local com ressalvas e interface aceita pelo dev em jogo; demais limites permanecem explícitos.
 
 ## Entrega versionada
 

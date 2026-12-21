@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-21 — Organização do acervo
+
+[ADR-0086](../03-decisoes/ADR-0086-acervo-e-kit-publico.md) registra a separação da documentação institucional e da base comunitária. A versão do servidor permanece inalterada. As versões das ferramentas estão no [histórico do kit](../CHANGELOG.md).
 
 ## 2026-12-20 — v0.54.0 publicada e implantada
 

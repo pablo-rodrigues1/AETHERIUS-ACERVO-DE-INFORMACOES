@@ -19,17 +19,17 @@ metadados_atualizados: 2026-12-01
 
 > _(Blocos anteriores abaixo, histórico.)_
 > ## ▶ PRÓXIMA SESSÃO — 20/11/2026, resposta à revisão do complemento
-> 1. Reconfirmar o delta `d830ca7` no laboratório e `ae7c172` no cliente. Os patches 034 e 038 são um par. [Resposta ao Neon e hashes](docs/REVISAO-LORDE-COMPLEMENTO_neon.md#resposta-do-autor--2011).
+> 1. Reconfirmar o delta `d830ca7` no laboratório e `ae7c172` no cliente. Os patches 034 e 038 são um par. [Resposta ao Neon e hashes](revisao-lorde-complemento-neon.md#resposta-do-autor--2011).
 > 2. Testar em jogo a Garra vista por não-hoster, a quebra da Ala, as Asas e a trilha com observadores. Passaram 530 testes por modo, 81 asserções nativas e os builds. ESP com o mesmo hash, servidor parado e perfil MO2 sem instalação.
 
 
 > ## ▶ PRÓXIMA SESSÃO — 20/11/2026, correções e segundo lote do Lorde
-> 1. Reconfirmar os seis ajustes da revisão Neon, laboratório `7658200` e cliente `03a142e`. O fallback do controle Shout agora cobre Fera, Lorde e Morcego com `userEventName`. [Investigação de voz e dash](docs/investigacoes/INVESTIGACAO_19-11_voz-z-e-dash.md).
-> 2. Revisar o candidato separado de Garra/Ala/Asas/áudio (`bb2510a`, cliente `8e4b758`, 528 testes por modo e 71 asserções nativas) com o [roteiro da Etapa 3](docs/ETAPA-3_vampirismo-mecanicas.md). Testes em jogo pendentes. O ESP do overlay está atualizado, sem instalação no MO2 e com o servidor local parado.
+> 1. Reconfirmar os seis ajustes da revisão Neon, laboratório `7658200` e cliente `03a142e`. O fallback do controle Shout agora cobre Fera, Lorde e Morcego com `userEventName`. [Investigação de voz e dash](investigacoes/investigacao-19-11-voz-z-e-dash.md).
+> 2. Revisar o candidato separado de Garra/Ala/Asas/áudio (`bb2510a`, cliente `8e4b758`, 528 testes por modo e 71 asserções nativas) com o [roteiro da Etapa 3](etapa-3-vampirismo-mecanicas.md). Testes em jogo pendentes. O ESP do overlay está atualizado, sem instalação no MO2 e com o servidor local parado.
 
 
 > ## ▶ PRÓXIMA SESSÃO — 20/11/2026
-> 1. Leia [a investigação dos poderes de Lorde](docs/investigacoes/INVESTIGACAO_20-11_lorde-poderes.md). O candidato inclui P10 pelo painel e TAB, escala do Lorde, sons, Enxame, Força aplicada, privilégios da forma e Q automático transitório.
+> 1. Leia [a investigação dos poderes de Lorde](investigacoes/investigacao-20-11-lorde-poderes.md). O candidato inclui P10 pelo painel e TAB, escala do Lorde, sons, Enxame, Força aplicada, privilégios da forma e Q automático transitório.
 > 2. Revisar os patches após a decisão sobre Grip/Blood Ward e a passagem da levitação no modo multiplayer. Verificar áudio, Q e avanço de Morcego em jogo com dono, vizinho e observador tardio.
 > 3. Laboratório somente compilado e testado em mocks/nativo. Servidor parado e MO2 sem instalação.
 
@@ -60,7 +60,7 @@ metadados_atualizados: 2026-12-01
 
 > **19/11, Sol — retorno à revisão Neon da Bruxa:** cliente 295f02e e laboratório 1887fd0 corrigem fade do blackout, filtro de foco do Ritual e UUID do terror. Overlay 343/343 por modo, direcionados 27/27, build e TS OK. Reconfirmar com Neon e consolidar bundle e frontend HUD juntos para reteste. B4 aguarda decisão do dev.
 
-> **19/11 — poderes vampíricos após revisão Neon:** Candidato `09c7767` + `01056e2` remove o teleporte do Morcego, usa os dois eventos COTV no dono e limita a posição no host antes de replicar. Alvos e agressor protegidos ficam fora do Enxame. A arte do Morcego encerra sem cortar o áudio. Node 490/490 nos dois modos e teste nativo com 11 asserções. Ver [Etapa 3](docs/ETAPA-3_vampirismo-mecanicas.md). Próximo passo é reconfirmação Neon e verificação em jogo após atualizar addon/gamemode.
+> **19/11 — poderes vampíricos após revisão Neon:** Candidato `09c7767` + `01056e2` remove o teleporte do Morcego, usa os dois eventos COTV no dono e limita a posição no host antes de replicar. Alvos e agressor protegidos ficam fora do Enxame. A arte do Morcego encerra sem cortar o áudio. Node 490/490 nos dois modos e teste nativo com 11 asserções. Ver [Etapa 3](etapa-3-vampirismo-mecanicas.md). Próximo passo é reconfirmação Neon e verificação em jogo após atualizar addon/gamemode.
 
 > **18/11, Sol — correções pós-teste candidatas:** cliente 61d7547, laboratório 42315d1, contrato Ritual v2. HUD LOCAL e WAVs instalados, SOUN 000843 verificado, visão de vizinhos simulada. Overlay 335/335 por modo, Core 13/13, serviço/F7 e build OK. Próximos passos: revisão cruzada, instalar bundle após consolidar os workers, Prepare e reteste solo. Validação de observadores fica no servidor oficial, com roteiro na ETAPA-4.
 
@@ -185,9 +185,9 @@ Terra confirmou parcialmente o lote anterior e abriu A/B; Sol High preparou a se
 
 > **18/11 — Ritual e ganho gradual:** cliente `b007e6e`, `82280b2`, `5589c91`, `c27afd4`; laboratório `ca52c0b`, `e081b52`; testes 11/11 + 4/4. Revisão cruzada, CEF e jogo pendentes; ver ETAPA-4.
 
-> **18/11 — poderes vampíricos (Sol High):** candidato local `415acde` com Z para seis poderes próprios, som de entrada para cinco e guarda de HP do Enxame. Node 39/39 no recorte. Pendentes revisão, verificação do dash real e cobertura restante de V7. Roteiro V2–V5 com dois jogadores em [Etapa 3](docs/ETAPA-3_vampirismo-mecanicas.md).
+> **18/11 — poderes vampíricos (Sol High):** candidato local `415acde` com Z para seis poderes próprios, som de entrada para cinco e guarda de HP do Enxame. Node 39/39 no recorte. Pendentes revisão, verificação do dash real e cobertura restante de V7. Roteiro V2–V5 com dois jogadores em [Etapa 3](etapa-3-vampirismo-mecanicas.md).
 
 
-> **18/11 — sincronização de poderes (Sol High):** `827afe4` implementa dash de 128 unidades, efeitos públicos para vizinhos e Visão privada. Node 486/486 nos dois modos. Revisão cruzada pendente, com colisão do dash e áudio dos dois SNDR ainda em aberto. Ver o roteiro de validação no servidor oficial em [Etapa 3](docs/ETAPA-3_vampirismo-mecanicas.md).
+> **18/11 — sincronização de poderes (Sol High):** `827afe4` implementa dash de 128 unidades, efeitos públicos para vizinhos e Visão privada. Node 486/486 nos dois modos. Revisão cruzada pendente, com colisão do dash e áudio dos dois SNDR ainda em aberto. Ver o roteiro de validação no servidor oficial em [Etapa 3](etapa-3-vampirismo-mecanicas.md).
 
 

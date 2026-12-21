@@ -27,7 +27,7 @@ metadados_atualizados: 2026-12-01
   - ESP candidato: `C:\Code\Aetherius - Servidor Local\overlays\sobrenatural\plugin\AETHERIUS - SOBRENATURAL.esp`
     - SHA-256 conferido: `7A1397FE2B1DE84016E9CE688C3F06DFC19E9F9143C144806FDE1972DF2CE110`
 - **Fontes consultadas:**
-  - [INVESTIGACAO_20-11_lorde-poderes.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/investigacoes/INVESTIGACAO_20-11_lorde-poderes.md#L72-L111)
+  - [INVESTIGACAO_20-11_lorde-poderes.md](investigacoes/investigacao-20-11-lorde-poderes.md#L72-L111)
   - Código-fonte do servidor (`ActionListener.cpp`, `ActionListener.h`, `PartOne.cpp`, `MpActor.cpp`, `MpObjectReference.cpp`, `vampire-lord-service.js`, `magic-service.js`, `magic/healing.js`, `skysocial/src/index.js`, `unit/HitTest.cpp`)
   - Código-fonte do cliente (`magicSyncService.ts`, `hitService.ts`, `lordFlight.ts`, `index.ts`, `remoteServer.ts`, `formView.ts`, `movementApply.ts`, `ragdollService.ts`, `gamemodeUpdateService.ts`, `spellReplayTarget.ts`, `worldViewMisc.ts`)
   - SkyrimPlatform (`EventHandler.cpp`, `MagicApi.cpp`, `skyrimPlatform.ts`) e scripts extraídos do COTV em `Sobrenatural/research/cotv-extracted/`

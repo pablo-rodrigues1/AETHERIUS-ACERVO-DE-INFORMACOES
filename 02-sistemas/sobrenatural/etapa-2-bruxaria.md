@@ -48,9 +48,9 @@ Overlays: `files/server/gamemode/supernatural-service.js`, `supernatural/{witch-
 **Data:** 2026-11-15  
 **Autor original:** Gemini 4 Argon (catálogo/pisos); integração de `witch-grants.js` ao `supernatural-service.js` e mecanismo por origem concluídos por Sol High em `79098ad` (16/11). Revisão independente e jogo pendentes.
 **Fontes auditadas:**
-- Planilha oficial transcrita em [`Sobrenatural/docs/ESPECIFICACAO.md`](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/ESPECIFICACAO.md) (§5 Bruxaria — tabela revisada prevalece sobre o resumo textual)
-- Auditoria de concorrência e origem em [`Sobrenatural/docs/investigacoes/INVESTIGACAO_15-11_bruxaria-concorrencia-grants.md`](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/investigacoes/INVESTIGACAO_15-11_bruxaria-concorrencia-grants.md)
-- Padrões de serviço e formas em [`Sobrenatural/docs/ETAPA-2_vampirismo.md`](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/ETAPA-2_vampirismo.md) e [`Sobrenatural/docs/ETAPA-2_formas-e-poderes.md`](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/ETAPA-2_formas-e-poderes.md)
+- Planilha oficial transcrita em [`Sobrenatural/docs/ESPECIFICACAO.md`](especificacao.md) (§5 Bruxaria — tabela revisada prevalece sobre o resumo textual)
+- Auditoria de concorrência e origem em [`Sobrenatural/docs/investigacoes/INVESTIGACAO_15-11_bruxaria-concorrencia-grants.md`](investigacoes/investigacao-15-11-bruxaria-concorrencia-grants.md)
+- Padrões de serviço e formas em [`Sobrenatural/docs/ETAPA-2_vampirismo.md`](etapa-2-vampirismo.md) e [`Sobrenatural/docs/ETAPA-2_formas-e-poderes.md`](etapa-2-formas-e-poderes.md)
 - Modpack MO2 (`C:\modOrganizer`, perfis `AETHERIUS - GRAFICO - QUALIDADE` [433 plugins ativos] e `AETHERIUS - LOCAL` [435/436 plugins ativos]) via MCP `houseCARL` (somente leitura)
 
 ---

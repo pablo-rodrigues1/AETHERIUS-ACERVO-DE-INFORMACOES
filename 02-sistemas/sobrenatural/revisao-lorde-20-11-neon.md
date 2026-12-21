@@ -21,10 +21,10 @@ metadados_atualizados: 2026-12-01
   - `C:\Code\Aetherius - Servidor Local\client-source` — commit `307d39c12f6d3f9c5afcb08e4a5fbbd2bdd6ca06` (`307d39c`): `feat(sobrenatural): oferece Forma de Lorde no TAB`
   - ESP candidato: `C:\Code\Aetherius - Servidor Local\overlays\sobrenatural\plugin\AETHERIUS - SOBRENATURAL.esp` — SHA-256 conferido: `211F983A782EFE553F8DB9E225F50D2BC51EBD2339F8F22A2D6B2462326C74A7`
 - **Fontes consultadas:**
-  - [INVESTIGACAO_20-11_lorde-poderes.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/investigacoes/INVESTIGACAO_20-11_lorde-poderes.md)
-  - [DECISOES.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/DECISOES.md)
-  - [ETAPA-3_vampirismo-mecanicas.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/ETAPA-3_vampirismo-mecanicas.md)
-  - [ESPECIFICACAO.md](file:///C:/Code/Aetherius%20-%20New%20Systems/Sobrenatural/docs/ESPECIFICACAO.md)
+  - [INVESTIGACAO_20-11_lorde-poderes.md](investigacoes/investigacao-20-11-lorde-poderes.md)
+  - [DECISOES.md](decisoes.md)
+  - [ETAPA-3_vampirismo-mecanicas.md](etapa-3-vampirismo-mecanicas.md)
+  - [ESPECIFICACAO.md](especificacao.md)
   - Patches `030-vampire-powers-lord.patch`, `031-vampire-lord-loadout.patch`, `overlays/cliente-local/035-lord-tab.patch`, código-fonte do servidor/cliente/C++/UI Core e suítes Node.
 - **Limite explícito de ferramenta:** este revisor não tem acesso ao **houseCARL** (`AGENTS.md`, 18/11/2026). Todos os dados binários de records do ESP `211F983A…` e dos plugins do modpack (SOUN/SNDR `000845–00085A`, WAVs vencedores do mod `AETHERIUS - Vampire Lord and Werewolf SFX`, magnitudes/duração do Enxame, condições/valores de `00085B–000861`, limpeza de scripts antigos nos MGEFs e os 15 FormIDs de `VAMPIRE_LORD_PERKS`) ficam como **pendência de conferência de records** (fora do alcance de inspeção deste modelo).
 - **Nota de ambiente durante a revisão:** outro worker iniciou edições paralelas no working tree de `C:\Code\Aetherius - Servidor Local\source\` e `overlays/sobrenatural/files/server/gamemode/vampire-lord-service.js` durante esta leitura; todas as citações e verificações abaixo foram ancoradas nos commits exatos `58c9db0`, `d757a8b`, `9ce6237` e `307d39c`.

@@ -3,12 +3,14 @@ titulo: Integração das IAs com o acervo
 tipo: processo
 status: ativo
 responsaveis: []
-atualizado: 2026-11-14
+atualizado: 2026-12-21
 tags: [ia, integracao, processo]
 relacionados: [../REGRAS.md, ../AGENTS.md, ../03-decisoes/ADR-0001-integracao-continua-por-ia.md]
 ---
 
 # Integração das IAs com o acervo
+
+**Escopo institucional.** Este fluxo é para projetos internos do Aetherius vinculados pelo responsável. Para contribuir com o kit público ou reutilizá-lo, siga [CONTRIBUTING.md](../CONTRIBUTING.md). A leitura do acervo não instala instruções em projetos externos.
 
 ## Resumo
 Como a IA de cada dev se conecta ao acervo, instala a regra de envio no projeto e mantém a documentação atualizada a cada etapa.

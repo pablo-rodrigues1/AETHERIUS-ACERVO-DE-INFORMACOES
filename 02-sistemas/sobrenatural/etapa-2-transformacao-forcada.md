@@ -144,7 +144,7 @@ Correção candidata no laboratório `632869b` versiona e migra o estado dos efe
 
 ## 19/11 — Forma da Besta pelo TAB
 
-Pedido do dev de 19/11. Backend `19a6b0f` em `C:\Code\Aetherius - Servidor Local`, sobre `876e0a8` e fonte do servidor `310cb598fd382cf4d6598cb34eada5db1a3fa9f8`. UI em `C:\Code\Aetherius - Servidor Local\client-source` no commit `5c1bb42`. O Acervo foi consultado em `04e8bbc` (ADRs 0003, 0014 e 0020). As suposições sobre 72 h, Z e início da recarga estão em [DECISOES.md](DECISOES.md#53-forma-da-besta).
+Pedido do dev de 19/11. Backend `19a6b0f` em `C:\Code\Aetherius - Servidor Local`, sobre `876e0a8` e fonte do servidor `310cb598fd382cf4d6598cb34eada5db1a3fa9f8`. UI em `C:\Code\Aetherius - Servidor Local\client-source` no commit `5c1bb42`. O Acervo foi consultado em `04e8bbc` (ADRs 0003, 0014 e 0020). As suposições sobre 72 h, Z e início da recarga estão em [DECISOES.md](decisoes.md#53-forma-da-besta).
 
 - **Entrada e privacidade.** `source/server/ts/systems/aetheriusUiSystem.ts:153` registra `supernatural/beast.start` no roteador. O cliente envia somente `{grantId}`. A ponte resolve o ator autenticado e o serviço valida sessão/personagem ativo, maldição/concessão, vida, ausência de forma ou sequência, bloqueios e recarga. O resultado e o `snapshot` entregam `beastForm` somente como projeção de UI. Os efeitos de aviso continuam privados e a forma mantém o canal de vizinhos do kdu.
 - **Gatilho.** `source/server/gamemode/supernatural/forced-werewolf.js:103` concentra o início do pré-aviso usado pelo automático/F7 e pelo botão. Aos 20 s padrão, ambos chamam `werewolf.start(id, {animate:true, …})`. O modo do botão habilita o prazo de 600.000 ms após a troca de raça, conserva recuperação/saída e preserva a recarga antiga do Z. Com a animação padrão do kdu, o prazo de 10 min começa cerca de 30,5 s após o aceite. O servidor restaura a aparência no primeiro tick elegível após expirar, com a transição normal de saída.
@@ -176,5 +176,5 @@ Os deltas para montar este lote são `overlays/sobrenatural/028-forma-besta-ui.p
 
 O houseCARL confirmou que o perfil `AETHERIUS - LOCAL` resolve JS e CSS pelo mod `AETHERIUS - UI CORE (LOCAL)` e o bundle pelo mod `AETHERIUS - SERVIDOR LOCAL`. Servidor local e Skyrim terminaram parados. O próximo teste autorizado pode verificar o TAB, as transições de áudio/raça, os dez minutos, a limpeza das mãos e a velocidade com arma 2H, escudo e feitiços equipados antes de virar. O roteiro de Z e a confirmação independente permanecem pendentes.
 
-O Neon aprovou este candidato com duas ressalvas, tratadas no delta `036678d` do laboratório e `5e8b491` do cliente. Para os hashes e o backup do deploy LOCAL mais recente, consulte a [resposta ao Neon](REVISAO-BOTAO-FERA_neon.md#5-resposta-do-autor--19112026).
+O Neon aprovou este candidato com duas ressalvas, tratadas no delta `036678d` do laboratório e `5e8b491` do cliente. Para os hashes e o backup do deploy LOCAL mais recente, consulte a [resposta ao Neon](revisao-botao-fera-neon.md#5-resposta-do-autor--19112026).
 
