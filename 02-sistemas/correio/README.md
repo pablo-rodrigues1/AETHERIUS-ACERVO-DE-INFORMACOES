@@ -14,7 +14,7 @@ relacionados: [diario.md, ../../12-gameplay-engineering/mail.pt-BR.md, ../../pac
 # Cartas e Serviço de Mensageiro
 
 ## Resumo
-Correspondência física entre personagens: uma caixa de correio em cada uma das 9 capitais, cartas abertas, seladas ou com Selo Real, transporte por jogadores da profissão Mensageiro (categoria Serviço Público) e arquivo integral de todas as cartas para a moderação prevenir assédio. O servidor decide tudo; a interface só pede ações.
+Correspondência física entre personagens: uma caixa de correio em cada uma das 9 capitais, cartas abertas, seladas ou com Selo Real, transporte por jogadores da profissão Mensageiro (categoria Serviços Públicos) e arquivo integral de todas as cartas para a moderação prevenir assédio. O servidor decide tudo; a interface só pede ações.
 
 ## Onde está o código
 - Em desenvolvimento como camada local do Servidor Local (`camadas/correio`), sobre o servidor `4948b44` (v0.54.1) e o cliente `ce444cf`.
