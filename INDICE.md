@@ -2,6 +2,8 @@
 
 ## Acesso rápido
 
+- [ADR-0087](03-decisoes/ADR-0087-protecao-da-main.md) — Proteção da main, pull requests e validações obrigatórias.
+
 - [Guia da staff](07-guia-da-staff/README.md) · [Painel de progresso](07-guia-da-staff/progresso.md) · [Sistemas do servidor](02-sistemas/README.md) · [Histórico do jogo](04-historico/CHANGELOG.md).
 - [ADR-0086](03-decisoes/ADR-0086-acervo-e-kit-publico.md) — escopo da parte comunitária, licença e separação do acervo institucional.
 - [Exportar a base comunitária](tools/README.pt-BR.md) · [Export the kit](tools/README.md) · [Catálogo das bibliotecas](packages/README.pt-BR.md) · [Library catalog](packages/README.md).

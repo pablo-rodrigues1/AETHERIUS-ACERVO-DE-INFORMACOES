@@ -25,6 +25,7 @@ for (const path of files) {
   const community = /^(?:0[89]-|1\d-|20-|packages\/|templates\/|examples\/|tools\/|tests\/)/.test(path)
   const ext = extname(path)
   const allowed = ext === '.md' || allowedRoot.has(path) ||
+    path === '.github/rulesets/proteger-main.json' ||
     (/^\.github\//.test(path) && ['.yml','.yaml'].includes(ext)) ||
     (archive && /\/assets\/[^/]+\.(?:png|svg)$/.test(path)) ||
     (/^(?:packages|templates|examples|tools|tests)\//.test(path) &&

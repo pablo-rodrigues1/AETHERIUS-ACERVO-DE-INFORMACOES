@@ -2,6 +2,12 @@
 
 Estas regras existem para que o acervo seja **legível por humanos e consultável por IAs com o mínimo de tokens e ambiguidade**. São obrigatórias.
 
+## Política da branch principal
+
+O [ADR-0087](03-decisoes/ADR-0087-protecao-da-main.md) aplica-se a pessoas, agentes, bots e administradores em todas as pastas. Publique mudanças em uma branch de trabalho e abra um pull request para `main`. É proibido enviar diretamente para a `main`, excluí-la, reescrever seu histórico ou dispensar verificações.
+
+Antes de integrar, atualize a branch com a base, resolva as conversas e confira o resultado de `validar (22.14.0)` e `validar (24.x)` do GitHub Actions. Registre bloqueios no PR. A revisão editorial da seção 8 segue como responsabilidade da equipe, inclusive quando o mantenedor estiver trabalhando sozinho.
+
 ## Escopo e precedência
 
 A partir do [ADR-0086](03-decisoes/ADR-0086-acervo-e-kit-publico.md), há dois fluxos de manutenção.
@@ -100,8 +106,8 @@ Quando um dev vincular este acervo à sua IA, a IA **deve**, no projeto em que e
 - Se existir `CLAUDE.md`, `.cursorrules` ou equivalente, aplicar a mesma lógica (perguntar antes de alterar arquivo existente).
 
 ### 10.2 Envio contínuo
-- Envio por **commit direto na branch `main`**, com mensagens no formato `docs(<sistema>): <resumo>`.
-- Antes de cada envio: `git pull --rebase` para evitar conflitos com outros devs/IAs.
+- Envio por commits na branch de trabalho, com mensagens no formato `docs(<sistema>): <resumo>`. Abra um PR para `main` e atualize-o até a entrega.
+- Antes de cada envio, confira a branch atual, busque a versão remota e integre as mudanças da base sem sobrescrever o trabalho alheio.
 - Enviar sempre que houver: início de um sistema, decisão relevante, mudança de fórmula/parâmetro, entrega concluída, bloqueio e, no mínimo, ao fim de cada sessão de trabalho.
 - Cada envio atualiza: `diario.md` do sistema, o quadro de status em `02-sistemas/README.md` e, se aplicável, `README.md` do sistema, ADRs, `CHANGELOG.md` e `INDICE.md`.
 
