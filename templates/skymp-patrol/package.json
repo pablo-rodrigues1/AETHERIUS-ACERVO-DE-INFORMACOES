@@ -1,0 +1,29 @@
+{
+  "name": "@aetherius-labs/skymp-patrol",
+  "version": "0.2.0",
+  "description": "Standalone SkyMP patrol with a server-measured route and owner-only progress",
+  "type": "commonjs",
+  "main": "./gamemode.js",
+  "types": "./gamemode.d.ts",
+  "files": [
+    "gamemode.js",
+    "gamemode.d.ts",
+    "demo.cjs",
+    "patrol.test.cjs",
+    "README.pt-BR.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.cjs"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES.git",
+    "directory": "templates/skymp-patrol"
+  }
+}

@@ -2,6 +2,8 @@
 
 [Português](README.pt-BR.md) · [English](README.md)
 
+[Mercado de consignação](market.pt-BR.md)
+
 O jogador confirma uma ação, perde a conexão e tenta de novo. O servidor precisa responder a duas perguntas independentes. O comando foi confirmado? Qual é o estado atual? Um único horário `lastSavedAt` não responde às duas. O [laboratório SQLite](../examples/storage/README.pt-BR.md) implementa um protocolo didático para um contador genérico. Execute com Node.js independente, fora do processo do jogo.
 
 ```sh

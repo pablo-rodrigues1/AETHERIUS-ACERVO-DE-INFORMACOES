@@ -2,7 +2,7 @@
 
 [English](README.md) · [Arquitetura](../20-architecture/README.pt-BR.md) · [Exportação](../tools/README.pt-BR.md)
 
-Os doze módulos são independentes, em JavaScript ESM, com declarações TypeScript. O [projeto inicial](../templates/skymp-server-starter/README.pt-BR.md) é CommonJS por causa do carregador do GameMode. Os nomes no escopo `@aetherius-labs` identificam pacotes locais. Nenhum registro público é necessário.
+Os 23 módulos são independentes, em JavaScript ESM, com declarações TypeScript. Os modelos de [boas-vindas](../templates/skymp-server-starter/README.pt-BR.md) e [patrulha](../templates/skymp-patrol/README.pt-BR.md) usam CommonJS por causa do carregador do GameMode. Escolha um [laboratório](../examples/README.pt-BR.md) para combinar módulos. Os nomes no escopo `@aetherius-labs` identificam pacotes locais. Nenhum registro público é necessário.
 
 | Diretório | Entrada | Uso |
 |---|---|---|
@@ -18,6 +18,17 @@ Os doze módulos são independentes, em JavaScript ESM, com declarações TypeSc
 | [skymp-persistence](skymp-persistence/README.pt-BR.md) | `openSnapshots` | Gravar e reler estados locais por versão |
 | [skymp-test-kit](skymp-test-kit/README.pt-BR.md) | `timeline` | Simular atrasos, duplicações e perdas |
 | [skymp-ui-bridge](skymp-ui-bridge/README.pt-BR.md) | `createChannel` | Validar mensagens de interface por sessão |
+| [skymp-attributes](skymp-attributes/README.pt-BR.md) | `evaluateAttribute` | Combinar parcelas fixas, percentuais e limites |
+| [skymp-effects](skymp-effects/README.pt-BR.md) | `createEffects` | Resolver prioridade, expiração, supressão e remoção |
+| [skymp-durability](skymp-durability/README.pt-BR.md) | `createTool` | Calcular desgaste, reparo e transferência de uma ferramenta |
+| [skymp-harvesting](skymp-harvesting/README.pt-BR.md) | `createNode` | Reservar vagas, colher e recompor um recurso |
+| [skymp-encounters](skymp-encounters/README.pt-BR.md) | `planEncounter` | Distribuir um orçamento por tipos de inimigo e ambiente |
+| [skymp-loot](skymp-loot/README.pt-BR.md) | `compileLoot` | Ponderar resultados e calcular chances e quantidades médias |
+| [skymp-guilds](skymp-guilds/README.pt-BR.md) | `createGuild` | Organizar cargos, sucessão e despesas com confirmação |
+| [skymp-tenancy](skymp-tenancy/README.pt-BR.md) | `createTenancy` | Separar direito de visita, depósito e titularidade |
+| [skymp-mail](skymp-mail/README.pt-BR.md) | `createPostOffice` | Formatar, encaminhar e retirar cartas por destinatário |
+| [skymp-market](skymp-market/README.pt-BR.md) | `openMarket` | Liquidar compras parciais e reenviar eventos em SQLite |
+| [skymp-mounts](skymp-mounts/README.pt-BR.md) | `createStable` | Coordenar sessão, geração e validade da montaria |
 
 ## Usar apenas um módulo
 

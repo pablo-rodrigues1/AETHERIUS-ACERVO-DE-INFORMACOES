@@ -2,6 +2,8 @@
 
 [Português brasileiro](README.pt-BR.md) · [Getting started](../08-getting-started/README.md) · [SkyMP 9fb39136](https://github.com/skyrim-multiplayer/skymp/tree/9fb39136d1d75cd9415d7e903f64279e205185d9)
 
+[Estuary patrol](patrol.md)
+
 Start from a disposable world and the [working starter](../templates/skymp-server-starter/README.md). This chapter adds a separate exercise. It records which page of a fictional field guide a character last opened. The character can choose any page in a small catalog. The server decides the revision, the allowed values and who sees the result.
 
 ## What actually loads

@@ -1,6 +1,6 @@
 {
   "name": "aetherius-skymp-labs",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
@@ -10,6 +10,7 @@
     "check": "node tools/check.mjs",
     "verify": "npm run check && npm test",
     "demo": "node examples/workshop/demo.js",
+    "labs": "node tools/run-labs.mjs",
     "pack:check": "node tools/check-pack.mjs"
   }
 }

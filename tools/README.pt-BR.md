@@ -24,3 +24,7 @@ Use uma pasta pai local confiável, sem links simbólicos. O exportador recusa s
 - `npm run pack:check` usa o [verificador de pacotes](check-pack.mjs) para empacotar cada módulo, comparar a lista de arquivos, instalar localmente os pacotes em uma pasta nova e testar a importação de cada um. Não executa scripts de instalação nem publica pacotes.
 - Com TypeScript 5.9.3 disponível, rode `tsc -p tsconfig.json` para conferir as declarações e o [consumidor tipado](../tests/consumer.ts). A automação pode baixar a versão indicada do compilador nessa etapa. O JavaScript roda diretamente no Node.
 - A compilação nativa, a conexão ao jogo e as interações entre dois jogadores reais exigem o [roteiro manual](../08-getting-started/README.pt-BR.md).
+
+## Executar exemplos sem conexão
+
+`npm run labs -- --list` mostra o [catálogo](../examples/README.pt-BR.md). Use `npm run labs -- patrol ruins` para selecionar dois, ou `npm run labs` para executar todos. O [executor](run-labs.mjs) só aceita nomes da lista. Cada exercício abre um processo Node local e tem 30 segundos para terminar. Um nome desconhecido encerra com código 2 antes de executar qualquer programa. Uma falha de execução encerra com código 1. O HUD usa um teste de DOM e dispensa navegador. Veja também os [novos contratos de integração](../tests/world.ts).
