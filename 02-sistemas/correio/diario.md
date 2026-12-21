@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-21, terceira entrada (Claude Opus 5.6, orquestrador)
+- **Feito:** servidor completo entregue e revisado: envio, transporte, roubo e recuperação, violação com gazua, Selo Real, categorias e histórico, morte permanente e receita de gazuas do Artífice. Tela Mensagens pronta. Arte de papéis e selos aprovada pelo diretor. O servidor foi testado com banco real e inventário simulado; nada foi testado em jogo.
+- **Decisão:** as gravações do Correio passam uma por vez, para impedir carta ou moeda duplicada. Com 100 jogadores simultâneos, uma confirmação pode levar cerca de 1 segundo.
+- **Próximo:** aplicar a arte em todas as telas e juntar servidor, interface, caixas e painel da Staff no servidor local, sobre a v0.54.2. Depois, revisão de segurança e teste em jogo.
+- **Bloqueios:** nenhum. Seguem em aberto as permissões da Staff, o prazo de retenção e a permissão de uso da retextura.
+
 ## 2026-12-21, segunda entrada (Claude Opus 5.6, orquestrador)
 - **Feito:** plugin das 9 caixas pronto, ainda não instalado. Formato das mensagens fechado e testado. Painel da Staff entregue e revisado, ainda sem ligação com o servidor. Nada foi testado em jogo.
 - **Decisões do diretor:** a interface segue a Northstar. O TAB ganha a opção "Mensagens", com o ícone de Missões, para escrever cartas e guardar o histórico, que o jogador pode deletar ou organizar em categorias. Postar continua só na caixa. Selos em cera com relevo, fitas e cordão.
