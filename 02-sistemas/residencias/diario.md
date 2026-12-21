@@ -10,6 +10,12 @@ relacionados: []
 
 # Diário de Residências e IPTU
 
+## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
+
+- Mudanças no foco da interface compartilhada exigem verificar o retorno dos comandos após trocar de painel.
+- Próximo passo — Conferir abertura e fechamento de Propriedades após usar outra aba.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
+
 ## 2026-12-20 — Propriedades no Tab do Servidor Local
 
 O Tab voltou a exibir Propriedades com Residências e Comércios. Cada operação segue para o serviço correspondente com autenticação e permissões próprias. A oferta presencial exige proximidade da entrada e uma sessão ainda válida. As atribuições automáticas de propriedade e créditos de teste saíram da inicialização local. Testes isolados cobriram identidade, oferta e permissões de acesso. Compra, revenda e IPTU aguardam conferência dentro do Skyrim.

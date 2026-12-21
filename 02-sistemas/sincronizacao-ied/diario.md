@@ -3,7 +3,7 @@ titulo: Diário da Sincronização IED
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-08
+atualizado: 2026-12-20
 tags: [ied, sincronizacao, diario]
 relacionados: [README.md, investigacao-2026-12-08.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md, investigacao-2026-12-08.md]
 
 ## Resumo
 Registro da investigação inicial e do bloqueio da recompilação nativa. A implementação permanece pendente.
+
+## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
+
+- B2 reconcilia a mochila e as preferências da roda por personagem. O item selecionado continua sujeito à posse no servidor.
+- Próximo passo — Comparar equipamento visto por dois jogadores após reconectar e trocar de personagem.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-08 — Encerramento da investigação com bloqueio (Codex)
 - **Feito:** identificados runtime 1.6.1170, SKSE 2.2.6, IED 1.7.4 e preset 2.8.4; houseCARL confirmou provedores efetivos e XPMSSE. Auditoria reproduzível gerou hashes, 62 entradas Player e referências de plugins. Mapeados coletores, identidade, UI e canais multiplayer existentes.

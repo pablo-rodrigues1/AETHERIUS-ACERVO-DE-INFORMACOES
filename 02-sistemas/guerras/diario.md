@@ -3,7 +3,7 @@ titulo: Diário do Sistema de Guerras
 tipo: historico
 status: ativo
 responsaveis: ["Mercurius (Hermaeus Mora), autoria do regulamento"]
-atualizado: 2026-12-07
+atualizado: 2026-12-20
 tags: [diario, guerras, regulamento]
 relacionados: [README.md, funcionamento.md, criterios-de-implementacao.md]
 ---
@@ -13,6 +13,12 @@ relacionados: [README.md, funcionamento.md, criterios-de-implementacao.md]
 ## Resumo
 
 Histórico da entrada do regulamento de RP no Acervo e das revisões da especificação para código.
+
+## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
+
+- A versão altera a apresentação da aba de Guildas. Não há mudança documentada nas regras territoriais.
+- Próximo passo — Conferir a navegação para os controles disponíveis a cada cargo.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-07 (Codex)
 

@@ -6,15 +6,33 @@ fase: em-desenvolvimento
 responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: []
-atualizado: 2026-12-13
+atualizado: 2026-12-20
 tags: [gameplay, classes, combate, leveling, persistencia, servidor]
-relacionados: [diario.md, feiticos-por-classe.md, correcoes-de-dano.md, conjuracao.md, progressao-inimigos.md, ../profissoes/README.md, ../ui-core/README.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../05-processos/sincronizacao-dos-cores.md]
+relacionados: [../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md, diario.md, feiticos-por-classe.md, correcoes-de-dano.md, conjuracao.md, progressao-inimigos.md, ../profissoes/README.md, ../ui-core/README.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../05-processos/sincronizacao-dos-cores.md]
 ---
 
 # AetheriusGameplayCore
 
 ## Resumo
 Monorepo TypeScript com a lógica autoritativa de gameplay do Aetherius (classes, perks, atributos, XP/nível, combate, inimigos, durabilidade), persistida em PostgreSQL. Roda dentro do servidor oficial como cópia em `server/gameplay/core`; este repositório é a fonte de desenvolvimento e recebe de volta as mudanças feitas no servidor.
+
+## Versão 0.54.0
+
+A v0.54.0 foi publicada e implantada em 20/12/2026, servidor `78980c8` e cliente `f676a23`. A migração `0017_gc_supernatural.sql` foi aplicada. O boot registrou 21 módulos ativos, três desativados e nenhuma falha. [Guia da Staff](../../07-guia-da-staff/versao-0540.md).
+
+| Frente | Comportamento integrado |
+|---|---|
+| S1–S3 | O servidor determina as concessões por origem e os efeitos de magia. Ver [Sobrenatural](../sobrenatural/README.md) e [ADR-0085](../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md). |
+| N1 e B1 | A tabela character_pending_names conserva a pendência por personagem até confirmar o nome na criação, inclusive após morte permanente. A edição visual preserva o nome. Fichas antigas exigem evidência individual. O servidor valida a janela, a revisão e o porto. A interface recupera o cursor após desconexão e filtra avisos de perícia e nível durante o login sem alterar XP. |
+| B2 | A bolsa reflete o estoque do servidor. O kit vem do painel. A carteira publica Diademas desde a ativação. Wheeler salva atalhos locais por personagem sem conceder itens. Raiz de Nirn silvestre comum entra na coleta com bolsa. Itens soltos continuam bloqueados. |
+| B3 | [Graus do Ferreiro](../../03-decisoes/ADR-0084-graus-do-ferreiro-na-v0540.md), campos de texto protegidos, fome e duração nos cartões, [Purificação e Ressaca](../alquimia/diario.md). |
+| B4 | Estábulo libera movimento ao fechar. Ajustes na trompa, Varrer, Comer, F2 e fechamento de Guildas. Só o destinatário recebe aviso de apresentação. |
+| B4.2 | Com autoridade de vigor ativa, o servidor valida a sequência, o tipo e o ator. Cobra 50 de vigor por padrão com saldo suficiente, no máximo uma decisão a cada 350 ms. A regeneração pausa 500 ms. A travessia não é confirmada fisicamente e a omissão do evento pode evitar o débito. |
+| T2 e C1 | Golpe físico admitido ou perda de vida atribuída a jogador interrompe a ordem de retorno. Pausa de 30 s sem renovação por golpe. Após 90 s sem progresso de 64 unidades, a ordem pode ser abandonada. O servidor ignora atores descarregados e só consulta dados de montaria com o módulo ativo. |
+| M1 | Quatro peças de Dettlaff saem das receitas. Dez armaduras e uma arma de Senhor das Trevas e Baratheon ficam no painel da equipe. Plugin leve FE:145, com Skyrim.esm e Apachii_DivineEleganceStore.esm. |
+| G1 e J6 | [Perfis gráficos, câmera e arquivos legados](../launcher/README.md). |
+
+O teste N1 passou em 64 casos e C1 em 61. As suítes gerais tiveram falhas também nas bases. Continuam em investigação as duas quedas de entrada, a queda perto de Ustengrav, o giro de móveis e a breve tela roxa do mapa. Conferir os dois perfis, a carga do Wheeler, a troca de personagem e os efeitos vistos por dois jogadores.
 
 ## Onde está o código
 - Repositório: https://github.com/pablo-rodrigues1/AetheriusGameplayCore (branch `main`)

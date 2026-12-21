@@ -3,12 +3,18 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-19
+atualizado: 2026-12-20
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- B4 deixa o fechamento da aba incorporada a cargo da janela principal. Na apresentação pessoal, só o destinatário recebe aviso. A relação continua unidirecional.
+- Próximo passo — Verificar o fechamento único e repetir a apresentação com dois jogadores.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-19 — Painel maior no Northstar local
 

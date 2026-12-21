@@ -10,6 +10,12 @@ relacionados: []
 
 # Diário de Expansão dos painéis
 
+## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
+
+- Ajustes de foco e fechamento na interface compartilhada podem afetar a navegação entre abas.
+- Próximo passo — Testar saída da aba de Guildas e abertura de outro painel sem captura indevida do teclado.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
+
 ## 2026-12-20 — Integração local de Comércios
 
 O painel Propriedades reúne os controles de comércios e residências. A operação de estoque de funcionário foi conferida no navegador com dados de teste. A oferta presencial exige a entrada que abriu o painel e uma sessão autenticada vigente. [Registro de Propriedades](../residencias/diario.md)

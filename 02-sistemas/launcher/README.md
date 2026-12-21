@@ -6,7 +6,7 @@ fase: em-teste
 responsaveis: [Sol]
 repositorio: https://github.com/AetheriusRP/aetherius-launcher
 depende_de: []
-atualizado: 2026-12-07
+atualizado: 2026-12-20
 tags: [launcher, tauri, windows]
 relacionados: [../northstar/README.md]
 ---
@@ -16,6 +16,24 @@ relacionados: [../northstar/README.md]
 ## Resumo
 
 O aplicativo Windows autentica a conta do Aetherius, prepara a instalação do Skyrim e inicia o jogo. A tela inicial passa a apresentar o tema do evento de lançamento.
+
+## Distribuição da v0.54.0
+
+Em 20/12, G1 atualizou os perfis do jogo. Qualidade recebe Open Shaders 2.28.0 com Rudy Effects11 e xLODGen. Performance deixa esses componentes desligados. Ambos usam Obsidian, LOD Refresh 1.0.4, câmera SmoothCam Page e FOV Padrão 1.0.0 com 90 no mundo e 105 em primeira pessoa após carregar. A câmera pessoal em overwrite tem prioridade.
+
+Bottled Shaders, Horizon Fix e o cache antigo saíram dos perfis. O manifesto aceita temporariamente 14 hashes legados de 20 caminhos. A comparação por hash não impõe o caminho nem a expiração. Antes da versão seguinte, retirar as 14 permissões também da herança cumulativa e verificar resíduos. Marcar como retirado não revoga a aceitação. O CEF dessa versão usa conferência de tamanho e SHA-256, sem assinatura Authenticode.
+
+## Remoção de arquivos antigos solicitada pela direção
+
+Pedido L1 §10, pendente de implementação. A distribuição atual não apaga automaticamente os resíduos.
+
+1. Registrar por mod cada caminho, tamanho e SHA-256 instalado. Comparar com a versão seguinte, inclusive quando o mod inteiro sair. Uma lista de remoções assinada pode cobrir renomeações e instalações sem registro local.
+2. Com jogo e MO2 fechados, baixar, validar e extrair a nova versão. Resolver o caminho dentro de mods sem seguir links, junções ou segmentos de subida.
+3. Mover para a lixeira do launcher apenas arquivos de origem oficial comprovada. Preservar saves, preferências, câmera pessoal e configurações editadas. Arquivar conflitos com aviso. Nunca limpar overwrite por inteiro.
+4. Retomar a operação após interrupção, executar a varredura de segurança e só então esvaziar a lixeira se a validação passar.
+5. Testar atualização de 0.53.10 para 0.54.0 com e sem registro local, retirada de arquivo e de mod, colisão com nome pessoal, interrupção e segunda execução sem alterações.
+
+L2 registrou as falhas de foco da janela. O ajuste F1 aguarda homologação com Skyrim no Windows, inclusive na saída manual. Nenhuma versão nova do launcher foi publicada por L2.
 
 ## Onde está o código
 

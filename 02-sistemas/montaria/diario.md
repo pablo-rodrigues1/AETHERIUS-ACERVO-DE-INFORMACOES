@@ -3,7 +3,7 @@ titulo: Diário da Montaria sincronizada
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-12-12
+atualizado: 2026-12-20
 tags: [diario]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- O estábulo libera comandos de movimento ao fechar. C1 evita consultar dados de cavalos quando o módulo está desligado. A correção não implica ativação da montaria.
+- Próximo passo — Testar saída do painel com teclado e controle e confirmar exclusão de cavalos na ordem de retorno.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-13, entrega pronta para integração (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Pacote:** ZIP da entrega gerado (255 MB). A conferência de completude teve 13.965 referências e nenhuma faltando. Não foi duplicado o que o cliente oficial já distribui.

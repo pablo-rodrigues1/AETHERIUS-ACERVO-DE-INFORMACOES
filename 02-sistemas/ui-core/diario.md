@@ -3,7 +3,7 @@ titulo: Diário do Aetherius UI Core
 tipo: historico
 status: ativo
 responsaveis: [mercurius17]
-atualizado: 2026-11-29
+atualizado: 2026-12-20
 tags: [diario, interface]
 relacionados: [README.md, ../northstar/diario.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md, ../northstar/diario.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- N1 preserva o nome escolhido durante a reconexão. B1 recupera o cursor na desconexão após morte permanente e adia o porto até o fim da carga. B3 protege a digitação nas bancadas.
+- Próximo passo — Repetir criação interrompida, escolha de porto, perda de conexão e digitação com atalhos.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-11-29, impacto da Northstar (pablo-rodrigues1 / Claude Opus 5.5)
 - **Feito:** registrada a [AetheriusUI Northstar](../northstar/README.md), que adapta o UI Core num overlay local: Meridian, Prisma e Untarnished removidos; visual Norden nos módulos CEF; TAB no Tween (radial CEF sai); inventário, feitiços, favoritos e mapa nativos; bridge com ponte das profissões, ficha do personagem e mapa político.

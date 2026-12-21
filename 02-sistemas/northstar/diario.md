@@ -3,7 +3,7 @@ titulo: Diário da AetheriusUI Northstar
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-19
+atualizado: 2026-12-20
 tags: [diario, northstar, interface]
 relacionados: [README.md, decisoes-de-gameplay.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md, decisoes-de-gameplay.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- Northstar UI 1.1.6 reúne filtro de avisos de perícia e nível no login, Wheeler por personagem, cartões de comida e ajustes de foco. F2 acompanha a interface a cada atualização. Trompa usa um ciclo e o áudio da animação. Varrer e Comer usam os nomes instalados.
+- Próximo passo — Conferir a roda em ambos os perfis, reconectar e trocar de personagem. O mapa roxo e o giro de móveis continuam em investigação.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-19 — Casas e Guildas no Servidor Local
 

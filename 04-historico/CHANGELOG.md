@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-20 — v0.54.0 publicada e implantada
+
+[Servidor 78980c8 e cliente f676a23](../02-sistemas/gameplay-core/README.md#versão-0540), migração 0017, [Sobrenatural e Codex](../03-decisoes/ADR-0085-sobrenatural-na-v0540.md), nome, chegada, inventário, coleta, bancadas, Lua, movimento, inimigos, itens da equipe e [gráficos](../02-sistemas/launcher/README.md). [Testes em jogo abertos](../07-guia-da-staff/versao-0540.md).
+
 ## 2026-12-20 — Correções de forja, bancadas e Alquimia
 
 Candidata v0.54.0 com graus corrigidos, proteção dos campos de texto, cartões de comida e apresentação dos efeitos da Lua. Aceite em jogo pendente.

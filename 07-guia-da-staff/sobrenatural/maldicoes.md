@@ -3,9 +3,9 @@ titulo: Maldições — vampirismo, licantropia e bruxaria (design)
 tipo: guia-staff
 status: rascunho
 responsaveis: [mercurius17]
-atualizado: 2026-11-14
+atualizado: 2026-12-20
 tags: [staff, sobrenatural, vampirismo, licantropia, bruxaria, planejado]
-fonte_tecnica: [../../06-referencias/planilha-classes-efeitos-encantamentos.md]
+fonte_tecnica: [../../02-sistemas/sobrenatural/README.md, ../../06-referencias/planilha-classes-efeitos-encantamentos.md]
 relacionados: [lobisomem.md, ../../02-sistemas/lobisomem/README.md, ../classes/como-funcionam-as-classes.md, ../progresso.md]
 ---
 
@@ -14,7 +14,9 @@ relacionados: [lobisomem.md, ../../02-sistemas/lobisomem/README.md, ../classes/c
 ## Em uma frase
 Três "maldições" (Vampiro, Lobisomem e Bruxo) que o personagem recebe por roleplay e que evoluem em 6 estágios, dando poderes extras e desvantagens.
 
-> **Planejado, ainda não está no jogo.** Não há código de progressão de maldições (estágios, XP, poderes) no servidor em 14/11/2026. Tudo abaixo é o design da planilha e pode mudar. A **transformação** do lobisomem, vista por todos os jogadores, está em teste num pacote à parte: veja [Como funciona o lobisomem](lobisomem.md).
+> **Em vigor na [v0.54.0](../versao-0540.md)** · O Lorde autorizado mantém os dons em forma humana, em qualquer estágio. Pode se transformar por até 10 minutos a cada 2 horas. Sedução e Reanimação poupam sangue. O Enxame dura 40 segundos e recarrega em 60. A bruxa só exibe a runa roxa durante o ritual. Veja também [os uivos e a forma da fera](lobisomem.md).
+
+As tabelas de novembro abaixo registram o desenho original. Para orientar jogadores, consulte primeiro as regras da versão atual.
 
 ## Como funciona
 1. A maldição é **separada da classe e da profissão**. Um Guardião pode ser Vampiro, Lobisomem ou Bruxo.
@@ -51,11 +53,11 @@ Três "maldições" (Vampiro, Lobisomem e Bruxo) que o personagem recebe por rol
 | Tenacidade | +25/50/100/150/200 de vigor máximo |
 
 - **Vem com a transformação (sem setar):** 100% resistência a doença e veneno, 25% a gelo, 25% a dano físico, 25% a dano de queda, respira na água, sente sobrenaturais, vigor regenera mais rápido; visão noturna, sedução para se alimentar, forma de morcego, dreno de 15 de vida por segundo, reanimar alvo por 60 s.
-- **Desvantagens:** 5 de dano por segundo sob o sol direto (seguro nadando ou na sombra); santuários dos Aedra cegam e não abençoam; regeneração de vida 100% mais lenta; comida e magia de cura não funcionam; 25% de fraqueza ao fogo.
+- **Desvantagens:** 5 de dano por segundo sob o sol direto (chuva, neve e interiores protegem. Nadar ou ficar sob um toldo não protege); santuários dos Aedra cegam e não abençoam; regeneração de vida 100% mais lenta; comida e magia de cura não funcionam; 25% de fraqueza ao fogo.
 
 ### Licantropia (mod Manbeast)
 
-A transformação sincronizada e o dano de prata (+50%) estão em [Como funciona o lobisomem](lobisomem.md). A progressão abaixo ainda é só design.
+A transformação sincronizada e o dano de prata (+50%) estão em [Como funciona o lobisomem](lobisomem.md). A tabela abaixo registra a proposta original de progressão.
 
 | Estágio | Vida e vigor extras | Dano desarmado | Na forma de besta |
 |---|---|---|---|
@@ -67,7 +69,7 @@ A transformação sincronizada e o dano de prata (+50%) estão em [Como funciona
 | Alfa | +250 | +30 | +300 armadura, 25% |
 
 - **Perks por estágio** (resumo): mais regeneração de vigor e vida, +25%/+50% de dano como lobisomem, +100 de vida e vigor na forma de besta, garras que sangram, +20% de velocidade, aprende Uivo do Terror e Uivo da Fúria, resiste 25% do dano abaixo de metade da vida, recarga do uivo −25% e depois −50%.
-- **Habilidades:** voltar à forma humana, Uivo da Caça (visão noturna e detectar vivos), Uivo do Terror (inimigos até nível 50/75 fogem por 30 s), Uivo da Fúria (+20% velocidade e +100% regeneração por 60 s), sentidos animais, 100% resistência a doença.
+- **Habilidades:** voltar à forma humana, Uivo da Caçada (detecta vida), Uivo do Terror (medo só em NPCs, redução de defesa em jogadores elegíveis), Uivo da Fúria (+20% velocidade e +100% regeneração por 60 s), sentidos animais, 100% resistência a doença.
 - **Desvantagens:** −50% de resistência a veneno; após 7 dias sem se transformar, a transformação é forçada.
 
 ### Bruxaria (mods Triumvirate, Mysticism e Vokrii)
@@ -90,13 +92,13 @@ A transformação sincronizada e o dano de prata (+50%) estão em [Como funciona
 Todas as vertentes têm Eldritch Blast, Balefire, Witch Bolt e Equilibrium.
 
 ## Perguntas comuns de jogadores
-- **Já posso virar vampiro, lobisomem ou bruxo?** Ainda não pelo sistema. É planejado.
+- **Já posso virar vampiro, lobisomem ou bruxo?** A concessão depende do Setor e do RP.
 - **Perco minha classe?** Pelo design, o nível de classe volta a 1 quando a maldição é setada.
 - **Posso ter duas maldições?** O design trata as três como caminhos separados; a planilha não prevê acumular.
 
 ## O que a Staff pode e não pode fazer
 - **Pelo design, vai poder:** setar o estágio inicial da maldição no painel e decidir morte permanente via RP.
-- **Hoje não pode:** setar maldições pelo sistema, porque ele ainda não existe.
+- A concessão de Lorde exige autorização individual do Setor.
 
 ## Quer o detalhe técnico?
 Veja a [referência da planilha](../../06-referencias/planilha-classes-efeitos-encantamentos.md).

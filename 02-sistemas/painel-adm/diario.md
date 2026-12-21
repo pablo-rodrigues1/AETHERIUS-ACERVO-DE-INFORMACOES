@@ -3,12 +3,18 @@ titulo: Diário de Painel administrativo
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-11-24
+atualizado: 2026-12-20
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Painel administrativo
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- M1 acrescenta dez peças de armadura e uma arma exclusivas da equipe no conjunto Senhor das Trevas e Baratheon. N1 afeta o nome apresentado no painel.
+- Próximo passo — Verificar nome após criação e morte permanente, catálogo da equipe e ausência das peças nas receitas.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-11-24 — Profissão e Sobrenatural sempre disponíveis no F7 (v0.47.0)
 

@@ -3,13 +3,19 @@ titulo: "Diário — Sistema Sobrenatural"
 tipo: "historico"
 status: "ativo"
 responsaveis: ["pablo-rodrigues1","kdu"]
-atualizado: 2026-12-01
+atualizado: 2026-12-20
 tags: ["sobrenatural","documentacao"]
 relacionados: ["README.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Diário — Sistema Sobrenatural
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- S1–S3 integrados com a migração 0017. O servidor governa vantagens, magias e formas. Codex e PDF atualizados conforme o [ADR-0085](../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md).
+- Próximo passo — Conferir ativação do Core e do sol, réplica do visual do Lorde e runa para dois observadores, inclusive um tardio.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-01 — Demanda de pelagens individuais
 

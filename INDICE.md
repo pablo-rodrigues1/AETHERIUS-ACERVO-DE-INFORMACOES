@@ -1,5 +1,8 @@
 # Índice do Acervo
 
+- [ADR-0085](03-decisoes/ADR-0085-sobrenatural-na-v0540.md) — Poderes, transformações e ritual na v0.54.0.
+- [Guia da v0.54.0](07-guia-da-staff/versao-0540.md) — O que conferir no servidor oficial.
+
 - [ADR-0084](03-decisoes/ADR-0084-graus-do-ferreiro-na-v0540.md) — Graus do catálogo confirmado para o Ferreiro.
 
 - [Governos R67](02-sistemas/governos/integracao-skymp-r67.md) — Guia de integração de Reis, Lordes, bancos, murais e estandartes.

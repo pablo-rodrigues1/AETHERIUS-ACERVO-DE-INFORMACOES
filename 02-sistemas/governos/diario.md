@@ -10,6 +10,12 @@ relacionados: []
 
 # Diário de Governos, Jarl e castelos
 
+## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
+
+- O fechamento da aba incorporada de Guildas mudou na interface compartilhada.
+- Próximo passo — Verificar a troca entre Guildas e Casas no ambiente que tenha os dois painéis.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
+
 ## 2026-12-20 — Reteste de Casas e Guarda no Servidor Local
 
 Passaram 54 casos de Casas, 42 de Guarda e 10 de integração, bancos e estandartes. A interface instalada foi conferida em Chromium, assim como a ponte de consulta de Casas em isolamento. Dois testes antigos de carroça ainda esperam o contrato anterior de montagem. A suíte atual do transporte passou. A abertura da versão corrente no Skyrim, o turno, a patrulha e o transporte com jogadores permanecem em validação física.

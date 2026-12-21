@@ -3,7 +3,7 @@ titulo: Diário do Lobisomem sincronizado
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-12-01
+atualizado: 2026-12-20
 tags: [diario, lobisomem]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- Painel e poder compartilham duração e recarga. A transformação voluntária confirmada reinicia as 72 h. O Terror reduz a defesa em combate entre jogadores. A Caçada detecta vida.
+- Próximo passo — Testar as duas vias, Masser, reconexão e a imunidade de licantropos nas duas formas.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-01 — Impacto da demanda de pelagens
 

@@ -3,7 +3,7 @@ titulo: Como funciona o lobisomem
 tipo: guia-staff
 status: rascunho
 responsaveis: [kdu]
-atualizado: 2026-11-16
+atualizado: 2026-12-20
 tags: [staff, sobrenatural, lobisomem]
 fonte_tecnica: [../../02-sistemas/lobisomem/README.md, ../../02-sistemas/sobrenatural/etapa-2-transformacao-forcada.md]
 relacionados: [../progresso.md]
@@ -11,7 +11,7 @@ relacionados: [../progresso.md]
 
 # Como funciona o lobisomem
 
-> Em teste: ainda não está no servidor oficial.
+> A [v0.54.0](../versao-0540.md) entrou no oficial em 20/12. A equipe ainda está testando em jogo.
 
 ## Em uma frase
 O jogador lobisomem pode virar uma fera grande, e todo mundo em volta vê a transformação acontecer.
@@ -29,7 +29,10 @@ O jogador lobisomem pode virar uma fera grande, e todo mundo em volta vê a tran
 ## Tabela rápida
 | Item | Valor | Observação |
 |---|---|---|
-| Duração da transformação | ~10 segundos | o jogador fica parado durante a animação |
+| Duração da animação | ~10 segundos | o jogador fica parado durante a animação |
+| Forma voluntária | Até 10 minutos a cada 2 horas | Painel e poder usam o mesmo prazo. Só quem se transforma por vontade própria pode voltar antes. |
+| Uivo da Caçada | Detecta vida | Desde Iniciado |
+| Uivo do Terror | Desde Ômega | Assusta apenas NPCs. Jogadores perdem 20% de armadura e resistência a dano por 10 segundos, sem acumular. Licantropos são imunes. |
 | Tamanho da fera | ~50% maior | |
 | Dano de prata na fera | +50% | armas e flechas de prata |
 | Nome mostrado | "Lobisomem" | só para quem está perto |
@@ -49,5 +52,5 @@ O jogador lobisomem pode virar uma fera grande, e todo mundo em volta vê a tran
 Veja [Lobisomem sincronizado](../../02-sistemas/lobisomem/README.md).
 
 
-## Transformação forçada (candidato no laboratório)
-Depois de 72 horas reais conectado sem transformar, o lobisomem precisa se transformar à noite, entre 20h e 5h do jogo. Se completar as horas de dia, espera a próxima noite conectado. O alvo recebe dois avisos, coração, tremor e vermelho na própria tela; após 20 segundos começa a animação normal, vista por quem está perto. Sair, morrer ou perder a maldição interrompe o aviso. Uma transformação real zera as horas; tempo desconectado não conta. Ainda precisa de revisão e teste no jogo. [Detalhes técnicos e roteiro](../../02-sistemas/sobrenatural/etapa-2-transformacao-forcada.md).
+## Transformação forçada
+Depois de 72 horas reais conectado sem transformar, o lobisomem precisa se transformar à noite, entre 20h e 5h do jogo. Se completar as horas de dia, espera a próxima noite conectado. O alvo recebe dois avisos, coração, tremor e vermelho na própria tela; após 20 segundos começa a animação normal, vista por quem está perto. Sair, morrer ou perder a maldição interrompe o aviso. A forma voluntária confirmada reinicia a contagem. O tempo desconectado não conta. A obrigação de cada noite cheia de Masser permanece. Ainda precisa de revisão e teste no jogo. [Detalhes técnicos e roteiro](../../02-sistemas/sobrenatural/etapa-2-transformacao-forcada.md).

@@ -3,13 +3,15 @@ titulo: "Sistema Sobrenatural — como funciona"
 tipo: "referencia"
 status: "ativo"
 responsaveis: ["pablo-rodrigues1","kdu"]
-atualizado: 2026-11-21
+atualizado: 2026-12-20
 tags: ["sobrenatural","documentacao"]
 relacionados: ["README.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistema Sobrenatural — como funciona
+
+> Histórico de novembro. Para as regras da v0.54.0, consulte o [ADR-0085](../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md). Sedução e Reanimação não consomem sangue. Painel e poder compartilham a recarga de cada forma.
 
 Documento técnico e conceitual da **Entrega_Sobrenatural_21_11**. Descreve a base do sistema e as funcionalidades **validadas em jogo** (teste de 19/11/2026). As demais funcionalidades presentes no código ainda não foram validadas e estão documentadas fora desta entrega, no laboratório e no Acervo.
 

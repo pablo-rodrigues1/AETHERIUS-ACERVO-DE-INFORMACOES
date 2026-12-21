@@ -3,7 +3,7 @@ titulo: Diário da Sincronização de NPCs
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-12-06
+atualizado: 2026-12-20
 tags: [diario, npc]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- T2 interrompe o retorno com golpe admitido. C1 ignora atores descarregados e protege a reserva da sala vazia. A falha de montaria não comprova a causa da queda de Hjaalmarch.
+- Próximo passo — Repetir o trajeto perto de Ustengrav e acompanhar dez ciclos de retorno com dois jogadores.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-06, impacto do Combat Sync NG (pablo-rodrigues1 / Claude)
 

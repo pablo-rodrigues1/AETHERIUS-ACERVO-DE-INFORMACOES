@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- B3 publicado. O Elixir confirmado restaura os olhos alterados pela Lua até novo consumo. Usos e penalidades da Lua persistem. Ressaca visível em P durante a Debilidade, sem duplicar atributos.
+- Próximo passo — Conferir reconexão após purificação, nova dose e retirada do marcador no fim do prazo.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
+
 ## 2026-12-20 — Elixir e Ressaca da Lua
 - Após confirmar o consumo do Elixir de Purificação, o servidor devolve o olho anterior. A próxima Lua pode alterar os olhos novamente.
 - A Ressaca da Lua aparece em Efeitos Ativos em P durante a janela definida pelo servidor. Se houver Debilidade ao mesmo tempo, a penalidade maior continua prevalecendo. O marcador é visual.

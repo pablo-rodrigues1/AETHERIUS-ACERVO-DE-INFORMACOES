@@ -3,7 +3,7 @@ titulo: Artesãos e Refino
 tipo: guia-staff
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-11-29
+atualizado: 2026-12-20
 tags: [staff, profissoes, artesaos, ferreiro, curtidor, cozinheiro, artifice, alfaiate, refino]
 fonte_tecnica: [../../02-sistemas/profissoes/artesanato.md, ../../02-sistemas/profissoes/refino-e-encantamento.md]
 relacionados: [README.md, como-funcionam-as-profissoes.md, coletores.md, ../itens/manutencao-de-equipamentos.md]
@@ -81,7 +81,7 @@ A lista completa do que cada profissão fabrica, por grau, com o que cada receit
 Veja [Sistema de Artesanato](../../02-sistemas/profissoes/artesanato.md) e [Refino e Encantamento](../../02-sistemas/profissoes/refino-e-encantamento.md).
 
 
-## Forja e comida na candidata v0.54.0
+## Forja e comida na v0.54.0
 
 O Novato trabalha com ferro. O Aprendiz passa a trabalhar com ferro reforçado. O Adepto libera aço e prata. O Especialista libera aço em placas e peças culturais, entre elas as Élficas e Falmer. Receitas de facção dependem de vínculo e aguardam liberação. Mestre segue bloqueado.
 

@@ -11,7 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
-**20/12 — Rodada v0.54.0.** Corrigidos em cópia de teste os graus da forja, a digitação nas bancadas, os cartões de comida e a apresentação dos efeitos da Lua. Aceite em jogo pendente. [Bancadas](estacao-artesaos/diario.md) · [Alquimia](alquimia/diario.md)
+**20/12 — [v0.54.0 implantada](gameplay-core/README.md#versão-0540).** [Sobrenatural](sobrenatural/README.md), criação, inventário, coleta, forja, Lua, movimento, retorno de inimigos e perfis gráficos. [Roteiro da Staff](../07-guia-da-staff/versao-0540.md).
 
 **20/12 — Reteste no Servidor Local.** As suítes atuais de [Casas e Guarda](governos/diario.md) passaram em isolamento. [Profissões](profissoes/diario.md) compilou em cópia de teste e aguarda ativação no servidor. As ações físicas seguem em validação no Skyrim.
 
@@ -95,31 +95,32 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 
 | Sistema | Fase | Responsável | Repositório | Última atualização |
 |---|---|---|---|---|
-| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore); `enemy-system` na camada local `Servidor_Local/camadas/inimigos`, patches sobre `aetherius-server` base `149c377`; Update de Classes com Entrega Final 1.0.1 aprovada; Inimigos 2.2 com Entrega Final pronta; validação final com vários jogadores prevista no servidor oficial | 2026-12-15 |
-| [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore). Reteste local isolado, ativação pendente | 2026-12-20 |
-| [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista); versão corrigida na Entrega Final `ENTREGA_Alquimia_2026-12-13` (revisão 2, patches sobre o oficial) | 2026-12-14 |
-| [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | Bancadas V3 na `main` do GameplayCore, com integração no host e aceite em jogo pendentes | 2026-12-12 |
+| [Launcher](launcher/README.md) | em-teste | Sol | [Launcher](https://github.com/AetheriusRP/aetherius-launcher) · limpeza automática pendente | 2026-12-20 |
+| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [GameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) · v0.54.0 implantada, testes em jogo abertos | 2026-12-20 |
+| [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) · B2 e B3 publicados, reteste da interface local em separado | 2026-12-20 |
+| [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista) · B3 publicado, testar a Lua e o Elixir | 2026-12-20 |
+| [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | B3 publicado, conferir graus e foco em jogo | 2026-12-20 |
 | [Conjuração](gameplay-core/conjuracao.md) | em-teste | Melekyy | Documentação no acervo; código/pacote locais; oficial pendente | 2026-11-15 |
-| [UI Core](ui-core/README.md) | em-teste | mercurius17, pablo-rodrigues1 | [pablo-rodrigues1/AetheriusUI_Core](https://github.com/pablo-rodrigues1/AetheriusUI_Core) — CEF do Skyrim Platform, sem Meridian/Prisma (ADR-0037) | 2026-11-26 |
-| [AetheriusUI Northstar](northstar/README.md) | em-teste | pablo-rodrigues1 | [pablo-rodrigues1/AetheriusUI_Northstar](https://github.com/pablo-rodrigues1/AetheriusUI_Northstar) (ainda não publicado) — Norden UI, nativo-primeiro, mod único; só no ambiente local de teste | 2026-11-29 |
-| [Sobrenatural (Maldições)](sobrenatural/README.md) | em-teste | pablo-rodrigues1, kdu | Entrega_Sobrenatural_21_11 e correções de 25/11 pendem de integração/testes oficiais; [pelagens individuais](sobrenatural/demanda-pelagens-lobisomem.md) especificadas em 01/12, ainda sem código | 2026-12-01 |
-| [Lobisomem sincronizado](lobisomem/README.md) | em-teste | kdu | pacote separado (patches sobre aetherius-server v0.38) | 2026-11-14 |
+| [UI Core](ui-core/README.md) | em-teste | mercurius17, pablo-rodrigues1 | [pablo-rodrigues1/AetheriusUI_Core](https://github.com/pablo-rodrigues1/AetheriusUI_Core) · N1 e B1–B4 distribuídos, validar entrada e foco | 2026-12-20 |
+| [AetheriusUI Northstar](northstar/README.md) | em-teste | pablo-rodrigues1 | [Northstar](https://github.com/pablo-rodrigues1/AetheriusUI_Northstar) · 1.1.6 distribuída na v0.54.0 | 2026-12-20 |
+| [Sobrenatural (Maldições)](sobrenatural/README.md) | em-teste | pablo-rodrigues1, kdu | [Sobrenatural](https://github.com/pablo-rodrigues1/Aetherius_Sobrenatural) · S1–S3 na v0.54.0, homologação pendente. [Pelagens](sobrenatural/demanda-pelagens-lobisomem.md) em frente separada | 2026-12-20 |
+| [Lobisomem sincronizado](lobisomem/README.md) | em-teste | kdu | Servidor e cliente v0.54.0 · validar transformações e uivos | 2026-12-20 |
 | [Olhar sincronizado](olhar-sincronizado/README.md) | em-teste | kdu | kit de teste local (gamemode/olhar-service.js) | 2026-12-01 |
-| [Montaria sincronizada (cavalos)](montaria/README.md) | em-desenvolvimento | kdu, mercurius17, pablo-rodrigues1 | pacote separado (patch C++ + gamemode sobre aetherius-server v0.38); auditoria 12/12 bloqueou a integração, correção em andamento | 2026-12-12 |
+| [Montaria sincronizada (cavalos)](montaria/README.md) | em-desenvolvimento | kdu, mercurius17, pablo-rodrigues1 | B4 e C1 distribuídos, ativação da montaria a confirmar | 2026-12-20 |
 | [Ocarina (só música)](ocarina/README.md) | em-teste | kdu | pacote separado (mod + patch sobre aetherius-server v0.38) | 2026-11-14 |
 | [Sons nas telas](sons-das-telas/README.md) | em-teste | kdu | pacote separado (patch sobre aetherius-client v0.38) | 2026-11-20 |
 | [Túnica do Herói](tunica-do-heroi/README.md) | em-teste | kdu | pacote separado (mod com plugin próprio) | 2026-11-14 |
 | [Física de cabelos e capas](fisica-de-cabelos-e-capas/README.md) | em-teste | kdu | pacote separado (dois mods sem plugin) + Estúdio de Cabelos v2.6 | 2026-11-28 |
-| [Sincronização de NPCs](sincronizacao-de-npcs/README.md) | em-desenvolvimento | kdu | aetherius-client / aetherius-server | 2026-11-14 |
-| [Loja e apoiadores](loja/README.md) | em-desenvolvimento | A confirmar | [aetherius-loja](https://github.com/eksmurf/aetherius-loja) | 2026-11-14 |
+| [Sincronização de NPCs](sincronizacao-de-npcs/README.md) | em-desenvolvimento | kdu | Servidor e cliente v0.54.0 · retorno T2 e C1, queda em investigação | 2026-12-20 |
+| [Loja e apoiadores](loja/README.md) | em-desenvolvimento | A confirmar | [aetherius-loja](https://github.com/eksmurf/aetherius-loja) · B2 publicado para o saldo de Diademas | 2026-12-20 |
 | [Residências e IPTU](residencias/README.md) | em-desenvolvimento | A confirmar | [aetherius-residencias](https://github.com/eksmurf/aetherius-residencias) | 2026-11-14 |
-| [Painel administrativo](painel-adm/README.md) | em-teste | A confirmar | [painel-oficial](https://github.com/eksmurf/painel-oficial) | 2026-11-14 |
+| [Painel administrativo](painel-adm/README.md) | em-teste | A confirmar | [painel-oficial](https://github.com/eksmurf/painel-oficial) · M1 publicado, validar os itens da equipe | 2026-12-20 |
 | [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl). Reteste de Casas e Guarda no local | 2026-12-20 |
 | [Guerras de Reinos e Lordes](guerras/README.md) | planejado | Mercurius (Hermaeus Mora), autoria do regulamento | Regulamento de RP e especificação no Acervo. Declaração e mapa por Hold identificados em `sky-houses`. | 2026-12-07 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | em-desenvolvimento | koy (planejamento), Melekyy e kdu (laboratório) | R62 privada: costas e varões corrigidos; visual em jogo e dois clientes pendentes | 2026-12-13 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |
-| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | Entrega pública 17/12 pronta (14 guildas, tributos por região, carroça dos Ladrões); 300 testes; integração pública e dois humanos pendentes | 2026-12-17 |
-| [Sincronização de Combate NG](combate-sync-ng/README.md) | em-desenvolvimento | pablo-rodrigues1 | Local (sem repositório); entrega em pasta autossuficiente com duas entregas (C1–C8; C9/C10 cumulativa), patches sobre os oficiais (ADR-0058) | 2026-12-06 |
+| [Guildas (SkyGuilds)](guildas/README.md) | em-desenvolvimento | Melekyy, kdu | B4 publicado para a aba, sem atestar a integração do pacote completo de Guildas | 2026-12-20 |
+| [Sincronização de Combate NG](combate-sync-ng/README.md) | em-desenvolvimento | pablo-rodrigues1 | B4.2 e Terror integrados, testar vigor e defesa | 2026-12-20 |
 | [Sincronização IED](sincronizacao-ied/README.md) | em-desenvolvimento (bloqueado) | pablo-rodrigues1 | Investigação local; recursos nativos compatíveis ausentes, sem DLL adaptada | 2026-12-08 |
 
 Conciliação documental de feitiços concluída em 14/11/2026: 164 registros na planilha e nas fichas; [divergências dos JSONs](gameplay-core/feiticos-por-classe.md) permanecem pendentes de implementação. GameplayCore continua em desenvolvimento; ver [diário](gameplay-core/diario.md).

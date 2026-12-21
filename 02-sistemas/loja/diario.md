@@ -3,7 +3,7 @@ titulo: Diário de Loja e apoiadores
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-11-14
+atualizado: 2026-12-20
 tags: [aetherius]
 relacionados: []
 ---
@@ -13,6 +13,12 @@ relacionados: []
 ## Resumo
 
 Histórico documental de Loja e apoiadores, com a base de integração e o próximo passo.
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- O saldo de Diademas é consultado na ativação e atualizado com a mochila aberta. Respostas antigas são descartadas. Nenhuma mudança no valor da moeda.
+- Próximo passo — Conferir saldo ao entrar, reabrir a mochila e trocar de personagem.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-11-14
 

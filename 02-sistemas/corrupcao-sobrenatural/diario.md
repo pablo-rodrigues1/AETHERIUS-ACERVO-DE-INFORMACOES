@@ -3,7 +3,7 @@ titulo: Diário da Corrupção Sobrenatural
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-12
+atualizado: 2026-12-20
 tags: [diario, corrupcao-sobrenatural, essencia-da-vida]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
+
+- O Eclipse do Sangue continua suspendendo a exposição solar. A runa visual do Véu acompanha apenas o ritual.
+- Próximo passo — Conferir a saída do Eclipse sem dano solar duplicado e a interrupção do ritual.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-13 — Entrega liberada para integração
 - O projeto confirmou a permissão do áudio do uivo, e o ícone foi aprovado.

@@ -3,7 +3,7 @@ titulo: Diário do Sistema de Doenças
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, pablo-rodrigues1]
-atualizado: 2026-12-12
+atualizado: 2026-12-20
 tags: [diario, doencas]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
+
+- A transformação temporária da Lua Psicodélica não concede maldição. A purificação dos olhos não altera a condição sobrenatural.
+- Próximo passo — Conferir que a troca visual não muda a condição usada pelo contágio.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-12 (entrega 2.0.0) (pablo-rodrigues1 / Claude Opus 5.5 + GPT-6.3 Astra)
 - **Feito:** entrega final 2.0.0 montada, com:

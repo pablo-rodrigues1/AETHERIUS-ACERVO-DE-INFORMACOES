@@ -3,7 +3,7 @@ titulo: Diário da Sincronização de Combate NG
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-06
+atualizado: 2026-12-20
 tags: [diario, combate]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- O Terror aplica fator 0,8 à armadura e à resistência a dano por 10 s no cálculo do servidor. B4.2 cobra vigor de parkour por evento aceito, com limitação se o cliente omitir a manobra.
+- Próximo passo — Medir a defesa antes, durante e depois do uivo e o vigor em primeira e terceira pessoa.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-06 (pablo-rodrigues1 / Claude, com agentes GPT-Sol 6.2, Gemini Neon e Claude Opus)
 - **Feito:** investigação revisada contra o código oficial. Entrega 1 (C1–C8) implementada, revisada (23 problemas corrigidos) e compilada em Release com VS 2022 (`MpClientPlugin.dll`, `scam_native.node`, bundle do cliente); testes unitários SyncNG com 209 asserções em 17 casos aprovados. Entrega 2 cumulativa: C9 (combo determinístico) implementado e revisado (15 problemas corrigidos); C10 (AMR e deslize do TDM) implementado, com a revisão em andamento.

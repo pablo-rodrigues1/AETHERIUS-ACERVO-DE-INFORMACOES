@@ -3,13 +3,15 @@ titulo: "Decisões (ADRs)"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-12
+atualizado: 2026-12-20
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Decisões (ADRs)
+
+- [ADR-0085](ADR-0085-sobrenatural-na-v0540.md) — Sobrenatural na v0.54.0.
 
 - [ADR-0076](ADR-0076-alquimia-autoridade-do-servidor-e-padroes.md) — Alquimia: servidor decide os resultados, Hearthbrew opcional sem vantagem, Lua independente e vigor por movimento desligado, aceito em 13/12/2026.
 

@@ -14,6 +14,12 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
 
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- Raiz de Nirn silvestre comum incluída na coleta de ervas, com bolsa, alcance, reserva e entrega validados. As variantes carmesim, brilho e toco ficam fora. Itens soltos seguem bloqueados. As quatro peças de Dettlaff saíram das receitas.
+- Próximo passo — Conferir uma única recompensa por coleta e a ausência das peças exclusivas na fabricação.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
+
 ## 2026-12-20 — Correções da rodada v0.54.0
 - O diretor confirmou os graus do catálogo do Ferreiro. Aço e prata começam no Adepto. Aço em placas e famílias Élficas e Falmer começam no Especialista. O Mestre segue bloqueado.
 - O servidor verifica também o registro do equipamento antes de publicar e autorizar a receita. Peças de facção aguardam vínculo aprovado. Ébano e a manopla isolada de Escamado deixam o catálogo efetivo.

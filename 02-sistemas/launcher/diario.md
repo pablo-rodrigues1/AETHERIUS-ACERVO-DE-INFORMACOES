@@ -3,7 +3,7 @@ titulo: Diário do Launcher Aetherius Roleplay
 tipo: historico
 status: ativo
 responsaveis: [Sol]
-atualizado: 2026-12-07
+atualizado: 2026-12-20
 tags: [diario]
 relacionados: [README.md]
 ---
@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 
 Registro cronológico do desenvolvimento.
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- G1 distribuído com os dois perfis. A transição de J6 aceita 14 hashes antigos. L1 §10 especifica a retirada de resíduos. L2 documenta problemas de foco da janela, sem publicar alteração do launcher.
+- Próximo passo — Implementar limpeza reversível, testar atualização interrompida e retirar a permissão temporária antes da próxima versão.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-07 (Sol) — Tela de abertura do Skyrim
 

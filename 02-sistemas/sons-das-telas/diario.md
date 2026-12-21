@@ -3,7 +3,7 @@ titulo: Diário dos Sons nas telas
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-11-20
+atualizado: 2026-12-20
 tags: [diario, ui, som]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico, do mais recente para o mais antigo.
+
+## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
+
+- B1 filtra o som dos avisos de nível e perícia durante a entrada. B4 usa o som da própria animação da trompa.
+- Próximo passo — Confirmar um único toque e retorno dos avisos depois da entrada.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-11-20, noite (kdu / Claude Opus 5.5)
 - **Pedido:** o kdu pediu que todos os menus exclusivos do Aetherius tivessem som em tudo, cliques e o resto.

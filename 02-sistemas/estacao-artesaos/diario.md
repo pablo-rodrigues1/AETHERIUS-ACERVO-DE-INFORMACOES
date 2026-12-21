@@ -10,6 +10,12 @@ relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v
 
 # Diário da Estação de Trabalho dos Artesãos
 
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- B3 publicado conforme o [ADR-0084](../../03-decisoes/ADR-0084-graus-do-ferreiro-na-v0540.md). Aço e prata no Adepto. Aço em placas, Élfico e Falmer no Especialista. Mestre bloqueado. A digitação suspende atalhos globais.
+- Próximo passo — Comparar os catálogos e a autorização de fabricação por grau e testar os campos de texto.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
+
 ## 2026-12-20 — Correções da rodada v0.54.0
 - O diretor confirmou os graus do catálogo do Ferreiro. Aço e prata começam no Adepto. Aço em placas e famílias Élficas e Falmer começam no Especialista. O Mestre segue bloqueado.
 - O servidor verifica também o registro do equipamento antes de publicar e autorizar a receita. Peças de facção aguardam vínculo aprovado. Ébano e a manopla isolada de Escamado deixam o catálogo efetivo.

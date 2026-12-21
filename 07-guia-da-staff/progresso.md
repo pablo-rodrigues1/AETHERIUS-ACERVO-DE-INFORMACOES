@@ -10,7 +10,7 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
-**20/12 — Ajustes em teste.** Na forja, Aço e Prata liberam no Adepto. Os campos das bancadas passam a capturar as teclas durante a digitação. No inventário, o cartão mostra quanto de fome a comida tira e se tem bônus com duração. A Ressaca aparece em P, e o Elixir de Purificação devolve a cor anterior dos olhos. Falta conferir dentro do jogo. [Artesãos](profissoes/artesaos-e-refino.md) · [Alquimia](profissoes/alquimia.md)
+**20/12 — [Versão 0.54.0 no servidor oficial](versao-0540.md).** A equipe já pode conferir as transformações, o nome escolhido na criação, os itens, as bancadas e a câmera.
 
 **20/12 — Reteste de Casas, Guarda e Profissões.** O painel de Casas e os controles da Guarda abriram no teste de navegador. As ações de turno, patrulha e transporte ainda precisam de conferência no Skyrim. A tela de Profissões está instalada e a ativação do sistema no servidor de teste está pendente. [Casas](../02-sistemas/governos/diario.md) · [Profissões](../02-sistemas/profissoes/diario.md)
 
@@ -82,7 +82,7 @@ relacionados: [../02-sistemas/README.md]
 
 **30/11 — Novas guildas, portais e roubo (kdu):** duas guildas novas no painel: **Vigilantes de Stendarr** (líder: Guardião, sede no Salão dos Vigilantes) e **Dawnguard** (líder: Comandante, sede no Forte Dawnguard), com membros, portas e baús como os Alquimistas. A **Irmandade Sombria** ganha portais: dentro de cada santuário, o membro aperta E e escolhe uma das nove capitais; na chegada, o mesmo lugar leva de volta ao santuário. No **roubo com mãos erguidas**, o item roubado agora fica marcado como roubado no servidor, mesmo se for trocado ou guardado em baú; a mãozinha vermelha no inventário ainda depende do time da interface. Nada disso está no servidor ainda. O código está pronto e testado fora do jogo, mas **ainda não está no servidor**: falta o teste em jogo.
 Onde está cada sistema do Aetherius. Atualizado pelas IAs dos devs a cada envio (REGRAS 11.4).
-Última revisão: **14/11/2026**, feita a partir do código do servidor (`aetherius-server`). Ela mostra o que existe no código. Se cada sistema está ligado no servidor oficial não foi verificado.
+Revisão inicial: **14/11/2026**, feita a partir do código do servidor (`aetherius-server`). Ela mostra o que existe no código. Se cada sistema está ligado no servidor oficial não foi verificado.
 Conjuração revisada em **15/11/2026** no privado; a integração oficial permanece pendente.
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
@@ -90,7 +90,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 **Visão geral:** ✅ 3 · 🟢 7 · 🟡 24 · 📝 4 · ⚪ 1 · ⛔ 1
 
 ## 🎯 Em foco agora
-- **Classes e Leveling:** integrar `ENTREGA_UpdateClasses_2026-12-13` no oficial, validar com vários jogadores no servidor oficial e seguir a ligação do XP por abate.
+- Conferir a [v0.54.0](versao-0540.md) nos dois perfis e registrar quedas na entrada e perto de Ustengrav.
 - **Profissões:** nova interface; depois, testes dentro do jogo.
 - **Bancadas dos artesãos:** arrumar as quatro bancadas (Artífice, Cozinheiro, Alfaiate, Curtidor) depois do teste reprovado.
 
@@ -100,7 +100,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 |---|---|---|---|
 | [Doenças](doencas.md) | 🟢 Quase pronto | Versão 2.0.0 pronta; instalar no servidor oficial. | 12/12/2026 |
 | [Equipamentos visíveis entre jogadores (IED)](../02-sistemas/sincronizacao-ied/README.md) | ⛔ Travado | Obter as bibliotecas necessárias para recompilar o mod. | 08/12/2026 |
-| Launcher do servidor | 🟢 | Testar o login e a instalação com o ambiente oficial. | 07/12/2026 |
+| Launcher do servidor | 🟢 | Testar atualização e proteção de arquivos pessoais. | 20/12/2026 |
 | Integração Launcher + Mod Organizer 2 | ✅ | — | 11/09/2026 |
 | Sincronização de mods cliente × servidor | ✅ | — | 11/09/2026 |
 
@@ -109,44 +109,44 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 | # | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|---|
-| 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir a base do F7 e homologar o registro de compras | 14/11/2026 |
-| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Validar inimigos 2.2 no oficial com 1, 5 e 10 jogadores; integrar `ENTREGA_UpdateClasses_2026-12-13` e validar com 2 a 3 jogadores no oficial; alinhar feitiços, XP por abate e conjuração | 15/12/2026 |
-| 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Interface nova no servidor de teste: bancadas com o menu do Skyrim, Artífice com ferramentas, ataduras do Alfaiate e 107 plantas no Herbalista. Ferreiro e Minerador testados em jogo; falta testar o resto | 29/11/2026 |
-| 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | Testar as quatro bancadas no jogo antes da liberação no servidor oficial. | 12/12/2026 |
+| 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir nome e equipamentos da equipe. | 20/12/2026 |
+| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Testar nome, parkour e retorno dos inimigos. | 20/12/2026 |
+| 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Conferir a coleta de Raiz de Nirn com bolsa. | 20/12/2026 |
+| 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | Testar graus da forja e digitação nas bancadas. | 20/12/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |
 | 5 | Durabilidade de equipamentos | 🟡 | Funciona via `/manutencao`; falta aba na interface e teste em jogo | 14/11/2026 |
 | 6 | Trade | 📝 | Estacionado: só o convite existe; falta a troca de itens/ouro | 14/11/2026 |
 | 7 | [Apoiadores](economia/loja-e-diademas.md) | 🟡 | Loja e benefícios no código; falta ativar e testar | 14/11/2026 |
 | 8 | Sobrevivência | ✅ | — | 14/11/2026 |
-| 9 | Morte e Respawn | 🟢 | Pronto e testado no código; confirmar no oficial | 14/11/2026 |
+| 9 | Morte e Respawn | 🟢 | Verificar o cursor após a morte permanente. | 20/12/2026 |
 | 10 | [Residências e IPTU](../02-sistemas/residencias/README.md) | 🟡 | Homologar acesso, venda e recolhimento do IPTU | 14/11/2026 |
 | 11 | [Aluguel de quartos](../02-sistemas/expansao-dos-paineis/comercios-e-quartos.md) | 📝 | Definir o contrato de aluguel e a recuperação dos bens | 14/11/2026 |
 | 12 | Painel de informações | 🟡 | Painel do jogador no código; falta homologar | 14/11/2026 |
-| 13 | [Loja de Diademas](../02-sistemas/loja/README.md) | 🟡 | Conferir a carteira e o vínculo do personagem na Loja 0.7.0 | 14/11/2026 |
+| 13 | [Loja de Diademas](../02-sistemas/loja/README.md) | 🟡 | Conferir o saldo ao abrir a mochila. | 20/12/2026 |
 
 ## Em desenvolvimento fora da lista oficial
 
 | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|
-| Lobisomem sincronizado | 🟢 | Visto em jogo, com grito, coração e tela vermelha; falta teste com 2 jogadores e aplicar no oficial | 14/11/2026 |
-| [Alquimia](profissoes/alquimia.md) | 🟡 | Pacote final pronto e revisado; falta testar dentro do jogo e instalar no oficial | 14/12/2026 |
-| [Corrupção Sobrenatural](sobrenatural/essencia-e-corrupcao.md) | 🟡 | Entrega Final 1.0.0 pronta (junto com Doenças 2.0.0); falta testar com dois jogadores e instalar no oficial | 13/12/2026 |
-| [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Pelagens individuais foram especificadas; falta desenvolver e testar com dois jogadores | 01/12/2026 |
+| Lobisomem sincronizado | 🟢 | Conferir recarga comum e imunidade ao Terror. | 20/12/2026 |
+| [Alquimia](profissoes/alquimia.md) | 🟡 | Testar olhos e Ressaca em P após usar o Elixir. | 20/12/2026 |
+| [Corrupção Sobrenatural](sobrenatural/essencia-e-corrupcao.md) | 🟡 | Testar a proteção solar durante o Eclipse. | 20/12/2026 |
+| [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Conferir o Lorde em forma humana e a runa do ritual. | 20/12/2026 |
 | [Olhar dos jogadores (head tracking)](perguntas-frequentes/olhar-dos-jogadores.md) | 🟡 | Feito no servidor de teste: todo mundo vê para onde cada um olha (câmera, pessoas e até o vazio), sem encarar quem chega perto. Corrigido em 17/11: o boneco girava o corpo inteiro em vez de só a cabeça. Corrigido em 01/12: quem estava olhando para algo podia ficar congelado para os outros (em Whiterun, por exemplo); a DLL e o script novos vão juntos. Falta teste com 2 jogadores | 01/12/2026 |
-| [Cavalos (montaria)](perguntas-frequentes/cavalos.md) | 🟡 | A revisão de 12/12 achou falhas: os itens do alforje somem se o cavalo morrer, outro jogador pode tomar o cavalo e a compra pode perder ouro. Corrigido no servidor de teste em 12/12 (alforje seguro, cavalo travado com quem monta, compra sem perder ouro); falta instalar os mods e testar com 2 jogadores | 12/12/2026 |
+| [Cavalos (montaria)](perguntas-frequentes/cavalos.md) | 🟡 | Verificar se o movimento volta ao fechar o estábulo. | 20/12/2026 |
 | [Ocarina (só música)](../02-sistemas/ocarina/README.md) | 🟡 | Item novo: tocar notas e músicas da Zelda, sem poderes; falta testar em jogo | 14/11/2026 |
 | [Sons nas telas](../02-sistemas/sons-das-telas/README.md) | 🟡 | Todas as nossas telas fazem barulho, só com sons do próprio Skyrim: clique, fechar, abas, moedas na compra, folhear páginas, pegar e soltar itens no baú e no refino, barras e atalhos de teclado. A criação de personagem precisa da DLL nova; falta ouvir em jogo | 20/11/2026 |
 | [Túnica do Herói](../02-sistemas/tunica-do-heroi/README.md) | 🟡 | Roupas para o alfaiate, gorro mostrando o cabelo; falta testar e colar as receitas | 14/11/2026 |
 | [Física de cabelos e capas](../02-sistemas/fisica-de-cabelos-e-capas/README.md) | 🟡 | Cabelo comprido com mechas e capas balançando; 910 cabelos prontos. Atualizado em 25/11: cabelo não gruda mais no pescoço e a franja é firme (pacote refeito). Estúdio de Cabelos v2.4: programa para criar cabelos exclusivos do servidor (corta, faz camadas, põe coroas, mostra as mechas balançando e gera o mod); agora dá para escolher quais partes balançam (por exemplo, franja parada e rabo balançando), lê os mods do Aetherius para editar cabelos que a gente já fez, e o mascote Mudzin faz o cabelo sozinho (e dá para pular as falas dele). Estúdio v2.5 (27/11): corrigido o que a YuYu achou — camadas de cabelos antigos que não se juntavam (e o aviso errado de "cabelo curto"), o olhinho estranho do Mudzin e a tesoura que ignorava cliques com o boneco andando. Estúdio v2.6 (28/11): dá para mudar a cor dos acessórios (coroa dourada, tiara prateada, vermelha...); exportar com nome repetido agora pergunta se substitui ou cria outro (era por isso que alguns cabelos sumiam); os cabelos agora servem para humanos, elfos e orcs (antes só humanos), com opção para Khajiit e Argoniano; o Mudzin respeita melhor o que você pede (cacheado, longo, acessório). Falta ver em jogo | 28/11/2026 |
-| [Interface nova (Northstar)](perguntas-frequentes/interface-northstar.md) | 🟡 | No servidor de teste: inventário e magia abrem na hora, mapa com Domínio/Guerra/Corrupção, ficha com a classe. Falta testar as bancadas das outras profissões e levar ao servidor oficial | 29/11/2026 |
-| NPCs travando (IA quebrada) | 🟡 | Investigando: falta reproduzir com o kit de teste que registra a causa | 14/11/2026 |
+| [Interface nova (Northstar)](perguntas-frequentes/interface-northstar.md) | 🟡 | Trocar de personagem e conferir os atalhos da roda. | 20/12/2026 |
+| NPCs travando (IA quebrada) | 🟡 | Atacar durante o retorno e conferir a reação. | 20/12/2026 |
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
-| [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 | Revisar e testar em jogo os poderes e sons da forma de Lorde Vampiro | 20/11/2026 |
+| [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 Em andamento | Testar o sol, a compulsão e os uivos. | 20/12/2026 |
 | [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | R67 ativa no privado. Nove capitais e 34 localidades conferidas. Homologação em jogo no público pendente. | 14/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 🟡 | R62 privada: costas e varões corrigidos; visual em jogo e dois clientes pendentes | 13/12/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
-| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟢 | Pacote pronto para o oficial; falta o dev instalar e testar com dois jogadores | 17/12/2026 |
-| [Combate sincronizado](combate-sincronizado.md) | 🟡 | Pronto para teste: ligar no servidor aos poucos, começando pela primeira entrega | 06/12/2026 |
+| [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟢 | Conferir o fechamento da aba e o aviso de apresentação. | 20/12/2026 |
+| [Combate sincronizado](combate-sincronizado.md) | 🟡 | Medir o vigor em manobras de parkour. | 20/12/2026 |
 | [Conjuração — Melekyy](classes/conjuracao.md) | 🟡 | Obter a base completa e testar a integração com dois jogadores no oficial | 15/11/2026 |
 | [Guerras de Reinos e Lordes](regras-de-roleplay/guerras.md) | 📝 | Regulamento publicado. Confirmar as decisões em aberto antes de automatizar. | 07/12/2026 |
 
@@ -154,6 +154,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **20/12/2026** · [v0.54.0 implantada](versao-0540.md). O painel e o poder compartilham a recarga das formas. A Purificação restaura os olhos e a Ressaca aparece no menu P.
 - **17/12/2026:** Guildas: pacote pronto para o servidor oficial, com passo a passo para o dev. Tributos por região (o líder vê quem está em débito), aviso da carroça de tributos para os Ladrões, portas destrancadas abertas a todos e tudo por E nos objetos. [Guildas](regras-de-roleplay/guildas.md)
 - **15/12/2026:** GameplayCore 2.2 pronto para o oficial. Os inimigos agora têm classes, como num MMORPG: tanques, atacantes, arqueiros, assassinos, curandeiros, magos, guerreiros-magos, necromantes e invocadores. Necromantes e invocadores chamam ajudantes, que não dão XP nem saque. Masmorras grandes têm mais inimigos e as pequenas no máximo 8. Os Sacerdotes Dragão usam suas máscaras e têm 5% de chance de deixá-las cair. O Miraak virou o primeiro inimigo Divino, com 1 milhão de vida. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **14/12/2026:** GameplayCore 2.1 pronto para o oficial. Cada Sacerdote Dragão famoso agora mora na sua masmorra e aparece com título, como "Ahzidal, o Imperador do Fogo". Também foram corrigidos os guardas invisíveis que podiam ser atacados nas cidades e uma falha que podia duplicar o saque. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
@@ -163,7 +164,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **13/12/2026:** Alquimia: pacote final pronto, com as falhas da entrega corrigidas. Os ingredientes só saem quando a poção fica pronta, e o minigame não muda a poção. Falta testar em jogo. [Sistema](../02-sistemas/alquimia/README.md).
 - **12/12/2026:** O código das bancadas dos artesãos entrou na versão principal do projeto. Os seis mods estão disponíveis para teste. As bancadas continuam desligadas no servidor oficial. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 - **12/12/2026:** Bancadas dos artesãos: os catálogos de todas as receitas (Artífice, Cozinheiro, Alfaiate, Curtidor e Ferreiro) estão publicados, com o que cada uma pede e rende. [Catálogos](../02-sistemas/estacao-artesaos/catalogos/README.md).
-- **12/12/2026:** Bancadas dos artesãos: cada profissão vai ter o próprio arquivo de bancada, para poder atualizar uma sem mexer nas outras. As receitas de Pedra da Alma e todas as variantes de skooma entram. [Decisão](../03-decisoes/ADR-0071-uma-dll-por-profissao.md).
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento

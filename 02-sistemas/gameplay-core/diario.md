@@ -3,12 +3,18 @@ titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
 responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
-atualizado: 2026-12-15
+atualizado: 2026-12-20
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
 
 # Diário do AetheriusGameplayCore
+
+## 2026-12-20 — Implantação da v0.54.0 (Codex)
+
+- Versão implantada com o servidor `78980c8` e o cliente `f676a23`. Migração 0017 aplicada e inicialização sem falha de módulos. N1, B1–B4, S1–S3, T2 e C1 integrados.
+- Próximo passo — Validar em jogo a persistência do nome e os efeitos sobrenaturais. As quedas na entrada e no pântano seguem abertas.
+- [Registro da versão](../gameplay-core/README.md#versão-0540)
 
 ## 2026-12-15 (v2.2, entrega) — Classes de inimigos, invocadores, população por tamanho, máscaras e Miraak Divino (Pablo / Claude Opus 5.5 + GPT-6.3 Astra)
 

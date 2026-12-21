@@ -3,13 +3,15 @@ titulo: "Guia da Staff"
 tipo: "guia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-07
+atualizado: 2026-12-20
 tags: ["staff","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Guia da Staff
+
+[Versão 0.54.0, de 20/12](versao-0540.md) — mudanças e verificações em jogo.
 
 Explicações **simples e didáticas** de como o Aetherius funciona, para toda a Staff (moderação, suporte, eventos, lore), não só para devs.
 

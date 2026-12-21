@@ -4,17 +4,25 @@ tipo: sistema
 status: rascunho
 fase: em-teste
 responsaveis: [kdu]
-repositorio: "pacote separado: patches sobre aetherius-server v0.38 (ainda não integrado ao oficial)"
+repositorio: https://github.com/AetheriusRP/aetherius-server
 depende_de: []
-atualizado: 2026-11-14
+atualizado: 2026-12-20
 tags: [sobrenatural, lobisomem, licantropia, sincronizacao, animacao, servidor, cliente]
-relacionados: [diario.md, ../../07-guia-da-staff/sobrenatural/lobisomem.md]
+relacionados: [../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md, diario.md, ../../07-guia-da-staff/sobrenatural/lobisomem.md]
 ---
 
 # Lobisomem sincronizado
 
 ## Resumo
 Transformação em lobisomem que todos os jogadores veem, com a forma controlada pelo servidor. A fera usa a raça do mod Manbeast, 50% maior, com animação de transformação própria (10,5 s, pés plantados), sangue, tremor na câmera, grito de dor masculino/feminino e coração acelerando; a tela fica vermelha no fim para esconder a pose final. Armas de prata causam dano extra na fera.
+
+## Forma da Besta na v0.54.0
+
+Em 20/12 o [servidor](https://github.com/AetheriusRP/aetherius-server) e o [cliente](https://github.com/AetheriusRP/aetherius-client) receberam o fluxo integrado. Os pacotes da v0.38 abaixo são históricos. Veja o [ADR-0085](../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md).
+
+O poder e o botão usam a mesma entrada voluntária. A confirmação da transformação reinicia a compulsão de 72 horas online. O prazo de 10 minutos e a recarga de 2 horas são comuns às duas vias. A obrigação noturna de Masser permanece independente. A volta antecipada fica bloqueada na forma imposta.
+
+A Caçada detecta vida por 60 s. O Terror afugenta NPCs elegíveis por 30 s. Em combate entre jogadores, o servidor multiplica armadura e resistência a dano por 0,8 durante 10 s. A Fúria dura 60 s. Confirmar a seleção dos uivos em jogo e a imunidade dos licantropos ao efeito defensivo do Terror.
 
 ## Onde está o código
 - Entregue como pacote **separado** do pacotão de dano ("AETHERIUS - LOBISOMEM 14-11 (pacote)"): patches de servidor, cliente e perfis, mais o plugin `AETHERIUS - LOBISOMEM.esp` (ESL) e o mod de animação `AETHERIUS - LOBISOMEM TRANSFORMACAO` (com os sons). Também há o zip só do mod, pronto para o MO2 ("AETHERIUS - LOBISOMEM - MOD 14-11").

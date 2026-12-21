@@ -6,15 +6,29 @@ fase: em-teste
 responsaveis: [pablo-rodrigues1, kdu]
 repositorio: https://github.com/pablo-rodrigues1/Aetherius_Sobrenatural
 depende_de: [../ui-core/README.md, ../painel-adm/README.md, ../gameplay-core/README.md, ../lobisomem/README.md]
-atualizado: 2026-12-01
+atualizado: 2026-12-20
 tags: [sobrenatural, maldicoes, vampirismo, licantropia, bruxaria, ui-core, servidor]
-relacionados: [etapa-2-transformacao-forcada.md, ../../03-decisoes/ADR-0020-sobrenatural-transformacao-forcada.md, ../../03-decisoes/ADR-0049-pelagens-reservadas-dos-lobisomens.md, demanda-pelagens-lobisomem.md, diario.md, especificacao.md, direcao-de-arte.md, proposta-textos.md, ../lobisomem/README.md]
+relacionados: [../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md, etapa-2-transformacao-forcada.md, ../../03-decisoes/ADR-0020-sobrenatural-transformacao-forcada.md, ../../03-decisoes/ADR-0049-pelagens-reservadas-dos-lobisomens.md, demanda-pelagens-lobisomem.md, diario.md, especificacao.md, direcao-de-arte.md, proposta-textos.md, ../lobisomem/README.md]
 ---
 
 # Sobrenatural (Maldições e Pragas)
 
 ## Resumo
 Três maldições externas a Classe e Profissão: Vampirismo, Licantropia e Bruxaria. Só a staff concede uma maldição, pelo Painel Administrativo. O jogador evolui por 6 estágios de XP de maldição (2.000.000 XP no total), e tudo aparece no módulo **Sobrenatural** do UI Core.
+
+## Versão oficial de 20/12/2026
+
+A v0.54.0 integra S1–S3. Consulte o [ADR-0085](../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md) para os tempos, custos, estágios, efeitos e exceções vigentes e o [guia da Staff](../../07-guia-da-staff/versao-0540.md) para exemplos. Os pacotes de novembro abaixo são referências das etapas anteriores.
+
+| Caminho em server/gamemode | Responsabilidade |
+|---|---|
+| supernatural-service.js e supernatural/vampire-grants.js | Calculam as vantagens e magias pela origem, estágio e autorização do Setor. O Lorde mantém o conjunto próprio em forma humana. |
+| supernatural/policy.json, power-input.js e blood-reserve.js | Centralizam tempos e reserva. O servidor grava o prazo do Lorde e o débito juntos. |
+| supernatural/casts.js e settlement.js | Validam custo e alvo e conciliam operações interrompidas por recibo. Não repetem o dano e a cura da mordida após interrupção. |
+| supernatural/veil-bond.js, veil-magicka.js e magic-service.js | Calculam os blocos de Sobrecarga e o limite de servos. |
+| supernatural/veil-ritual-fx.js | Mostra o sinal do ritual ativo aos observadores. A Runa Sanguínea do vampiro é outro efeito. |
+
+A política de supernatural/policy.json coincide com a seção supernatural.policy do catálogo gameplay/core/catalog/classes.json. A migração 0017 foi aplicada no oficial. Conferir no ambiente de execução as opções `AETHERIUS_SN_CORE` e `AETHERIUS_VAMPIRE_SERVER_SUN`. A implantação por si só não comprova cada efeito. O teste deve cobrir concessão e remoção, reconexão, armadura do Lorde no dono e na réplica, sol e Eclipse, interrupção do ritual, entrada tardia e feitiço comum sem runa. O fragmento original de SN0035 não foi encontrado nem reimplementado.
 
 ## Onde está o código
 - **Repositório:** https://github.com/pablo-rodrigues1/Aetherius_Sobrenatural (atualizado com a entrega de 21/11, commit `2c829d4`).

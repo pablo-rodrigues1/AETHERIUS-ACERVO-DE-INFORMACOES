@@ -3,12 +3,14 @@ titulo: Origem de grants e poderes sobrenaturais
 tipo: sistema
 status: ativo
 responsaveis: [pablo-rodrigues1, kdu]
-atualizado: 2026-11-16
+atualizado: 2026-12-20
 tags: [sobrenatural, grants, poderes]
 relacionados: [README.md, etapa-2-bruxaria.md]
 ---
 
 # Etapa 2 — origem dos grants, Bruxaria e poderes vampíricos
+
+> Histórico de novembro. Para as regras da v0.54.0, consulte o [ADR-0085](../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md). Sedução e Reanimação não consomem sangue. Painel e poder compartilham a recarga de cada forma.
 
 ## Resumo
 
