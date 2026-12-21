@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-21 (Claude Opus 5.6, orquestrador)
+- **Feito:** levantamento das 9 caixas e contrato técnico entregues e revisados. São análises estáticas; nada foi testado em jogo.
+- **Decisões:** uma caixa por capital na posição principal do levantamento. A moeda é o Septim físico do inventário. O ciclo de cartas grátis segue o início do benefício na Loja, então renovação e upgrade abrem ciclo novo. Os turnos de Guarda e Mensageiro são exclusivos entre si. As cartas não são apagadas enquanto não houver política de retenção.
+- **Próximo:** criar o plugin das caixas e fechar o formato das mensagens; depois, servidor, interface e painel da Staff em paralelo.
+- **Bloqueios:** nenhum. Aguardam o diretor: permissões da Staff e prazo de retenção.
+
 ## 2026-12-21 (Claude Opus 5.5, orquestrador)
 - **Feito:** sistema iniciado. Plano por componente: caixas no mundo (W1), mapa e contrato (S0), servidor (S1), Northstar (C1), painel da Staff (A1), camada local (L1) e revisão de segurança.
 - **Feito:** os assets do Skald's Mail (modelo e texturas da caixa, com permissão do autor e crédito) são a base visual. O mod original não é usado.
