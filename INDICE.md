@@ -234,6 +234,8 @@
 - `02-sistemas/lobisomem/diario.md` — Diário do Lobisomem sincronizado.
 - `02-sistemas/olhar-sincronizado/README.md` — Olhar sincronizado: o boneco de cada jogador olha para quem ele mira (head tracking no multiplayer).
 - `02-sistemas/olhar-sincronizado/diario.md` — Diário do Olhar sincronizado.
+- `02-sistemas/correio/README.md` — Cartas e Serviço de Mensageiro: caixas nas 9 capitais, Mensageiro, Selo Real, roubo, violação e arquivo integral para moderação.
+- `02-sistemas/correio/diario.md` — Diário de Cartas e Serviço de Mensageiro.
 - `02-sistemas/montaria/README.md` — Montaria sincronizada: cavalos montáveis no multiplayer (host do cavalo para quem monta).
 - `02-sistemas/montaria/diario.md` — Diário da Montaria sincronizada.
 - `02-sistemas/ocarina/README.md` — Ocarina só com música: notas, músicas, modo automático, sem poderes.
