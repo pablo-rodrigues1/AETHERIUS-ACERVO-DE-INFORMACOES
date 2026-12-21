@@ -1,0 +1,33 @@
+{
+  "name": "@aetherius-labs/skymp-loot",
+  "version": "0.2.0",
+  "description": "Compile integer-weight reward bundles and calculate expected item yields",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "README.pt-BR.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES.git",
+    "directory": "packages/skymp-loot"
+  }
+}

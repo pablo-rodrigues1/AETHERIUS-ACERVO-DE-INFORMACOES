@@ -2,6 +2,8 @@
 
 [Português brasileiro](README.pt-BR.md) · [Getting started](../08-getting-started/README.md) · [SkyMP 9fb39136](https://github.com/skyrim-multiplayer/skymp/tree/9fb39136d1d75cd9415d7e903f64279e205185d9)
 
+[Mounts across regions](leases.md)
+
 Use this guide with two isolated clients, A and B, and a disposable server. **Observed** behavior below refers to the pinned SkyMP source. **Design** sections are application patterns you can implement independently. They add no packet types to the engine.
 
 ## Observed · map each path first

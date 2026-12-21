@@ -2,6 +2,8 @@
 
 [English](README.md) · [Outros sistemas de gameplay](systems.pt-BR.md) · [Código da oficina](../examples/workshop/README.pt-BR.md)
 
+[Pedreira e ferramentas](quarry.pt-BR.md) · [Alquimia e atributos](effects.pt-BR.md) · [Masmorras e saques](ruins.pt-BR.md) · [Guildas e moradias](commons.pt-BR.md) · [Correio e mensageiros](mail.pt-BR.md)
+
 O jogador pede duas pipas de papel. O clube cobra uma taxa e concede experiência de oficina. Um bom teste de aceitação é observar o que acontece quando o personagem tem material suficiente, mas poucos créditos. Espera-se que nenhum item seja consumido ou entregue, nenhum crédito mude de conta e nenhuma experiência seja concedida.
 
 A [oficina](../examples/workshop/workshop.js) implementa o cálculo localmente. As propostas de hospedagem e armazenamento abaixo explicam como adaptá-lo. O exemplo funciona sem o jogo, sem servidor ativo e sem recursos privados.

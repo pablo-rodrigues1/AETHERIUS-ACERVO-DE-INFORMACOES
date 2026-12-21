@@ -24,3 +24,7 @@ Use a local parent directory you trust, with no symlinks. Git links, special ent
 - `npm run pack:check` uses [the package checker](check-pack.mjs) to pack each module, compare its file list, install the archives offline in a fresh consumer and import every package. It runs no installation hooks and publishes nothing.
 - With TypeScript 5.9.3 available, run `tsc -p tsconfig.json` to check declaration files and the [typed consumer](../tests/consumer.ts). The workflow can fetch the pinned compiler for this step. JavaScript runs directly in Node.
 - Native builds, game connectivity and interactions between two real players require the [manual run](../08-getting-started/README.md).
+
+## Run offline examples
+
+`npm run labs -- --list` displays the [catalog](../examples/README.md). Use `npm run labs -- patrol ruins` to select two or `npm run labs` to run them all. The [runner](run-labs.mjs) accepts only listed names. Each exercise runs in a local Node process with a 30-second timeout. Unknown names exit with code 2 before running anything. Execution failures exit with code 1. The HUD uses a DOM test without a browser. See the [additional integration contracts](../tests/world.ts).

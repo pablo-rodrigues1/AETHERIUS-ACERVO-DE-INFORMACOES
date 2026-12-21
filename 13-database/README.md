@@ -2,6 +2,8 @@
 
 [English](README.md) · [Português](README.pt-BR.md)
 
+[Consignment market](market.md)
+
 A player confirms an action, loses the connection and tries again. The server must be able to answer two questions independently. Did this command commit? What is the current state? A single `lastSavedAt` timestamp cannot answer both. The [SQLite lab](../examples/storage/README.md) implements a teaching protocol for a generic counter. Run it under standalone Node.js, outside the game process.
 
 ```sh

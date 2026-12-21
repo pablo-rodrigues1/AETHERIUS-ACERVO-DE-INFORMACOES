@@ -2,6 +2,8 @@
 
 [English](README.md) · [Catálogo de bibliotecas](../packages/README.pt-BR.md) · [Controle de entrada](operations.pt-BR.md)
 
+[Percursos e laboratórios](../examples/README.pt-BR.md)
+
 Construa um servidor pequeno em torno de uma ação que possa acompanhar do início ao fim. Aqui a ação é fabricar uma pipa de papel. A [oficina local](../examples/workshop/README.pt-BR.md) executa a regra, o [projeto inicial](../templates/skymp-server-starter/README.pt-BR.md) demonstra a comunicação com o jogo por um aviso simples e o [teste de reinício](../tests/replay.test.js) combina a regra com persistência local. São programas separados. Ligar a oficina ao jogo é um exercício de integração.
 
 ```mermaid

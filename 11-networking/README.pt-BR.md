@@ -2,6 +2,8 @@
 
 [English](README.md) · [Guia inicial](../08-getting-started/README.pt-BR.md) · [SkyMP 9fb39136](https://github.com/skyrim-multiplayer/skymp/tree/9fb39136d1d75cd9415d7e903f64279e205185d9)
 
+[Montarias entre regiões](leases.pt-BR.md)
+
 Use dois clientes isolados, A e B, e um servidor descartável. As seções de **comportamento observado** descrevem o código da revisão indicada do SkyMP. As de **projeto** sugerem padrões para implementar na aplicação. Nenhum deles cria novos tipos de pacote na engine.
 
 ## Comportamento observado · mapeie os caminhos

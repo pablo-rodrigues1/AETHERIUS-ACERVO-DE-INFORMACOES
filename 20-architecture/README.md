@@ -2,6 +2,8 @@
 
 [Português](README.pt-BR.md) · [Library catalog](../packages/README.md) · [Admission control](operations.md)
 
+[Learning paths and labs](../examples/README.md)
+
 Build a small server around one action that can be explained end to end. The reference action creates a paper kite at a workshop. The [local scenario](../examples/workshop/README.md) executes the rule, the [starter](../templates/skymp-server-starter/README.md) demonstrates the native boundary with a harmless notice, and the [restart test](../tests/replay.test.js) combines the rule with local persistence. Connecting that action to the game is an integration exercise. These are separate programs.
 
 ```mermaid

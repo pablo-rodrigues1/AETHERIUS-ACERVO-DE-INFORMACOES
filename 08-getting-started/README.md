@@ -2,6 +2,8 @@
 
 [Português](README.pt-BR.md) · [Starter API](../templates/skymp-server-starter/README.md) · [Pinned engine](https://github.com/skyrim-multiplayer/skymp/tree/9fb39136d1d75cd9415d7e903f64279e205185d9)
 
+[Learning paths and labs](../examples/README.md)
+
 Use a disposable directory outside any production installation. The first exercise needs only Git and Node.js 22.14+. The native exercise adds a separate upstream build, personally licensed Skyrim Special Edition data and, to see the notice, a compatible game client. **Only the local contract and simulation have been tested here.** The remaining steps are a manual test plan based on the linked source.
 
 ## 1. Establish a baseline

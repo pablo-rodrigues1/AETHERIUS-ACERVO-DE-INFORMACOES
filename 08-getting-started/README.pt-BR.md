@@ -2,6 +2,8 @@
 
 [English](README.md) · [API do projeto inicial](../templates/skymp-server-starter/README.pt-BR.md) · [Revisão do motor](https://github.com/skyrim-multiplayer/skymp/tree/9fb39136d1d75cd9415d7e903f64279e205185d9)
 
+[Percursos e laboratórios](../examples/README.pt-BR.md)
+
 Escolha uma pasta descartável fora de qualquer instalação em produção. A primeira experiência exige apenas Git e Node.js 22.14+. A etapa nativa usa uma compilação independente do SkyMP, dados da sua cópia licenciada do Skyrim Special Edition e, para visualizar o aviso, um cliente de jogo compatível. **Aqui foram executados os testes de contrato e a simulação local.** As demais etapas formam um roteiro manual baseado nas fontes indicadas.
 
 ## 1. Verifique o exemplo local

@@ -2,6 +2,8 @@
 
 [Português](README.pt-BR.md) · [Other gameplay systems](systems.md) · [Workshop source](../examples/workshop/README.md)
 
+[Quarry and tools](quarry.md) · [Alchemy and attributes](effects.md) · [Dungeons and loot](ruins.md) · [Guilds and housing](commons.md) · [Letters and couriers](mail.md)
+
 A player requests two paper kites. The club charges a fee and grants workshop experience. A useful acceptance test is what happens when the player has enough materials but too few credits. The expected outcome is zero items consumed, zero products delivered, zero money moved and zero XP granted.
 
 The [workshop](../examples/workshop/workshop.js) implements this calculation locally. The hosting and storage designs below describe how to adapt it. The example has no dependency on the game, a live server or private assets.

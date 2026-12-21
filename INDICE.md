@@ -27,6 +27,19 @@
 - [Sistemas do mundo](12-gameplay-engineering/systems.pt-BR.md) · [World systems](12-gameplay-engineering/systems.md) — combate cooperativo, magia, moradias, organizações e montarias.
 - [Controle de entrada](20-architecture/operations.pt-BR.md) · [Admission control](20-architecture/operations.md) — permissões, revisões e falhas de entrega.
 
+## Laboratórios de RPG e exemplos de código
+
+[Todos os roteiros executáveis](examples/README.pt-BR.md) · [All runnable labs](examples/README.md) · [Catálogo dos 23 módulos](packages/README.pt-BR.md)
+
+- [Patrulha do estuário](09-server-development/patrol.pt-BR.md) · [Estuary patrol](09-server-development/patrol.md) · [Código](templates/skymp-patrol/gamemode.js) — A torre só conta depois do moinho. Outro personagem permanece na etapa inicial.
+- [Pedreira e ferramentas](12-gameplay-engineering/quarry.pt-BR.md) · [Quarry and tools](12-gameplay-engineering/quarry.md) · [Código](examples/quarry/demo.js) — Três pessoas e duas vagas. Reenviar um pedido mantém o desgaste e o pagamento.
+- [Mercado de consignação](13-database/market.pt-BR.md) · [Consignment market](13-database/market.md) · [Código](examples/harbor/demo.js) — O painel reinicia após registrar a venda. O comprador mantém 18 créditos.
+- [Alquimia e atributos](12-gameplay-engineering/effects.pt-BR.md) · [Alchemy and attributes](12-gameplay-engineering/effects.md) · [Código](examples/apothecary/demo.js) — Uma lente substitui outra, expira e devolve a prioridade à anterior.
+- [Masmorras e saques](12-gameplay-engineering/ruins.pt-BR.md) · [Dungeons and loot](12-gameplay-engineering/ruins.md) · [Código](examples/ruins/demo.js) — Compare o sorteio de três baús com a distribuição prevista por sala.
+- [Guildas e moradias](12-gameplay-engineering/commons.pt-BR.md) · [Guilds and housing](12-gameplay-engineering/commons.md) · [Código](examples/commons/demo.js) — A troca de liderança invalida uma chave temporária de depósito.
+- [Correio e mensageiros](12-gameplay-engineering/mail.pt-BR.md) · [Letters and couriers](12-gameplay-engineering/mail.md) · [Código](examples/post-office/demo.js) — Duas tentativas de depósito entregam uma carta com dois parágrafos.
+- [Montarias entre regiões](11-networking/leases.pt-BR.md) · [Mounts across regions](11-networking/leases.md) · [Código](examples/caravan/demo.js) — Uma resposta atrasada deixa de reativar uma montaria antiga.
+
 ## Registros do Aetherius
 
 - [ADR-0085](03-decisoes/ADR-0085-sobrenatural-na-v0540.md) — Poderes, transformações e ritual na v0.54.0.

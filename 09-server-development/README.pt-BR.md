@@ -2,6 +2,8 @@
 
 [English](README.md) · [Guia inicial](../08-getting-started/README.pt-BR.md) · [SkyMP 9fb39136](https://github.com/skyrim-multiplayer/skymp/tree/9fb39136d1d75cd9415d7e903f64279e205185d9)
 
+[Patrulha do estuário](patrol.pt-BR.md)
+
 Comece com um mundo descartável e o [projeto inicial](../templates/skymp-server-starter/README.pt-BR.md). Este capítulo traz um exercício separado. Ele grava a última página aberta por um personagem em um guia de campo fictício. O personagem pode escolher qualquer página de um catálogo pequeno. O servidor define a revisão, os valores aceitos e quem pode ver o resultado.
 
 ## O que o servidor carrega

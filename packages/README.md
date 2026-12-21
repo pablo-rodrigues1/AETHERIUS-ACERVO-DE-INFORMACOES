@@ -2,7 +2,7 @@
 
 [Português](README.pt-BR.md) · [Architecture](../20-architecture/README.md) · [Export](../tools/README.md)
 
-The twelve standalone JavaScript libraries use ESM and ship TypeScript declarations. The [starter](../templates/skymp-server-starter/README.md) uses CommonJS to match the GameMode loader. Names under `@aetherius-labs` identify local packages. No public registry is needed.
+The 23 standalone JavaScript libraries use ESM and ship TypeScript declarations. Both the [welcome](../templates/skymp-server-starter/README.md) and [patrol](../templates/skymp-patrol/README.md) templates use CommonJS for the GameMode loader. Choose a [lab](../examples/README.md) to combine modules. Names under `@aetherius-labs` identify local packages. No public registry is needed.
 
 | Directory | Entry point | Use |
 |---|---|---|
@@ -18,6 +18,17 @@ The twelve standalone JavaScript libraries use ESM and ship TypeScript declarati
 | [skymp-persistence](skymp-persistence/README.md) | `openSnapshots` | Store and reopen versioned JSON snapshots |
 | [skymp-test-kit](skymp-test-kit/README.md) | `timeline` | Simulate delay, duplication and loss |
 | [skymp-ui-bridge](skymp-ui-bridge/README.md) | `createChannel` | Validate UI messages per session |
+| [skymp-attributes](skymp-attributes/README.md) | `evaluateAttribute` | Compose flat bonuses, percentages and caps |
+| [skymp-effects](skymp-effects/README.md) | `createEffects` | Resolve priorities, expiry, suppression and removal |
+| [skymp-durability](skymp-durability/README.md) | `createTool` | Track wear, repairs and tool ownership |
+| [skymp-harvesting](skymp-harvesting/README.md) | `createNode` | Reserve slots, harvest and replenish a resource |
+| [skymp-encounters](skymp-encounters/README.md) | `planEncounter` | Allocate an encounter budget by enemy type and biome |
+| [skymp-loot](skymp-loot/README.md) | `compileLoot` | Weight outcomes and compute chances and mean quantities |
+| [skymp-guilds](skymp-guilds/README.md) | `createGuild` | Manage roles, succession and spending approvals |
+| [skymp-tenancy](skymp-tenancy/README.md) | `createTenancy` | Separate entry, storage and ownership rights |
+| [skymp-mail](skymp-mail/README.md) | `createPostOffice` | Format, route and collect mail by recipient |
+| [skymp-market](skymp-market/README.md) | `openMarket` | Settle partial purchases and redeliver events in SQLite |
+| [skymp-mounts](skymp-mounts/README.md) | `createStable` | Coordinate mount sessions, generations and expiry |
 
 ## Use a single module
 
