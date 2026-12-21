@@ -10,7 +10,7 @@ jobs:
   verificar:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Procurar sistemas em desenvolvimento sem atualização há 30+ dias
         env:
           GH_TOKEN: ${{ github.token }}
