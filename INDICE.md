@@ -428,15 +428,7 @@
 
 ## Entrega pública da Guarda — 21/12/2026
 
-- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/README.md` — Entrega da Guarda para o Aetherius RP público: pacote, SHA-256, estado e ordem de leitura.
-- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/00-passo-a-passo-servidor-publico.md` — Roteiro em 10 passos, com conferência e volta atrás.
-- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/01-instalacao-servidor.md` — Arquivos, patches, ordem de carga e dados.
-- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/02-instalacao-cliente.md` — Interface, plugins e teclas.
-- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/03-sincronizacao-entre-jogadores.md` — Propriedades, eventos, ritmo e limites.
-- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/04-transporte-de-tributos.md` — Caminho do pagamento, contrato com Casas e Guildas, falhas e recuperação.
-- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/05-configuracao.md` — Variáveis, regras, regiões e arquivos gerados.
-- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/06-testes-e-diagnostico.md` — Testes, roteiro com jogadores, log e problemas comuns.
-- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/07-pendencia-carroca.md` — O que falta no modelo e na física da carroça e o contrato a manter.
+- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/README.md` — Documento único da Guarda para o Aetherius RP público: passo a passo, instalação, sincronização, pagamento de tributos, configuração, testes e pendência da carroça.
 
 ## Casas R23 — 01/12/2026
 
