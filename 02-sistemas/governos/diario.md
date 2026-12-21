@@ -10,6 +10,13 @@ relacionados: []
 
 # Diário de Governos, Jarl e castelos
 
+## 2026-12-21 — Entrega da Guarda para o servidor público
+
+- Pacote e documentação preparados para o dev instalar posto, patrulha, algemas e transporte de tributos. [Entrega](entrega-guarda-publica-2026-12-21/README.md).
+- O saque usa o banco fixado pelo Rei. Uma queda do servidor não repete débito, pagamento, devolução nem prêmio.
+- Passaram 49 testes automáticos com o SkyMP simulado. Nada foi instalado no servidor público.
+- Próximo passo: homologar com dois clientes e concluir o modelo e a física da carroça.
+
 ## 2026-12-21 — Guarda segue o contrato de Governos no Servidor Local
 
 - Decisão do dono do projeto: no servidor local, a Guarda segue as regras de Governos (Casas R67 e serviço da Guarda incorporado), e não as da entrega separada de Profissões. As próximas correções partem desse contrato.

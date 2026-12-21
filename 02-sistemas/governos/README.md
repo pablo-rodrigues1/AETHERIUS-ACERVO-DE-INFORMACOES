@@ -3,15 +3,17 @@ titulo: Governos, Reis, Lords e castelos
 tipo: sistema
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-14
+atualizado: 2026-12-21
 tags: [governos, casas, bancos, northstar]
-relacionados: [iptu-privado-r24.md, diario.md, validacao-paineis-2026-12-01.md, entrega-casas-r23.md, ../../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md, ../../03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md]
+relacionados: [entrega-guarda-publica-2026-12-21/README.md, iptu-privado-r24.md, diario.md, validacao-paineis-2026-12-01.md, entrega-casas-r23.md, ../../03-decisoes/ADR-0047-casas-r23-bancos-e-sucessao.md, ../../03-decisoes/ADR-0048-iptu-privado-postgresql-e-moeda.md]
 fase: em-teste
 repositorio: https://github.com/eksmurf/aetherius-painel-jarl
 depende_de: [../residencias/README.md, ../northstar/README.md]
 ---
 
 # Governos, Reis, Lords e castelos
+
+**Atualização 21/12 — Guarda:** [entrega para o servidor público](entrega-guarda-publica-2026-12-21/README.md), com passo a passo, sincronização e o caminho do pagamento de tributos. Pendente no desenvolvimento: modelo e física da carroça. A homologação em jogo ainda não foi feita.
 
 **Atualização 14/12 — R67:** [Guia integrado de SkyMP](integracao-skymp-r67.md) e [matriz das nove Holds e 34 localidades](validacao-r67.md). Bancos, murais e estandartes de chão e de costas integram a mesma entrega. A validação visual no público depende do checklist.
 
