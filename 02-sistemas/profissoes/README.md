@@ -114,7 +114,7 @@ flowchart LR
 | Alfaiate | Artesão | Sim | Não usados | Documentado (`crafting-system`) |
 | Encantador | Artesão | Conceitual | Política pendente | **Fora da release Alpha** (`enchantment-system`) |
 | Alquimista | Artesão | Pendente | Política pendente | Sistema externo a definir |
-| Guarda / Mensageiro | Serviço | Fora do escopo | — | Categoria `service` reservada |
+| Guarda / Mensageiro | Serviço Público | Sem XP nem níveis | — | Id interno `service`. Mensageiro em desenvolvimento em [Cartas](../correio/README.md) |
 
 ## Parâmetros e fórmulas
 
