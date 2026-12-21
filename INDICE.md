@@ -428,6 +428,10 @@
 
 - `02-sistemas/guildas/entrega-dev-2026-11-30/entrega-e-evidencias.md` — Pacote H1, checksum, testes e limites da entrega.
 
+## Entrega pública da Guarda — 21/12/2026
+
+- `02-sistemas/governos/entrega-guarda-publica-2026-12-21/README.md` — Documento único da Guarda para o Aetherius RP público: passo a passo, instalação, sincronização, pagamento de tributos, configuração, testes e pendência da carroça.
+
 ## Casas R23 — 01/12/2026
 
 - `02-sistemas/governos/validacao-paineis-2026-12-01.md` — Testes por perfil, servidor nativo, navegador e limites de aceite no Skyrim/público.

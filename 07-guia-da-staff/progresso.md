@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**21/12 — [Guarda](../02-sistemas/governos/entrega-guarda-publica-2026-12-21/README.md):** o pacote para o servidor oficial está pronto, com passo a passo para o dev. Inclui posto, patrulha, algemas e o transporte que paga os tributos das guildas. Falta o modelo e a física da carroça, instalar e testar com jogadores.
+
 **20/12 — [Versão 0.54.0 no servidor oficial](versao-0540.md).** A equipe já pode conferir as transformações, o nome escolhido na criação, os itens, as bancadas e a câmera.
 
 **20/12 — Reteste de Casas, Guarda e Profissões.** O painel de Casas e os controles da Guarda abriram no teste de navegador. As ações de turno, patrulha e transporte ainda precisam de conferência no Skyrim. A tela de Profissões está instalada e a ativação do sistema no servidor de teste está pendente. [Casas](../02-sistemas/governos/diario.md) · [Profissões](../02-sistemas/profissoes/diario.md)
@@ -143,7 +145,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | NPCs travando (IA quebrada) | 🟡 | Atacar durante o retorno e conferir a reação. | 20/12/2026 |
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 Em andamento | Testar o sol, a compulsão e os uivos. | 20/12/2026 |
-| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | R67 ativa no privado. Nove capitais e 34 localidades conferidas. Homologação em jogo no público pendente. | 14/12/2026 |
+| [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | Testar a Guarda com dois jogadores e concluir a carroça. | 21/12/2026 |
 | [Expansão dos painéis](../02-sistemas/expansao-dos-paineis/README.md) | 🟡 | R62 privada: costas e varões corrigidos; visual em jogo e dois clientes pendentes | 13/12/2026 |
 | [COMÉRCIO: empresas e profissões](economia/comercio-empresas-e-profissoes.md) | 📝 | Definir aquisição, salários e parâmetros do imposto mensal | 15/11/2026 |
 | [Guildas (SkyGuilds) — Melekyy e kdu](regras-de-roleplay/guildas.md) | 🟢 | Conferir o fechamento da aba e o aviso de apresentação. | 20/12/2026 |
@@ -155,6 +157,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **21/12/2026:** Guarda: pacote e passo a passo prontos para o servidor oficial, com o pagamento de tributos. Falta a carroça definitiva e o teste em jogo.
 - **21/12/2026:** começou o sistema de Cartas e Mensageiros: caixas de correio nas 9 capitais, cartas abertas, seladas ou com Selo Real, entrega por jogadores Mensageiros e arquivo de todas as cartas para a Staff combater assédio. [Sistema](../02-sistemas/correio/README.md)
 - **20/12/2026** · [v0.54.0 implantada](versao-0540.md). O painel e o poder compartilham a recarga das formas. A Purificação restaura os olhos e a Ressaca aparece no menu P.
 - **17/12/2026:** Guildas: pacote pronto para o servidor oficial, com passo a passo para o dev. Tributos por região (o líder vê quem está em débito), aviso da carroça de tributos para os Ladrões, portas destrancadas abertas a todos e tudo por E nos objetos. [Guildas](regras-de-roleplay/guildas.md)
@@ -164,7 +167,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **14/12/2026:** GameplayCore: inimigos das dungeons ficaram bem mais fortes do Médio em diante, e um inimigo de nível maior é mais forte mesmo dentro da mesma categoria. O Médio é pensado para grupos de 5 e o Difícil e o Muito Difícil para 10 ou mais. O pacote final está pronto; o teste em jogo será no servidor oficial. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **13/12/2026:** GameplayCore: progressão de inimigos independente do nível do jogador, cinco categorias de dungeon e Sacerdotes Dragão míticos. Falta testar com dois jogadores, conferir 12 dungeons sem âncora de baú e manter os patches opcionais de PvE e loot desligados até as equipes responsáveis revisarem. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **13/12/2026:** Alquimia: pacote final pronto, com as falhas da entrega corrigidas. Os ingredientes só saem quando a poção fica pronta, e o minigame não muda a poção. Falta testar em jogo. [Sistema](../02-sistemas/alquimia/README.md).
-- **12/12/2026:** O código das bancadas dos artesãos entrou na versão principal do projeto. Os seis mods estão disponíveis para teste. As bancadas continuam desligadas no servidor oficial. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento

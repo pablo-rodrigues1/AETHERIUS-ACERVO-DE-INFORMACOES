@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**21/12 — [Guarda: entrega para o servidor público](governos/entrega-guarda-publica-2026-12-21/README.md):** posto, patrulha, algemas e tributos com passo a passo para o dev. 49 testes automáticos aprovados. Pendentes: modelo e física da carroça e homologação em jogo.
 
 **20/12 — [v0.54.0 implantada](gameplay-core/README.md#versão-0540).** [Sobrenatural](sobrenatural/README.md), criação, inventário, coleta, forja, Lua, movimento, retorno de inimigos e perfis gráficos. [Roteiro da Staff](../07-guia-da-staff/versao-0540.md).
 
@@ -116,7 +118,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Loja e apoiadores](loja/README.md) | em-desenvolvimento | A confirmar | [aetherius-loja](https://github.com/eksmurf/aetherius-loja) · B2 publicado para o saldo de Diademas | 2026-12-20 |
 | [Residências e IPTU](residencias/README.md) | em-desenvolvimento | A confirmar | [aetherius-residencias](https://github.com/eksmurf/aetherius-residencias) | 2026-11-14 |
 | [Painel administrativo](painel-adm/README.md) | em-teste | A confirmar | [painel-oficial](https://github.com/eksmurf/painel-oficial) · M1 publicado, validar os itens da equipe | 2026-12-20 |
-| [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl). Reteste de Casas e Guarda no local | 2026-12-20 |
+| [Governos, Reis, Lords e castelos](governos/README.md) | em-teste | Melekyy | [aetherius-painel-jarl](https://github.com/eksmurf/aetherius-painel-jarl). Testar a [entrega da Guarda](governos/entrega-guarda-publica-2026-12-21/README.md) com dois clientes e concluir a carroça | 2026-12-21 |
 | [Guerras de Reinos e Lordes](guerras/README.md) | planejado | Mercurius (Hermaeus Mora), autoria do regulamento | Regulamento de RP e especificação no Acervo. Declaração e mapa por Hold identificados em `sky-houses`. | 2026-12-07 |
 | [Expansão dos painéis](expansao-dos-paineis/README.md) | em-desenvolvimento | koy (planejamento), Melekyy e kdu (laboratório) | R62 privada: costas e varões corrigidos; visual em jogo e dois clientes pendentes | 2026-12-13 |
 | [COMÉRCIO: empresas e profissões](expansao-dos-paineis/comercio-empresas-e-profissoes.md) | planejado | koy (planejamento); implementação a definir | Documentação no Acervo | 2026-11-15 |

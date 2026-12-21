@@ -3,15 +3,17 @@ titulo: Entrega da profissão Guarda
 tipo: referencia
 status: ativo
 responsaveis: [AndreSoldera]
-atualizado: 2026-12-08
+atualizado: 2026-12-21
 tags: [profissoes, guarda, patrulha, tesouro]
-relacionados: [README.md]
+relacionados: [README.md, ../governos/entrega-guarda-publica-2026-12-21/README.md]
 fonte: https://github.com/AndreSoldera/AetheriusProfessionSystem
 ---
 
 # Entrega da profissão Guarda
 
 A revisão [e0adc8b](https://github.com/AndreSoldera/AetheriusProfessionSystem/commit/e0adc8b060d96c9758398570880c4421af4adf72) está nas branches `andre` e `main`. A integração com o servidor oficial ainda está pendente.
+
+A integração para o servidor público está na [entrega de 21/12/2026](../governos/entrega-guarda-publica-2026-12-21/README.md). Os valores de posto e patrulha dela prevalecem sobre os desta página.
 
 ## Download
 
