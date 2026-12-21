@@ -13,6 +13,13 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-21, segunda entrada (Claude Opus 5.6, orquestrador)
+- **Feito:** plugin das 9 caixas pronto, ainda não instalado. Formato das mensagens fechado e testado. Painel da Staff entregue e revisado, ainda sem ligação com o servidor. Nada foi testado em jogo.
+- **Decisões do diretor:** a interface segue a Northstar. O TAB ganha a opção "Mensagens", com o ícone de Missões, para escrever cartas e guardar o histórico, que o jogador pode deletar ou organizar em categorias. Postar continua só na caixa. Selos em cera com relevo, fitas e cordão.
+- **Decisões:** deletar uma carta só a tira da visão do jogador; o arquivo da Staff permanece. Até 20 categorias por personagem.
+- **Próximo:** terminar o núcleo do servidor e os ajustes da interface; depois, a tela Mensagens com a arte nova.
+- **Bloqueios:** nenhum. A permissão de uso da retextura de papel (Nexus 46201) precisa ser conferida antes da entrega.
+
 ## 2026-12-21 (Claude Opus 5.6, orquestrador)
 - **Feito:** levantamento das 9 caixas e contrato técnico entregues e revisados. São análises estáticas; nada foi testado em jogo.
 - **Decisões:** uma caixa por capital na posição principal do levantamento. A moeda é o Septim físico do inventário. O ciclo de cartas grátis segue o início do benefício na Loja, então renovação e upgrade abrem ciclo novo. Os turnos de Guarda e Mensageiro são exclusivos entre si. As cartas não são apagadas enquanto não houver política de retenção.
