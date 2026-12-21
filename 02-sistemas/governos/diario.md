@@ -3,12 +3,19 @@ titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Governos, Jarl e castelos
+
+## 2026-12-21 — Guarda segue o contrato de Governos no Servidor Local
+
+- Decisão do dono do projeto: no servidor local, a Guarda segue as regras de Governos (Casas R67 e serviço da Guarda incorporado), e não as da entrega separada de Profissões. As próximas correções partem desse contrato.
+- Prévia do painel com o renderizador instalado e um snapshot da ponte sobre uma cópia do estado. O snapshot mostra o posto com 5 septims a cada 15 minutos, a patrulha de Whiterun com três paradas pagas e o transporte de tributos bloqueado enquanto os tributos das Guildas estiverem desligados.
+- Regra da patrulha: só começa na capital em que o Guarda serve. Fora dela, continua até ser concluída ou cancelada pelo Guarda. A correção, que libera Interromper e Encerrar turno fora da capital durante a patrulha, passou nos testes isolados e aguarda aplicação e teste no Skyrim. Montar guarda continua só dentro da capital.
+- Em aberto: o painel ainda não foi confirmado no Skyrim.
 
 ## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
 
