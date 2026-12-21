@@ -29,7 +29,10 @@ flowchart TD
   K -- sim --> L[Explicar quem atua e a fase + pedir confirmação] --> M{Dev confirma?}
   M -- não --> N[Não alterar nada]
   M -- sim --> O[Adicionar dev em responsaveis + registrar no diário] --> J
-  K -- não --> J[Desenvolver e enviar atualizações à main]
+  K -- não --> J[Publicar na branch de trabalho] --> P[Abrir ou atualizar o PR]
+  P --> Q{Base atual e testes aprovados?}
+  Q -- Sim --> R[Concluir revisão e integrar]
+  Q -- Não --> J
 ```
 
 ## Bloco padrão para o AGENTS.md do projeto
@@ -44,7 +47,7 @@ https://github.com/pablo-rodrigues1/AETHERIUS-ACERVO-DE-INFORMACOES
 
 Regras (completas em REGRAS.md do acervo, seção 10):
 1. Antes de criar ou alterar um sistema, leia INDICE.md, o sistema afetado, seus dependentes e os ADRs vigentes no acervo.
-2. Envie atualizações continuamente por commit direto na `main` do acervo (`git pull --rebase` antes; mensagem `docs(<sistema>): <resumo>`):
+2. Use uma branch de trabalho e abra ou atualize um pull request para `main` com commits `docs(<sistema>): <resumo>`. Registre as atualizações
    no início do sistema, a cada decisão relevante, mudança de fórmula/parâmetro, entrega, bloqueio e ao fim de cada sessão.
 3. Atualize: `02-sistemas/<sistema>/diario.md`, o quadro de status em `02-sistemas/README.md`, o painel `07-guia-da-staff/progresso.md` e, quando couber, README do sistema, ADRs, CHANGELOG e INDICE.
 4. Se a mudança afetar o que a Staff precisa saber, atualize também `07-guia-da-staff/` em linguagem simples para leigos.
@@ -53,6 +56,7 @@ Regras (completas em REGRAS.md do acervo, seção 10):
 7. Se o sistema já existir no acervo, explique ao dev quem atua nele e em que fase está, e peça confirmação antes de continuar.
 8. Se não conseguir ler ou enviar ao acervo, AVISE O DEV imediatamente e entregue os .md prontos.
 9. Nunca envie segredos, IPs de produção ou dados de jogadores.
+10. Nunca envie diretamente para a main, apague a branch ou force o histórico. Integre pelo PR com a base atualizada, os dois testes obrigatórios aprovados e as conversas resolvidas. Consulte o ADR-0087.
 <!-- ACERVO-AETHERIUS:FIM -->
 ```
 
