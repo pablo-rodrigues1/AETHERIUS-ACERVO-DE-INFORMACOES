@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-21 — v0.54.3 publicada para teste, sem implantação
+
+[Servidor `6782905` e cliente `35819ba`](../02-sistemas/gameplay-core/README.md#candidata-v0543) disponíveis para testar destruição de itens, painéis, chefes, fauna e retorno de inimigos. [Medidor temporário de FPS](../07-guia-da-staff/versao-0543.md) ligado para todos que usarem a candidata. A causa das quedas e o resultado em jogo seguem em investigação.
+
 ## 2026-12-21 — Organização do acervo
 
 [ADR-0086](../03-decisoes/ADR-0086-acervo-e-kit-publico.md) registra a separação da documentação institucional e da base comunitária. A versão do servidor permanece inalterada. As versões das ferramentas estão no [histórico do kit](../CHANGELOG.md).

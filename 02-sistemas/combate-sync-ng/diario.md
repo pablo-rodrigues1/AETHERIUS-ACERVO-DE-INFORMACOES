@@ -3,7 +3,7 @@ titulo: Diário da Sincronização de Combate NG
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [diario, combate]
 relacionados: [README.md]
 ---
@@ -12,6 +12,10 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Conferir com dois jogadores se um golpe válido interrompe o retorno e se a reação após a troca do responsável pela IA aparece nas duas telas. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

@@ -3,7 +3,7 @@ titulo: Diário da Túnica do Herói
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [diario, roupa, alfaiate]
 relacionados: [README.md]
 ---
@@ -12,6 +12,10 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico, do mais recente para o mais antigo.
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Com uma peça de teste equipada, conferir a recusa da destruição e a preservação do item ao reabrir a lista. As receitas permanecem iguais. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
 

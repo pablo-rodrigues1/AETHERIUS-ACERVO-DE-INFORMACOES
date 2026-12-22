@@ -10,6 +10,10 @@ relacionados: []
 
 # Diário de Governos, Jarl e castelos
 
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Conferir saldos, prazos de empréstimos e previsão de pagamento da Guarda após reabrir Casas. As referências de tempo exibidas passam a usar o minuto em alguns campos. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
+
 ## 2026-12-21 — Guarda segue o contrato de Governos no Servidor Local
 
 - Decisão do dono do projeto: no servidor local, a Guarda segue as regras de Governos (Casas R67 e serviço da Guarda incorporado), e não as da entrega separada de Profissões. As próximas correções partem desse contrato.

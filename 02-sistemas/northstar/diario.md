@@ -3,7 +3,7 @@ titulo: Diário da AetheriusUI Northstar
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [diario, northstar, interface]
 relacionados: [README.md, decisoes-de-gameplay.md]
 ---
@@ -12,6 +12,10 @@ relacionados: [README.md, decisoes-de-gameplay.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Conferir a tecla remapeada e o controle ao fechar a lista antes de destruir um item. Se a lista permanecer aberta por três segundos, o pedido deve ser cancelado. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

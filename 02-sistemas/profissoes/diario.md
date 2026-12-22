@@ -3,7 +3,7 @@ titulo: Diário de Profissões
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [diario, profissoes, coleta, artesanato, refino]
 relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ---
@@ -13,6 +13,10 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ## Resumo
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Conferir os materiais após alternar entre bancada, comércio e inventário. Verificar o saldo ao reconectar depois de destruir parte de uma pilha de teste. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

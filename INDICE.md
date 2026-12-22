@@ -42,6 +42,10 @@
 
 ## Registros do Aetherius
 
+- [GameplayCore v0.54.3](02-sistemas/gameplay-core/README.md#candidata-v0543) — Candidata publicada, com implantação e testes de inventário, painéis e inimigos pendentes.
+- [Guia de teste da v0.54.3](07-guia-da-staff/versao-0543.md) — Aviso sobre o medidor de FPS e envio manual dos dois registros.
+- [ADR-0088](03-decisoes/ADR-0088-diagnostico-e-retorno-v0543.md) — Diagnóstico temporário e retorno de inimigos após bloqueio de rota.
+
 - [ADR-0085](03-decisoes/ADR-0085-sobrenatural-na-v0540.md) — Poderes, transformações e ritual na v0.54.0.
 - [Guia da v0.54.0](07-guia-da-staff/versao-0540.md) — O que conferir no servidor oficial.
 
@@ -158,7 +162,7 @@
 - [Diário do launcher](02-sistemas/launcher/diario.md) — Desenvolvimento e validação.
 - `02-sistemas/README.md` — Quadro de status, estrutura de pastas e mapa de dependências dos sistemas.
 - `02-sistemas/gameplay-core/README.md` — AetheriusGameplayCore: lógica autoritativa de gameplay, módulos, parâmetros e pendências.
-- `02-sistemas/gameplay-core/diario.md` — Diário do GameplayCore (sincronizações SYNC-1102 e SYNC-1114).
+- `02-sistemas/gameplay-core/diario.md` — Diário do GameplayCore, resultados automatizados da candidata v0.54.3 e pendências em jogo.
 - `02-sistemas/gameplay-core/progressao-inimigos.md` — Regras e estado técnico da progressão unleveled de inimigos e dungeons.
 - `02-sistemas/gameplay-core/feiticos-por-classe.md` — 164 registros de feitiços por classe, escola e tier; conciliação da planilha e divergências dos JSONs.
 - `02-sistemas/gameplay-core/correcoes-de-dano.md` — Correções de dano no servidor: chaves por fase, armadura, resistências, pendências.

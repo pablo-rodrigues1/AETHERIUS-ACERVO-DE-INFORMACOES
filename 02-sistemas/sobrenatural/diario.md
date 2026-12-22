@@ -3,13 +3,17 @@ titulo: "Diário — Sistema Sobrenatural"
 tipo: "historico"
 status: "ativo"
 responsaveis: ["pablo-rodrigues1","kdu"]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: ["sobrenatural","documentacao"]
 relacionados: ["README.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Diário — Sistema Sobrenatural
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Conferir se os painéis refletem a troca de forma depois de fechar o inventário. A candidata não altera as regras das maldições. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 
