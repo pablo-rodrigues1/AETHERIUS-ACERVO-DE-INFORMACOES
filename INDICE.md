@@ -42,7 +42,7 @@
 
 ## Registros do Aetherius
 
-- [GameplayCore v0.54.3](02-sistemas/gameplay-core/README.md#candidata-v0543) — Candidata sem implantação, com testes de inventário, painéis e inimigos pendentes.
+- [GameplayCore v0.54.3](02-sistemas/gameplay-core/README.md#candidata-v0543) — Candidata publicada, com implantação e testes de inventário, painéis e inimigos pendentes.
 - [Guia de teste da v0.54.3](07-guia-da-staff/versao-0543.md) — Aviso sobre o medidor de FPS e envio manual dos dois registros.
 - [ADR-0088](03-decisoes/ADR-0088-diagnostico-e-retorno-v0543.md) — Diagnóstico temporário e retorno de inimigos após bloqueio de rota.
 

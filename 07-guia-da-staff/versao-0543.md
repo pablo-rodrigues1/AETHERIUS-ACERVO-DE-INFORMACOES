@@ -11,7 +11,7 @@ relacionados: [progresso.md, glossario.md]
 
 # ⚠️ Candidata v0.54.3 — MEDIDOR DE FPS LIGADO PARA TODOS NO TESTE
 
-> **Atenção! A candidata ainda não foi implantada nem testada em jogo.** O medidor pode deixar a imagem menos fluida. Ele grava os registros no seu computador e não envia nada automaticamente. A equipe prevê desligá-lo na versão seguinte.
+> **Atenção! A versão já está publicada. Aguarde a atualização do servidor e a liberação do teste.** O medidor pode deixar a imagem menos fluida. Ele grava os registros no seu computador e não envia nada automaticamente. A equipe prevê desligá-lo na versão seguinte.
 
 ## Em uma frase
 

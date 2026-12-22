@@ -11,7 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
-**21/12 — [GameplayCore v0.54.3 em preparação](gameplay-core/README.md#candidata-v0543).** Inventário, painéis, chefes, fauna e retorno de inimigos. Sem implantação ou testes em jogo. [Aviso do medidor temporário de FPS](../07-guia-da-staff/versao-0543.md).
+**21/12 — [GameplayCore v0.54.3 publicada para teste](gameplay-core/README.md#candidata-v0543).** Inventário, painéis, chefes, fauna e retorno de inimigos. Sem implantação ou testes em jogo. [Aviso do medidor temporário de FPS](../07-guia-da-staff/versao-0543.md).
 
 **20/12 — [v0.54.0 implantada](gameplay-core/README.md#versão-0540).** [Sobrenatural](sobrenatural/README.md), criação, inventário, coleta, forja, Lua, movimento, retorno de inimigos e perfis gráficos. [Roteiro da Staff](../07-guia-da-staff/versao-0540.md).
 

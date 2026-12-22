@@ -157,7 +157,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
-- **21/12/2026** · [Candidata v0.54.3](versao-0543.md) em preparação. O guia explica como relatar travadas e enviar os dois arquivos após o teste.
+- **21/12/2026** · [Candidata v0.54.3](versao-0543.md) publicada para teste. O guia explica como relatar travadas e enviar os dois arquivos após o teste.
 - **21/12/2026:** começou o sistema de Cartas e Mensageiros: caixas de correio nas 9 capitais, cartas abertas, seladas ou com Selo Real, entrega por jogadores Mensageiros e arquivo de todas as cartas para a Staff combater assédio. [Sistema](../02-sistemas/correio/README.md)
 - **20/12/2026** · [v0.54.0 implantada](versao-0540.md). O painel e o poder compartilham a recarga das formas. A Purificação restaura os olhos e a Ressaca aparece no menu P.
 - **17/12/2026:** Guildas: pacote pronto para o servidor oficial, com passo a passo para o dev. Tributos por região (o líder vê quem está em débito), aviso da carroça de tributos para os Ladrões, portas destrancadas abertas a todos e tudo por E nos objetos. [Guildas](regras-de-roleplay/guildas.md)

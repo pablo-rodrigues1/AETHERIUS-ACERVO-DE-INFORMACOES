@@ -12,7 +12,7 @@ relacionados: [README.md, ../profissoes/README.md]
 
 ## 2026-12-21 — Candidata v0.54.3
 
-A atualização do [GameplayCore](README.md#candidata-v0543) foi confirmada pelo responsável já cadastrado para investigar quedas de FPS e validar inventário, painéis e inimigos. Servidor `6782905`, cliente `35819ba` e diagnóstico local temporário conforme o [ADR-0088](../../03-decisoes/ADR-0088-diagnostico-e-retorno-v0543.md). Sem implantação ou teste em jogo.
+As pré-releases do [servidor `6782905`](https://github.com/AetheriusRP/aetherius-server/releases/tag/v0.54.3) e do [cliente `35819ba`](https://github.com/AetheriusRP/aetherius-client/releases/tag/v0.54.3) foram publicadas e conferidas por tag, notas e SHA-256. A revisão de contingência terminou sem achado crítico ou alto. O roteiro de implantação usa apenas os 18 arquivos de execução do gamemode. A troca e a reversão passaram em uma cópia local da v0.54.2. A implantação na VPS e o teste em jogo continuam pendentes. Veja o [roteiro técnico](README.md#candidata-v0543) e o [ADR-0088](../../03-decisoes/ADR-0088-diagnostico-e-retorno-v0543.md).
 
 | Suíte automatizada de integração | Aprovados na v0.54.2 | Aprovados na candidata | Falhas em cada execução | Pulados em cada execução |
 |---|---:|---:|---:|---:|

@@ -20,7 +20,7 @@ Monorepo TypeScript com a lógica autoritativa de gameplay do Aetherius (classes
 
 > **⚠️ MEDIDOR DE FPS ATIVO PARA TODOS QUE USAREM A CANDIDATA.** Pode reduzir o FPS. Os dois registros ficam no computador do jogador, com envio manual e desligamento previsto para a próxima versão. [Aviso e coleta para a Staff](../../07-guia-da-staff/versao-0543.md).
 
-**21/12/2026 · Sem implantação e sem teste no Skyrim.** Sobre a v0.54.2, servidor `a1cdeac` → `6782905` e cliente `fc34843` → `35819ba`. A redução de consultas repetidas e do volume enviado aos painéis foi observada em laboratório. A causa da queda de FPS, o ganho em jogo e a eficácia da prevenção de fechamento inesperado continuam em aberto.
+**21/12/2026 · Pré-releases publicadas. Implantação na VPS e teste no Skyrim pendentes.** Sobre a v0.54.2, servidor `a1cdeac` → `6782905` e cliente `fc34843` → `35819ba`. A redução de consultas repetidas e do volume enviado aos painéis foi observada em laboratório. A causa da queda de FPS, o ganho em jogo e a eficácia da prevenção de fechamento inesperado continuam em aberto.
 
 ### O que muda e como conferir
 
@@ -34,7 +34,7 @@ Monorepo TypeScript com a lógica autoritativa de gameplay do Aetherius (classes
 
 ### Preparação do teste
 
-Atualizar o par servidor e cliente junto. Com o servidor parado, substituir apenas os arquivos alterados do gamemode e preservar dados e configuração. Sem migração, alteração de variáveis de ambiente, addon ou manifesto de segurança. No cliente, além do pacote compilado de C01 e C02, o diagnóstico usa `Platform/Plugins/aetherius-fps-settings.txt` e `SKSE/Plugins/HitchHunterCustomINI/AetheriusDiagnostico.ini` no mod `AETHERIUS - INTEGRACAO 0.53`. DLLs, ESPs e ordem dos mods permanecem iguais. Veja os [resultados automatizados](diario.md#2026-12-21--candidata-v0543).
+Atualizar servidor e cliente juntos. Com o servidor parado, substituir apenas os 18 arquivos de execução alterados do gamemode e preservar dados e configuração. Sem migração, alteração de variáveis de ambiente, addon ou manifesto de segurança. No cliente, além do pacote compilado de C01 e C02, o diagnóstico usa `Platform/Plugins/aetherius-fps-settings.txt` e `SKSE/Plugins/HitchHunterCustomINI/AetheriusDiagnostico.ini` no mod `AETHERIUS - INTEGRACAO 0.53`. DLLs, ESPs e ordem dos mods permanecem iguais. Veja os [resultados automatizados](diario.md#2026-12-21--candidata-v0543).
 
 ## Versão 0.54.0
 
