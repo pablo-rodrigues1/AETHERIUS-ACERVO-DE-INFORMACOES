@@ -3,12 +3,16 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Conferir se baús sem rótulo mantêm o nome nativo e se o painel e as marcas de furtados atualizam após trocar de personagem. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

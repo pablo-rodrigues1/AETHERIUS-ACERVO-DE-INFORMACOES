@@ -6,15 +6,35 @@ fase: em-desenvolvimento
 responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: []
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [gameplay, classes, combate, leveling, persistencia, servidor]
-relacionados: [../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md, diario.md, feiticos-por-classe.md, correcoes-de-dano.md, conjuracao.md, progressao-inimigos.md, ../profissoes/README.md, ../ui-core/README.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../05-processos/sincronizacao-dos-cores.md]
+relacionados: [../../03-decisoes/ADR-0088-diagnostico-e-retorno-v0543.md, ../../03-decisoes/ADR-0085-sobrenatural-na-v0540.md, diario.md, feiticos-por-classe.md, correcoes-de-dano.md, conjuracao.md, progressao-inimigos.md, ../profissoes/README.md, ../ui-core/README.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../05-processos/sincronizacao-dos-cores.md]
 ---
 
 # AetheriusGameplayCore
 
 ## Resumo
 Monorepo TypeScript com a lógica autoritativa de gameplay do Aetherius (classes, perks, atributos, XP/nível, combate, inimigos, durabilidade), persistida em PostgreSQL. Roda dentro do servidor oficial como cópia em `server/gameplay/core`; este repositório é a fonte de desenvolvimento e recebe de volta as mudanças feitas no servidor.
+
+## Candidata v0.54.3
+
+> **⚠️ MEDIDOR DE FPS ATIVO PARA TODOS QUE USAREM A CANDIDATA.** Pode reduzir o FPS. Os dois registros ficam no computador do jogador, com envio manual e desligamento previsto para a próxima versão. [Aviso e coleta para a Staff](../../07-guia-da-staff/versao-0543.md).
+
+**21/12/2026 · Sem implantação e sem teste no Skyrim.** Sobre a v0.54.2, servidor `a1cdeac` → `6782905` e cliente `fc34843` → `35819ba`. A redução de consultas repetidas e do volume enviado aos painéis foi observada em laboratório. A causa da queda de FPS, o ganho em jogo e a eficácia da prevenção de fechamento inesperado continuam em aberto.
+
+### O que muda e como conferir
+
+| Área | Comportamento da candidata | Teste pendente |
+|---|---|---|
+| Inventário (C01) | O cliente mantém um pedido por vez. Se o inventário não fechar em 3 s, cancela antes do envio. O servidor valida item, quantidade, saldo e favorito e registra a operação. O cliente aguarda a sincronização por até 8 s, sem remover o item uma segunda vez. O fim da espera não desfaz uma operação aceita. | Repetir 20 vezes com troca de seleção, quantidade parcial, equipamento recusado, poções de nomes distintos, controle e tecla remapeada. Reabrir durante a espera e conferir o saldo após reconectar. |
+| Réplicas de depuração (C02) | O descarte também sincroniza a lista de cópias de `show-clones` antes de reduzir a lista. O descarte normal permanece igual. | Remover o último ator e reutilizar a posição na lista com a opção ligada e desligada. Sem ganho de FPS demonstrado. |
+| Painéis e mapa | O servidor evita republicar conteúdo idêntico em Casas, Guildas, Social e Assalto. Os scripts distribuídos pelo servidor reaproveitam consultas aos menus e evitam redesenhos e envios repetidos de zonas. Baús coletivos sem rótulo usam o nome nativo. | Abrir e fechar painéis, trocar de personagem, conferir contagens regressivas, rótulos e mapa após reconexão. |
+| Chefes e fauna | Quem chega depois deve ver a aura. A mira mostra nome e nível em vida e só nome no corpo. Coelho, raposa e cervo têm reação de fuga. Cabra, alce, mamute, horker e gigante raro começam neutros e reagem à provocação. A fuga depende da IA do jogo. | Conferir com dois clientes, inclusive após recarregar a área. Se o Titã estiver habilitado, testar início e fim do combate autorizado pelo servidor. |
+| Retorno | Se o caminho falhar, o relógio sozinho não reinicia a ordem. A IA volta a responder e o servidor acompanha a distância e os observadores conforme o [ADR-0088](../../03-decisoes/ADR-0088-diagnostico-e-retorno-v0543.md). | Bloquear o caminho por mais de 90 s, trocar o responsável pela IA e atacar. Observar cada ponta e depois esvaziar ambas. Conferir retorno sem salto visível nem cura. |
+
+### Preparação do teste
+
+Atualizar o par servidor e cliente junto. Com o servidor parado, substituir apenas os arquivos alterados do gamemode e preservar dados e configuração. Sem migração, alteração de variáveis de ambiente, addon ou manifesto de segurança. No cliente, além do pacote compilado de C01 e C02, o diagnóstico usa `Platform/Plugins/aetherius-fps-settings.txt` e `SKSE/Plugins/HitchHunterCustomINI/AetheriusDiagnostico.ini` no mod `AETHERIUS - INTEGRACAO 0.53`. DLLs, ESPs e ordem dos mods permanecem iguais. Veja os [resultados automatizados](diario.md#2026-12-21--candidata-v0543).
 
 ## Versão 0.54.0
 

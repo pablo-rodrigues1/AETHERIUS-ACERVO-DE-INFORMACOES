@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**⚠️ 21/12 — [Candidata v0.54.3](versao-0543.md).** Ainda sem implantação ou teste em jogo. O medidor temporário ficará ligado para todos no teste e pode reduzir o FPS.
+
 **20/12 — [Versão 0.54.0 no servidor oficial](versao-0540.md).** A equipe já pode conferir as transformações, o nome escolhido na criação, os itens, as bancadas e a câmera.
 
 **20/12 — Reteste de Casas, Guarda e Profissões.** O painel de Casas e os controles da Guarda abriram no teste de navegador. As ações de turno, patrulha e transporte ainda precisam de conferência no Skyrim. A tela de Profissões está instalada e a ativação do sistema no servidor de teste está pendente. [Casas](../02-sistemas/governos/diario.md) · [Profissões](../02-sistemas/profissoes/diario.md)
@@ -87,10 +89,10 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 
 **Legenda:** ✅ Concluído · 🟢 Quase pronto · 🟡 Em andamento · 📝 Planejado/estacionado · ⚪ Pendente · ⛔ Travado
 
-**Visão geral:** ✅ 3 · 🟢 7 · 🟡 24 · 📝 4 · ⚪ 1 · ⛔ 1
+**Visão geral:** ✅ 3 · 🟢 7 · 🟡 25 · 📝 4 · ⚪ 1 · ⛔ 1
 
 ## 🎯 Em foco agora
-- Conferir a [v0.54.0](versao-0540.md) nos dois perfis e registrar quedas na entrada e perto de Ustengrav.
+- Preparar o [teste da v0.54.3](versao-0543.md) e comparar as travadas com a versão anterior.
 - **Profissões:** nova interface; depois, testes dentro do jogo.
 - **Bancadas dos artesãos:** arrumar as quatro bancadas (Artífice, Cozinheiro, Alfaiate, Curtidor) depois do teste reprovado.
 
@@ -110,7 +112,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | # | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|---|
 | 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir nome e equipamentos da equipe. | 20/12/2026 |
-| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Testar nome, parkour e retorno dos inimigos. | 20/12/2026 |
+| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Testar inventário, chefes e desempenho na candidata v0.54.3. | 21/12/2026 |
 | 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Conferir a coleta de Raiz de Nirn com bolsa. | 20/12/2026 |
 | 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | Testar graus da forja e digitação nas bancadas. | 20/12/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |
@@ -140,7 +142,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | [Túnica do Herói](../02-sistemas/tunica-do-heroi/README.md) | 🟡 | Roupas para o alfaiate, gorro mostrando o cabelo; falta testar e colar as receitas | 14/11/2026 |
 | [Física de cabelos e capas](../02-sistemas/fisica-de-cabelos-e-capas/README.md) | 🟡 | Cabelo comprido com mechas e capas balançando; 910 cabelos prontos. Atualizado em 25/11: cabelo não gruda mais no pescoço e a franja é firme (pacote refeito). Estúdio de Cabelos v2.4: programa para criar cabelos exclusivos do servidor (corta, faz camadas, põe coroas, mostra as mechas balançando e gera o mod); agora dá para escolher quais partes balançam (por exemplo, franja parada e rabo balançando), lê os mods do Aetherius para editar cabelos que a gente já fez, e o mascote Mudzin faz o cabelo sozinho (e dá para pular as falas dele). Estúdio v2.5 (27/11): corrigido o que a YuYu achou — camadas de cabelos antigos que não se juntavam (e o aviso errado de "cabelo curto"), o olhinho estranho do Mudzin e a tesoura que ignorava cliques com o boneco andando. Estúdio v2.6 (28/11): dá para mudar a cor dos acessórios (coroa dourada, tiara prateada, vermelha...); exportar com nome repetido agora pergunta se substitui ou cria outro (era por isso que alguns cabelos sumiam); os cabelos agora servem para humanos, elfos e orcs (antes só humanos), com opção para Khajiit e Argoniano; o Mudzin respeita melhor o que você pede (cacheado, longo, acessório). Falta ver em jogo | 28/11/2026 |
 | [Interface nova (Northstar)](perguntas-frequentes/interface-northstar.md) | 🟡 | Trocar de personagem e conferir os atalhos da roda. | 20/12/2026 |
-| NPCs travando (IA quebrada) | 🟡 | Atacar durante o retorno e conferir a reação. | 20/12/2026 |
+| NPCs travando (IA quebrada) | 🟡 | Conferir a reação ao ataque com o caminho de volta bloqueado. | 21/12/2026 |
 | Correções de dano (combate) | 🟢 | Pacote entregue; falta ligar no oficial por fases e testar em jogo | 14/11/2026 |
 | [Maldições (vampirismo, licantropia, bruxaria)](../02-sistemas/sobrenatural/formas-e-poderes.md) | 🟡 Em andamento | Testar o sol, a compulsão e os uivos. | 20/12/2026 |
 | [Governos, Reis e Lords](../02-sistemas/governos/README.md) | 🟡 | R67 ativa no privado. Nove capitais e 34 localidades conferidas. Homologação em jogo no público pendente. | 14/12/2026 |
@@ -155,6 +157,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por proximidade (VoIP), bancas de mercado, economia regional, refino de equipamentos, sistema de almas, marcadores de mapa, zonas seguras.
 
 ## Últimas mudanças
+- **21/12/2026** · [Candidata v0.54.3](versao-0543.md) em preparação. O guia explica como relatar travadas e enviar os dois arquivos após o teste.
 - **21/12/2026:** começou o sistema de Cartas e Mensageiros: caixas de correio nas 9 capitais, cartas abertas, seladas ou com Selo Real, entrega por jogadores Mensageiros e arquivo de todas as cartas para a Staff combater assédio. [Sistema](../02-sistemas/correio/README.md)
 - **20/12/2026** · [v0.54.0 implantada](versao-0540.md). O painel e o poder compartilham a recarga das formas. A Purificação restaura os olhos e a Ressaca aparece no menu P.
 - **17/12/2026:** Guildas: pacote pronto para o servidor oficial, com passo a passo para o dev. Tributos por região (o líder vê quem está em débito), aviso da carroça de tributos para os Ladrões, portas destrancadas abertas a todos e tudo por E nos objetos. [Guildas](regras-de-roleplay/guildas.md)
@@ -164,7 +167,6 @@ Ainda fora da lista oficial. Status a confirmar com os devs: chat de RP, voz por
 - **14/12/2026:** GameplayCore: inimigos das dungeons ficaram bem mais fortes do Médio em diante, e um inimigo de nível maior é mais forte mesmo dentro da mesma categoria. O Médio é pensado para grupos de 5 e o Difícil e o Muito Difícil para 10 ou mais. O pacote final está pronto; o teste em jogo será no servidor oficial. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **13/12/2026:** GameplayCore: progressão de inimigos independente do nível do jogador, cinco categorias de dungeon e Sacerdotes Dragão míticos. Falta testar com dois jogadores, conferir 12 dungeons sem âncora de baú e manter os patches opcionais de PvE e loot desligados até as equipes responsáveis revisarem. [Detalhes](../02-sistemas/gameplay-core/progressao-inimigos.md).
 - **13/12/2026:** Alquimia: pacote final pronto, com as falhas da entrega corrigidas. Os ingredientes só saem quando a poção fica pronta, e o minigame não muda a poção. Falta testar em jogo. [Sistema](../02-sistemas/alquimia/README.md).
-- **12/12/2026:** O código das bancadas dos artesãos entrou na versão principal do projeto. Os seis mods estão disponíveis para teste. As bancadas continuam desligadas no servidor oficial. [Sistema](../02-sistemas/estacao-artesaos/README.md).
 *Máximo de 10 linhas; as mais antigas saem (o histórico completo fica no git e nos diários).*
 
 ## 02/12 — Reconstrução privada em andamento

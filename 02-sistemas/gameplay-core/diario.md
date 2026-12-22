@@ -3,12 +3,23 @@ titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
 responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
 
 # Diário do AetheriusGameplayCore
+
+## 2026-12-21 — Candidata v0.54.3
+
+A atualização do [GameplayCore](README.md#candidata-v0543) foi confirmada pelo responsável já cadastrado para investigar quedas de FPS e validar inventário, painéis e inimigos. Servidor `6782905`, cliente `35819ba` e diagnóstico local temporário conforme o [ADR-0088](../../03-decisoes/ADR-0088-diagnostico-e-retorno-v0543.md). Sem implantação ou teste em jogo.
+
+| Suíte automatizada de integração | Aprovados na v0.54.2 | Aprovados na candidata | Falhas em cada execução | Pulados em cada execução |
+|---|---:|---:|---:|---:|
+| Servidor | 1.973 de 1.989 | 1.999 de 2.015 | 12 | 4 |
+| Cliente | 195 de 196 | 202 de 203 | 1 | 0 |
+
+As falhas coincidem por nome com as da base, inclusive a de favoritos no cliente. Os testes focados passaram em separado (70 de 70 para inimigos e 24 de 24 para o cliente). A próxima etapa é revisar as falhas existentes e validar a candidata com dois clientes, seguindo o [roteiro de coleta](../../07-guia-da-staff/versao-0543.md).
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

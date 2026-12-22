@@ -3,13 +3,15 @@ titulo: "Guia da Staff"
 tipo: "guia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: ["staff","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Guia da Staff
+
+**⚠️ [Candidata v0.54.3 — medidor de FPS ligado para todos no teste](versao-0543.md).** Ainda sem implantação. Veja como orientar a coleta dos dois arquivos quando o teste for liberado.
 
 [Versão 0.54.0, de 20/12](versao-0540.md) — mudanças e verificações em jogo.
 

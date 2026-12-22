@@ -3,7 +3,7 @@ titulo: Diário da Sincronização de NPCs
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [diario, npc]
 relacionados: [README.md]
 ---
@@ -12,6 +12,10 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Simular rota bloqueada e troca de hospedeiro. Conferir combate livre após falha e ausência de retorno visível. A correção de descarte do cliente é restrita às cópias de depuração. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

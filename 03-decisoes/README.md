@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Decisões (ADRs)
 
+- [ADR-0088](ADR-0088-diagnostico-e-retorno-v0543.md) — Diagnóstico temporário de FPS e condições para repetir o retorno de inimigos na candidata v0.54.3.
+
 - [ADR-0087](ADR-0087-protecao-da-main.md) — Proteção da main, pull requests e validações obrigatórias.
 
 - [ADR-0086](ADR-0086-acervo-e-kit-publico.md) — Separação do acervo do servidor e do kit aberto de desenvolvimento.

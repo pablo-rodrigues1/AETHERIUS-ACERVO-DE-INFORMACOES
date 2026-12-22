@@ -3,7 +3,7 @@ titulo: Diário do Aetherius UI Core
 tipo: historico
 status: ativo
 responsaveis: [mercurius17]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [diario, interface]
 relacionados: [README.md, ../northstar/diario.md]
 ---
@@ -12,6 +12,10 @@ relacionados: [README.md, ../northstar/diario.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Conferir se a interface reflete mudanças de painel, recupera o foco após fechar menus e recebe os dados de novo após recarregar a página. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

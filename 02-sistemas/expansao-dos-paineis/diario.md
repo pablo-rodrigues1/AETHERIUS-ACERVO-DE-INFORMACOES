@@ -3,12 +3,16 @@ titulo: Diário de Expansão dos painéis
 tipo: historico
 status: ativo
 responsaveis: [koy]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Expansão dos painéis
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Conferir o mapa ao mudar uma zona e ao reconectar. Verificar se a interface de Casas recupera o foco e se a textura original permanece quando falta a base de pintura. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
 

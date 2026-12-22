@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**21/12 — [GameplayCore v0.54.3 em preparação](gameplay-core/README.md#candidata-v0543).** Inventário, painéis, chefes, fauna e retorno de inimigos. Sem implantação ou testes em jogo. [Aviso do medidor temporário de FPS](../07-guia-da-staff/versao-0543.md).
 
 **20/12 — [v0.54.0 implantada](gameplay-core/README.md#versão-0540).** [Sobrenatural](sobrenatural/README.md), criação, inventário, coleta, forja, Lua, movimento, retorno de inimigos e perfis gráficos. [Roteiro da Staff](../07-guia-da-staff/versao-0540.md).
 
@@ -96,7 +98,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | Sistema | Fase | Responsável | Repositório | Última atualização |
 |---|---|---|---|---|
 | [Launcher](launcher/README.md) | em-teste | Sol | [Launcher](https://github.com/AetheriusRP/aetherius-launcher) · limpeza automática pendente | 2026-12-20 |
-| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [GameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) · v0.54.0 implantada, testes em jogo abertos | 2026-12-20 |
+| [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [GameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) · [v0.54.3 candidata](gameplay-core/README.md#candidata-v0543), teste em jogo pendente | 2026-12-21 |
 | [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) · B2 e B3 publicados, reteste da interface local em separado | 2026-12-20 |
 | [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista) · B3 publicado, testar a Lua e o Elixir | 2026-12-20 |
 | [Estação de Trabalho dos Artesãos](estacao-artesaos/README.md) | em-desenvolvimento | pablo-rodrigues1 | B3 publicado, conferir graus e foco em jogo | 2026-12-20 |

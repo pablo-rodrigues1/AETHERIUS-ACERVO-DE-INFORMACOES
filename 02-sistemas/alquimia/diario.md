@@ -3,7 +3,7 @@ titulo: Diário da Alquimia
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, NaoTemJuju]
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [diario, alquimia]
 relacionados: [README.md]
 ---
@@ -12,6 +12,10 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-21 — Impacto previsto da candidata v0.54.3
+
+Testar poções com nomes distintos que usam a mesma base. Conferir se o atalho de uso é bloqueado durante a destruição pendente e se só a pilha escolhida muda. [Teste em jogo pendente, sem implantação](../gameplay-core/README.md#candidata-v0543).
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

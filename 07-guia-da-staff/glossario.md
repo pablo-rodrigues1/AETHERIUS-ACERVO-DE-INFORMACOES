@@ -3,7 +3,7 @@ titulo: Glossário da Staff
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-20
+atualizado: 2026-12-21
 tags: [glossario, staff]
 relacionados: [../00-guia/glossario.md]
 ---
@@ -37,6 +37,7 @@ Palavras do jogo explicadas de forma simples. Ordem alfabética.
 | Exército em Marcha | Força com dez ou mais participantes, que deve marchar a pé. |
 | Fadiga (de XP) | Limite de XP por dia a partir do nível 15. Recomeça às 06:00. |
 | FOV | Campo de visão, ou quanto do cenário cabe na tela. |
+| FPS | Imagens exibidas por segundo. Uma queda pode deixar os movimentos entrecortados. |
 | Geração (de masmorra) | A "leva" de inimigos de uma masmorra, igual para todos até o reset. |
 | Hold | Uma das nove regiões de Skyrim tratadas como Reinos no Aetherius. |
 | Inimigo mítico | Sacerdote Dragão especial cujo nível, vida e defesas são definidos pelo servidor. |
