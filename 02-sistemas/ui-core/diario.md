@@ -13,7 +13,7 @@ relacionados: [README.md, ../northstar/diario.md]
 ## 2026-12-24 (Claude Opus 5.6) — Fundo preto transparente em todas as telas
 
 - **Decisão do diretor:** todo menu em CEF usa fundo preto transparente. Os tons cinza e esverdeados saíram do inventário, dos baús, da criação de personagem, do painel da Staff e das telas comuns.
-- Pronto para a v0.55.0, ainda sem publicar.
+- Publicado na v0.55.0 em 24/12/2026.
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.

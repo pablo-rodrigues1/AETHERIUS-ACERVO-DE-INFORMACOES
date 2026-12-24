@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-21
+atualizado: 2026-12-24
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-24 — v0.55.0 publicada e implantada
+
+Servidor `d078003`, cliente `266a207` e launcher 1.0.8. Entram [Correio](../02-sistemas/correio/README.md), Comércios, nomeação de Lordes, Guildas ligadas, telas novas e pacote gráfico, com 614 mods no índice do R2. O servidor v0.55.0.1 (`e851f2e`) corrige uma [receita que desligava as profissões](../02-sistemas/estacao-artesaos/diario.md). A staff testa no servidor oficial.
 
 ## 2026-12-21 — v0.54.3 publicada para teste, sem implantação
 

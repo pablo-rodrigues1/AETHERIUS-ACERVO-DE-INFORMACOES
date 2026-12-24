@@ -3,12 +3,18 @@ titulo: Diário da Estação de Trabalho dos Artesãos
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-20
+atualizado: 2026-12-24
 tags: [diario]
 relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md]
 ---
 
 # Diário da Estação de Trabalho dos Artesãos
+
+## 2026-12-24 — Receita divergente desligava as profissões na v0.55.0 (Claude Opus 5.6)
+
+- **Causa:** a receita "Vampire Lord Armor" foi desligada em `receitas-sem-cobj.json` e ficou ligada em `catalogo-itens/`. A conferência das bancadas V3 encontra a diferença e desliga todas as profissões (`V3_CATALOG_INCOMPLETE`).
+- **Correção:** desligada também no catálogo. Aplicada no servidor oficial e publicada na v0.55.0.1.
+- **Regra:** ao ligar ou desligar uma receita, mude os dois lugares e teste a partida com `AETHERIUS_ARTIFICER_BENCH=true`. O servidor local de testes agora usa essa opção.
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

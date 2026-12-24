@@ -10,9 +10,9 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
-**24/12, noite — v0.55.0 montada, falta publicar.** Além do que está abaixo: telas com fundo preto transparente, som só ao clicar, quarentena do launcher num clique e limpeza dos itens da Anniversary Edition que atrapalham os mods. A staff testa no servidor oficial depois da publicação. Guardas precisam escolher a especialização Guarda em Profissões.
+**24/12, noite — v0.55.0 no servidor oficial.** O servidor está ligado com a versão nova e os jogadores já podem atualizar pelo launcher. Ela traz o Correio com mensageiros, a nomeação de Lordes pela Staff, os Comércios, as Guildas ligadas e telas novas em Casas, Guildas, Propriedades e Sobrenatural. As telas têm fundo preto transparente e som só ao clicar. O launcher resolve a quarentena num clique e tira da pasta do jogo os itens da Anniversary Edition que atrapalham os mods.
 
-**24/12 — Próxima versão em preparação.** Traz o Correio com mensageiros, a nomeação de Lordes pela Staff, os Comércios e telas novas em Casas, Guildas, Propriedades e Sobrenatural. Está no servidor de teste e ainda não chegou aos jogadores. O primeiro teste em jogo gerou ajustes, já feitos: cartas endereçadas pelo nome do personagem, caixas de correio nas paredes, fundo das telas e mapa do mundo. Próximo passo: o segundo teste em jogo.
+Próximo passo: a staff testa no servidor oficial. Guardas precisam escolher a especialização Guarda em Profissões.
 
 **⚠️ 21/12 — [Candidata v0.54.3](versao-0543.md).** Ainda sem implantação ou teste em jogo. O medidor temporário ficará ligado para todos no teste e pode reduzir o FPS.
 

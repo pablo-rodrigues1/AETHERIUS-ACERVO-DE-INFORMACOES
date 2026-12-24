@@ -13,7 +13,7 @@ relacionados: [README.md]
 ## 2026-12-24 (Claude Opus 5.6) — Som só no clique
 
 - **Decisão do diretor:** as telas não fazem mais som ao passar o mouse, navegar com as setas, arrastar ou rolar. O som fica no clique, na confirmação e ao fechar, como nos menus do jogo.
-- Pronto para a v0.55.0, ainda sem publicar.
+- Publicado na v0.55.0 em 24/12/2026.
 
 ## Resumo
 Registro cronológico, do mais recente para o mais antigo.

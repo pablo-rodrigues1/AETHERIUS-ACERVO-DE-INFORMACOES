@@ -11,7 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
-**24/12 — Próxima versão montada no Servidor Local, sem publicação.** Correções de combate, masmorras, inventário e animações, [Correio](correio/diario.md), [Lordes e Casas](governos/diario.md), [Comércios e Propriedades](residencias/diario.md), [Guildas e Stendarr](guildas/diario.md) e [Sobrenatural](sobrenatural/diario.md). O servidor de teste liga sem falhas; falta o teste em jogo.
+**24/12 — v0.55.0 no servidor oficial, em teste pela staff.** Correções de combate, masmorras, inventário e animações, [Correio](correio/diario.md), [Lordes e Casas](governos/diario.md), [Comércios e Propriedades](residencias/diario.md), [Guildas e Stendarr](guildas/diario.md) e [Sobrenatural](sobrenatural/diario.md). O servidor de teste liga sem falhas; falta o teste em jogo.
 
 **21/12 — [GameplayCore v0.54.3 publicada para teste](gameplay-core/README.md#candidata-v0543).** Inventário, painéis, chefes, fauna e retorno de inimigos. Sem implantação ou testes em jogo. [Aviso do medidor temporário de FPS](../07-guia-da-staff/versao-0543.md).
 
@@ -99,7 +99,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 
 | Sistema | Fase | Responsável | Repositório | Última atualização |
 |---|---|---|---|---|
-| [Launcher](launcher/README.md) | em-teste | Sol | [Launcher](https://github.com/AetheriusRP/aetherius-launcher) · limpeza automática pendente · ENB, opções gráficas, quarentena num clique e limpeza do Creation Club prontos na 1.0.8, sem publicar | 2026-12-24 |
+| [Launcher](launcher/README.md) | em-teste | Sol | [Launcher](https://github.com/AetheriusRP/aetherius-launcher) · limpeza automática pendente · ENB, opções gráficas, quarentena num clique e limpeza do Creation Club publicados na 1.0.8 | 2026-12-24 |
 | [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [GameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) · [v0.54.3 candidata](gameplay-core/README.md#candidata-v0543), teste em jogo pendente | 2026-12-21 |
 | [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) · B2 e B3 publicados, reteste da interface local em separado | 2026-12-20 |
 | [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista) · B3 publicado, testar a Lua e o Elixir | 2026-12-20 |
@@ -110,7 +110,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Sobrenatural (Maldições)](sobrenatural/README.md) | em-teste | pablo-rodrigues1, kdu | [Sobrenatural](https://github.com/pablo-rodrigues1/Aetherius_Sobrenatural) · S1–S3 na v0.54.0, homologação pendente. [Pelagens](sobrenatural/demanda-pelagens-lobisomem.md) em frente separada | 2026-12-20 |
 | [Lobisomem sincronizado](lobisomem/README.md) | em-teste | kdu | Servidor e cliente v0.54.0 · validar transformações e uivos | 2026-12-20 |
 | [Olhar sincronizado](olhar-sincronizado/README.md) | em-teste | kdu | kit de teste local (gamemode/olhar-service.js) | 2026-12-01 |
-| [Cartas e Serviço de Mensageiro](correio/README.md) | em-desenvolvimento | pablo-rodrigues1 | camada local `correio` · entrega montada sobre a v0.54.7.2, telas aprovadas; falta autorização para publicar e o roteiro em jogo com a Staff | 2026-12-24 |
+| [Cartas e Serviço de Mensageiro](correio/README.md) | em-teste | pablo-rodrigues1 | no servidor oficial desde a v0.55.0; falta o roteiro em jogo com a Staff | 2026-12-24 |
 | [Montaria sincronizada (cavalos)](montaria/README.md) | em-desenvolvimento | kdu, mercurius17, pablo-rodrigues1 | B4 e C1 distribuídos, ativação da montaria a confirmar | 2026-12-20 |
 | [Ocarina (só música)](ocarina/README.md) | em-teste | kdu | pacote separado (mod + patch sobre aetherius-server v0.38) | 2026-11-14 |
 | [Sons nas telas](sons-das-telas/README.md) | em-teste | kdu | pacote separado (patch sobre aetherius-client v0.38) | 2026-11-20 |

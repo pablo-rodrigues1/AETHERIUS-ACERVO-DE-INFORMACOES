@@ -13,6 +13,11 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-24, sexta entrada (Claude Opus 5.6, orquestrador)
+
+- **Entrega:** Correio ligado no servidor oficial com a v0.55.0. O console da partida mostrou o módulo ativo e nenhuma falha.
+- **Próximo passo:** teste da staff no servidor oficial, com mais de um jogador.
+
 ## 2026-12-24, quinta entrada (Claude Opus 5.6, orquestrador)
 
 - **Feito:** ajustes pedidos pelo diretor depois do primeiro teste em jogo.

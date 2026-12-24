@@ -10,11 +10,17 @@ relacionados: [README.md]
 
 # Diário do Launcher Aetherius Roleplay
 
-## 2026-12-24, noite (Claude Opus 5.6) — Quarentena e Creation Club no 1.0.8, sem publicar
+## 2026-12-24, publicação (Claude Opus 5.6)
+
+- **No ar:** launcher 1.0.8, cliente v0.55.0 e 614 mods no índice do R2.
+- O 1.0.8 saiu sem a credencial de reserva do GitHub. Se o R2 cair, os downloads param até ele voltar.
+- **Próximo passo:** launcher 1.0.9 com domínio próprio no R2 antes de abrir ao público, porque o endereço atual limita acessos.
+
+## 2026-12-24, noite (Claude Opus 5.6) — Quarentena e Creation Club no 1.0.8
 
 - **Quarentena:** um arquivo em uso interrompia a conferência inteira. Agora um clique move todos, e o que ficar aparece com o motivo.
 - **Creation Club:** só dez arquivos ficam na pasta Data (`_ResourcePack`, Fish, AdvDSGS, Curios e SurvivalMode). Os outros vão para `AetheriusLauncherBackups`, sem apagar. O NecroArts saiu da lista permitida, porque vem de um mod do pacote.
-- **Testes:** `tsc` e 38 testes Rust passam. Falta o EXE oficial.
+- **Testes:** `tsc` e 38 testes Rust passam. Publicado como 1.0.8 em 24/12/2026.
 
 ## Resumo
 
