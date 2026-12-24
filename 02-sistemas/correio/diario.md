@@ -3,7 +3,7 @@ titulo: Diário de Cartas e Serviço de Mensageiro
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-21
+atualizado: 2026-12-24
 tags: [diario, correio]
 relacionados: [README.md]
 ---
@@ -12,6 +12,13 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-24 (Claude Opus 5.6, orquestrador)
+- **Feito:** arte aplicada em todas as telas. Servidor, interface, caixas e painel da Staff juntos numa camada do servidor local, sobre a v0.54.7.2 (cliente v0.54.6). Revisada e aprovada para instalação, que ainda não foi feita.
+- **Testado em laboratório:** o servidor liga com o Correio e o painel da Staff consulta uma carta de teste com auditoria gravada. As telas passaram em navegador, com dados fictícios. Nada foi testado em jogo.
+- **Decisão:** com o Correio ligado, a atualização do servidor local para se a versão oficial mudar, até o Correio ser adaptado ou desligado.
+- **Próximo:** instalar no servidor local com aval do diretor e fazer o primeiro teste em jogo, com dois jogadores para o ciclo de entrega.
+- **Bloqueios:** nenhum para o teste. O turno da Guarda nova ainda não conversa com o do Mensageiro. Seguem em aberto as permissões da Staff, o prazo de retenção e a permissão de uso da retextura.
 
 ## 2026-12-21, terceira entrada (Claude Opus 5.6, orquestrador)
 - **Feito:** servidor completo entregue e revisado: envio, transporte, roubo e recuperação, violação com gazua, Selo Real, categorias e histórico, morte permanente e receita de gazuas do Artífice. Tela Mensagens pronta. Arte de papéis e selos aprovada pelo diretor. O servidor foi testado com banco real e inventário simulado; nada foi testado em jogo.
