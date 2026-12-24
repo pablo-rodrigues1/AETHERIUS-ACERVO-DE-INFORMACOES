@@ -3,7 +3,7 @@ titulo: Diário de Profissões
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-12-21
+atualizado: 2026-12-24
 tags: [diario, profissoes, coleta, artesanato, refino]
 relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ---
@@ -13,6 +13,13 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ## Resumo
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
+
+## 2026-12-24 — Especialização única e fim do Lenhador (Claude Opus 5.6)
+
+- O diretor decidiu que Guarda e Mensageiro ocupam a especialização e que Lenhador deixa de ser ofício. Regras no [ADR-0089](../../03-decisoes/ADR-0089-servicos-publicos-como-especializacao.md).
+- Tela de Profissões refeita: 11 ofícios e 2 serviços, com história, atividades e os cinco graus de cada ofício.
+- Pronto e testado em cópia limpa da v0.54.7.2, junto da entrega do [Correio](../correio/README.md). Ainda sem publicação.
+- Próximo passo: publicar servidor e cliente juntos, com aviso prévio aos guardas.
 
 ## 2026-12-21 — Impacto previsto da candidata v0.54.3
 

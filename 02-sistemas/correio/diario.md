@@ -13,6 +13,13 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-24, segunda entrada (Claude Opus 5.6, orquestrador)
+- **Feito:** telas do Correio e de Profissões refeitas, com mais desenhos, mapa das rotas e uma pequena história para cada ofício. O diretor aprovou o visual. A pasta de entrega foi montada, sem publicação.
+- **Decisões do diretor:** Mensageiro e Guarda passam a ocupar a especialização ([ADR-0089](../../03-decisoes/ADR-0089-servicos-publicos-como-especializacao.md)). O menu do E ganha "Entregar Carta em Mãos", só para quem é o destinatário. A carta abre sozinha ao ser retirada ou aceita. Depois de uma recusa, 5 minutos de espera. Carta recusada e devolvida na origem paga 1 septim. O Selo Real também pode ser violado.
+- **Testado:** suítes automáticas em cópia limpa das versões oficiais e telas em navegador com dados fictícios. A validação em jogo é a etapa prevista com a Staff.
+- **Próximo:** partida de laboratório com a versão final e autorização do diretor para publicar.
+- **Bloqueios:** permissão de uso da retextura dos papéis e permissões da Staff.
+
 ## 2026-12-24 (Claude Opus 5.6, orquestrador)
 - **Feito:** arte aplicada em todas as telas. Servidor, interface, caixas e painel da Staff juntos numa camada do servidor local, sobre a v0.54.7.2 (cliente v0.54.6). Revisada e aprovada para instalação, que ainda não foi feita.
 - **Testado em laboratório:** o servidor liga com o Correio e o painel da Staff consulta uma carta de teste com auditoria gravada. As telas passaram em navegador, com dados fictícios. Nada foi testado em jogo.

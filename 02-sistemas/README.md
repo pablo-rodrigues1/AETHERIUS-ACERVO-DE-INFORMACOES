@@ -108,7 +108,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Sobrenatural (Maldições)](sobrenatural/README.md) | em-teste | pablo-rodrigues1, kdu | [Sobrenatural](https://github.com/pablo-rodrigues1/Aetherius_Sobrenatural) · S1–S3 na v0.54.0, homologação pendente. [Pelagens](sobrenatural/demanda-pelagens-lobisomem.md) em frente separada | 2026-12-20 |
 | [Lobisomem sincronizado](lobisomem/README.md) | em-teste | kdu | Servidor e cliente v0.54.0 · validar transformações e uivos | 2026-12-20 |
 | [Olhar sincronizado](olhar-sincronizado/README.md) | em-teste | kdu | kit de teste local (gamemode/olhar-service.js) | 2026-12-01 |
-| [Cartas e Serviço de Mensageiro](correio/README.md) | em-desenvolvimento | pablo-rodrigues1 | camada local `correio` · integração revisada em laboratório sobre a v0.54.7.2; falta instalar no servidor local e testar em jogo | 2026-12-24 |
+| [Cartas e Serviço de Mensageiro](correio/README.md) | em-desenvolvimento | pablo-rodrigues1 | camada local `correio` · entrega montada sobre a v0.54.7.2, telas aprovadas; falta autorização para publicar e o roteiro em jogo com a Staff | 2026-12-24 |
 | [Montaria sincronizada (cavalos)](montaria/README.md) | em-desenvolvimento | kdu, mercurius17, pablo-rodrigues1 | B4 e C1 distribuídos, ativação da montaria a confirmar | 2026-12-20 |
 | [Ocarina (só música)](ocarina/README.md) | em-teste | kdu | pacote separado (mod + patch sobre aetherius-server v0.38) | 2026-11-14 |
 | [Sons nas telas](sons-das-telas/README.md) | em-teste | kdu | pacote separado (patch sobre aetherius-client v0.38) | 2026-11-20 |

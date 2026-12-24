@@ -113,7 +113,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 |---|---|---|---|---|
 | 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir nome e equipamentos da equipe. | 20/12/2026 |
 | 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Testar inventário, chefes e desempenho na candidata v0.54.3. | 21/12/2026 |
-| 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Conferir a coleta de Raiz de Nirn com bolsa. | 20/12/2026 |
+| 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Avisar os guardas: na próxima atualização, só atua e recebe salário quem escolher Guarda como profissão. Lenhador deixa de existir. | 24/12/2026 |
 | 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | Testar graus da forja e digitação nas bancadas. | 20/12/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |
 | 5 | Durabilidade de equipamentos | 🟡 | Funciona via `/manutencao`; falta aba na interface e teste em jogo | 14/11/2026 |
@@ -135,7 +135,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | [Corrupção Sobrenatural](sobrenatural/essencia-e-corrupcao.md) | 🟡 | Testar a proteção solar durante o Eclipse. | 20/12/2026 |
 | [Sobrenatural](../02-sistemas/sobrenatural/README.md) | 🟡 | Conferir o Lorde em forma humana e a runa do ritual. | 20/12/2026 |
 | [Olhar dos jogadores (head tracking)](perguntas-frequentes/olhar-dos-jogadores.md) | 🟡 | Feito no servidor de teste: todo mundo vê para onde cada um olha (câmera, pessoas e até o vazio), sem encarar quem chega perto. Corrigido em 17/11: o boneco girava o corpo inteiro em vez de só a cabeça. Corrigido em 01/12: quem estava olhando para algo podia ficar congelado para os outros (em Whiterun, por exemplo); a DLL e o script novos vão juntos. Falta teste com 2 jogadores | 01/12/2026 |
-| [Cartas e Mensageiros](../02-sistemas/correio/README.md) | 🟡 | Instalar no servidor local e fazer o primeiro teste em jogo. As telas, os selos e o painel da Staff já estão juntos e revisados. | 24/12/2026 |
+| [Cartas e Mensageiros](../02-sistemas/correio/README.md) | 🟡 | Publicar quando o diretor autorizar e fazer o roteiro em jogo com a Staff. Mensageiro e Guarda passam a ocupar a profissão do personagem. | 24/12/2026 |
 | [Cavalos (montaria)](perguntas-frequentes/cavalos.md) | 🟡 | Verificar se o movimento volta ao fechar o estábulo. | 20/12/2026 |
 | [Ocarina (só música)](../02-sistemas/ocarina/README.md) | 🟡 | Item novo: tocar notas e músicas da Zelda, sem poderes; falta testar em jogo | 14/11/2026 |
 | [Sons nas telas](../02-sistemas/sons-das-telas/README.md) | 🟡 | Todas as nossas telas fazem barulho, só com sons do próprio Skyrim: clique, fechar, abas, moedas na compra, folhear páginas, pegar e soltar itens no baú e no refino, barras e atalhos de teclado. A criação de personagem precisa da DLL nova; falta ouvir em jogo | 20/11/2026 |

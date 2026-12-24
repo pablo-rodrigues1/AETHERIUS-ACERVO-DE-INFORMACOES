@@ -11,6 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Decisões (ADRs)
 
+- [ADR-0089](ADR-0089-servicos-publicos-como-especializacao.md) — Guarda e Mensageiro ocupam a especialização; Lenhador deixa de ser ofício.
 - [ADR-0088](ADR-0088-diagnostico-e-retorno-v0543.md) — Diagnóstico temporário de FPS e condições para repetir o retorno de inimigos na candidata v0.54.3.
 
 - [ADR-0087](ADR-0087-protecao-da-main.md) — Proteção da main, pull requests e validações obrigatórias.
