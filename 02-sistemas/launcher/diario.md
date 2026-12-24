@@ -23,6 +23,8 @@ Registro cronológico do desenvolvimento.
 - **Decisões do diretor:** sem EVLaS e sem Water for ENB; limite de 61 FPS nos dois perfis (pelo ENB no Qualidade e por uma DLL própria no Performance); sem as faixas pretas de cinema; câmeras na ordem Aetherius (padrão), Page e Vagabond.
 - **Suavização da imagem:** AMD FSR 3.1 por padrão no Qualidade, com nitidez 0,5. O jogador pode trocar para NVIDIA DLAA ou TAA e ajustar a nitidez.
 - **Abertura do jogo:** o launcher voltava ao login após 3 minutos, mesmo com o Skyrim carregando. Agora acompanha o processo do jogo e só volta ao login quando ele fecha. Se o jogo não abrir, avisa e mantém a conta.
+- **Janela de login:** passou de 380 × 420 para 380 × 520, sem barra de rolagem, mesmo com mensagem de erro.
+- **Mod novo nos dois perfis, em teste local:** Native Mesh Light Flicker Fix 1.8, contra luzes que piscam em cenas com muitas fontes de luz.
 - **Removido:** o botão Apagar ShaderCache, que era do Community Shaders.
 - **Validação:** testes automáticos e ida e volta entre perfis com cópias dos arquivos reais. Falta o teste em jogo.
 - **Próximo:** teste do diretor. Depois, manifesto de segurança, perfis oficiais e nova versão do launcher.
