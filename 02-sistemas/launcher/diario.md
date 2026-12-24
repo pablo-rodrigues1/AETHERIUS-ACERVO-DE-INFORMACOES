@@ -21,6 +21,9 @@ Registro cronológico do desenvolvimento.
 - **Opções novas em Configurações:** resolução, janela ou janela em tela cheia, geração de quadros (só no Qualidade), câmera (Aetherius, Page ou Vagabond) e campo de visão do mundo e das mãos, ambos com padrão 90.
 - **Motivo da resolução no launcher:** o Display Tweaks deslocava os nomes dos jogadores em resoluções irregulares e saiu do pacote.
 - **Decisões do diretor:** sem EVLaS e sem Water for ENB; limite de 61 FPS nos dois perfis (pelo ENB no Qualidade e por uma DLL própria no Performance); sem as faixas pretas de cinema; câmeras na ordem Aetherius (padrão), Page e Vagabond.
+- **Suavização da imagem:** AMD FSR 3.1 por padrão no Qualidade, com nitidez 0,5. O jogador pode trocar para NVIDIA DLAA ou TAA e ajustar a nitidez.
+- **Abertura do jogo:** o launcher voltava ao login após 3 minutos, mesmo com o Skyrim carregando. Agora acompanha o processo do jogo e só volta ao login quando ele fecha. Se o jogo não abrir, avisa e mantém a conta.
+- **Removido:** o botão Apagar ShaderCache, que era do Community Shaders.
 - **Validação:** testes automáticos e ida e volta entre perfis com cópias dos arquivos reais. Falta o teste em jogo.
 - **Próximo:** teste do diretor. Depois, manifesto de segurança, perfis oficiais e nova versão do launcher.
 
