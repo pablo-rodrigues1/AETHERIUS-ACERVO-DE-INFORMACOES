@@ -10,6 +10,12 @@ relacionados: [README.md]
 
 # Diário do Launcher Aetherius Roleplay
 
+## 2026-12-24, noite (Claude Opus 5.6) — Quarentena e Creation Club no 1.0.8, sem publicar
+
+- **Quarentena:** um arquivo em uso interrompia a conferência inteira. Agora um clique move todos, e o que ficar aparece com o motivo.
+- **Creation Club:** só dez arquivos ficam na pasta Data (`_ResourcePack`, Fish, AdvDSGS, Curios e SurvivalMode). Os outros vão para `AetheriusLauncherBackups`, sem apagar. O NecroArts saiu da lista permitida, porque vem de um mod do pacote.
+- **Testes:** `tsc` e 38 testes Rust passam. Falta o EXE oficial.
+
 ## Resumo
 
 Registro cronológico do desenvolvimento.

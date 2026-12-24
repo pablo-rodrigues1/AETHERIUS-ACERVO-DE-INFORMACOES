@@ -3,12 +3,17 @@ titulo: Diário dos Sons nas telas
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-12-20
+atualizado: 2026-12-24
 tags: [diario, ui, som]
 relacionados: [README.md]
 ---
 
 # Diário dos Sons nas telas
+
+## 2026-12-24 (Claude Opus 5.6) — Som só no clique
+
+- **Decisão do diretor:** as telas não fazem mais som ao passar o mouse, navegar com as setas, arrastar ou rolar. O som fica no clique, na confirmação e ao fechar, como nos menus do jogo.
+- Pronto para a v0.55.0, ainda sem publicar.
 
 ## Resumo
 Registro cronológico, do mais recente para o mais antigo.
