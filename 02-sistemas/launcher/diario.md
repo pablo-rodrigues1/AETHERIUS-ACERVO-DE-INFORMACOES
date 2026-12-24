@@ -21,7 +21,8 @@ Registro cronológico do desenvolvimento.
 - **Por que uma DLL própria:** o mod pronto que testamos funcionou, mas o jogo travou ou fechou quando usado junto com o Native Mesh Light Flicker Fix.
 - **Requisitos:** placa com DirectX 12 e monitor de 120 Hz ou mais. Usa o TAA do jogo, ligado automaticamente.
 - **Validação:** fora do jogo, 61 quadros reais viraram 122 mostrados, com a interface intacta.
-- **Próximo:** teste do diretor em jogo, com o mod de luz ligado.
+- **Teste em jogo (01:05): pausado.** O jogo fechou ao entrar no mundo e a DLL não chegou a gerar quadros. O relatório aponta os scripts do jogo (Papyrus) e é igual ao de uma queda de 26/11, anterior a esta DLL e ao mod de luz. Por isso, o conflito entre os dois mods deixou de ser conclusão e voltou a ser hipótese.
+- **Próximo:** descobrir por que a DLL não gera quadros em jogo e medir se a queda acontece com a geração desligada.
 - **Licença:** o código deriva de projetos GPL-3.0. Ao distribuir a DLL, o código-fonte dela precisa ser publicado.
 
 ## 2026-12-23 (Claude Opus 5.6) — ENB no Qualidade e novas opções, em teste local
