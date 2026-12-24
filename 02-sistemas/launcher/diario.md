@@ -22,7 +22,9 @@ Registro cronológico do desenvolvimento.
 - **Requisitos:** placa com DirectX 12 e monitor de 120 Hz ou mais. Usa o TAA do jogo, ligado automaticamente.
 - **Validação:** fora do jogo, 61 quadros reais viraram 122 mostrados, com a interface intacta.
 - **Teste em jogo (01:05): pausado.** O jogo fechou ao entrar no mundo e a DLL não chegou a gerar quadros. O relatório aponta os scripts do jogo (Papyrus) e é igual ao de uma queda de 26/11, anterior a esta DLL e ao mod de luz. Por isso, o conflito entre os dois mods deixou de ser conclusão e voltou a ser hipótese.
-- **Próximo:** descobrir por que a DLL não gera quadros em jogo e medir se a queda acontece com a geração desligada.
+- **Corrigido (09:05):** a DLL lia a câmera de um lugar errado e por isso não gerava. Em 4 entradas automáticas no mundo, com o mod de luz ligado, foram 61 quadros reais e cerca de 122 mostrados, sem queda.
+- **Em aberto:** a queda nos scripts do jogo é intermitente e ainda não tem causa conhecida.
+- **Próximo:** teste do diretor jogando de verdade.
 - **Licença:** o código deriva de projetos GPL-3.0. Ao distribuir a DLL, o código-fonte dela precisa ser publicado.
 
 ## 2026-12-23 (Claude Opus 5.6) — ENB no Qualidade e novas opções, em teste local
