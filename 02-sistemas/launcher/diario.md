@@ -14,6 +14,16 @@ relacionados: [README.md]
 
 Registro cronológico do desenvolvimento.
 
+## 2026-12-24 (Claude Opus 5.6) — Mudança gráfica preparada para o oficial, sem publicar
+
+- **Decisão do diretor:** o ENB no Qualidade, a geração de quadros e a luz corrigida no Performance vão para o oficial na mesma atualização das próximas correções de bugs.
+- **Pronto:** 13 pacotes de mods, perfis do Mod Organizer, manifesto de segurança e código do launcher 1.0.8.
+- **Saem do pacote:** Open Shaders, Dynamic Cubemaps, os dois Display Tweaks, Auto Resolution, o preset antigo do Rudy e os recursos do Vagabond.
+- **Ordem de carregamento:** não muda, e nenhum ESP foi alterado.
+- **Falta:** compilar o launcher com o token de distribuição da equipe e publicar. O servidor precisa receber o mesmo manifesto de segurança.
+- **Validação:** 38 testes do launcher passaram, e todas as DLLs dos pacotes estão no manifesto.
+- **Em aberto:** conferir em jogo o tom da neve de dia no Performance.
+
 ## 2026-12-24 (Claude Opus 5.6) — Geração de quadros nos dois perfis, em teste local
 
 - **Pedido do diretor:** ter a geração de quadros também no Performance, sem ENB, com o mesmo botão do launcher.
