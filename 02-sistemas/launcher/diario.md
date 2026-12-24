@@ -3,7 +3,7 @@ titulo: Diário do Launcher Aetherius Roleplay
 tipo: historico
 status: ativo
 responsaveis: [Sol]
-atualizado: 2026-12-23
+atualizado: 2026-12-24
 tags: [diario]
 relacionados: [README.md]
 ---
@@ -13,6 +13,16 @@ relacionados: [README.md]
 ## Resumo
 
 Registro cronológico do desenvolvimento.
+
+## 2026-12-24 (Claude Opus 5.6) — Geração de quadros nos dois perfis, em teste local
+
+- **Pedido do diretor:** ter a geração de quadros também no Performance, sem ENB, com o mesmo botão do launcher.
+- **Feito, sem publicar:** DLL própria com AMD FSR 3.1, sem menus. O launcher liga a do ENB no Qualidade e a nossa no Performance, conforme o perfil do jogador.
+- **Por que uma DLL própria:** o mod pronto que testamos funcionou, mas o jogo travou ou fechou quando usado junto com o Native Mesh Light Flicker Fix.
+- **Requisitos:** placa com DirectX 12 e monitor de 120 Hz ou mais. Usa o TAA do jogo, ligado automaticamente.
+- **Validação:** fora do jogo, 61 quadros reais viraram 122 mostrados, com a interface intacta.
+- **Próximo:** teste do diretor em jogo, com o mod de luz ligado.
+- **Licença:** o código deriva de projetos GPL-3.0. Ao distribuir a DLL, o código-fonte dela precisa ser publicado.
 
 ## 2026-12-23 (Claude Opus 5.6) — ENB no Qualidade e novas opções, em teste local
 
