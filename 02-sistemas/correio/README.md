@@ -48,5 +48,6 @@ Ver [`diario.md`](diario.md).
 
 ## Pendências conhecidas
 - Roteiro em jogo com a Staff no servidor oficial, antes de abrir ao público.
-- Permissão de uso da retextura dos papéis e permissões da Staff.
+- Só o cargo superadmin consulta as cartas pelo F7 (decisão do diretor, 24/12/2026). Para moderadores e administradores, a área Correspondências não aparece, e o servidor recusa o pedido.
+- Permissão de uso da retextura dos papéis (JaySerpa, Nexus 46201): confirmada pelo diretor em 24/12/2026.
 - Política de retenção do arquivo de cartas a definir pelo diretor.

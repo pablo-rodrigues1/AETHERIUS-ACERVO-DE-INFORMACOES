@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-24, terceira entrada (Claude Opus 5.6, orquestrador)
+- **Decisões do diretor:** só o superadmin lê e modera as cartas. A permissão de uso da retextura dos papéis (JaySerpa, Nexus 46201) está confirmada.
+- **Feito:** a área Correspondências inteira ficou restrita ao superadmin, e não só a leitura, porque a lista também permitiria descobrir o autor de uma carta anônima. Vale na configuração e no padrão do código. Mudança na árvore da próxima versão, ainda não publicada.
+- **Testado:** suítes automáticas do Correio com banco de laboratório. Moderador e administrador são recusados, com a tentativa registrada na auditoria.
+- **Em aberto:** por quanto tempo guardar as cartas. Hoje nenhuma é apagada.
+
 ## 2026-12-24, segunda entrada (Claude Opus 5.6, orquestrador)
 - **Feito:** telas do Correio e de Profissões refeitas, com mais desenhos, mapa das rotas e uma pequena história para cada ofício. O diretor aprovou o visual. A pasta de entrega foi montada, sem publicação.
 - **Decisões do diretor:** Mensageiro e Guarda passam a ocupar a especialização ([ADR-0089](../../03-decisoes/ADR-0089-servicos-publicos-como-especializacao.md)). O menu do E ganha "Entregar Carta em Mãos", só para quem é o destinatário. A carta abre sozinha ao ser retirada ou aceita. Depois de uma recusa, 5 minutos de espera. Carta recusada e devolvida na origem paga 1 septim. O Selo Real também pode ser violado.
