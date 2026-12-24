@@ -3,12 +3,14 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-21
+atualizado: 2026-12-24
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**24/12 — Próxima versão em preparação.** Traz o Correio com mensageiros, a nomeação de Lordes pela Staff, os Comércios e telas novas em Casas, Guildas, Propriedades e Sobrenatural. Está no servidor de teste e ainda não chegou aos jogadores. Próximo passo: o teste em jogo.
 
 **⚠️ 21/12 — [Candidata v0.54.3](versao-0543.md).** Ainda sem implantação ou teste em jogo. O medidor temporário ficará ligado para todos no teste e pode reduzir o FPS.
 

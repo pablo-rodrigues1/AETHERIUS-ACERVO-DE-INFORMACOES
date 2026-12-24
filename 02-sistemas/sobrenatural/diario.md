@@ -3,13 +3,21 @@ titulo: "Diário — Sistema Sobrenatural"
 tipo: "historico"
 status: "ativo"
 responsaveis: ["pablo-rodrigues1","kdu"]
-atualizado: 2026-12-21
+atualizado: 2026-12-24
 tags: ["sobrenatural","documentacao"]
 relacionados: ["README.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Diário — Sistema Sobrenatural
+
+## 2026-12-24 — Nova tela do Sobrenatural na próxima versão (Claude Opus 5.6)
+
+- **Feito:** 60 gravuras novas no estilo escolhido pelo diretor. Os marcos e a barra de XP foram para a tela inicial. A tela do Ritual aceita o custo reduzido da Sobrecarga, que antes a derrubava.
+- **Correções da mesma versão:** devorar um cadáver recupera até 200 de Vida, e a Armadura do Lorde Vampiro sai da bolsa.
+- **Pendente:** aprovação do diretor para a versão final da tela.
+- **Divergência a decidir:** a tela promete nos estágios II a V poderes que o Vampiro já tem desde o Neófito. Na Bruxa, o V anuncia dois poderes que só chegam no VI.
+- **Situação:** montado no servidor local. Sem teste em jogo e sem publicação.
 
 ## 2026-12-21 — Impacto previsto da candidata v0.54.3
 

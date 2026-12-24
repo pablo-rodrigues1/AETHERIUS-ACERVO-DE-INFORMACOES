@@ -3,12 +3,20 @@ titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-21
+atualizado: 2026-12-24
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Governos, Jarl e castelos
+
+## 2026-12-24 — Lordes e nova tela de Casas na próxima versão (Claude Opus 5.6)
+
+- **Feito:** entrega de Lordes auditada, corrigida e integrada. A aba Lordes · Staff aparece só para quem tem cargo de dono da Staff. São 70 locais, com nomes em português.
+- **Decisão do diretor:** Casas Menores continuam podendo jurar a qualquer um dos nove reinos.
+- **Interface:** Casas refeita no padrão visual de Classes e do Mensageiro. As regras e as permissões da tela não mudaram.
+- **Pendente:** 73 desenhos do editor de estandartes estão sem arquivo. O diretor decide se recupera os originais ou esconde as opções.
+- **Situação:** montado no servidor local. Sem teste em jogo e sem publicação.
 
 ## 2026-12-21 — Impacto previsto da candidata v0.54.3
 

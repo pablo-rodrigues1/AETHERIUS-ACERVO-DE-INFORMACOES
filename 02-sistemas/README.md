@@ -3,13 +3,15 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-21
+atualizado: 2026-12-24
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Sistemas
+
+**24/12 — Próxima versão montada no Servidor Local, sem publicação.** Correções de combate, masmorras, inventário e animações, [Correio](correio/diario.md), [Lordes e Casas](governos/diario.md), [Comércios e Propriedades](residencias/diario.md), [Guildas e Stendarr](guildas/diario.md) e [Sobrenatural](sobrenatural/diario.md). O servidor de teste liga sem falhas; falta o teste em jogo.
 
 **21/12 — [GameplayCore v0.54.3 publicada para teste](gameplay-core/README.md#candidata-v0543).** Inventário, painéis, chefes, fauna e retorno de inimigos. Sem implantação ou testes em jogo. [Aviso do medidor temporário de FPS](../07-guia-da-staff/versao-0543.md).
 

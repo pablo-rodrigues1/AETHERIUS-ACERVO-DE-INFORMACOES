@@ -13,6 +13,13 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-24, quarta entrada (Claude Opus 5.6, orquestrador)
+
+- **Feito:** Correio montado no servidor local com as outras mudanças da próxima versão. O módulo ligou sem falhas.
+- **Testado:** 13 suítes automáticas com banco de laboratório.
+- **Próximo:** roteiro em jogo com o diretor.
+- **Em aberto:** por quanto tempo guardar as cartas. O diretor sugeriu três meses reais.
+
 ## 2026-12-24, terceira entrada (Claude Opus 5.6, orquestrador)
 - **Decisões do diretor:** só o superadmin lê e modera as cartas. A permissão de uso da retextura dos papéis (JaySerpa, Nexus 46201) está confirmada.
 - **Feito:** a área Correspondências inteira ficou restrita ao superadmin, e não só a leitura, porque a lista também permitiria descobrir o autor de uma carta anônima. Vale na configuração e no padrão do código. Mudança na árvore da próxima versão, ainda não publicada.

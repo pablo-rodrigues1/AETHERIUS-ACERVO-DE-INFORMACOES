@@ -3,12 +3,20 @@ titulo: Diário de Residências e IPTU
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-20
+atualizado: 2026-12-24
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Residências e IPTU
+
+## 2026-12-24 — Comércios e nova tela de Propriedades na próxima versão (Claude Opus 5.6)
+
+- **Feito:** entrega de Residências e Comércios auditada, corrigida e integrada. A tela foi refeita no padrão visual de Classes e do Mensageiro.
+- **Regra nova:** com Comércios ligado, comprar uma casa nova também exige sete dias de cidadania. Quem já tem casa não perde nada.
+- **Ativação prevista:** primeiro sem vendas. As vendas abrem depois do teste com duas contas.
+- **Testado:** 19 testes automáticos com banco de laboratório.
+- **Situação:** montado no servidor local. Sem teste em jogo e sem publicação.
 
 ## 2026-12-20 — Impacto a verificar na v0.54.0 (Codex)
 

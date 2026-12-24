@@ -3,12 +3,19 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-21
+atualizado: 2026-12-24
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-24 — Nova tela de Guildas e de Stendarr na próxima versão (Claude Opus 5.6)
+
+- **Feito:** Guildas refeita no padrão visual de Classes e do Mensageiro. Stendarr virou lista com detalhe, e o diretor aprovou. Regras e permissões não mudaram.
+- **Conferir na instalação:** o servidor precisa do arquivo `SkyGuildBooks-v11.node` em `data/Platform/Runtime`. Sem ele, o módulo de Guildas não liga, e o pacote do servidor v0.54.7.2 não o inclui.
+- **Falha conhecida:** o Arquimago pode ver Trancar e Destrancar no Tab, mas o servidor recusa a ação.
+- **Situação:** montado no servidor local. Sem teste em jogo e sem publicação.
 
 ## 2026-12-21 — Impacto previsto da candidata v0.54.3
 
