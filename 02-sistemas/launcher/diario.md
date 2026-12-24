@@ -3,7 +3,7 @@ titulo: Diário do Launcher Aetherius Roleplay
 tipo: historico
 status: ativo
 responsaveis: [Sol]
-atualizado: 2026-12-20
+atualizado: 2026-12-23
 tags: [diario]
 relacionados: [README.md]
 ---
@@ -13,6 +13,15 @@ relacionados: [README.md]
 ## Resumo
 
 Registro cronológico do desenvolvimento.
+
+## 2026-12-23 (Claude Opus 5.6) — ENB no Qualidade e novas opções, em teste local
+
+- **Decisão do diretor:** por desempenho, o perfil Qualidade troca o Open Shaders pelo ENB. O Performance fica sem os dois.
+- **Feito, sem publicar:** o launcher põe as DLLs do ENB na pasta do jogo só no Qualidade e as retira no Performance. As três configurações do Skyrim recebem os ajustes exigidos pelo ENB no Qualidade e voltam aos valores anteriores no Performance.
+- **Opções novas em Configurações:** resolução, janela ou janela em tela cheia, geração de quadros (só no Qualidade), câmera (Aetherius, Page ou Vagabond) e campo de visão do mundo e das mãos, ambos com padrão 90.
+- **Motivo da resolução no launcher:** o Display Tweaks deslocava os nomes dos jogadores em resoluções irregulares e saiu do pacote.
+- **Validação:** testes automáticos e ida e volta entre perfis com cópias dos arquivos reais. Falta o teste em jogo.
+- **Próximo:** teste do diretor. Depois, manifesto de segurança, perfis oficiais e nova versão do launcher.
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

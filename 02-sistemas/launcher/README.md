@@ -6,7 +6,7 @@ fase: em-teste
 responsaveis: [Sol]
 repositorio: https://github.com/AetheriusRP/aetherius-launcher
 depende_de: []
-atualizado: 2026-12-20
+atualizado: 2026-12-23
 tags: [launcher, tauri, windows]
 relacionados: [../northstar/README.md]
 ---
@@ -16,6 +16,10 @@ relacionados: [../northstar/README.md]
 ## Resumo
 
 O aplicativo Windows autentica a conta do Aetherius, prepara a instalação do Skyrim e inicia o jogo. A tela inicial passa a apresentar o tema do evento de lançamento.
+
+## Em teste local
+
+ENB no perfil Qualidade e opções de resolução, janela, geração de quadros, câmera e campo de visão. Ainda não publicado. Detalhes no [diário](diario.md).
 
 ## Distribuição da v0.54.0
 

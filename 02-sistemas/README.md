@@ -97,7 +97,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 
 | Sistema | Fase | Responsável | Repositório | Última atualização |
 |---|---|---|---|---|
-| [Launcher](launcher/README.md) | em-teste | Sol | [Launcher](https://github.com/AetheriusRP/aetherius-launcher) · limpeza automática pendente | 2026-12-20 |
+| [Launcher](launcher/README.md) | em-teste | Sol | [Launcher](https://github.com/AetheriusRP/aetherius-launcher) · limpeza automática pendente · ENB e opções gráficas em teste local | 2026-12-23 |
 | [GameplayCore](gameplay-core/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17, kdu, Melekyy | [GameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) · [v0.54.3 candidata](gameplay-core/README.md#candidata-v0543), teste em jogo pendente | 2026-12-21 |
 | [Profissões (Coleta, Artesanato, Refino e Encantamento)](profissoes/README.md) | em-desenvolvimento | pablo-rodrigues1, mercurius17 | [pablo-rodrigues1/AetheriusGameplayCore](https://github.com/pablo-rodrigues1/AetheriusGameplayCore) · B2 e B3 publicados, reteste da interface local em separado | 2026-12-20 |
 | [Alquimia (Guilda Alquimista, toxicidade e venenos)](alquimia/README.md) | em-teste | pablo-rodrigues1, NaoTemJuju | [NaoTemJuju/GuildaAlquimista](https://github.com/NaoTemJuju/GuildaAlquimista) · B3 publicado, testar a Lua e o Elixir | 2026-12-20 |

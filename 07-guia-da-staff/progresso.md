@@ -102,7 +102,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 |---|---|---|---|
 | [Doenças](doencas.md) | 🟢 Quase pronto | Versão 2.0.0 pronta; instalar no servidor oficial. | 12/12/2026 |
 | [Equipamentos visíveis entre jogadores (IED)](../02-sistemas/sincronizacao-ied/README.md) | ⛔ Travado | Obter as bibliotecas necessárias para recompilar o mod. | 08/12/2026 |
-| Launcher do servidor | 🟢 | Testar atualização e proteção de arquivos pessoais. | 20/12/2026 |
+| Launcher do servidor | 🟢 | Testar em jogo o novo visual do Qualidade (ENB) e as opções de tela, câmera e campo de visão. Ainda não chegou aos jogadores. | 23/12/2026 |
 | Integração Launcher + Mod Organizer 2 | ✅ | — | 11/09/2026 |
 | Sincronização de mods cliente × servidor | ✅ | — | 11/09/2026 |
 
