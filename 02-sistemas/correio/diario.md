@@ -13,6 +13,16 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
 
+## 2026-12-24, quinta entrada (Claude Opus 5.6, orquestrador)
+
+- **Feito:** ajustes pedidos pelo diretor depois do primeiro teste em jogo.
+  - O endereço postal passou a ser o nome do personagem. Um código de 4 caracteres só aparece quando duas pessoas têm o mesmo nome.
+  - As nove caixas foram para paredes, na altura do peito e perto dos quadros de missão. Em Whiterun, a caixa fica sobre a mureta, no ponto escolhido pelo diretor.
+  - O fundo das telas ficou preto transparente, como em Classes.
+  - Correção para digitar `?` com AltGr no teclado brasileiro.
+- **Testado:** 13 suítes automáticas sem falhas. Posição das caixas conferida por cálculo.
+- **Próximo:** segundo teste em jogo, principalmente do AltGr e das caixas. Depois, refazer a entrega final, que ficou desatualizada.
+
 ## 2026-12-24, quarta entrada (Claude Opus 5.6, orquestrador)
 
 - **Feito:** Correio montado no servidor local com as outras mudanças da próxima versão. O módulo ligou sem falhas.
