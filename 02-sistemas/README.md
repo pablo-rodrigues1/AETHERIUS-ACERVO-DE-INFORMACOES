@@ -114,6 +114,7 @@ Manutenção editorial de 01/12/2026: [109 documentos regularizados](../05-proce
 | [Montaria sincronizada (cavalos)](montaria/README.md) | em-desenvolvimento | kdu, mercurius17, pablo-rodrigues1 | B4 e C1 distribuídos, ativação da montaria a confirmar | 2026-12-20 |
 | [Ocarina (só música)](ocarina/README.md) | em-teste | kdu | pacote separado (mod + patch sobre aetherius-server v0.38) | 2026-11-14 |
 | [Sons nas telas](sons-das-telas/README.md) | em-teste | kdu | pacote separado (patch sobre aetherius-client v0.38) | 2026-11-20 |
+| [Idiomas (inglês e espanhol)](idiomas/README.md) | em-teste | kdu | pacote separado (dois mods sem plugin), falta ver em jogo | 2026-12-24 |
 | [Túnica do Herói](tunica-do-heroi/README.md) | em-teste | kdu | pacote separado (mod com plugin próprio) | 2026-11-14 |
 | [Física de cabelos e capas](fisica-de-cabelos-e-capas/README.md) | em-teste | kdu | pacote separado (dois mods sem plugin) + Estúdio de Cabelos v2.6 | 2026-11-28 |
 | [Sincronização de NPCs](sincronizacao-de-npcs/README.md) | em-desenvolvimento | kdu | Servidor e cliente v0.54.0 · retorno T2 e C1, queda em investigação | 2026-12-20 |
