@@ -10,6 +10,15 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-26 — v0.57.0 no servidor oficial
+
+- **Implantação:** servidor `2326b72` e cliente `bc90714`. O servidor subiu com 467 plugins, 23 módulos ativos e nenhum com falha. As entradas de teste local abaixo, do mesmo dia, fazem parte desta versão.
+- **Sacerdotes Dragão:** decisão do diretor: feitiços de Mestre misturados aos demais, lançados pelo servidor, com carga visível de 1,5 s, e sem cajado.
+- **Equipamento:** a lista provisória que o cliente envia ao entrar não apaga mais o que estava salvo. O cliente confirma o que vestiu antes de o servidor aceitar uma lista vazia.
+- **Apresentação do personagem:** giro pela câmera, runas no botão e abertura horizontal, com a metade de cima subindo e a de baixo descendo. É ligada por opção no servidor.
+- **Lobisomens NPC:** decisão do diretor: 2%. O servidor aplica cerca de 2% por área em volta do jogador, antes cerca de 3,4%.
+- **Em aberto:** um crash nos scripts do Skyrim durante a entrada, visto também sem a apresentação. Seis sacerdotes nascem dentro do sarcófago, fora da malha de navegação. A staff ainda vai conferir as novidades em jogo.
+
 ## 2026-12-26 — Nomes e barra dos chefes, encontros desligados (teste local)
 
 - **Nomes:** os 240 chefes das 234 masmorras ativas têm nome e título próprios, escolhidos pelo servidor. Decisão do diretor: o título fala da pessoa ou criatura e nunca cita a masmorra. A régua de estilo é "Thorgar, o Coletor de Crânios". "Miraak, o Primeiro Dragonborn" fica como está.

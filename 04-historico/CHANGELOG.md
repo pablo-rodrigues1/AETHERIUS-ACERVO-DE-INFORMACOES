@@ -10,6 +10,10 @@ relacionados: []
 
 # Changelog
 
+## 2026-12-26 — v0.57.0 publicada e implantada
+
+Servidor `2326b72` e cliente `bc90714`, com 619 mods no índice do R2. Fórmula de dano em todo golpe físico, passagens das masmorras, chefes com nome, Sacerdotes Dragão com feitiços de Mestre, equipamento preservado na reinicialização e apresentação do personagem. [Diário do GameplayCore](../02-sistemas/gameplay-core/diario.md). A staff testa no servidor oficial.
+
 ## 2026-12-26 — v0.56.0 publicada e implantada
 
 Servidor `b0f2f2b` e cliente `62547b2`. [Refino de seis tiers](../02-sistemas/profissoes/refino-e-encantamento.md), Vigor dos artesãos dobrado, Pedra Lunar, 113 brasões e correções de [guildas](../02-sistemas/guildas/diario.md), [montaria](../02-sistemas/montaria/diario.md), combate, magias, inventário e [painel da staff](../02-sistemas/painel-adm/diario.md). A staff testa no servidor oficial.
