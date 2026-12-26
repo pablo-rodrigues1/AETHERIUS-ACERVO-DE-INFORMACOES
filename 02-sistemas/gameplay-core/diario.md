@@ -10,6 +10,17 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-26 — Kits, invocações, penalidade e desempenho do combate (teste local)
+
+- **Manutenção:** decisão do diretor: a perda de 30% vale em todo golpe físico, só na peça ou arma sem cargas. NPCs e itens isentos não sofrem. Uma falha da manutenção não recusa o golpe.
+- **Kits:** de 30 para 42, incluindo armas nórdicas e Falmer. Os graus seguem a progressão existente das profissões; Mestre continua bloqueado e vidro, ébano, daédrico, osso e escama de dragão seguem sem fabricação. O uso do kit mostra saldo ou motivo da recusa.
+- **Invocações de NPC:** passam a ser criadas pelo servidor e recebem dano pela fórmula comum, sem saque nem experiência.
+- **Vida por golpe:** dados fixos de base e raça em cache; bônus e efeitos recalculados sempre. Em bancada com 100 jogadores juntos, golpe de 1,60 para 0,47 ms e rajada simultânea de 288 para 88 ms.
+- **Bancadas:** sem a parte nativa, o jogo avisa em vez de abrir a tela antiga.
+- **Apresentação do personagem:** integrada e desligada por padrão. Há um crash em aberto, que também ocorre sem ela.
+- **Mural r6:** fora da próxima release por decisão do diretor.
+- **Estado:** instalado no servidor local, aguarda teste em jogo. Nada publicado.
+
 ## 2026-12-26 — Golpes perdidos e armadura das classes (teste local)
 
 - **Armadura Pesada:** o valor da classe não chegava ao jogo por uma diferença de maiúsculas no nome da perícia, e a armadura exibida ficava baixa. Corrigido e provado no menu do jogo; o cliente agora confere as perícias a cada 2 segundos.
