@@ -10,6 +10,14 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-26 — Golpes perdidos e armadura das classes (teste local)
+
+- **Armadura Pesada:** o valor da classe não chegava ao jogo por uma diferença de maiúsculas no nome da perícia, e a armadura exibida ficava baixa. Corrigido e provado no menu do jogo; o cliente agora confere as perícias a cada 2 segundos.
+- **Golpes sem dano:** o servidor descartava o golpe pesado que não conseguia confirmar ou sem vigor suficiente. Agora ele vale como golpe comum, sem o bônus. Golpe de escudo sem confirmação e contato repetido do mesmo golpe continuam recusados.
+- **Manutenção:** os avisos dizem se a carga é para armas ou para armaduras. São kits diferentes, mesmo quando o material é o mesmo.
+- **Em aberto:** a tela ainda não mostra o bônus completo do refino na armadura. Falta decidir se a penalidade de 30% da armadura sem manutenção vale em todos os golpes.
+- **Estado:** instalado no servidor local, sem publicação. Próximo passo: novo teste do diretor.
+
 ## 2026-12-26 — Fórmula sempre ativa, passagens das masmorras e mundo aberto (teste local)
 
 - **Fórmula de dano:** todo golpe físico passa pela fórmula própria. Dado ausente vira valor neutro só naquela parte da conta e fica no registro. Os punhos, antes desligados na configuração, também entram.
