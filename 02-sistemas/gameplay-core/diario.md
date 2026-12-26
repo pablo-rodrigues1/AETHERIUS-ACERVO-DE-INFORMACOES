@@ -14,6 +14,7 @@ relacionados: [README.md, ../profissoes/README.md]
 
 - **Fórmula de dano:** todo golpe físico passa pela fórmula própria. Dado ausente vira valor neutro só naquela parte da conta e fica no registro. Os punhos, antes desligados na configuração, também entram.
 - **Confirmado pelo diretor:** a redução de 40% na armadura fica, e o mundo aberto recebe o mesmo ajuste de vida e armadura das masmorras, inclusive os animais. O sacerdote Krosis segue com perfil próprio.
+- **Entrada fechada sem a fórmula (decisão do diretor):** se os dados da fórmula de dano não carregarem, ninguém entra, nem a staff, até a correção. O jogador recebe um aviso e o console mostra `[DS5] ENTRADA BLOQUEADA`. Um item isolado incompleto não fecha o servidor. Como os dados são conferidos contra os plugins, trocar um plugin usado por eles sem gerar os dados de novo também fecha a entrada. Testado no servidor local com login simulado, com dados bons e adulterados.
 - **Passagens:** o servidor não executa os scripts de puzzle do jogo, então alavancas e portas de garra não respondiam. Um plugin novo retira grades, portas de puzzle e teias e fixa pontes. Das 239 masmorras, 211 têm caminho estimado pela malha de navegação e 28 estão sem conclusão. Falta percorrer em jogo.
 - **Desempenho:** menos trabalho repetido por NPC e no efeito do lobisomem. O ganho em FPS ainda não foi medido em jogo.
 - **Queda mais comum do cliente:** segue sem correção. Há um mecanismo provável, ligado ao uso de móveis, e um roteiro para confirmar.
