@@ -4,9 +4,9 @@ tipo: sistema
 status: rascunho
 fase: em-teste
 responsaveis: [kdu]
-repositorio: "pacote separado: dois mods sem plugin, ainda não integrados ao oficial"
+repositorio: "pacote separado: três mods sem plugin, ainda não integrados ao oficial"
 depende_de: []
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 tags: [traducao, idiomas, legendas, dublagem]
 relacionados: [diario.md, ../northstar/README.md, ../launcher/README.md]
 ---
@@ -14,7 +14,7 @@ relacionados: [diario.md, ../northstar/README.md, ../launcher/README.md]
 # Idiomas (inglês e espanhol)
 
 ## Resumo
-Versões em inglês e em espanhol do que hoje está em português: locais e regiões descobertas, itens, magias, missões, legendas, livros e menus do Skyrim. Cada idioma é um mod opcional sobre a tradução PT-BR. Nada foi visto em jogo ainda.
+Versões em inglês e em espanhol do que hoje está em português: locais e regiões descobertas, itens, magias, missões, legendas, livros e menus do Skyrim. Cada idioma é um mod opcional sobre a tradução PT-BR. O espanhol tem também um mod de voz para os inimigos. Nada foi visto em jogo ainda.
 
 ## Onde está o código
 - Repositório: ainda não publicado. O gerador e os dois pacotes estão com o responsável.
@@ -35,9 +35,14 @@ Versões em inglês e em espanhol do que hoje está em português: locais e regi
 | Idioma | Como fica |
 |---|---|
 | Inglês | Desligar os dois mods de dublagem PT-BR. A voz original já está instalada. |
-| Espanhol | Sem outro passo, voz em inglês com legenda em espanhol. A dublagem oficial em espanhol precisa ser baixada pela Steam de cada jogador. |
+| Espanhol | Inimigos dublados pelo mod `AETHERIUS - DUBLAGEM ES`, com a dublagem PT-BR desligada. O resto toca em inglês com legenda em espanhol. |
 
-Nenhuma voz foi gerada. Se isso mudar, retirar o ponto final antes de gerar e transcrever o áudio para garantir que a pontuação não seja falada.
+A dublagem em espanhol cobre só quem fala no servidor: os inimigos criados por ele. NPCs originais são bloqueados e não há missões, então aldeões, guardas, história, dragões e Thalmor ficaram de fora.
+
+- **Vozes:** geradas por IA na máquina do responsável (Qwen3-TTS), a partir de vozes criadas por descrição. Nenhum ator foi clonado.
+- **Falas:** combate, alerta, busca e resmungos, além de todas as falas de bandidos.
+- **Conferência:** o ponto final sai do texto antes da geração, e cada áudio é transcrito para garantir que a pontuação não seja falada.
+- **Áudio original:** gemidos, draugr, falmer, esqueletos e NPCs acrescentados por mods.
 
 ## Parâmetros e fórmulas
 | Parâmetro | Valor | Descrição |
@@ -45,6 +50,7 @@ Nenhuma voz foi gerada. Se isso mudar, retirar o ponto final antes de gerar e tr
 | Entradas em inglês | 60.288 | Textos trocados pelo distribuidor |
 | Entradas em espanhol | 65.485 | Textos trocados pelo distribuidor |
 | Falas dubladas com gravação oficial em inglês | 67.780 de 67.852 | As outras 72 ficam só com legenda |
+| Falas dubladas em espanhol | 8.564 arquivos (4,8 h) | Só inimigos do servidor |
 
 ## Dependências
 | Depende de | Por quê |
@@ -60,7 +66,8 @@ Ver [diário](diario.md).
 
 ## Pendências conhecidas
 - Testar em jogo nos dois idiomas.
-- Testar a troca pela voz oficial em espanhol.
+- Ouvir a dublagem em espanhol em jogo.
+- Gerar novas falas se a Staff colocar NPCs falantes no servidor.
 - Decidir se os textos oficiais vão no pacote ou são extraídos da instalação de cada jogador.
 - Traduzir as telas próprias e as mensagens do servidor (mais de 2.500 textos só nas telas).
 - Regenerar quando os mods oficiais mudarem.

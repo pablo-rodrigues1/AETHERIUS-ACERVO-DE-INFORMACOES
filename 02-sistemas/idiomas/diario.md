@@ -3,7 +3,7 @@ titulo: Diário de Idiomas
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 tags: [diario, idiomas]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo.
+
+## 2026-12-26 (kdu / Claude)
+- **Feito:** dublagem em espanhol dos inimigos, com 8.564 arquivos. Na conferência automática, nenhum arquivo inválido, nenhuma fala sem movimento labial e nenhuma pontuação falada.
+- **Próximo:** ouvir em jogo com bandidos, vampiros e bruxos.
+- **Bloqueios:** nenhum.
+- **Decisões:** dublar só os inimigos, porque o servidor não tem missões nem NPCs originais; usar vozes geradas em vez da voz oficial da Steam, o que substitui a decisão de 24/12.
 
 ## 2026-12-24 (kdu / Claude)
 - **Feito:** primeira versão dos pacotes em inglês e espanhol. O validador não achou chaves duplicadas, textos vazios nem tabelas com textos faltando. As fontes de texto da interface têm ñ, ¿ e ¡.
