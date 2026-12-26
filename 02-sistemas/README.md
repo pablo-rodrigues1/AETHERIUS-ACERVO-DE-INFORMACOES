@@ -11,6 +11,8 @@ metadados_atualizados: 2026-12-01
 
 # Sistemas
 
+**26/12 — [Rebalanceamento das masmorras](gameplay-core/progressao-inimigos.md) em teste no servidor local.** Menos vida e armadura, nomeados só nas próprias masmorras e correções de dano. Ainda não está no oficial.
+
 **26/12 — v0.56.0 no servidor oficial, em teste pela staff.** [Refino de seis tiers e Vigor dos artesãos](profissoes/diario.md), [Guildas](guildas/diario.md), [Montaria](montaria/diario.md), [brasões](governos/diario.md) e [painel da staff](painel-adm/diario.md).
 
 **24/12 — v0.55.0 no servidor oficial, em teste pela staff.** Correções de combate, masmorras, inventário e animações, [Correio](correio/diario.md), [Lordes e Casas](governos/diario.md), [Comércios e Propriedades](residencias/diario.md), [Guildas e Stendarr](guildas/diario.md) e [Sobrenatural](sobrenatural/diario.md). O servidor de teste liga sem falhas; falta o teste em jogo.

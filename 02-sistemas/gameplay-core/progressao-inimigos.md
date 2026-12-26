@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17, kdu, Melekyy]
 repositorio: "camada local: Servidor_Local/camadas/inimigos; patches para aetherius-server sobre 149c377"
 depende_de: [README.md, ../combate-sync-ng/README.md]
-atualizado: 2026-12-15
+atualizado: 2026-12-26
 tags: [gameplay, inimigos, dungeons, progressao, seguranca]
 relacionados: [diario.md, ../../03-decisoes/ADR-0077-faixas-unleveled-de-inimigos.md, ../../03-decisoes/ADR-0078-sacerdotes-dragao-miticos.md, ../../03-decisoes/ADR-0079-boss-na-sala-do-bau-final.md, ../../07-guia-da-staff/dungeons/inimigos-e-masmorras.md]
 ---
@@ -52,6 +52,22 @@ Somente o boss do perfil é colocado na sala do baú final; os demais inimigos c
 
 ### Poder além do nível
 Perks e skills de NPC não entram no cálculo de dano do servidor. Por isso, os inimigos genéricos de dungeon recebem um perfil numérico do servidor por família ou papel e por categoria: armadura (limitada a 80–120% do centro da faixa), dano físico e mágico (aplicados uma vez), resistência mágica e afinidades elementais. O custo de magia fica neutro. A tabela está em `poder.json`, na camada `inimigos`. Ver [ADR-0080](../../03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md).
+
+### Ajuste das masmorras (26/12/2026): em teste no servidor local
+Ainda **não está no servidor oficial**. Níveis, categorias e teto 100 não mudam.
+
+- **Vida:** 36% do valor da tabela do Poder V2, por decisão do diretor.
+- **Armadura:** 60% do valor da tabela. Proposta, aguardando confirmação do diretor.
+- **Onde vale:** inimigos de masmorra e invocações deles. O exterior, os Sacerdotes Dragão e os chefes fixos com estatística própria não mudam.
+- **Nomeados:** 21 personagens, como Águia Vermelha e Rainha Potema, saem dos sorteios e só podem aparecer como chefes das próprias masmorras.
+- **Dano:** a fórmula nova era recusada quando havia, por exemplo, armadura encantada ou registro sem palavras-chave. Os registros recusados caem de 7.737 para 343, quase todos cajados.
+
+| Bleak Falls Barrow, medianas no motor | Antes | Depois |
+|---|---:|---:|
+| Vida do comum / elite / chefe | 1305 / 2716 / 4875 | 465 / 978 / 1580 |
+| Golpes simples até matar | 59 / 147 / 278 | 18 / 42 / 70 |
+
+Os golpes simples usam uma arma de base 20 e perícia 100, sem perks, crítico, refino ou ataque forte. Detalhes no [diário](diario.md).
 
 ### Versão 2.2 (15/12/2026)
 - **Classes:** Baluarte, Algoz, Batedor, Sombra, Arauto, Arcano, Lâmina Arcana, Necromante e Invocador, escolhidas no servidor pelo kit do NPC. A força de sala fica dentro de ±5% do Poder V2.

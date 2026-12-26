@@ -120,7 +120,7 @@ Conjuração revisada em **15/11/2026** no privado; a integração oficial perma
 | # | Sistema | Status | Próximo passo | Atualizado |
 |---|---|---|---|---|
 | 1 | [Painel de Admin (F7)](../02-sistemas/painel-adm/README.md) | 🟢 | Conferir nome e equipamentos da equipe. | 20/12/2026 |
-| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Testar inventário, chefes e desempenho na candidata v0.54.3. | 21/12/2026 |
+| 2 | [GameplayCore — Classes, Leveling, Inimigos e Dungeons](../02-sistemas/gameplay-core/README.md) | 🟡 Em andamento | Testar em dupla o novo equilíbrio das masmorras no servidor local. | 26/12/2026 |
 | 3 | [Profissões](../02-sistemas/profissoes/README.md) | 🟡 | Avisar os guardas: na próxima atualização, só atua e recebe salário quem escolher Guarda como profissão. Lenhador deixa de existir. | 24/12/2026 |
 | 3a | [Bancadas dos artesãos](../02-sistemas/estacao-artesaos/README.md) | 🟡 | Testar graus da forja e digitação nas bancadas. | 20/12/2026 |
 | 4 | Loot | ⚪ | Sem código identificado | 14/11/2026 |

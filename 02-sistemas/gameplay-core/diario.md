@@ -3,12 +3,25 @@ titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
 responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
-atualizado: 2026-12-21
+atualizado: 2026-12-26
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
 
 # Diário do AetheriusGameplayCore
+
+## 2026-12-26 — Rebalanceamento das masmorras no servidor local
+
+Em um teste do diretor na Bleak Falls Barrow, nível 40, apareceram três problemas: nomeados fora das próprias masmorras, dano mínimo nos draugrs e inimigos que só um dos jogadores via.
+
+- **Decidido:** vida em 36% da anterior, níveis e teto 100 mantidos, nomeados só como chefes das próprias masmorras.
+- **Aguardando confirmação:** redução de 40% na armadura e aplicação do ajuste também no exterior.
+- **Dano:** corrigidas as recusas da fórmula nova por armadura encantada, registro sem palavras-chave, tocha vestida e NPC sem perícia.
+- **Inimigos presos:** a cópia de um inimigo que esperava uma fala terminar podia ficar na tela sem prazo. Agora ela sai em poucos segundos. A ligação com o relato é muito provável, mas falta confirmar em jogo.
+- **Risco:** as masmorras das categorias iniciais podem ter ficado fáceis demais para personagens de nível alto.
+- **Estado:** instalado no servidor local, sem publicação. Próximo passo: teste com dois jogadores.
+
+[Regras e números](progressao-inimigos.md#ajuste-das-masmorras-26122026-em-teste-no-servidor-local).
 
 ## 2026-12-21 — Candidata v0.54.3
 
