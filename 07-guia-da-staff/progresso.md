@@ -10,7 +10,7 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
-**26/12 — v0.56.0 pronta para o servidor oficial.** Ferreiros e Curtidores ganham o novo refino: cinco melhorias seguidas, cada uma mais rara. Se falhar, a peça perde uma melhoria, mas nunca quebra. Fabricar itens passa a gastar o dobro do Vigor da profissão, e o Minerador Especialista já pode extrair Pedra Lunar. Também entram 113 brasões e muitas correções em guildas, cavalos, combate, cartas e inventário. Falta trocar o servidor. [Regras do refino](../02-sistemas/profissoes/refino-e-encantamento.md)
+**26/12 — v0.56.0 no servidor oficial.** Ferreiros e Curtidores ganham o novo refino: cinco melhorias seguidas, cada uma mais rara. Se falhar, a peça perde uma melhoria, mas nunca quebra. Fabricar itens passa a gastar o dobro do Vigor da profissão, e o Minerador Especialista já pode extrair Pedra Lunar. Também entram 113 brasões e muitas correções em guildas, cavalos, combate, cartas e inventário. Atualize pelo launcher 1.0.9. [Regras do refino](../02-sistemas/profissoes/refino-e-encantamento.md)
 
 O que a staff deve testar primeiro: som do refino nos dois lados, entrada e saída da bancada, abas das guildas, baús das sedes e flechas com dois jogadores.
 

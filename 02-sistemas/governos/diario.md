@@ -14,7 +14,7 @@ relacionados: []
 
 - Brasões redesenhados e aprovados pelo diretor, com giro de 90° e inversão. Quem já tinha brasão mantém o seu.
 - O prazo de cidadania para comprar propriedade pode ser configurado no servidor. O padrão continua sete dias.
-- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
+- **Situação:** no servidor oficial desde a v0.56.0 (26/12/2026). Falta o teste da staff.
 
 ## 2026-12-24 — Lordes e nova tela de Casas na próxima versão (Claude Opus 5.6)
 

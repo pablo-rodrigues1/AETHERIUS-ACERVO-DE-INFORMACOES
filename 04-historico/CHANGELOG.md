@@ -10,9 +10,9 @@ relacionados: []
 
 # Changelog
 
-## 2026-12-26 — v0.56.0 publicada, sem implantação
+## 2026-12-26 — v0.56.0 publicada e implantada
 
-Servidor `b0f2f2b` e cliente `62547b2`. [Refino de seis tiers](../02-sistemas/profissoes/refino-e-encantamento.md), Vigor dos artesãos dobrado, Pedra Lunar, 113 brasões e correções de [guildas](../02-sistemas/guildas/diario.md), [montaria](../02-sistemas/montaria/diario.md), combate, magias, inventário e [painel da staff](../02-sistemas/painel-adm/diario.md). A staff testa no servidor oficial depois da troca.
+Servidor `b0f2f2b` e cliente `62547b2`. [Refino de seis tiers](../02-sistemas/profissoes/refino-e-encantamento.md), Vigor dos artesãos dobrado, Pedra Lunar, 113 brasões e correções de [guildas](../02-sistemas/guildas/diario.md), [montaria](../02-sistemas/montaria/diario.md), combate, magias, inventário e [painel da staff](../02-sistemas/painel-adm/diario.md). A staff testa no servidor oficial.
 
 ## 2026-12-24 — v0.55.0 publicada e implantada
 

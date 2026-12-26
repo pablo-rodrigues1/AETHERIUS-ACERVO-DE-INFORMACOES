@@ -13,7 +13,7 @@ relacionados: []
 ## 2026-12-26 — Correções na v0.56.0 (Claude Opus 5.6)
 
 - Remover Septim funciona, variantes de item aparecem separadas, reviver alcança jogadores em modo fantasma e o botão de cancelar PD está alinhado.
-- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
+- **Situação:** no servidor oficial desde a v0.56.0 (26/12/2026). Falta o teste da staff.
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

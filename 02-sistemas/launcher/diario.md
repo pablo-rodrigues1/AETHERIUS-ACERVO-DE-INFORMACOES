@@ -10,12 +10,13 @@ relacionados: [README.md]
 
 # Diário do Launcher Aetherius Roleplay
 
-## 2026-12-26 — v0.56.0 publicada no GitHub (Claude Opus 5.6)
+## 2026-12-26 — v0.56.0 no ar (Claude Opus 5.6)
 
 - Servidor `b0f2f2b`, cliente `62547b2`, cinco mods e manifesto de segurança com 394 hashes.
 - **Mods:** Refino FX 1.0.0 e Arrow Sync 1.0.0 (novos), Northstar UI 1.1.7, Roda de Animações 2.4.0 e Sobrenatural 1.2.1.
 - **Índice do R2:** o launcher 1.0.9 baixa só do R2 e o índice usa o formato 2. O `migrar.py` foi ajustado para gravar esse formato.
-- **Próximo passo:** enviar ao R2, trocar o servidor oficial e só depois publicar o índice.
+- **No ar:** servidor oficial trocado e índice publicado, com 616 mods e todos os arquivos conferidos.
+- **Próximo passo:** teste da staff pelo launcher.
 
 ## 2026-12-24, publicação (Claude Opus 5.6)
 
