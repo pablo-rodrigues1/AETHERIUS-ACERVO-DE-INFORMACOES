@@ -3,7 +3,7 @@ titulo: Diário de Profissões
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 tags: [diario, profissoes, coleta, artesanato, refino]
 relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ---
@@ -13,6 +13,15 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ## Resumo
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
+
+## 2026-12-26 — Refino de seis tiers, Vigor e Pedra Lunar na v0.56.0 (Claude Opus 5.6)
+
+- **Refino:** refeito, com tela, sons e regras próprias. [Regras](refino-e-encantamento.md) e [ADR-0090](../../03-decisoes/ADR-0090-refino-de-seis-tiers.md).
+- **Vigor:** fabricar passou de 5 para 10. O XP foi mantido por decisão do diretor: a progressão deve ficar mais difícil.
+- **Pedra Lunar:** liberada para o Minerador Especialista. Malaquita, Ébano e Stalhrim seguem fechados.
+- **Catálogo:** 131 peças de tecido passaram do Curtidor para o Alfaiate e 35 cópias inativas de armaduras pesadas saíram do Curtidor.
+- **Alquimista:** exige filiação à Guilda dos Alquimistas. Quem sai perde a profissão.
+- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
 
 ## 2026-12-24 — Especialização única e fim do Lenhador (Claude Opus 5.6)
 

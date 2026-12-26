@@ -3,12 +3,20 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-26 — Correções na v0.56.0 (Claude Opus 5.6)
+
+- Portas do Colégio, tributos, atris do Arcanaeum, baús de Ghostshelf e abas do painel para quem acabou de entrar na guilda.
+- **Mesa de Pesquisa:** qualquer membro abre. Usar exige Alquimista e cargo de Pesquisador ou líder.
+- **Irmandade Sombria:** manto, marca, execução, caixões e porta de Dawnstar corrigidos no código, com confirmação em jogo pendente.
+- **Conferir no oficial:** se Ghostshelf tiver dono residencial, os baús dos Alquimistas continuam bloqueados.
+- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
 
 ## 2026-12-24 — Nova tela de Guildas e de Stendarr na próxima versão (Claude Opus 5.6)
 

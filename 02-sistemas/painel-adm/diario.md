@@ -3,12 +3,17 @@ titulo: Diário de Painel administrativo
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-20
+atualizado: 2026-12-26
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Painel administrativo
+
+## 2026-12-26 — Correções na v0.56.0 (Claude Opus 5.6)
+
+- Remover Septim funciona, variantes de item aparecem separadas, reviver alcança jogadores em modo fantasma e o botão de cancelar PD está alinhado.
+- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

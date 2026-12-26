@@ -3,7 +3,7 @@ titulo: Diário da Montaria sincronizada
 tipo: historico
 status: ativo
 responsaveis: [kdu]
-atualizado: 2026-12-20
+atualizado: 2026-12-26
 tags: [diario]
 relacionados: [README.md]
 ---
@@ -12,6 +12,12 @@ relacionados: [README.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-26 — Correções na v0.56.0 (Claude Opus 5.6)
+
+- O vigor do cavalo só é gasto com alguém montado. Chamar funciona à distância, informa o motivo da recusa e mostra a espera na HUD.
+- Dentro das cinco cidades muradas o chamado é recusado com aviso.
+- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

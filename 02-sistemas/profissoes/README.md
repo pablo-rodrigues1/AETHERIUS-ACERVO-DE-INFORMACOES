@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: [../gameplay-core/README.md, ../ui-core/README.md]
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 tags: [profissoes, coleta, artesanato, refino, encantamento, economia, housecarl]
 relacionados: [diario.md, ../../03-decisoes/ADR-0029-estacoes-por-profissao-e-bancadas-compartilhadas.md, ../../03-decisoes/ADR-0030-fundicao-do-minerador-fora-do-governador.md, ../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md, catalogo-e-progressao.md, coleta.md, artesanato.md, refino-e-encantamento.md, housecarl-e-persistencia.md, ../gameplay-core/README.md, ../ui-core/README.md, ../expansao-dos-paineis/comercio-empresas-e-profissoes.md, ../../03-decisoes/ADR-0002-sincronizacao-dos-cores-com-os-repositorios-oficiais.md, ../../03-decisoes/ADR-0003-codigo-prevalece-sobre-planilhas-de-design.md, ../../03-decisoes/ADR-0005-comercio-empresas-e-profissoes.md, ../../07-guia-da-staff/profissoes/README.md, ../../07-guia-da-staff/itens/manutencao-de-equipamentos.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md, ../../03-decisoes/ADR-0041-herbalista-governa-as-plantas-botanicas.md, ../northstar/README.md, ../northstar/decisoes-de-gameplay.md]
 ---
@@ -126,7 +126,7 @@ flowchart LR
 |---|---|---|
 | Profissões especializadas por personagem | 1 | Escolha persistente; coleta geral `Novato` é universal sem XP |
 | Escala de ranks | `Novato → Aprendiz → Adepto → Especialista → Mestre` | Limiares sugeridos: `0 / 500 / 1.500 / 3.500 / 6.000` XP |
-| Vigor Profissional | `100%` máximo; `5%` base; atraso `60 s`; regen `1%/min` | Recurso econômico próprio (não é Stamina do Skyrim) |
+| Vigor Profissional | `100%` máximo; `5%` na coleta e `10%` na fabricação dos artesãos; atraso `60 s`; regen `1%/min` | Recurso econômico próprio (não é Stamina do Skyrim) |
 | Penalidade de Vigor (artesãos abaixo do rank) | `1,00x / 1,50x / 2,00x / 3,00x / 4,00x` | Para 0, 1, 2, 3 ou 4 ranks abaixo do artesão |
 | Anti-powerlevel de XP | `100% / 50% / 10%` | Mesmo rank / 1 abaixo / 2+ abaixo |
 

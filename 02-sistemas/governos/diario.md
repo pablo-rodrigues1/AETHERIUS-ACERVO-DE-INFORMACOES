@@ -3,12 +3,18 @@ titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Governos, Jarl e castelos
+
+## 2026-12-26 — 113 brasões nos estandartes na v0.56.0 (Claude Opus 5.6)
+
+- Brasões redesenhados e aprovados pelo diretor, com giro de 90° e inversão. Quem já tinha brasão mantém o seu.
+- O prazo de cidadania para comprar propriedade pode ser configurado no servidor. O padrão continua sete dias.
+- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
 
 ## 2026-12-24 — Lordes e nova tela de Casas na próxima versão (Claude Opus 5.6)
 

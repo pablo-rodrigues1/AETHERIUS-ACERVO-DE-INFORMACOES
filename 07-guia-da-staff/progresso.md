@@ -3,12 +3,16 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**26/12 — v0.56.0 pronta para o servidor oficial.** Ferreiros e Curtidores ganham o novo refino: cinco melhorias seguidas, cada uma mais rara. Se falhar, a peça perde uma melhoria, mas nunca quebra. Fabricar itens passa a gastar o dobro do Vigor da profissão, e o Minerador Especialista já pode extrair Pedra Lunar. Também entram 113 brasões e muitas correções em guildas, cavalos, combate, cartas e inventário. Falta trocar o servidor. [Regras do refino](../02-sistemas/profissoes/refino-e-encantamento.md)
+
+O que a staff deve testar primeiro: som do refino nos dois lados, entrada e saída da bancada, abas das guildas, baús das sedes e flechas com dois jogadores.
 
 **24/12, noite — v0.55.0 no servidor oficial.** O servidor está ligado com a versão nova e os jogadores já podem atualizar pelo launcher. Ela traz o Correio com mensageiros, a nomeação de Lordes pela Staff, os Comércios, as Guildas ligadas e telas novas em Casas, Guildas, Propriedades e Sobrenatural. As telas têm fundo preto transparente e som só ao clicar. O launcher resolve a quarentena num clique e tira da pasta do jogo os itens da Anniversary Edition que atrapalham os mods.
 

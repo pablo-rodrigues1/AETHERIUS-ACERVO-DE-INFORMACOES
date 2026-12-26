@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: [README.md, catalogo-e-progressao.md]
-atualizado: 2026-11-18
+atualizado: 2026-12-26
 tags: [profissoes, refino, encantamento, ferreiro, curtidor, damage-system]
 relacionados: [README.md, catalogo-e-progressao.md, artesanato.md, ../gameplay-core/README.md]
 ---
@@ -15,47 +15,35 @@ relacionados: [README.md, catalogo-e-progressao.md, artesanato.md, ../gameplay-c
 
 ## Resumo
 
-Define o conceito do `refinement-system` (aprimoramento por instância de item compartilhado por Ferreiro e Curtidor, Tiers I–III, risco, regressão e integração futura com `damage-system`) e registra o estado de placeholder documental do `enchantment-system` (**excluído da release Alpha**).
-
-> [!IMPORTANT]
-> Ambos os módulos no `AetheriusGameplayCore` possuem **apenas definição conceitual / placeholder documental** nesta etapa. Ainda faltam contratos finais, schemas, locks de item, integração de inventário, CEF e testes antes de qualquer implementação.
+O refino melhora uma peça específica, do Tier 0 ao V, e está na v0.56.0, em teste pela staff. O encantamento continua fora da release Alpha, sem definição nem código. Decisão: [ADR-0090](../../03-decisoes/ADR-0090-refino-de-seis-tiers.md).
 
 ## 1. Sistema de Refino (`refinement-system`)
 
-### 1.1. Refino por instância e Tiers
+### 1.1. Regras
 
-- **Sem Forms separadas:** não existem `SteelSword_Tier1/2/3`. Uma única Form representa o item-base; o tier é estado persistido da **instância individual** e acompanha o item ao equipar, negociar, guardar em baú, dropar, relogar ou trocar de dono.
-- **Compartilhado:** utilizado por **Ferreiro** e **Curtidor** sem duplicação de lógica; perks vanilla de Smithing não autorizam nem controlam o refino.
-- **Progressão sequencial (`0 → I → II → III`, sem pular tiers):**
+Só **Ferreiro** e **Curtidor** refinam: armas na pedra de amolar, armaduras e escudos na bancada. Os tiers são sequenciais.
 
-| Tier | Bônus sobre valor-base autorizado | Atributos afetados |
-|---|---:|---|
-| Sem refino (Tier 0) | `0%` | — |
-| Tier I | `+25%` | Armas corpo a corpo, arcos e bestas: **dano físico base** |
-| Tier II | `+50%` | Armaduras e escudos: **Armor Rating** |
-| Tier III | `+75%` | *(Não altera peso, valor monetário, velocidade, magia ou encantamentos)* |
+| Passagem | Chance | Bônus no novo tier | Lingote ou couro | Tiras de couro | Animação |
+|---|---:|---:|---:|---:|---:|
+| 0 → I | 50% | +20% | 2 | 2 | 2,5 s |
+| I → II | 25% | +35% | 3 | 3 | 4 s |
+| II → III | 10% | +50% | 4 | 4 | 6 s |
+| III → IV | 5% | +75% | 5 | 5 | 7,5 s |
+| IV → V | 1% | +90% | 6 | 6 | 10 s |
 
-### 1.2. Persistência em combate e relação com o `DamageSystem`
+- Cada tentativa gasta **10 de Vigor da profissão**, com sucesso ou falha.
+- A falha gasta os materiais e **desce um tier**. A peça nunca é destruída.
+- O bônus é aplicado uma vez sobre a base do item e não acumula. Uma arma de base 20 fica com 38 no Tier V. Perícia, vantagens, efeitos e manutenção atuam depois.
+- O tier pertence à peça: acompanha baú, troca e reconexão, e não se gasta com o uso.
 
-- **Tier não é carga de uso:** o bônus permanece ativo em **todos** os golpes causados ou cálculos de dano recebido enquanto a instância possuir Tier I, II ou III. Combate, bloqueios, mortes, relog e desgaste de manutenção **não consomem nem regridem o tier**.
-- **Fórmula obrigatória:** `baseEfetiva = baseAutorizadaDaInstancia * (1 + bonus(tierDaInstancia))`. Por exemplo, arma base `20` com Tier II entrega `30` em cada golpe, mantendo o Tier II.
-- **Prevenção de *double-dip*:** o servidor não pode somar o bônus sobre valores já temperados no cliente Skyrim nem confiar em dano/Armor Rating enviado pelo cliente. O `DamageSystem` não realiza escrita ou consumo de tier por golpe; após sucesso ou falha de refino, o cache/projeção do equipamento é invalidado antes dos próximos cálculos.
+### 1.2. Avisos
 
-### 1.3. Moldes, minigame e risco de regressão
+- **Tier IV:** anúncio a todos os jogadores. **Tier V:** anúncio com trovão.
+- Sucesso de I a III e qualquer falha: mensagem do jogo só para quem está perto, com jogador, item e tier.
 
-Todos os parâmetros abaixo são **defaults configuráveis** (`AETHERIUS_BALANCE_CONFIGURATION_POLICY.md`), calculados e validados no servidor:
+### 1.3. Autoridade
 
-| Target Tier | Molde (custo-base) | Ciclos | Falhas toleradas | Encerra tentativa na... | Se houver falha total |
-|---|---|---:|---:|---|---|
-| Tier I | `1` unidade de couro | `5` | `3` | 4ª falha | Permanece Tier 0 |
-| Tier II | `2` unidades de couro | `10` | `2` | 3ª falha | Regride para **Tier 0** |
-| Tier III | `3` unidades de couro | `15` | `0` | 1ª falha | Regride para **Tier I** |
-
-- **Molde:** comprometido na tentativa; não possui minigame próprio e não se confunde com moldes de crafting-base.
-- **Ciclos do minigame (gerados *just-in-time*):**
-  1. Ajustar e rotacionar visualmente a peça até o molde-alvo (posição, rotação e tolerância server-side).
-  2. Executar sequência aleatória de teclas em **5 segundos**.
-- **Falha total:** molde e materiais da tentativa são consumidos sem reembolso; o item **não é destruído**, mas **regride 1 tier** em relação ao estado anterior.
+O cliente envia a peça e o tier pretendido. O servidor confere profissão, bancada, distância, materiais e Vigor, sorteia o resultado e grava tudo numa única operação. A animação só apresenta um resultado já decidido.
 
 ## 2. Sistema de Encantamento (`enchantment-system`)
 

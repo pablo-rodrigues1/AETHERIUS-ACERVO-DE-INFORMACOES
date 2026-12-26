@@ -3,7 +3,7 @@ titulo: "Decisões (ADRs)"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-21
+atualizado: 2026-12-26
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
@@ -11,6 +11,7 @@ metadados_atualizados: 2026-12-01
 
 # Decisões (ADRs)
 
+- [ADR-0090](ADR-0090-refino-de-seis-tiers.md) — Refino do Tier 0 ao V, com falha que desce um tier.
 - [ADR-0089](ADR-0089-servicos-publicos-como-especializacao.md) — Guarda e Mensageiro ocupam a especialização; Lenhador deixa de ser ofício.
 - [ADR-0088](ADR-0088-diagnostico-e-retorno-v0543.md) — Diagnóstico temporário de FPS e condições para repetir o retorno de inimigos na candidata v0.54.3.
 
