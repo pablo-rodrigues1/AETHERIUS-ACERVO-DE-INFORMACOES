@@ -6,7 +6,7 @@ fase: em-desenvolvimento
 responsaveis: [pablo-rodrigues1, mercurius17]
 repositorio: https://github.com/pablo-rodrigues1/AetheriusGameplayCore
 depende_de: [README.md]
-atualizado: 2026-12-01
+atualizado: 2026-12-26
 tags: [profissoes, progressao, vigor, xp, catalogo]
 relacionados: [README.md, coleta.md, artesanato.md, refino-e-encantamento.md, housecarl-e-persistencia.md, ../../03-decisoes/ADR-0031-pools-do-fazendeiro-por-posse.md, ../../03-decisoes/ADR-0039-ponte-das-profissoes-menu-nativo-e-oficina-cef.md, ../../03-decisoes/ADR-0040-catalogo-do-artifice-ataduras-e-picareta-nordica.md, ../northstar/decisoes-de-gameplay.md]
 ---
@@ -45,19 +45,21 @@ Recurso econômico separado da Stamina do Skyrim. Defaults configuráveis:
 
 | Parâmetro | Default | Regra |
 |---|---:|---|
-| Máximo / Custo básico | `100%` / `5%` | Equivale a 20 ações básicas com barra cheia |
+| Máximo / Custo básico | `100%` / `5%` | Vale para a coleta: 20 ações com a barra cheia |
+| Custo dos artesãos | `10%` | Fabricação de Ferreiro, Curtidor, Alfaiate, Cozinheiro e Artífice (`vigor.artisanActionCost`, desde a v0.56.0) |
+| Alquimia / Refino | `1%` / `10%` | Custo próprio por operação ou tentativa |
 | Atraso / Taxa de regeneração | `60 s` / `1% por minuto` | Calculada por timestamp (`lastProfessionActivityAt`); bloqueada durante atividade |
 | Consumo | Pós-sucesso | Atividade recusada, alvo esgotado ou falta de item não consome Vigor |
 
 **Proteção econômica para artesãos (`artisan`):** produzir receitas com `activityRank` abaixo do rank atual do artesão consome progressivamente mais Vigor, mesmo quando XP já não importa (ex.: no rank Mestre). Não aumenta a dificuldade do minigame; Vigor insuficiente bloqueia a ação antes de reservar materiais.
 
-| Diferença (`artisanRank - activityRank`) | Multiplicador de Vigor | Exemplo (custo-base 5%) |
+| Diferença (`artisanRank - activityRank`) | Multiplicador de Vigor | Exemplo (custo-base 10%) |
 |---|---:|---:|
-| Mesmo rank (0) | `1,00x` | 5% (20 crafts) |
-| 1 rank abaixo | `1,50x` | 7,5% |
-| 2 ranks abaixo | `2,00x` | 10% |
-| 3 ranks abaixo | `3,00x` | 15% |
-| 4 ranks abaixo | `4,00x` | 20% (5 crafts) |
+| Mesmo rank (0) | `1,00x` | 10% (10 crafts) |
+| 1 rank abaixo | `1,50x` | 15% |
+| 2 ranks abaixo | `2,00x` | 20% |
+| 3 ranks abaixo | `3,00x` | 30% |
+| 4 ranks abaixo | `4,00x` | 40% (2 crafts) |
 
 ### 2.3. Gate global de Mestre
 
@@ -68,7 +70,7 @@ Um personagem pode atingir o XP de Mestre sem ser promovido se o tier estiver bl
 | Profissão | Ferramenta | Novato | Aprendiz | Adepto | Especialista | Mestre |
 |---|---|---|---|---|---|---|
 | **Fazendeiro** | Forcado (`Pitchfork001/002`) | 1 item aleatório | 2 itens aleatórios | 3 itens aleatórios | 3 rolls (10% duplicar cada) | 3 rolls (20% duplicar cada) |
-| **Minerador** | Picareta | Ferro (`1 Iron Ore + 1 Coal`) | +1% gema comum | Libera Corundum e Silver; 2% gema comum | Libera Gold; 3% gema comum | Orichalcum, Quicksilver, Dwemer controlado; 20% duplicar; 1% gema perfeita (gate bloqueável) |
+| **Minerador** | Picareta | Ferro (`1 Iron Ore + 1 Coal`) | +1% gema comum | Libera Corundum e Silver; 2% gema comum | Libera Gold e Moonstone (Pedra Lunar); 3% gema comum | Orichalcum, Quicksilver, Dwemer controlado; 20% duplicar; 1% gema perfeita (gate bloqueável) |
 | **Caçador** | Nenhuma adicional | 1 carne da espécie | +1 pele/hide | +1 ingrediente alquímico | 2 unidades de cada categoria liberada | Mantém Especialista + 20% duplicar |
 | **Herbalista** | Bolsa (`Satchel`) | 1 recurso-base | 2 recurso-base | +10% ingrediente alquímico aleatório (pool total autorizada) | +20% ingrediente aleatório | Mantém + 20% duplicar resultado |
 
