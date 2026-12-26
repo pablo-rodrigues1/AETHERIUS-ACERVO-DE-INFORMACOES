@@ -16,7 +16,7 @@ relacionados: [README.md]
 - **Mesa de Pesquisa:** qualquer membro abre. Usar exige Alquimista e cargo de Pesquisador ou líder.
 - **Irmandade Sombria:** manto, marca, execução, caixões e porta de Dawnstar corrigidos no código, com confirmação em jogo pendente.
 - **Conferir no oficial:** se Ghostshelf tiver dono residencial, os baús dos Alquimistas continuam bloqueados.
-- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
+- **Situação:** no servidor oficial desde a v0.56.0 (26/12/2026). Falta o teste da staff.
 
 ## 2026-12-24 — Nova tela de Guildas e de Stendarr na próxima versão (Claude Opus 5.6)
 

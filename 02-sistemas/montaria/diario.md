@@ -17,7 +17,7 @@ Registro cronológico do desenvolvimento, do mais recente para o mais antigo. En
 
 - O vigor do cavalo só é gasto com alguém montado. Chamar funciona à distância, informa o motivo da recusa e mostra a espera na HUD.
 - Dentro das cinco cidades muradas o chamado é recusado com aviso.
-- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
+- **Situação:** no servidor oficial desde a v0.56.0 (26/12/2026). Falta o teste da staff.
 
 ## 2026-12-20 — Implantação da v0.54.0 (Codex)
 

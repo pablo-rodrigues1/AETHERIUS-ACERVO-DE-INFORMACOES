@@ -21,7 +21,7 @@ Registro cronológico da evolução documental, regras de balanceamento e sincro
 - **Pedra Lunar:** liberada para o Minerador Especialista. Malaquita, Ébano e Stalhrim seguem fechados.
 - **Catálogo:** 131 peças de tecido passaram do Curtidor para o Alfaiate e 35 cópias inativas de armaduras pesadas saíram do Curtidor.
 - **Alquimista:** exige filiação à Guilda dos Alquimistas. Quem sai perde a profissão.
-- **Situação:** publicado no GitHub na v0.56.0. Falta a troca no servidor oficial e o teste da staff.
+- **Situação:** no servidor oficial desde a v0.56.0 (26/12/2026). Falta o teste da staff.
 
 ## 2026-12-24 — Especialização única e fim do Lenhador (Claude Opus 5.6)
 
