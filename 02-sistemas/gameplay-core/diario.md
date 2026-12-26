@@ -10,6 +10,13 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-26 — Nomes e barra dos chefes, encontros desligados (teste local)
+
+- **Nomes:** os 240 chefes das 234 masmorras ativas têm nome e título próprios, escolhidos pelo servidor. Decisão do diretor: o título fala da pessoa ou criatura e nunca cita a masmorra. A régua de estilo é "Thorgar, o Coletor de Crânios". "Miraak, o Primeiro Dragonborn" fica como está.
+- **Barra de chefe:** a barra central do TrueHUD aparece para os chefes de masmorra, uma por vez.
+- **Encontros de um jogador só:** o Desafiador e os demais encontros complexos da estrada foram desligados por decisão do diretor, porque dependem de diálogo e estado individuais.
+- **Estado:** instalado no servidor local, aguarda teste em jogo. Nada publicado.
+
 ## 2026-12-26 — Kits, invocações, penalidade e desempenho do combate (teste local)
 
 - **Manutenção:** decisão do diretor: a perda de 30% vale em todo golpe físico, só na peça ou arma sem cargas. NPCs e itens isentos não sofrem. Uma falha da manutenção não recusa o golpe.

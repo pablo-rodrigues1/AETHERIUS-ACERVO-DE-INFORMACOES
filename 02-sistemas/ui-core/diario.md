@@ -3,12 +3,18 @@ titulo: Diário do Aetherius UI Core
 tipo: historico
 status: ativo
 responsaveis: [mercurius17]
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 tags: [diario, interface]
 relacionados: [README.md, ../northstar/diario.md]
 ---
 
 # Diário do Aetherius UI Core
+
+## 2026-12-26 (Claude Opus 5.6) — Mapa sem clarão violeta e gestos da roda (teste local)
+
+- **Mapa:** ao abrir, a tela violeta lisa que aparecia por cerca de 0,25 s é pintada de preto na apresentação do quadro, por no máximo 900 ms. É uma mitigação: a causa no motor não foi provada.
+- **Roda de gestos:** Comer, Deitar e Varrer eram descartados em silêncio porque o nome no jogo usa outras maiúsculas. A escolha agora ignora essa diferença, Deitar usa a entrada normal do grafo e toda recusa vai para o log.
+- **Estado:** instalado no servidor local, aguarda teste em jogo nos dois perfis. Nada publicado.
 
 ## 2026-12-24 (Claude Opus 5.6) — Fundo preto transparente em todas as telas
 
