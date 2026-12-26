@@ -13,6 +13,12 @@ relacionados: [README.md]
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo.
 
+## 2026-12-26 — telas, servidor e launcher (kdu / Claude)
+- **Feito:** telas do Aetherius, avisos do servidor e launcher em inglês e espanhol, além das vozes da Mãe Noite e das Portas Negras. Em navegador, 6 telas e 13 menus abriram nos dois idiomas sem erro novo e sem texto em português.
+- **Próximo:** testar em jogo; integrar o launcher e as DLLs.
+- **Bloqueios:** o código-fonte do launcher e das DLLs não está com o responsável.
+- **Decisões:** traduzir na exibição, sem mudar servidor nem lógica das telas; não editar binários.
+
 ## 2026-12-26 (kdu / Claude)
 - **Feito:** dublagem em espanhol dos inimigos, com 8.564 arquivos. Na conferência automática, nenhum arquivo inválido, nenhuma fala sem movimento labial e nenhuma pontuação falada.
 - **Próximo:** ouvir em jogo com bandidos, vampiros e bruxos.
