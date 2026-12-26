@@ -10,6 +10,13 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
+## 2026-12-26 — Saída voluntária, baús das sedes e staff (teste local)
+
+- **Sair da guilda:** membros de Magos, Alquimistas e Companheiros podem sair pelo painel, com confirmação. Depois, são 7 dias sem entrar em nenhuma das três. O líder precisa de um sucessor nomeado pela staff.
+- **Staff:** ignora esses 7 dias ao incluir membro ou nomear líder em F7 → Gerenciar guildas (S+, jogador conectado).
+- **Baús das sedes:** decisão do diretor de esvaziá-los uma única vez, na primeira abertura, com cópia em arquivo. Baús pessoais ficam de fora. Companheiros e Volkihar passam a ter estoque coletivo único.
+- **Pendente em jogo:** cofre dos Ladrões, portal das Bruxas e porta principal de Volkihar.
+
 ## 2026-12-26 — Correções na v0.56.0 (Claude Opus 5.6)
 
 - Portas do Colégio, tributos, atris do Arcanaeum, baús de Ghostshelf e abas do painel para quem acabou de entrar na guilda.

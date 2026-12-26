@@ -10,6 +10,15 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-26 — Fórmula sempre ativa, passagens das masmorras e mundo aberto (teste local)
+
+- **Fórmula de dano:** todo golpe físico passa pela fórmula própria. Dado ausente vira valor neutro só naquela parte da conta e fica no registro. Os punhos, antes desligados na configuração, também entram.
+- **Confirmado pelo diretor:** a redução de 40% na armadura fica, e o mundo aberto recebe o mesmo ajuste de vida e armadura das masmorras, inclusive os animais. O sacerdote Krosis segue com perfil próprio.
+- **Passagens:** o servidor não executa os scripts de puzzle do jogo, então alavancas e portas de garra não respondiam. Um plugin novo retira grades, portas de puzzle e teias e fixa pontes. Das 239 masmorras, 211 têm caminho estimado pela malha de navegação e 28 estão sem conclusão. Falta percorrer em jogo.
+- **Desempenho:** menos trabalho repetido por NPC e no efeito do lobisomem. O ganho em FPS ainda não foi medido em jogo.
+- **Queda mais comum do cliente:** segue sem correção. Há um mecanismo provável, ligado ao uso de móveis, e um roteiro para confirmar.
+- **Estado:** instalado no servidor local, sem publicação. Próximo passo: teste do diretor.
+
 ## 2026-12-26 — Rebalanceamento das masmorras no servidor local
 
 Em um teste do diretor na Bleak Falls Barrow, nível 40, apareceram três problemas: nomeados fora das próprias masmorras, dano mínimo nos draugrs e inimigos que só um dos jogadores via.

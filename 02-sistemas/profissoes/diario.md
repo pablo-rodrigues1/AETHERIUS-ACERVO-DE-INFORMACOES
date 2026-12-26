@@ -10,6 +10,10 @@ relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 
 # Diário de Profissões
 
+## 2026-12-26 — Refino: fim do ciclo ao sair da bancada (teste local)
+
+Sair da pedra de amolar ou da bancada com Tab ou Esc reabria a tela sem parar, porque a saída do móvel contava como um novo pedido. O refino agora usa só a animação, sem sentar no móvel, e a mesma bancada não reabre por 1 segundo após fechar. Falta confirmar em jogo.
+
 ## Resumo
 
 Registro cronológico da evolução documental, regras de balanceamento e sincronizações das profissões no `AetheriusGameplayCore` e no Acervo, do mais recente para o mais antigo.
