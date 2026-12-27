@@ -3,14 +3,18 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-26
+atualizado: 2026-12-27
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
 
-**27/12 — Guildas, para a próxima versão.** Quem sair de Magos, Alquimistas ou Companheiros vai esperar 14 dias, e não mais 7, para entrar em uma dessas três. A staff continua podendo incluir alguém sem essa espera. No servidor oficial ainda valem 7 dias até a atualização sair.
+**27/12 — v0.58.0 no servidor oficial.** Atualize pelo launcher antes de entrar. Os inimigos ficaram mais fortes, menos os Sacerdotes Dragão e o Miraak. Os baús das masmorras só voltam quando os inimigos renascem, e o baú final pede o chefe morto e a maior parte dos inimigos vencida. O banco agora é um cofre: chegue perto, mire e aperte E. Os anúncios do Mural custam de 30 a 135 Septins, conforme os dias. As armaduras pesadas foram padronizadas, e as de facção só podem ser feitas por membros. A espera para trocar de guilda de ofício já é de 14 dias.
+
+O que a staff deve testar primeiro: os cofres de Markarth e Winterhold, o Mural, a forja, um chefe de masmorra com o baú final e a Atronaca de Gelo. Se o jogo fechar sozinho, envie o arquivo do CrashLogger.
+
+**27/12 — Guildas.** Quem sair de Magos, Alquimistas ou Companheiros vai esperar 14 dias, e não mais 7, para entrar em uma dessas três. A staff continua podendo incluir alguém sem essa espera. Já vale no servidor oficial.
 
 **26/12, noite — v0.57.0 no servidor oficial.** Atualize pelo launcher 1.0.9. Os chefes das masmorras têm nome próprio e barra de vida no centro da tela. Os Sacerdotes Dragão lançam feitiços de Mestre e não usam mais cajado. Uma tela de apresentação do personagem aparece antes de entrar no mundo. O equipamento não deve mais sair do corpo quando o servidor reinicia. Lobisomens ficaram mais raros nas estradas. O que o texto abaixo descreve como teste local também entrou nesta versão.
 

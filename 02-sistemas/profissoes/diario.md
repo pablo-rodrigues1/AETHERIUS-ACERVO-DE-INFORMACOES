@@ -3,12 +3,20 @@ titulo: Diário de Profissões
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-12-26
+atualizado: 2026-12-27
 tags: [diario, profissoes, coleta, artesanato, refino]
 relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ---
 
 # Diário de Profissões
+
+## 2026-12-27 — Armor Balance das armaduras pesadas na v0.58.0
+
+- **674 armaduras pesadas do Ferreiro** com defesa, materiais e receitas padronizados. Seis abas na forja, sem a de Roupas.
+- **Peças de facção:** só o membro da guilda fabrica, conferido no servidor. Legião, Blades e Stormcloaks ficam fechadas até existirem como guilda. Outras 77 peças de grupo também exigem filiação.
+- **Mudança de profissão:** 13 peças foram para o Alfaiate, 3 para o Curtidor e a Ocarina para o Artífice. 102 receitas saíram, sem apagar os itens.
+- **Kits de manutenção:** a peça pesada usa o kit do próprio material.
+- **Situação:** no servidor oficial. Falta a staff conferir a forja em jogo.
 
 ## 2026-12-26 — Refino: fim do ciclo ao sair da bancada (teste local)
 

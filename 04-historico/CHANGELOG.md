@@ -3,12 +3,16 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-26
+atualizado: 2026-12-27
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-27 — v0.58.0 publicada e implantada
+
+Servidor `a9c7b35` e cliente `a2aa6da`, com 624 mods no índice do R2. Inimigos mais fortes, saque ligado à renovação das [masmorras](../02-sistemas/gameplay-core/diario.md), [bancos com cofre e Mural regional](../02-sistemas/governos/diario.md), [armaduras pesadas padronizadas](../02-sistemas/profissoes/diario.md), [janela de destruir itens](../02-sistemas/northstar/diario.md), lua sem quadrado e Crash Fix Compendium 1.19.0. A staff testa no servidor oficial.
 
 ## 2026-12-26 — v0.57.0 publicada e implantada
 

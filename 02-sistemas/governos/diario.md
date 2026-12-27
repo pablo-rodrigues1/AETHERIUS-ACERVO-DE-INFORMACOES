@@ -3,12 +3,19 @@ titulo: Diário de Governos, Jarl e castelos
 tipo: historico
 status: ativo
 responsaveis: [Melekyy]
-atualizado: 2026-12-26
+atualizado: 2026-12-27
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Governos, Jarl e castelos
+
+## 2026-12-27 — Bancos com cofre e Mural regional na v0.58.0 (Claude Opus 5.6)
+
+- **Bancos:** o atendimento passa a ser um cofre no mundo, aberto com E. O servidor confere cofre, distância, estado e sessão. A regra de uma escolha por mandato continua ([ADR-0083](../../03-decisoes/ADR-0083-banco-por-mandato-r67.md)). O Rei instala o cofre à sua frente, sobre uma mesinha redonda, em área plana.
+- **Markarth e Winterhold:** os pontos antigos mudam uma única vez, para a Casa do Tesouro e para o local escolhido pelo diretor. Contas, mandatos e histórico são preservados.
+- **Mural:** visual próprio em cada uma das nove capitais. **Mudança de economia:** a taxa fixa de 5 Septins sai. Um anúncio de 1, 2, 3, 4, 5, 6 ou 7 dias custa 30, 55, 75, 95, 110, 125 ou 135 Septins. Avisos oficiais continuam gratuitos e anúncios antigos não são cobrados de novo.
+- **Situação:** no servidor oficial desde a v0.58.0. Falta a staff conferir o cofre de Markarth e o Mural em jogo.
 
 ## 2026-12-26 — 113 brasões nos estandartes na v0.56.0 (Claude Opus 5.6)
 

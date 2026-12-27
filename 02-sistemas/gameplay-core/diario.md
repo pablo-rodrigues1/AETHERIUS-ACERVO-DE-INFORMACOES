@@ -10,6 +10,18 @@ relacionados: [README.md, ../profissoes/README.md]
 
 # Diário do AetheriusGameplayCore
 
+## 2026-12-27 — v0.58.0 no servidor oficial
+
+- **Implantação:** servidor `a9c7b35` e cliente `a2aa6da`, com 469 plugins, 23 módulos ativos e nenhum com falha. A staff testa no servidor oficial.
+- **Força dos inimigos:** vida +50% e armadura +30% nas masmorras e no mundo aberto, aplicadas no servidor. **Decisão do diretor:** Sacerdotes Dragão e Miraak ficam fora do aumento; o Titã mantém. Complementa o [ADR-0080](../../03-decisoes/ADR-0080-perfil-de-poder-dos-inimigos-no-servidor.md).
+- **Renovação das masmorras, decisão que substitui a de baixo:** a masmorra não limpa renova depois de 3 horas vazia. O prazo de 7 dias vale só para a que nunca esvazia.
+- **Saque:** o baú renova junto com os inimigos. O baú final exige o chefe morto e 70% dos inimigos. O baú comum fica fechado durante o combate de quem tenta abri-lo.
+- **Cobertura:** dez masmorras novas com inimigos e sete trechos completados.
+- **Apresentação:** cena fixa, de frente para o personagem, por decisão do diretor. Corrigida a queda ao entrar no mundo ligada à câmera dessa tela.
+- **Queda do servidor:** correção de memória das criaturas invocadas incluída, com teste permanente.
+- **Aviso `[DS5] Registros parciais 343`:** não é falha. São 339 cajados, 3 arcos de cenário e o registro "desarmado", que têm tratamento próprio.
+- **Ainda sem confirmação em jogo:** Atronaca de Gelo, masmorras novas e regra dos baús com dois jogadores.
+
 ## 2026-12-27 — Início da rodada de correções após a v0.57.0
 
 - **Força dos inimigos:** decisão do diretor: vida +50% e armadura +30% sobre os valores atuais, em masmorras e no mundo aberto. O ajuste anterior deixou o jogo fácil demais.

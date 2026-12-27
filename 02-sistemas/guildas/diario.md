@@ -10,12 +10,12 @@ relacionados: [README.md]
 
 # Diário de Guildas (SkyGuilds)
 
-## 2026-12-27 — Espera para trocar de guilda passa de 7 para 14 dias (em desenvolvimento)
+## 2026-12-27 — Espera para trocar de guilda passa de 7 para 14 dias (v0.58.0)
 
 - **Decisão da direção:** quem sai por vontade própria de Magos, Alquimistas ou Companheiros espera **14 dias reais** para entrar em qualquer uma das três. Antes eram 7.
 - Vale para saídas feitas depois da atualização. Quem já está esperando mantém o prazo gravado na saída.
 - A staff continua sem essa espera. Os tributos semanais não mudam.
-- **Situação:** pronto no código, com testes automáticos. Falta testar em jogo e publicar.
+- **Situação:** no servidor oficial desde a v0.58.0 (27/12/2026).
 
 ## 2026-12-26 — Saída voluntária, baús das sedes e staff (teste local)
 

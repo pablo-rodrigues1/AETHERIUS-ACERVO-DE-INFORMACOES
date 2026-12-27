@@ -3,7 +3,7 @@ titulo: Diário da AetheriusUI Northstar
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-21
+atualizado: 2026-12-27
 tags: [diario, northstar, interface]
 relacionados: [README.md, decisoes-de-gameplay.md]
 ---
@@ -12,6 +12,13 @@ relacionados: [README.md, decisoes-de-gameplay.md]
 
 ## Resumo
 Registro cronológico do desenvolvimento, do mais recente para o mais antigo. Entradas curtas.
+
+## 2026-12-27 — Northstar UI 1.1.9 na v0.58.0
+
+- **Destruir item:** janela nova, menor e no visual das Classes, com escolha da quantidade. O item sai da lista na hora.
+- **Menu ESC** só com Configuração e Sair. A opção "Missões" sai do TAB; a tecla do diário continua.
+- **Barra de chefe** mostra a vida em números.
+- **Situação:** no servidor oficial. Destruição e TAB conferidos em jogo pelo diretor.
 
 ## 2026-12-21 — Impacto previsto da candidata v0.54.3
 
