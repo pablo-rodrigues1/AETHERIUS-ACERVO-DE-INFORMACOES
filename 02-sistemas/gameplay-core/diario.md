@@ -3,12 +3,20 @@ titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
 responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
-atualizado: 2026-12-26
+atualizado: 2026-12-27
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
 
 # Diário do AetheriusGameplayCore
+
+## 2026-12-27 — Início da rodada de correções após a v0.57.0
+
+- **Força dos inimigos:** decisão do diretor: vida +50% e armadura +30% sobre os valores atuais, em masmorras e no mundo aberto. O ajuste anterior deixou o jogo fácil demais.
+- **Masmorras:** o saque dos baús volta só quando os inimigos renascem; toda masmorra é reiniciada a cada 7 dias reais, mesmo sem ter sido limpa; o baú final ganha uma trava contra quem atravessa correndo. A regra da trava está em desenho.
+- **Também em andamento:** Mural, padronização das armaduras pesadas, ajustes da Apresentação, bancos com cofre físico, bússola e nomes das portas, lua e Atronaca de Gelo.
+- **Queda do servidor em 26/12:** corrigido um acesso a memória liberada ligado a criaturas invocadas. Não há prova de que tenha sido a causa daquela queda.
+- **Estado:** em desenvolvimento, nada publicado.
 
 ## 2026-12-26 — v0.57.0 no servidor oficial
 
