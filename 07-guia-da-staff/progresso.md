@@ -10,6 +10,8 @@ relacionados: [../02-sistemas/README.md]
 
 # Progresso do desenvolvimento
 
+**27/12 — Guildas, para a próxima versão.** Quem sair de Magos, Alquimistas ou Companheiros vai esperar 14 dias, e não mais 7, para entrar em uma dessas três. A staff continua podendo incluir alguém sem essa espera. No servidor oficial ainda valem 7 dias até a atualização sair.
+
 **26/12, noite — v0.57.0 no servidor oficial.** Atualize pelo launcher 1.0.9. Os chefes das masmorras têm nome próprio e barra de vida no centro da tela. Os Sacerdotes Dragão lançam feitiços de Mestre e não usam mais cajado. Uma tela de apresentação do personagem aparece antes de entrar no mundo. O equipamento não deve mais sair do corpo quando o servidor reinicia. Lobisomens ficaram mais raros nas estradas. O que o texto abaixo descreve como teste local também entrou nesta versão.
 
 O que a staff deve testar primeiro: entrar e sair com equipamento vestido, a tela de apresentação, o mapa sem a tela roxa, os gestos de comer, deitar e varrer, a barra do chefe e um Sacerdote Dragão com dois jogadores. Se o jogo fechar sozinho, envie o arquivo do CrashLogger.
