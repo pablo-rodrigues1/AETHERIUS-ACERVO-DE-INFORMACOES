@@ -3,7 +3,7 @@ titulo: "Sistemas"
 tipo: "referencia"
 status: "ativo"
 responsaveis: []
-atualizado: 2026-12-27
+atualizado: 2026-12-29
 tags: ["documentacao","indice"]
 relacionados: ["../INDICE.md"]
 metadados_atualizados: 2026-12-01
@@ -12,6 +12,8 @@ metadados_atualizados: 2026-12-01
 # Sistemas
 
 **26/12 — [Rebalanceamento das masmorras](gameplay-core/progressao-inimigos.md) em teste no servidor local.** Menos vida e armadura, nomeados só nas próprias masmorras e correções de dano. Ainda não está no oficial.
+
+**29/12 — v0.59.1 no servidor oficial, em teste pela staff.** Magias, classes, [sobrenatural](sobrenatural/diario.md), baús, troca, Mural e masmorras. Resumo no [histórico](../04-historico/CHANGELOG.md).
 
 **27/12 — v0.58.0 no servidor oficial, em teste pela staff.** [Inimigos, masmorras e saque](gameplay-core/diario.md), [bancos e Mural](governos/diario.md), [armaduras pesadas](profissoes/diario.md), [guildas](guildas/diario.md) e [interface](northstar/diario.md).
 

@@ -3,12 +3,23 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-27
+atualizado: 2026-12-29
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-29 — v0.59.1 publicada e implantada
+
+- **Magias e classes:** dano, área, custo, escala e absorção (teto de 90%) seguem o registro vencedor da load order. Conjuração, projéteis, tempestades e mantos chegam aos outros jogadores.
+- **Sobrenatural:** golpe forte e defesas do lobisomem, efeito visual na transformação dele, olhos vermelhos nos poderes de vampiro e disciplinas ao perder XP.
+- **Também:** baús, troca, Mural sem depender do banco, parkour com custo de Vigor, Meditação dos Caçadores e masmorras com inimigos 20% mais fracos em Vida e armadura a partir do nível 11.
+- **Situação:** no ar. Efeitos vistos por outros jogadores e troca ainda dependem de teste com várias pessoas.
+
+## 2026-12-28 — v0.59.0 publicada e implantada
+
+- Tela nativa de Classes, Guarda, Sacramento Negro, ritmo novo de XP e correções na criação de personagem.
 
 ## 2026-12-27 — v0.58.0 publicada e implantada
 

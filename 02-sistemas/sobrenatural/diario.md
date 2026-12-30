@@ -3,13 +3,22 @@ titulo: "Diário — Sistema Sobrenatural"
 tipo: "historico"
 status: "ativo"
 responsaveis: ["pablo-rodrigues1","kdu"]
-atualizado: 2026-12-24
+atualizado: 2026-12-29
 tags: ["sobrenatural","documentacao"]
 relacionados: ["README.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Diário — Sistema Sobrenatural
+
+## 2026-12-29 — Vampiro e lobisomem na v0.59.1 (Claude Opus 5.6)
+
+- **Lobisomem:** golpe forte de 67 (estágio 1) a 200 (Alfa) contra alvo sem armadura. Nos estágios 4 a 6, armadura de 300, 350 e 400 e resistência mágica de 25%, 30% e 35%, porque o bônus contava em dobro. O efeito original do jogo cobre o corpo no fim da transformação.
+- **Vampiro:** olhos vermelhos em Força, Celeridade, Morcego, Morcegos de Lorde, Névoa e Enxame. Amarelos na Visão Vampírica. A cor é temporária e não é gravada no rosto.
+- **Disciplinas ao perder XP:** as escolhas ficam guardadas, e valem só as vagas do estágio: nenhuma no 1, a primeira do 2 ao 5 e as duas no 6.
+- **Decisão:** a política do gamemode e a cópia do Core precisam ser iguais. A conferência da release agora barra a diferença.
+- **Pendente no Lorde Vampiro:** corpo parado até a troca aos 8 s, flecha equipada no chão e personagem sem interação por minutos depois de Reverter Forma. Trocar aos 2 s foi recusado por enquanto, porque corta os sons para quem observa.
+- **Pendente na transformação vista por outros:** cerca de 1,5 s sem nenhum corpo visível.
 
 ## 2026-12-24 — Nova tela do Sobrenatural na próxima versão (Claude Opus 5.6)
 

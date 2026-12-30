@@ -3,12 +3,18 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-27
+atualizado: 2026-12-29
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**29/12 — v0.59.1 no servidor oficial.** Atualize pelo launcher antes de entrar. As magias das classes voltaram a causar dano, e os outros jogadores passam a ver conjuração, projéteis, tempestades e mantos. Baús e troca entre jogadores foram consertados. O Mural publica nas nove cidades. Escalar e saltar obstáculos gasta 40 de Vigor. A partir do nível 11, os inimigos das masmorras têm 20% menos Vida e armadura.
+
+O que a staff deve testar primeiro, com dois ou mais jogadores: magias em grupo, as três tempestades, mantos e invocações vistos pelo colega, troca de itens e septins, e a transformação em lobisomem. **Evite usar o Lorde Vampiro em eventos:** ao voltar ao normal, o personagem pode ficar minutos sem interagir.
+
+**28/12 — v0.59.0 no servidor oficial.** Entraram a tela nova de Classes, a Guarda, o Sacramento Negro e o ritmo novo de XP.
 
 **27/12 — v0.58.0 no servidor oficial.** Atualize pelo launcher antes de entrar. Os inimigos ficaram mais fortes, menos os Sacerdotes Dragão e o Miraak. Os baús das masmorras só voltam quando os inimigos renascem, e o baú final pede o chefe morto e a maior parte dos inimigos vencida. O banco agora é um cofre: chegue perto, mire e aperte E. Os anúncios do Mural custam de 30 a 135 Septins, conforme os dias. As armaduras pesadas foram padronizadas, e as de facção só podem ser feitas por membros. A espera para trocar de guilda de ofício já é de 14 dias.
 
