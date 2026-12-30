@@ -3,12 +3,20 @@ titulo: Diário do AetheriusGameplayCore
 tipo: historico
 status: ativo
 responsaveis: [mercurius17, kdu, Melekyy, pablo-rodrigues1]
-atualizado: 2026-12-27
+atualizado: 2026-12-30
 tags: [diario, gameplay]
 relacionados: [README.md, ../profissoes/README.md]
 ---
 
 # Diário do AetheriusGameplayCore
+
+## 2026-12-30 — Dano dos fragmentos de Novato (preparado, ainda não publicado)
+
+- **Decisão do diretor:** Mina Fragmento de Brasa, Estilhaço de Gelo e Estilhaço de Trovão passam de 7 para **12 de dano**. O custo (15, 17 e 18 de Mágicka) e a carga (1,5 s) não mudam.
+- **Motivo:** essas magias substituíram as de concentração, que causavam 8 por segundo. Como projétil, 7 de dano a cada 1,5 s rendia no máximo 4,7 por segundo. Com 12, volta a 8.
+- **Comparação:** o projétil de Aprendiz causa 20 e carrega em 0,5 s, então subir de tier continua valendo a pena. São valores base, antes de perks e resistências.
+- **Implantação:** plugin, registros do servidor e ficha de Classes saem juntos na próxima versão. Testes automáticos de magia passaram; falta conferir em jogo.
+- **Magias na v0.60.0:** o diretor confirmou em teste no oficial que funcionam no geral, no visual, no servidor, no custo e no efeito.
 
 ## 2026-12-27 — v0.58.0 no servidor oficial
 
