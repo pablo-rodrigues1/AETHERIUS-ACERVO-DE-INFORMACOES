@@ -3,12 +3,21 @@ titulo: Diário de Profissões
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1, mercurius17]
-atualizado: 2026-12-27
+atualizado: 2026-12-30
 tags: [diario, profissoes, coleta, artesanato, refino]
 relacionados: [README.md, ../gameplay-core/diario.md, ../northstar/diario.md]
 ---
 
 # Diário de Profissões
+
+## 2026-12-30 — Balanceamento das profissões na v0.60.0 (Claude Opus 5.6)
+
+- **3.639 receitas:** Ferreiro 986, Curtidor 764, Alfaiate 1.512, Artífice 247 e Cozinheiro 130.
+- **Decisões da direção:** saem 63 peças leves do Fur Set e cinco munições especiais. As 63 roupas do Fur Set ficam. 81 peças de Stormcloaks, Legião e Lâminas ficam livres para o grau Adepto até essas guildas existirem. 74 receitas exigem filiação, e os virotes elementais são só da Dawnguard.
+- **Coroas:** 23 sem encantamento e com nome em português.
+- **Refino sem som:** causa provável na forja, que deixava o canal de efeitos mudo. Corrigida.
+- **Sem mudança:** poções, bebidas e regeneração.
+- **Situação:** no servidor oficial. Falta conferir em jogo.
 
 ## 2026-12-27 — Armor Balance das armaduras pesadas na v0.58.0
 

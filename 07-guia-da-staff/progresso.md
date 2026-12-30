@@ -3,12 +3,16 @@ titulo: Progresso do desenvolvimento
 tipo: guia-staff
 status: ativo
 responsaveis: []
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 tags: [staff, progresso, status]
 relacionados: [../02-sistemas/README.md]
 ---
 
 # Progresso do desenvolvimento
+
+**30/12 — v0.60.0 no servidor oficial.** Atualize pelo launcher antes de entrar. Os sons de portas, menus e magias não somem mais depois de usar a forja. Funcionário de comércio e familiar de residência agora precisam aceitar um convite, com limite de dois de cada. Saque e revista passaram para a tecla B.
+
+O que a staff deve testar primeiro, com dois ou mais jogadores: magias e Escudo Vinculado vistos pelo colega, altura depois de sair e entrar, convite de imóvel, baú de imóvel novo vazio, ajuda ao caído e Lorde Vampiro com flechas equipadas. Há quedas de FPS conhecidas em alguns pontos, como a entrada de Whiterun. Ao relatar, informe o perfil gráfico.
 
 **29/12 — v0.59.1 no servidor oficial.** Atualize pelo launcher antes de entrar. As magias das classes voltaram a causar dano, e os outros jogadores passam a ver conjuração, projéteis, tempestades e mantos. Baús e troca entre jogadores foram consertados. O Mural publica nas nove cidades. Escalar e saltar obstáculos gasta 40 de Vigor. A partir do nível 11, os inimigos das masmorras têm 20% menos Vida e armadura.
 

@@ -3,12 +3,20 @@ titulo: Diário de Residências e IPTU
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-24
+atualizado: 2026-12-30
 tags: [aetherius]
 relacionados: []
 ---
 
 # Diário de Residências e IPTU
+
+## 2026-12-30 — Baús, convites e limites na v0.60.0 (Claude Opus 5.6)
+
+- **Baús:** ao registrar um imóvel, os baús são esvaziados uma única vez e não recebem mais itens originais do jogo. Imóveis já registrados não são esvaziados.
+- **Convites:** funcionário e familiar só entram depois de aceitar, em TAB → Propriedades → Convites. Valem 24 horas, com até 5 pendentes por imóvel, e funcionam com a pessoa desconectada. Visitante continua entrando direto.
+- **Limites:** até 2 comércios como funcionário e 2 residências como familiar. Imóveis próprios não contam. Quem já passava do limite não perde nada.
+- **Cancelamento automático:** venda, troca de dono, PD e banimento.
+- **Situação:** no servidor oficial. Falta testar com duas contas.
 
 ## 2026-12-24 — Comércios e nova tela de Propriedades na próxima versão (Claude Opus 5.6)
 

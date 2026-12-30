@@ -3,13 +3,20 @@ titulo: "Diário — Sistema Sobrenatural"
 tipo: "historico"
 status: "ativo"
 responsaveis: ["pablo-rodrigues1","kdu"]
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 tags: ["sobrenatural","documentacao"]
 relacionados: ["README.md"]
 metadados_atualizados: 2026-12-01
 ---
 
 # Diário — Sistema Sobrenatural
+
+## 2026-12-30 — Lorde Vampiro na v0.60.0 (Claude Opus 5.6)
+
+- **Transformação** em cerca de 2 segundos, em vez de 8. As faixas de som tocam inteiras.
+- **Munição** é despida antes da troca e volta depois, só no próprio jogador.
+- **Reverter Forma:** recuperação limitada de E e TAB, com registro para diagnóstico. A causa da trava não foi provada.
+- **Situação:** no servidor oficial. Falta testar com flechas equipadas e com um observador.
 
 ## 2026-12-29 — Vampiro e lobisomem na v0.59.1 (Claude Opus 5.6)
 

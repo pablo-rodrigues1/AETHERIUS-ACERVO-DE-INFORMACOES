@@ -3,12 +3,19 @@ titulo: Diário de Guildas (SkyGuilds)
 tipo: historico
 status: ativo
 responsaveis: [Melekyy, kdu]
-atualizado: 2026-12-27
+atualizado: 2026-12-30
 tags: [diario, guildas, skyguilds]
 relacionados: [README.md]
 ---
 
 # Diário de Guildas (SkyGuilds)
+
+## 2026-12-30 — Caixões, Meditação do Caçador e Santuário de Auriel na v0.60.0 (Claude Opus 5.6)
+
+- **Mãe Noite:** os caixões de Falkreath e Dawnstar não apareciam porque o plugin alterava os objetos sem trazer o registro da sala. Corrigido.
+- **Meditação do Caçador:** vale para qualquer cargo criado pelo líder da Dawnguard, menos os de entrada. O botão mostra o motivo quando está bloqueado.
+- **Santuário de Auriel:** passagem corrigida.
+- **Situação:** no servidor oficial. Falta conferir em jogo.
 
 ## 2026-12-27 — Espera para trocar de guilda passa de 7 para 14 dias (v0.58.0)
 

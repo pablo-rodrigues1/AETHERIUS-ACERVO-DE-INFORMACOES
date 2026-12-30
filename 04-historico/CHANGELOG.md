@@ -3,12 +3,23 @@ titulo: Changelog
 tipo: historico
 status: ativo
 responsaveis: []
-atualizado: 2026-12-29
+atualizado: 2026-12-30
 tags: [changelog]
 relacionados: []
 ---
 
 # Changelog
+
+## 2026-12-30 — v0.60.0 publicada e implantada
+
+Servidor `a8c69a2` e cliente `6ee97b4`, com 625 mods no índice do R2. Última rodada antes da versão de abertura.
+
+- **Som:** a forja, o caldeirão e as bancadas V3 deixavam portas, menus, magias e ambiente mudos até reiniciar o jogo. Corrigido.
+- **Magias:** efeitos e Escudo Vinculado passam a ser enviados aos outros jogadores.
+- **[Imóveis](../02-sistemas/residencias/diario.md):** baús zerados no registro, convite com aceite e limite de vínculos.
+- **[Profissões](../02-sistemas/profissoes/diario.md):** balanceamento com 3.639 receitas e [bancadas V3](../02-sistemas/estacao-artesaos/diario.md) atualizadas.
+- **Também:** altura salva, kit inicial depois do PD, ajuda ao caído, saque no B, [Lorde Vampiro](../02-sistemas/sobrenatural/diario.md), [caixões da Mãe Noite](../02-sistemas/guildas/diario.md) e estandartes sólidos.
+- **Situação:** no ar, com boa parte ainda sem conferência em jogo. Quedas de FPS em alguns pontos seguem em investigação.
 
 ## 2026-12-29 — v0.59.1 publicada e implantada
 

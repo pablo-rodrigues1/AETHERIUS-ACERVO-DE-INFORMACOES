@@ -3,12 +3,20 @@ titulo: Diário da Estação de Trabalho dos Artesãos
 tipo: historico
 status: ativo
 responsaveis: [pablo-rodrigues1]
-atualizado: 2026-12-24
+atualizado: 2026-12-30
 tags: [diario]
 relacionados: [README.md, ../../03-decisoes/ADR-0069-regras-de-design-bancadas-v3.md]
 ---
 
 # Diário da Estação de Trabalho dos Artesãos
+
+## 2026-12-30 — Bancadas V3 atualizadas e som corrigido na v0.60.0 (Claude Opus 5.6)
+
+- **Bancadas:** Curtidor, Alfaiate, Cozinheiro e Artífice com cenas e peças atualizadas e 107 títulos em português. A torta de carne vai ao forno, e mamute e skeever vão à grelha.
+- **Som mudo:** a cena guardava o volume já multiplicado pelo da categoria-pai, que estava em zero, e devolvia zero. O defeito existia também na Forja e no caldeirão.
+- **Regra:** ao silenciar o jogo, guardar o volume próprio de cada categoria (`volumeMult`), nunca o resultado de `GetCategoryVolume()`.
+- **Pendente:** levar a mesma correção para a fonte da Forja. Uma queda isolada ao abrir a forja, no teste local, segue em observação.
+- **Situação:** no servidor oficial. O retorno dos sons foi confirmado no teste local.
 
 ## 2026-12-24 — Receita divergente desligava as profissões na v0.55.0 (Claude Opus 5.6)
 
